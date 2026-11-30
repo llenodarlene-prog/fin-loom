@@ -12,6 +12,8 @@ secondary_keywords: zelle vs venmo; venmo purchase protection; zelle scam refund
 cluster: Payments
 approved_internal_links: /payments/paypal-statistics/; /money-banking/statement-balance-vs-current-balance/; /payments/ach-vs-wire-transfer/
 research_record: content/research/blog-s101.json
+image: /assets/images/posts/venmo-vs-zelle/friends-splitting-bill-1600.jpg
+image_alt: Two friends at a cafe table using their phones to split a bill, with a receipt between them
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

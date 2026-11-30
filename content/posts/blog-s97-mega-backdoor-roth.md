@@ -12,6 +12,8 @@ secondary_keywords: after-tax 401k contributions; in-plan roth conversion; 415 a
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-401k-vs-traditional-401k/; /investing/401k-match-calculator/
 research_record: content/research/blog-s97.json
+image: /assets/images/posts/mega-backdoor-roth/plan-review-meeting-1600.jpg
+image_alt: A financial professional reviewing retirement plan documents with a client at a desk
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

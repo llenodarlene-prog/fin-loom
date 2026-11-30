@@ -2858,5 +2858,85 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied editorial screenshot of public page https://www.zelle.com/understanding-fraud-scams, captured 2026-11-26",
     "alt_guidance": "Zelle page explaining that authorized payments to scammers may not be recoverable, with an example of concert tickets and advice to contact your financial institution"
+  },
+  {
+    "path": "/assets/images/posts/roth-401k-vs-traditional-401k/two-piggy-banks-paperwork-1600.jpg",
+    "title": "A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins",
+    "use": "Featured image for roth-401k-vs-traditional-401k",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins"
+  },
+  {
+    "path": "/assets/images/posts/roth-401k-vs-traditional-401k/two-piggy-banks-paperwork-800.jpg",
+    "title": "A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins",
+    "use": "Featured image for roth-401k-vs-traditional-401k",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins"
+  },
+  {
+    "path": "/assets/images/posts/mega-backdoor-roth/plan-review-meeting-1600.jpg",
+    "title": "A financial professional reviewing retirement plan documents with a client at a desk",
+    "use": "Featured image for mega-backdoor-roth",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A financial professional reviewing retirement plan documents with a client at a desk"
+  },
+  {
+    "path": "/assets/images/posts/mega-backdoor-roth/plan-review-meeting-800.jpg",
+    "title": "A financial professional reviewing retirement plan documents with a client at a desk",
+    "use": "Featured image for mega-backdoor-roth",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A financial professional reviewing retirement plan documents with a client at a desk"
+  },
+  {
+    "path": "/assets/images/posts/fdic-vs-sipc/account-statement-review-1600.jpg",
+    "title": "A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator",
+    "use": "Featured image for fdic-vs-sipc",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator"
+  },
+  {
+    "path": "/assets/images/posts/fdic-vs-sipc/account-statement-review-800.jpg",
+    "title": "A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator",
+    "use": "Featured image for fdic-vs-sipc",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator"
+  },
+  {
+    "path": "/assets/images/posts/venmo-vs-zelle/friends-splitting-bill-1600.jpg",
+    "title": "Two friends at a cafe table using their phones to split a bill, with a receipt between them",
+    "use": "Featured image for venmo-vs-zelle",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two friends at a cafe table using their phones to split a bill, with a receipt between them"
+  },
+  {
+    "path": "/assets/images/posts/venmo-vs-zelle/friends-splitting-bill-800.jpg",
+    "title": "Two friends at a cafe table using their phones to split a bill, with a receipt between them",
+    "use": "Featured image for venmo-vs-zelle",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two friends at a cafe table using their phones to split a bill, with a receipt between them"
   }
 ]
