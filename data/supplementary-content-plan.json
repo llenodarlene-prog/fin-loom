@@ -1710,6 +1710,24 @@
       "scheduled_publish": "2026-12-02",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S97",
+      "working_title": "\"Mega Backdoor Roth Explained: Plan Features, 2027 Limits and Tax Traps\"",
+      "primary_keyword": "mega backdoor roth",
+      "secondary_keywords": "after-tax 401k contributions; in-plan roth conversion; 415 annual additions limit 2027; after-tax rollover to roth ira",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/mega-backdoor-roth/",
+      "seo_title": "\"Mega Backdoor Roth: 2027 Limits and Plan Checklist\"",
+      "meta_description": "\"How the mega backdoor Roth works: after-tax 401(k) contributions, the 2027 $75,000 annual additions limit, conversion routes and the IRS pro rata rule.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-03",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -3008,6 +3026,19 @@
         "/investing/brokerage-account-vs-roth-ira/",
         "/investing/crypto-vs-stocks/",
         "/investing/mega-backdoor-roth/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S97",
+      "url_slug": "/investing/mega-backdoor-roth/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/401k-match-calculator/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/roth-401k-vs-traditional-401k/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
