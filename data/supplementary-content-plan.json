@@ -1638,6 +1638,168 @@
       "scheduled_publish": "2026-11-29",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S93",
+      "working_title": "\"QQQ vs QQQM: Fees, Trading and the Cost of Holding Nasdaq-100 ETFs\"",
+      "primary_keyword": "qqq vs qqqm",
+      "secondary_keywords": "qqqm vs qqq; qqqm expense ratio; nasdaq 100 etf; qqq expense ratio",
+      "cluster": "Investing",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/investing/qqq-vs-qqqm/",
+      "seo_title": "\"QQQ vs QQQM: Fees, Trading Costs and Holding Period\"",
+      "meta_description": "\"QQQ vs QQQM compared with Invesco's own data: 0.18% vs 0.15% expense ratios, launch dates, fund size and when trading costs or taxes outweigh the fee gap.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-01",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S94",
+      "working_title": "\"SCHD vs VYM: Dividend Screening, Yield and What the Fees Mean\"",
+      "primary_keyword": "schd vs vym",
+      "secondary_keywords": "vym vs schd; schd expense ratio; dividend etf comparison; high dividend yield etf",
+      "cluster": "Investing",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/investing/schd-vs-vym/",
+      "seo_title": "\"SCHD vs VYM: Index Method, Fees and Dividend Yield\"",
+      "meta_description": "\"SCHD vs VYM compared with issuer data: the indexes each fund tracks, 0.06% vs 0.04% expense ratios, why yield is not total return and how to check overlap.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-01",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S95",
+      "working_title": "\"Brokerage Account vs Roth IRA: Taxes, Access and 2027 Rules\"",
+      "primary_keyword": "brokerage account vs roth ira",
+      "secondary_keywords": "roth ira vs brokerage account; taxable brokerage account; roth ira contribution limit 2027; roth ira withdrawal rules",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/brokerage-account-vs-roth-ira/",
+      "seo_title": "\"Brokerage Account vs Roth IRA: Taxes and Withdrawals\"",
+      "meta_description": "\"Brokerage account vs Roth IRA compared with IRS sources: 2027 contribution limits and income phaseouts, how gains are taxed and the Roth withdrawal order.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-02",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S96",
+      "working_title": "\"Roth 401k vs Traditional 401k: Taxes Today, Taxes Later and 2027 Limits\"",
+      "primary_keyword": "roth 401k vs traditional 401k",
+      "secondary_keywords": "roth 401k or traditional; designated roth account; 401k contribution limit 2027; roth employer match",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/roth-401k-vs-traditional-401k/",
+      "seo_title": "\"Roth 401k vs Traditional 401k: Tax Timing Explained\"",
+      "meta_description": "\"Roth 401k vs traditional 401k compared with IRS rules: when each is taxed, qualified withdrawals, the 2027 $25,500 limit and a fair take-home pay example.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-02",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S97",
+      "working_title": "\"Mega Backdoor Roth Explained: Plan Features, 2027 Limits and Tax Traps\"",
+      "primary_keyword": "mega backdoor roth",
+      "secondary_keywords": "after-tax 401k contributions; in-plan roth conversion; 415 annual additions limit 2027; after-tax rollover to roth ira",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/mega-backdoor-roth/",
+      "seo_title": "\"Mega Backdoor Roth: 2027 Limits and Plan Checklist\"",
+      "meta_description": "\"How the mega backdoor Roth works: after-tax 401(k) contributions, the 2027 $75,000 annual additions limit, conversion routes and the IRS pro rata rule.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-03",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S98",
+      "working_title": "\"How to Build a CD Ladder: A Worked Example With Maturity Dates\"",
+      "primary_keyword": "cd ladder",
+      "secondary_keywords": "how to build a cd ladder; cd ladder strategy; cd ladder example; cd rates 2026",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/cd-ladder/",
+      "seo_title": "\"CD Ladder: How to Build One, With a 4-Rung Example\"",
+      "meta_description": "\"Learn how a CD ladder works with a four-rung maturity schedule, November 2026 FDIC national CD rates, renewal choices and how FDIC coverage adds up.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-04",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S99",
+      "working_title": "\"FDIC vs SIPC: What Protects Bank and Brokerage Accounts?\"",
+      "primary_keyword": "fdic vs sipc",
+      "secondary_keywords": "sipc vs fdic; sipc coverage limit; fdic insurance limit; is my brokerage account insured",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/fdic-vs-sipc/",
+      "seo_title": "\"FDIC vs SIPC: Coverage Limits and What Is Not Protected\"",
+      "meta_description": "\"FDIC vs SIPC explained with official sources: $250,000 deposit insurance per category, SIPC's $500,000 limit with $250,000 for cash, and what neither covers.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-04",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S100",
+      "working_title": "\"Statement Balance vs Current Balance: What to Pay and When\"",
+      "primary_keyword": "statement balance vs current balance",
+      "secondary_keywords": "pay statement balance or current balance; credit card grace period; credit card minimum payment; current balance meaning",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/statement-balance-vs-current-balance/",
+      "seo_title": "\"Statement Balance vs Current Balance: Which to Pay?\"",
+      "meta_description": "\"Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-05",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S101",
+      "working_title": "\"Venmo vs Zelle: Transfers, Purchase Protection and Payment Mistakes\"",
+      "primary_keyword": "venmo vs zelle",
+      "secondary_keywords": "zelle vs venmo; venmo purchase protection; zelle scam refund; is zelle safe",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/venmo-vs-zelle/",
+      "seo_title": "\"Venmo vs Zelle: Protection, Scams and Payment Mistakes\"",
+      "meta_description": "\"Venmo vs Zelle compared from each service's own terms: which payments Venmo Purchase Protection covers, what Zelle says about scams and what to do after a mistake.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-05",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -1713,6 +1875,7 @@
         "/investing/best-investment-apps/",
         "/investing/best-sp500-index-funds/",
         "/investing/bitcoin-allocation/",
+        "/investing/brokerage-account-vs-roth-ira/",
         "/investing/buy-the-dip-statistics/",
         "/investing/dividend-reinvestment-plan-calculator/",
         "/investing/dividend-vs-dividend-yield/",
@@ -1722,10 +1885,14 @@
         "/investing/fidelity-vs-vanguard/",
         "/investing/fxaix-vs-voo/",
         "/investing/index-fund-vs-mutual-fund/",
+        "/investing/mega-backdoor-roth/",
         "/investing/per-capita-gdp-explained/",
+        "/investing/qqq-vs-qqqm/",
         "/investing/qualified-dividends/",
         "/investing/retirement-savings-by-age/",
+        "/investing/roth-401k-vs-traditional-401k/",
         "/investing/roth-ira-vs-traditional-ira/",
+        "/investing/schd-vs-vym/",
         "/investing/short-term-vs-long-term-capital-gains/",
         "/investing/spy-vs-voo-vs-ivv/",
         "/investing/stock-risk-metrics/",
@@ -1774,10 +1941,12 @@
         "/money-banking/average-credit-card-debt-statistics/",
         "/money-banking/best-budgeting-apps/",
         "/money-banking/best-hsa-accounts/",
+        "/money-banking/cd-ladder/",
         "/money-banking/checking-vs-savings-account/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/credit-card-delinquency-rate-statistics/",
         "/money-banking/credit-union-vs-bank/",
+        "/money-banking/fdic-vs-sipc/",
         "/money-banking/high-yield-savings-account-vs-cd/",
         "/money-banking/high-yield-savings-vs-money-market-account/",
         "/money-banking/hsa-investment-options/",
@@ -1791,6 +1960,7 @@
         "/money-banking/net-worth-by-age-statistics/",
         "/money-banking/rogue-ai-agent-banking-liability/",
         "/money-banking/savings-interest-calculator/",
+        "/money-banking/statement-balance-vs-current-balance/",
         "/money-banking/treasury-bills-vs-cd/",
         "/money-banking/what-is-a-credit-score/",
         "/payments/can-a-wire-transfer-be-reversed/"
@@ -1822,6 +1992,7 @@
         "/payments/ach-vs-wire-transfer/",
         "/payments/can-a-wire-transfer-be-reversed/",
         "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/"
       ],
       "silo_role": "Hub",
@@ -2887,6 +3058,123 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S93",
+      "url_slug": "/investing/qqq-vs-qqqm/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/expense-ratio-calculator/",
+        "/investing/schd-vs-vym/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S94",
+      "url_slug": "/investing/schd-vs-vym/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/qqq-vs-qqqm/",
+        "/investing/qualified-dividends/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S95",
+      "url_slug": "/investing/brokerage-account-vs-roth-ira/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/capital-gains-tax-calculator/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/roth-401k-vs-traditional-401k/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S96",
+      "url_slug": "/investing/roth-401k-vs-traditional-401k/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/brokerage-account-vs-roth-ira/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/mega-backdoor-roth/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S97",
+      "url_slug": "/investing/mega-backdoor-roth/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/401k-match-calculator/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/roth-401k-vs-traditional-401k/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S98",
+      "url_slug": "/money-banking/cd-ladder/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/cd-interest-calculator/",
+        "/money-banking/fdic-vs-sipc/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S99",
+      "url_slug": "/money-banking/fdic-vs-sipc/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/cd-ladder/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/treasury-bills-vs-cd/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S100",
+      "url_slug": "/money-banking/statement-balance-vs-current-balance/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/credit-card-payoff-calculator/",
+        "/money-banking/saving-vs-investing/",
+        "/payments/venmo-vs-zelle/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S101",
+      "url_slug": "/payments/venmo-vs-zelle/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/money-banking/statement-balance-vs-current-balance/",
+        "/payments/ach-vs-wire-transfer/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
     }
   ]
 }

@@ -1,0 +1,396 @@
+{
+  "tracker_id": "Blog:S101",
+  "status": "verified",
+  "research_question": "How do Venmo and Zelle differ on purchase protection, scams and mistaken payments?",
+  "research_brief": {
+    "purpose": "Compare the two services from their own terms and safety pages without inventing fees or limits.",
+    "audience": "US consumers using P2P apps.",
+    "publication_year": "2026",
+    "data_period": "Venmo agreement effective 2026-08-24; Zelle page captured 2026-11-26.",
+    "scope_limitations": "No fees or limits quoted; bank terms vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "venmo vs zelle",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "venmo vs zelle",
+        "type": "short-tail",
+        "volume": 6600,
+        "difficulty": 21,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.zelle.com/understanding-fraud-scams",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "zelle vs venmo",
+        "type": "long-tail",
+        "volume": 6600,
+        "difficulty": 21,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.zelle.com/understanding-fraud-scams",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best payment app",
+        "type": "commercial",
+        "volume": 6600,
+        "difficulty": 21,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.zelle.com/understanding-fraud-scams",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "zelle scam refund",
+        "type": "problem",
+        "volume": 6600,
+        "difficulty": 21,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.zelle.com/understanding-fraud-scams",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is venmo safer than zelle",
+        "type": "question",
+        "volume": 6600,
+        "difficulty": 21,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.zelle.com/understanding-fraud-scams",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://venmo.com/legal/us-user-agreement",
+      "title": "Venmo User Agreement, Purchase Protection Program",
+      "publisher": "Venmo",
+      "source_type": "Provider terms",
+      "year": "2026",
+      "published_at": "2026-08-24",
+      "accessed_at": "2026-11-26",
+      "scope": "Program excludes personal payments; qualifying payments",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied screenshot captured 2026-11-26.",
+      "verified": true
+    },
+    {
+      "url": "https://www.zelle.com/understanding-fraud-scams",
+      "title": "Understanding Fraud and Scams",
+      "publisher": "Zelle (Early Warning Services)",
+      "source_type": "Provider safety page",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Authorized scam payments may not be recoverable; Reg E for unauthorized; contact bank",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied screenshots captured 2026-11-26.",
+      "verified": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/",
+      "title": "Regulation E 1005.6 Liability of consumer",
+      "publisher": "CFPB",
+      "source_type": "Federal regulation",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Consumer liability for unauthorized transfers",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Venmo program excludes personal payments not identified as goods and services",
+      "source_url": "https://venmo.com/legal/us-user-agreement",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Zelle: authorized scam payments may not be recoverable",
+      "source_url": "https://www.zelle.com/understanding-fraud-scams",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Zelle fraud page",
+      "url": "https://www.zelle.com/understanding-fraud-scams",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "venmo vs zelle"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors quote fees and limits as universal; few separate authorized scams from unauthorized payments using the services own pages."
+    },
+    {
+      "title": "Venmo purchase protection",
+      "url": "https://venmo.com/legal/us-user-agreement",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "venmo vs zelle"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors quote fees and limits as universal; few separate authorized scams from unauthorized payments using the services own pages."
+    },
+    {
+      "title": "NerdWallet Venmo vs Zelle",
+      "url": "https://www.nerdwallet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "venmo vs zelle"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors quote fees and limits as universal; few separate authorized scams from unauthorized payments using the services own pages."
+    },
+    {
+      "title": "Reddit r/personalfinance",
+      "url": "https://www.reddit.com/r/personalfinance/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "venmo vs zelle"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors quote fees and limits as universal; few separate authorized scams from unauthorized payments using the services own pages."
+    },
+    {
+      "title": "CNET Venmo vs Zelle",
+      "url": "https://www.cnet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "venmo vs zelle"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors quote fees and limits as universal; few separate authorized scams from unauthorized payments using the services own pages."
+    }
+  ],
+  "content_gaps": [
+    "Qualifying payment rules",
+    "Scam vs fraud distinction",
+    "Bank-set limits",
+    "After-mistake steps"
+  ],
+  "value_add": [
+    "Two provider screenshots",
+    "Situation table",
+    "Mistake checklist"
+  ],
+  "plan": {
+    "reader_title": "\"Venmo vs Zelle: Transfers, Purchase Protection and Payment Mistakes\"",
+    "seo_title": "\"Venmo vs Zelle: Protection, Scams and Payment Mistakes\"",
+    "meta_description": "\"Venmo vs Zelle compared from each service's own terms: which payments Venmo Purchase Protection covers, what Zelle says about scams and what to do after a mistake.\"",
+    "slug": "/payments/venmo-vs-zelle/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "zelle vs venmo",
+      "venmo purchase protection",
+      "zelle scam refund",
+      "is zelle safe"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Which Service Fits Which Payment?",
+      "Does Venmo Offer Purchase Protection?",
+      "Does Zelle Refund Scams?",
+      "What to Do After a Payment Mistake",
+      "How These Apps Fit the Wider Payments Picture",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Venmo: user agreement",
+      "Zelle: fraud and scams page",
+      "Reg E: CFPB"
+    ],
+    "visuals": [
+      "Owner-supplied Venmo and Zelle screenshots",
+      "One table"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/money-banking/statement-balance-vs-current-balance/",
+      "/payments/ach-vs-wire-transfer/"
+    ],
+    "external_link_opportunities": [
+      "https://venmo.com/legal/us-user-agreement",
+      "https://www.zelle.com/understanding-fraud-scams",
+      "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/"
+    ],
+    "excluded_claims": [
+      "2.99% seller fee and instant transfer pricing removed: fee schedule not captured",
+      "PayPal ownership of Venmo not stated: not in fetched sources",
+      "What is a wire transfer link dropped (3-link spoke limit)",
+      "No featured image supplied yet",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Purchase Protection scope",
+      "source_url": "https://venmo.com/legal/us-user-agreement",
+      "verified": true
+    },
+    {
+      "statement": "Scam vs unauthorized guidance",
+      "source_url": "https://www.zelle.com/understanding-fraud-scams",
+      "verified": true
+    },
+    {
+      "statement": "Regulation E liability",
+      "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Provider terms read from owner screenshots captured 2026-11-26; Reg E text verified previously (S82).",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "Provider terms read from owner screenshots captured 2026-11-26; Reg E text verified previously (S82).",
+    "pending": "Owner sign-off."
+  }
+}

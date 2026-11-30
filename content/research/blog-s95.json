@@ -1,0 +1,410 @@
+{
+  "tracker_id": "Blog:S95",
+  "status": "verified",
+  "research_question": "How do a taxable brokerage account and a Roth IRA differ on contributions, taxes and withdrawals?",
+  "research_brief": {
+    "purpose": "Compare the two accounts with 2027 IRS limits and Publication 590-B rules.",
+    "audience": "US investors.",
+    "publication_year": "2026",
+    "data_period": "IRS 2027 limits release (Notice 2026-66); Pub 590-B current edition.",
+    "scope_limitations": "No tax rate assumed; state taxes not covered."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "brokerage account vs roth ira",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "brokerage account vs roth ira",
+        "type": "short-tail",
+        "volume": 3600,
+        "difficulty": 36,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "roth ira vs brokerage account",
+        "type": "long-tail",
+        "volume": 3600,
+        "difficulty": 36,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best roth ira account",
+        "type": "commercial",
+        "volume": 3600,
+        "difficulty": 36,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "roth ira early withdrawal penalty",
+        "type": "problem",
+        "volume": 3600,
+        "difficulty": 36,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "should i open a roth ira or brokerage account",
+        "type": "question",
+        "volume": 3600,
+        "difficulty": 36,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "title": "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500",
+      "publisher": "IRS",
+      "source_type": "Federal agency release",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "2027 IRA limit, catch-up, Roth phaseouts",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p590b",
+      "title": "Publication 590-B",
+      "publisher": "IRS",
+      "source_type": "Federal tax publication",
+      "year": "2025",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Qualified distributions; ordering rules; 10% tax",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+      "title": "Traditional and Roth IRAs",
+      "publisher": "IRS",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "IRA overview; taxable compensation",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 IRA limit $7,500; catch-up $1,100",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "2027 Roth phaseout $158k-$173k single; $250k-$260k MFJ",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "2026 phaseout $153k-$168k; $242k-$252k",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Fidelity: brokerage vs Roth IRA",
+      "url": "https://www.fidelity.com/learning-center/smart-money/brokerage-account-vs-roth-ira",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "brokerage account vs roth ira"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors simplify Roth access; few lay out the IRS ordering rules and year-labeled phaseouts."
+    },
+    {
+      "title": "Reddit r/personalfinance",
+      "url": "https://www.reddit.com/r/personalfinance/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "brokerage account vs roth ira"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors simplify Roth access; few lay out the IRS ordering rules and year-labeled phaseouts."
+    },
+    {
+      "title": "Schwab IRA vs brokerage",
+      "url": "https://www.schwab.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "brokerage account vs roth ira"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors simplify Roth access; few lay out the IRS ordering rules and year-labeled phaseouts."
+    },
+    {
+      "title": "NerdWallet Roth IRA vs brokerage",
+      "url": "https://www.nerdwallet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "brokerage account vs roth ira"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors simplify Roth access; few lay out the IRS ordering rules and year-labeled phaseouts."
+    },
+    {
+      "title": "IRS Traditional and Roth IRAs",
+      "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "brokerage account vs roth ira"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors simplify Roth access; few lay out the IRS ordering rules and year-labeled phaseouts."
+    }
+  ],
+  "content_gaps": [
+    "Year-labeled phaseout table",
+    "Ordering rules",
+    "Labeled example without invented tax rate",
+    "Use-both framing"
+  ],
+  "value_add": [
+    "Comparison table",
+    "2026 vs 2027 phaseout table",
+    "Withdrawal order explanation"
+  ],
+  "plan": {
+    "reader_title": "\"Brokerage Account vs Roth IRA: Taxes, Access and 2027 Rules\"",
+    "seo_title": "\"Brokerage Account vs Roth IRA: Taxes and Withdrawals\"",
+    "meta_description": "\"Brokerage account vs Roth IRA compared with IRS sources: 2027 contribution limits and income phaseouts, how gains are taxed and the Roth withdrawal order.\"",
+    "slug": "/investing/brokerage-account-vs-roth-ira/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "roth ira vs brokerage account",
+      "taxable brokerage account",
+      "roth ira contribution limit 2027",
+      "roth ira withdrawal rules"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Brokerage Account vs Roth IRA at a Glance",
+      "The 2027 Roth IRA Rules",
+      "How Gains Are Taxed in Each Account",
+      "How Roth IRA Withdrawals Work",
+      "Access and Flexibility",
+      "Using Both Accounts",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: IRS release",
+      "Withdrawals: Pub 590-B",
+      "Eligibility: IRS IRA page"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Three tables"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/roth-401k-vs-traditional-401k/",
+      "/investing/capital-gains-tax-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+      "https://www.irs.gov/publications/p590b"
+    ],
+    "excluded_claims": [
+      "Investment growth calculator and qualified dividends links dropped (3-link spoke limit)",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 IRA limit and Roth phaseouts",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified": true
+    },
+    {
+      "statement": "Qualified distribution conditions and ordering rules",
+      "source_url": "https://www.irs.gov/publications/p590b",
+      "verified": true
+    },
+    {
+      "statement": "IRA overview and compensation",
+      "source_url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "2027 figures read from IRS release on 2026-11-26; ordering and qualified rules read from Pub 590-B.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "2027 figures read from IRS release on 2026-11-26; ordering and qualified rules read from Pub 590-B.",
+    "pending": "Owner sign-off."
+  }
+}

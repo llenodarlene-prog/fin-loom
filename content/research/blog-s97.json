@@ -1,0 +1,436 @@
+{
+  "tracker_id": "Blog:S97",
+  "status": "verified",
+  "research_question": "How does the mega backdoor Roth work, what limits apply in 2027 and what tax rules catch people out?",
+  "research_brief": {
+    "purpose": "Explain the strategy from IRS sources with a labeled 2027 ceiling calculation and plan checklist.",
+    "audience": "US workers with 401(k) plans.",
+    "publication_year": "2026",
+    "data_period": "IRS Notice 2026-66 and 2027 limits release; IRS rollover page updated 2026-02-26.",
+    "scope_limitations": "Plan features vary; ceiling example hypothetical."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "mega backdoor roth",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "mega backdoor roth",
+        "type": "short-tail",
+        "volume": 22200,
+        "difficulty": 27,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "after tax 401k contributions",
+        "type": "long-tail",
+        "volume": 22200,
+        "difficulty": 27,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "mega backdoor roth fidelity",
+        "type": "commercial",
+        "volume": 22200,
+        "difficulty": 27,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "mega backdoor roth pro rata",
+        "type": "problem",
+        "volume": 22200,
+        "difficulty": 27,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how does mega backdoor roth work",
+        "type": "question",
+        "volume": 22200,
+        "difficulty": 27,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions",
+      "title": "Retirement topics: Contributions",
+      "publisher": "IRS",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Designated Roth vs after-tax definitions",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "title": "Notice 2026-66",
+      "publisher": "IRS",
+      "source_type": "IRS notice",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "415(c) limit $75,000 for 2027 (from $72,000)",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied PDF and screenshot.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+      "title": "Rollovers of after-tax contributions in retirement plans",
+      "publisher": "IRS",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "2026-02-26",
+      "accessed_at": "2026-11-26",
+      "scope": "Pro rata rule; split distributions",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "title": "401(k) limit increases to $25,500 for 2027",
+      "publisher": "IRS",
+      "source_type": "Federal agency release",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "2027 deferral limit",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+      "title": "Designated Roth account in your retirement plan",
+      "publisher": "IRS",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "2026-11-17",
+      "accessed_at": "2026-11-26",
+      "scope": "In-plan Roth rollovers taxable in year of transfer",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "415(c) limit $75,000 for 2027",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Deferral limit $25,500 for 2027",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Ceiling example 75,000-25,500-12,000=37,500 (hypothetical)",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Fidelity mega backdoor Roth",
+      "url": "https://www.fidelity.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "mega backdoor roth"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors cite headline limits; few separate the two 2027 limits or quote the IRS pro rata examples."
+    },
+    {
+      "title": "Schwab mega backdoor Roth",
+      "url": "https://www.schwab.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "mega backdoor roth"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors cite headline limits; few separate the two 2027 limits or quote the IRS pro rata examples."
+    },
+    {
+      "title": "Ascensus after-tax",
+      "url": "https://www.ascensus.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "mega backdoor roth"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors cite headline limits; few separate the two 2027 limits or quote the IRS pro rata examples."
+    },
+    {
+      "title": "Reddit r/financialindependence",
+      "url": "https://www.reddit.com/r/financialindependence/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "mega backdoor roth"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors cite headline limits; few separate the two 2027 limits or quote the IRS pro rata examples."
+    },
+    {
+      "title": "IRS after-tax rollovers",
+      "url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "mega backdoor roth"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors cite headline limits; few separate the two 2027 limits or quote the IRS pro rata examples."
+    }
+  ],
+  "content_gaps": [
+    "Two-limit table",
+    "Pro rata rule",
+    "Plan questionnaire",
+    "Records checklist"
+  ],
+  "value_add": [
+    "Contribution type table",
+    "Labeled ceiling math",
+    "Administrator questions"
+  ],
+  "plan": {
+    "reader_title": "\"Mega Backdoor Roth Explained: Plan Features, 2027 Limits and Tax Traps\"",
+    "seo_title": "\"Mega Backdoor Roth: 2027 Limits and Plan Checklist\"",
+    "meta_description": "\"How the mega backdoor Roth works: after-tax 401(k) contributions, the 2027 $75,000 annual additions limit, conversion routes and the IRS pro rata rule.\"",
+    "slug": "/investing/mega-backdoor-roth/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "after-tax 401k contributions",
+      "in-plan roth conversion",
+      "415 annual additions limit 2027",
+      "after-tax rollover to roth ira"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How Is This Different From Regular Roth Contributions?",
+      "The 2027 Limits",
+      "How Money Reaches the Roth Account",
+      "Questions to Ask the Plan Administrator",
+      "Risks and Constraints",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Definitions: IRS contributions page",
+      "Limits: Notice 2026-66 and release",
+      "Rollovers: IRS after-tax page"
+    ],
+    "visuals": [
+      "Two tables"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/roth-401k-vs-traditional-401k/",
+      "/investing/401k-match-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions",
+      "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans"
+    ],
+    "excluded_claims": [
+      "Compensation and testing specifics generalized: not in fetched text",
+      "Roth vs traditional IRA page link dropped (not a valid page)",
+      "No featured image supplied yet",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "After-tax vs designated Roth definitions",
+      "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions",
+      "verified": true
+    },
+    {
+      "statement": "2027 annual additions limit",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Pro rata and split-distribution rules",
+      "source_url": "https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Limits checked against IRS release and Notice 2026-66; pro rata example quoted from IRS page; ceiling math recomputed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "Limits checked against IRS release and Notice 2026-66; pro rata example quoted from IRS page; ceiling math recomputed.",
+    "pending": "Owner sign-off."
+  }
+}

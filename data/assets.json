@@ -2618,5 +2618,245 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
     "alt_guidance": "Several trading monitors on a desk showing stock charts and financial data"
+  },
+  {
+    "path": "/assets/images/screenshots/invesco-qqq-qqqm-directory-1600.jpg",
+    "title": "Screenshot: Invesco ETF directory",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.invesco.com/us/en/financial-products/etfs.html, captured 2026-11-26",
+    "alt_guidance": "Invesco ETF directory listing QQQ and QQQM with market values as of November 25, 2026 and total expense ratios of 0.18% and 0.15%"
+  },
+  {
+    "path": "/assets/images/screenshots/invesco-qqq-qqqm-directory-800.jpg",
+    "title": "Screenshot: Invesco ETF directory",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.invesco.com/us/en/financial-products/etfs.html, captured 2026-11-26",
+    "alt_guidance": "Invesco ETF directory listing QQQ and QQQM with market values as of November 25, 2026 and total expense ratios of 0.18% and 0.15%"
+  },
+  {
+    "path": "/assets/images/posts/qqq-vs-qqqm/qqq-qqqm-panels-1600.jpg",
+    "title": "Two panels labeled QQQ and QQQM with rising charts and a magnifying glass over a fee comparison",
+    "use": "Featured image for qqq-vs-qqqm",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two panels labeled QQQ and QQQM with rising charts and a magnifying glass over a fee comparison"
+  },
+  {
+    "path": "/assets/images/posts/qqq-vs-qqqm/qqq-qqqm-panels-800.jpg",
+    "title": "Two panels labeled QQQ and QQQM with rising charts and a magnifying glass over a fee comparison",
+    "use": "Featured image for qqq-vs-qqqm",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two panels labeled QQQ and QQQM with rising charts and a magnifying glass over a fee comparison"
+  },
+  {
+    "path": "/assets/images/screenshots/schd-vym-fund-facts-1600.jpg",
+    "title": "Screenshot: Schwab SCHD and Vanguard VYM fund pages",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.schwabassetmanagement.com/products/schd and https://advisors.vanguard.com/investments/products/vym/vanguard-high-dividend-yield-etf, captured 2026-11-26",
+    "alt_guidance": "Schwab SCHD summary with a 0.060% total expense ratio and Dow Jones U.S. Dividend 100 objective, above Vanguard's VYM overview with a 0.04% expense ratio and FTSE High Dividend Yield Index approach"
+  },
+  {
+    "path": "/assets/images/screenshots/schd-vym-fund-facts-800.jpg",
+    "title": "Screenshot: Schwab SCHD and Vanguard VYM fund pages",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.schwabassetmanagement.com/products/schd and https://advisors.vanguard.com/investments/products/vym/vanguard-high-dividend-yield-etf, captured 2026-11-26",
+    "alt_guidance": "Schwab SCHD summary with a 0.060% total expense ratio and Dow Jones U.S. Dividend 100 objective, above Vanguard's VYM overview with a 0.04% expense ratio and FTSE High Dividend Yield Index approach"
+  },
+  {
+    "path": "/assets/images/posts/schd-vs-vym/dividend-temples-vines-1600.jpg",
+    "title": "Two classical building models with gold columns and growing vines beside dividend charts on a desk",
+    "use": "Featured image for schd-vs-vym",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two classical building models with gold columns and growing vines beside dividend charts on a desk"
+  },
+  {
+    "path": "/assets/images/posts/schd-vs-vym/dividend-temples-vines-800.jpg",
+    "title": "Two classical building models with gold columns and growing vines beside dividend charts on a desk",
+    "use": "Featured image for schd-vs-vym",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Two classical building models with gold columns and growing vines beside dividend charts on a desk"
+  },
+  {
+    "path": "/assets/images/posts/brokerage-account-vs-roth-ira/two-account-growth-charts-1600.jpg",
+    "title": "A laptop showing two growth charts side by side with reports, a calculator and a city view behind",
+    "use": "Featured image for brokerage-account-vs-roth-ira",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A laptop showing two growth charts side by side with reports, a calculator and a city view behind"
+  },
+  {
+    "path": "/assets/images/posts/brokerage-account-vs-roth-ira/two-account-growth-charts-800.jpg",
+    "title": "A laptop showing two growth charts side by side with reports, a calculator and a city view behind",
+    "use": "Featured image for brokerage-account-vs-roth-ira",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A laptop showing two growth charts side by side with reports, a calculator and a city view behind"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-roth-employer-match-1600.jpg",
+    "title": "Screenshot: IRS SECURE 2.0 fact sheet",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2, captured 2026-11-26",
+    "alt_guidance": "IRS guidance on designated Roth nonelective and matching contributions under section 604 of the SECURE 2.0 Act, reported on Form 1099-R"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-roth-employer-match-800.jpg",
+    "title": "Screenshot: IRS SECURE 2.0 fact sheet",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2, captured 2026-11-26",
+    "alt_guidance": "IRS guidance on designated Roth nonelective and matching contributions under section 604 of the SECURE 2.0 Act, reported on Form 1099-R"
+  },
+  {
+    "path": "/assets/images/posts/cd-ladder/cd-ladder-steps-1600.jpg",
+    "title": "Certificates of deposit on rising steps labeled from 3-month to 3-year with a glowing timeline",
+    "use": "Featured image for cd-ladder",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Certificates of deposit on rising steps labeled from 3-month to 3-year with a glowing timeline"
+  },
+  {
+    "path": "/assets/images/posts/cd-ladder/cd-ladder-steps-800.jpg",
+    "title": "Certificates of deposit on rising steps labeled from 3-month to 3-year with a glowing timeline",
+    "use": "Featured image for cd-ladder",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "Certificates of deposit on rising steps labeled from 3-month to 3-year with a glowing timeline"
+  },
+  {
+    "path": "/assets/images/screenshots/sipc-limits-exclusions-1600.jpg",
+    "title": "Screenshot: SIPC introduction for investors",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sipc.org/for-investors/introduction, captured 2026-11-26",
+    "alt_guidance": "SIPC introduction stating protection of securities and cash up to $500,000, including up to $250,000 for cash, and that SIPC does not protect against market losses"
+  },
+  {
+    "path": "/assets/images/screenshots/sipc-limits-exclusions-800.jpg",
+    "title": "Screenshot: SIPC introduction for investors",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sipc.org/for-investors/introduction, captured 2026-11-26",
+    "alt_guidance": "SIPC introduction stating protection of securities and cash up to $500,000, including up to $250,000 for cash, and that SIPC does not protect against market losses"
+  },
+  {
+    "path": "/assets/images/screenshots/cfpb-grace-period-1600.jpg",
+    "title": "Screenshot: CFPB grace period explainer",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/, captured 2026-11-26",
+    "alt_guidance": "CFPB explanation of credit card grace periods, including paying the balance in full by the due date and cash advances accruing interest from the transaction date"
+  },
+  {
+    "path": "/assets/images/screenshots/cfpb-grace-period-800.jpg",
+    "title": "Screenshot: CFPB grace period explainer",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/, captured 2026-11-26",
+    "alt_guidance": "CFPB explanation of credit card grace periods, including paying the balance in full by the due date and cash advances accruing interest from the transaction date"
+  },
+  {
+    "path": "/assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-1600.jpg",
+    "title": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline",
+    "use": "Featured image for statement-balance-vs-current-balance",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline"
+  },
+  {
+    "path": "/assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-800.jpg",
+    "title": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline",
+    "use": "Featured image for statement-balance-vs-current-balance",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline"
+  },
+  {
+    "path": "/assets/images/screenshots/venmo-purchase-protection-1600.jpg",
+    "title": "Screenshot: Venmo user agreement",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://venmo.com/legal/us-user-agreement#venmo-purchase-program, captured 2026-11-26",
+    "alt_guidance": "Venmo user agreement section on the Purchase Protection Program, stating it does not apply to personal payments not identified as for goods and services and listing qualifying payments"
+  },
+  {
+    "path": "/assets/images/screenshots/venmo-purchase-protection-800.jpg",
+    "title": "Screenshot: Venmo user agreement",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://venmo.com/legal/us-user-agreement#venmo-purchase-program, captured 2026-11-26",
+    "alt_guidance": "Venmo user agreement section on the Purchase Protection Program, stating it does not apply to personal payments not identified as for goods and services and listing qualifying payments"
+  },
+  {
+    "path": "/assets/images/screenshots/zelle-scam-guidance-1600.jpg",
+    "title": "Screenshot: Zelle fraud and scams page",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.zelle.com/understanding-fraud-scams, captured 2026-11-26",
+    "alt_guidance": "Zelle page explaining that authorized payments to scammers may not be recoverable, with an example of concert tickets and advice to contact your financial institution"
+  },
+  {
+    "path": "/assets/images/screenshots/zelle-scam-guidance-800.jpg",
+    "title": "Screenshot: Zelle fraud and scams page",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.zelle.com/understanding-fraud-scams, captured 2026-11-26",
+    "alt_guidance": "Zelle page explaining that authorized payments to scammers may not be recoverable, with an example of concert tickets and advice to contact your financial institution"
   }
 ]
