@@ -1728,6 +1728,24 @@
       "scheduled_publish": "2026-12-03",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S98",
+      "working_title": "\"How to Build a CD Ladder: A Worked Example With Maturity Dates\"",
+      "primary_keyword": "cd ladder",
+      "secondary_keywords": "how to build a cd ladder; cd ladder strategy; cd ladder example; cd rates 2026",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/cd-ladder/",
+      "seo_title": "\"CD Ladder: How to Build One, With a 4-Rung Example\"",
+      "meta_description": "\"Learn how a CD ladder works with a four-rung maturity schedule, November 2026 FDIC national CD rates, renewal choices and how FDIC coverage adds up.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-04",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -3042,6 +3060,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S98",
+      "url_slug": "/money-banking/cd-ladder/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/cd-interest-calculator/",
+        "/money-banking/fdic-vs-sipc/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
