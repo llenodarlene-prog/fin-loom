@@ -2778,5 +2778,45 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied editorial screenshot of public page https://www.sipc.org/for-investors/introduction, captured 2026-11-26",
     "alt_guidance": "SIPC introduction stating protection of securities and cash up to $500,000, including up to $250,000 for cash, and that SIPC does not protect against market losses"
+  },
+  {
+    "path": "/assets/images/screenshots/cfpb-grace-period-1600.jpg",
+    "title": "Screenshot: CFPB grace period explainer",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/, captured 2026-11-26",
+    "alt_guidance": "CFPB explanation of credit card grace periods, including paying the balance in full by the due date and cash advances accruing interest from the transaction date"
+  },
+  {
+    "path": "/assets/images/screenshots/cfpb-grace-period-800.jpg",
+    "title": "Screenshot: CFPB grace period explainer",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/, captured 2026-11-26",
+    "alt_guidance": "CFPB explanation of credit card grace periods, including paying the balance in full by the due date and cash advances accruing interest from the transaction date"
+  },
+  {
+    "path": "/assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-1600.jpg",
+    "title": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline",
+    "use": "Featured image for statement-balance-vs-current-balance",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline"
+  },
+  {
+    "path": "/assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-800.jpg",
+    "title": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline",
+    "use": "Featured image for statement-balance-vs-current-balance",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
+    "alt_guidance": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline"
   }
 ]

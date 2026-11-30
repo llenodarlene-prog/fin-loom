@@ -1764,6 +1764,24 @@
       "scheduled_publish": "2026-12-04",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S100",
+      "working_title": "\"Statement Balance vs Current Balance: What to Pay and When\"",
+      "primary_keyword": "statement balance vs current balance",
+      "secondary_keywords": "pay statement balance or current balance; credit card grace period; credit card minimum payment; current balance meaning",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/statement-balance-vs-current-balance/",
+      "seo_title": "\"Statement Balance vs Current Balance: Which to Pay?\"",
+      "meta_description": "\"Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-05",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -3101,6 +3119,19 @@
         "/money-banking/cd-ladder/",
         "/money-banking/saving-vs-investing/",
         "/money-banking/treasury-bills-vs-cd/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S100",
+      "url_slug": "/money-banking/statement-balance-vs-current-balance/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/credit-card-payoff-calculator/",
+        "/money-banking/saving-vs-investing/",
+        "/payments/venmo-vs-zelle/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
