@@ -2818,5 +2818,45 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
     "alt_guidance": "A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline"
+  },
+  {
+    "path": "/assets/images/screenshots/venmo-purchase-protection-1600.jpg",
+    "title": "Screenshot: Venmo user agreement",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://venmo.com/legal/us-user-agreement#venmo-purchase-program, captured 2026-11-26",
+    "alt_guidance": "Venmo user agreement section on the Purchase Protection Program, stating it does not apply to personal payments not identified as for goods and services and listing qualifying payments"
+  },
+  {
+    "path": "/assets/images/screenshots/venmo-purchase-protection-800.jpg",
+    "title": "Screenshot: Venmo user agreement",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://venmo.com/legal/us-user-agreement#venmo-purchase-program, captured 2026-11-26",
+    "alt_guidance": "Venmo user agreement section on the Purchase Protection Program, stating it does not apply to personal payments not identified as for goods and services and listing qualifying payments"
+  },
+  {
+    "path": "/assets/images/screenshots/zelle-scam-guidance-1600.jpg",
+    "title": "Screenshot: Zelle fraud and scams page",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.zelle.com/understanding-fraud-scams, captured 2026-11-26",
+    "alt_guidance": "Zelle page explaining that authorized payments to scammers may not be recoverable, with an example of concert tickets and advice to contact your financial institution"
+  },
+  {
+    "path": "/assets/images/screenshots/zelle-scam-guidance-800.jpg",
+    "title": "Screenshot: Zelle fraud and scams page",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.zelle.com/understanding-fraud-scams, captured 2026-11-26",
+    "alt_guidance": "Zelle page explaining that authorized payments to scammers may not be recoverable, with an example of concert tickets and advice to contact your financial institution"
   }
 ]
