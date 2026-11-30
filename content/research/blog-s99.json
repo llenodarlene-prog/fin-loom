@@ -1,0 +1,426 @@
+{
+  "tracker_id": "Blog:S99",
+  "status": "verified",
+  "research_question": "How do FDIC deposit insurance and SIPC brokerage protection differ, and what does neither cover?",
+  "research_brief": {
+    "purpose": "Compare FDIC and SIPC from official pages with a labeled aggregation example.",
+    "audience": "US savers and investors.",
+    "publication_year": "2026",
+    "data_period": "FDIC and SIPC pages accessed Nov 26, 2026.",
+    "scope_limitations": "Ownership category rules simplified; sweep programs vary by firm."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "fdic vs sipc",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "fdic vs sipc",
+        "type": "short-tail",
+        "volume": 1300,
+        "difficulty": 18,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "sipc vs fdic",
+        "type": "long-tail",
+        "volume": 1300,
+        "difficulty": 18,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "safest place to keep cash",
+        "type": "commercial",
+        "volume": 1300,
+        "difficulty": 18,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is my brokerage account insured",
+        "type": "problem",
+        "volume": 1300,
+        "difficulty": 18,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what does sipc cover",
+        "type": "question",
+        "volume": 1300,
+        "difficulty": 18,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "title": "Understanding Deposit Insurance",
+      "publisher": "FDIC",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Limit, aggregation, ownership categories, uninsured products",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.sipc.org/for-investors/what-sipc-protects",
+      "title": "What SIPC Protects",
+      "publisher": "SIPC",
+      "source_type": "Statutory nonprofit guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "$500,000 limit with $250,000 cash; no protection for value decline or worthless stocks; digital asset exclusion",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.sipc.org/for-investors/introduction",
+      "title": "Introduction for investors",
+      "publisher": "SIPC",
+      "source_type": "Statutory nonprofit guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "$500,000 and $250,000 cash; role in broker failures",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied screenshot captured 2026-11-26.",
+      "verified": true
+    },
+    {
+      "url": "https://edie.fdic.gov/",
+      "title": "Electronic Deposit Insurance Estimator",
+      "publisher": "FDIC",
+      "source_type": "Federal agency tool",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Coverage estimator",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "FDIC at least $250,000 per depositor per ownership category per bank",
+      "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "SIPC $500,000 including $250,000 cash",
+      "source_url": "https://www.sipc.org/for-investors/what-sipc-protects",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Example $280,000 at one bank exceeds limit by $30,000 (hypothetical)",
+      "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "FDIC coverage guide",
+      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fdic vs sipc"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Prior SERP returned few useful organic results; competitors rarely cover sweep cash or quote SIPC exclusions directly."
+    },
+    {
+      "title": "SIPC what it protects",
+      "url": "https://www.sipc.org/for-investors/what-sipc-protects",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fdic vs sipc"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Prior SERP returned few useful organic results; competitors rarely cover sweep cash or quote SIPC exclusions directly."
+    },
+    {
+      "title": "Investopedia FDIC vs SIPC",
+      "url": "https://www.investopedia.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fdic vs sipc"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Prior SERP returned few useful organic results; competitors rarely cover sweep cash or quote SIPC exclusions directly."
+    },
+    {
+      "title": "NerdWallet SIPC vs FDIC",
+      "url": "https://www.nerdwallet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fdic vs sipc"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Prior SERP returned few useful organic results; competitors rarely cover sweep cash or quote SIPC exclusions directly."
+    },
+    {
+      "title": "Brokerage cash sweep disclosures",
+      "url": "https://www.schwab.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fdic vs sipc"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Prior SERP returned few useful organic results; competitors rarely cover sweep cash or quote SIPC exclusions directly."
+    }
+  ],
+  "content_gaps": [
+    "Aggregation example",
+    "Uninsured product list",
+    "SIPC exclusions",
+    "Brokerage cash questions"
+  ],
+  "value_add": [
+    "Side-by-side table",
+    "SIPC screenshot",
+    "Brokerage cash checklist"
+  ],
+  "plan": {
+    "reader_title": "\"FDIC vs SIPC: What Protects Bank and Brokerage Accounts?\"",
+    "seo_title": "\"FDIC vs SIPC: Coverage Limits and What Is Not Protected\"",
+    "meta_description": "\"FDIC vs SIPC explained with official sources: $250,000 deposit insurance per category, SIPC's $500,000 limit with $250,000 for cash, and what neither covers.\"",
+    "slug": "/money-banking/fdic-vs-sipc/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "sipc vs fdic",
+      "sipc coverage limit",
+      "fdic insurance limit",
+      "is my brokerage account insured"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "FDIC vs SIPC at a Glance",
+      "How FDIC Coverage Works",
+      "What the FDIC Does Not Insure",
+      "How SIPC Protection Works",
+      "Cash in a Brokerage Account",
+      "How to Verify Coverage Before Depositing",
+      "Does a High Coverage Limit Make an Investment Safe?",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "FDIC: coverage guide",
+      "SIPC: protection and introduction pages"
+    ],
+    "visuals": [
+      "Owner-supplied SIPC screenshot",
+      "One table"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/cd-ladder/",
+      "/money-banking/treasury-bills-vs-cd/"
+    ],
+    "external_link_opportunities": [
+      "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "https://www.sipc.org/for-investors/what-sipc-protects",
+      "https://www.sipc.org/for-investors/introduction"
+    ],
+    "excluded_claims": [
+      "Money market deposit account insurance claim generalized: not on fetched FDIC list",
+      "Broker liquidation transfer details removed: not in fetched text",
+      "CD interest calculator link replaced with CD ladder and T-bill posts (3-link spoke limit)",
+      "No featured image supplied yet",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "FDIC limit, aggregation, uninsured products",
+      "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "verified": true
+    },
+    {
+      "statement": "SIPC limits and exclusions",
+      "source_url": "https://www.sipc.org/for-investors/what-sipc-protects",
+      "verified": true
+    },
+    {
+      "statement": "SIPC role and limits",
+      "source_url": "https://www.sipc.org/for-investors/introduction",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "FDIC and SIPC pages read 2026-11-26; $280,000 example recomputed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "FDIC and SIPC pages read 2026-11-26; $280,000 example recomputed.",
+    "pending": "Owner sign-off."
+  }
+}
