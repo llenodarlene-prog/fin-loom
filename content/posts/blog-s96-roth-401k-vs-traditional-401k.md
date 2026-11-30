@@ -145,7 +145,7 @@ Mixing up accounts causes trouble too. A Roth 401(k) and a Roth IRA have differe
 
 Start by finding your current marginal tax rate. Then estimate the income you expect in retirement from all sources, including Social Security, pensions and other savings. Compare the two rates. If retirement looks lower, traditional may fit; if higher, Roth may fit; if similar, a split is a reasonable middle ground.
 
-Next, check what the plan allows: whether it offers Roth deferrals, Roth employer contributions and in-plan Roth rollovers. Finally, set the contribution so the take-home pay change is affordable. Revisiting the choice each year keeps it aligned with income and tax changes.
+Next, check what the plan allows: whether it offers Roth deferrals, Roth employer contributions and in-plan Roth rollovers. Finally, set the contribution so the take-home pay change is affordable. Revisiting the choice each year keeps it aligned with income and tax changes. A simple note of the reasons behind each year's split, such as expected income or a planned career change, makes the next review faster, more consistent and easier to explain to a tax professional or plan administrator if questions come up. It also shows, over several years, whether the mix of Roth and traditional savings is building the balance of taxable and tax-free money you intended.
 
 ## Factors That Shape the Choice
 
