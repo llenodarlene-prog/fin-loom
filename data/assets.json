@@ -2718,5 +2718,25 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
     "alt_guidance": "A laptop showing two growth charts side by side with reports, a calculator and a city view behind"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-roth-employer-match-1600.jpg",
+    "title": "Screenshot: IRS SECURE 2.0 fact sheet",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2, captured 2026-11-26",
+    "alt_guidance": "IRS guidance on designated Roth nonelective and matching contributions under section 604 of the SECURE 2.0 Act, reported on Form 1099-R"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-roth-employer-match-800.jpg",
+    "title": "Screenshot: IRS SECURE 2.0 fact sheet",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2, captured 2026-11-26",
+    "alt_guidance": "IRS guidance on designated Roth nonelective and matching contributions under section 604 of the SECURE 2.0 Act, reported on Form 1099-R"
   }
 ]
