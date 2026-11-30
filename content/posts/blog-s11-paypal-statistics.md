@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/what-is-a-wire-transfer/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -294,6 +294,8 @@ That creates both opportunity and risk for PayPal. PayPal can integrate alternat
 Bank rails already differ sharply from one another. [ACH vs wire transfer](/payments/ach-vs-wire-transfer/) compares the batch network behind payroll with the real-time system used for large payments, [what is a wire transfer](/payments/what-is-a-wire-transfer/) explains how Fedwire settles each payment individually, and [how long a wire transfer takes](/payments/how-long-does-a-wire-transfer-take/) shows why bank cutoffs still shape delivery times.
 
 Wire finality cuts both ways. [Can a wire transfer be reversed](/payments/can-a-wire-transfer-be-reversed/) sets out why a processed Fedwire payment is final, when international consumer transfers can be canceled within 30 minutes, and what senders can do after a mistake.
+
+Person-to-person apps carry their own rules. [Venmo vs Zelle](/payments/venmo-vs-zelle/) compares which payments each service protects and what each says about scams and mistaken transfers.
 
 It can also face competitors that move money directly between bank accounts at lower cost. The long-term winners may be platforms that abstract the rail from the consumer.
 

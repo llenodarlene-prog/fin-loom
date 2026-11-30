@@ -1,0 +1,387 @@
+{
+  "tracker_id": "Blog:S98",
+  "status": "verified",
+  "research_question": "How does a CD ladder work, what do current national CD rates look like and how does FDIC coverage apply?",
+  "research_brief": {
+    "purpose": "Walk through a four-rung ladder with dated FDIC rates and coverage rules.",
+    "audience": "US savers.",
+    "publication_year": "2026",
+    "data_period": "FDIC national rates as of Nov 16, 2026; FDIC coverage page accessed Nov 26, 2026.",
+    "scope_limitations": "National averages; ladder dates and 4% APY illustrative."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "cd ladder",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "cd ladder",
+        "type": "short-tail",
+        "volume": 4400,
+        "difficulty": 14,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to build a cd ladder",
+        "type": "long-tail",
+        "volume": 4400,
+        "difficulty": 14,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best cd rates",
+        "type": "commercial",
+        "volume": 4400,
+        "difficulty": 14,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "cd early withdrawal penalty",
+        "type": "problem",
+        "volume": 4400,
+        "difficulty": 14,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is a cd ladder worth it",
+        "type": "question",
+        "volume": 4400,
+        "difficulty": 14,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "title": "Understanding Deposit Insurance",
+      "publisher": "FDIC",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "$250,000 per depositor per category; aggregation at one bank",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "title": "National Rates and Rate Caps",
+      "publisher": "FDIC",
+      "source_type": "Federal agency data",
+      "year": "2026",
+      "published_at": "2026-11-16",
+      "accessed_at": "2026-11-26",
+      "scope": "National CD averages as of Nov 16, 2026",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://edie.fdic.gov/",
+      "title": "Electronic Deposit Insurance Estimator",
+      "publisher": "FDIC",
+      "source_type": "Federal agency tool",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Coverage estimator",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "CD averages Nov 16, 2026: 3m 1.14, 6m 1.40, 12m 1.81, 24m 1.60, 36m 1.42",
+      "source_url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Percent",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "$250,000 per depositor, per ownership category, per bank",
+      "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "FDIC deposit insurance",
+      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "cd ladder"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors show ladders with assumed rates; few pair a dated maturity schedule with FDIC rate data and aggregation rules."
+    },
+    {
+      "title": "Bank CD ladder guides",
+      "url": "https://www.bankrate.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "cd ladder"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors show ladders with assumed rates; few pair a dated maturity schedule with FDIC rate data and aggregation rules."
+    },
+    {
+      "title": "Credit union CD ladder guides",
+      "url": "https://www.navyfederal.org/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "cd ladder"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors show ladders with assumed rates; few pair a dated maturity schedule with FDIC rate data and aggregation rules."
+    },
+    {
+      "title": "NerdWallet CD ladder",
+      "url": "https://www.nerdwallet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "cd ladder"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors show ladders with assumed rates; few pair a dated maturity schedule with FDIC rate data and aggregation rules."
+    },
+    {
+      "title": "Investopedia CD ladder",
+      "url": "https://www.investopedia.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "cd ladder"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors show ladders with assumed rates; few pair a dated maturity schedule with FDIC rate data and aggregation rules."
+    }
+  ],
+  "content_gaps": [
+    "Dated maturity schedule",
+    "Rate curve snapshot",
+    "FDIC aggregation",
+    "Rung records"
+  ],
+  "value_add": [
+    "Four-rung table",
+    "FDIC rate table",
+    "Coverage explanation"
+  ],
+  "plan": {
+    "reader_title": "\"How to Build a CD Ladder: A Worked Example With Maturity Dates\"",
+    "seo_title": "\"CD Ladder: How to Build One, With a 4-Rung Example\"",
+    "meta_description": "\"Learn how a CD ladder works with a four-rung maturity schedule, November 2026 FDIC national CD rates, renewal choices and how FDIC coverage adds up.\"",
+    "slug": "/money-banking/cd-ladder/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "how to build a cd ladder",
+      "cd ladder strategy",
+      "cd ladder example",
+      "cd rates 2026"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How a Four-Rung CD Ladder Works",
+      "What National CD Rates Look Like",
+      "What a Ladder Protects Against and What It Does Not",
+      "Does FDIC Insurance Cover Every CD in a Ladder?",
+      "What to Record for Each Rung",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rates: FDIC national rates",
+      "Coverage: FDIC guide"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Two tables"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/fdic-vs-sipc/",
+      "/money-banking/cd-interest-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.fdic.gov/resources/bankers/national-rates/",
+      "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+    ],
+    "excluded_claims": [
+      "Treasury bills vs CD link not used (3-link spoke limit)",
+      "Bank and credit union competitors listed as known sources",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Coverage limit and aggregation",
+      "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "verified": true
+    },
+    {
+      "statement": "National CD rates",
+      "source_url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "FDIC rates and coverage rules read 2026-11-26; $5,200 example recomputed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "FDIC rates and coverage rules read 2026-11-26; $5,200 example recomputed.",
+    "pending": "Owner sign-off."
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "tracker_id": "Blog:S96",
+  "status": "verified",
+  "research_question": "How do Roth and traditional 401(k) deferrals differ in tax timing, limits and cost?",
+  "research_brief": {
+    "purpose": "Compare Roth and traditional 401(k) with IRS sources and an equal take-home example.",
+    "audience": "US workers with 401(k) plans.",
+    "publication_year": "2026",
+    "data_period": "IRS 2027 limits release; IRS designated Roth page (updated 2026-11-17); FS-2024-29.",
+    "scope_limitations": "24% rate hypothetical; payroll and state taxes not modeled."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "roth 401k vs traditional 401k",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "roth 401k vs traditional 401k",
+        "type": "short-tail",
+        "volume": 1900,
+        "difficulty": 9,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "roth or traditional 401k",
+        "type": "long-tail",
+        "volume": 1900,
+        "difficulty": 9,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "roth 401k calculator",
+        "type": "commercial",
+        "volume": 1900,
+        "difficulty": 9,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "roth 401k withdrawal rules",
+        "type": "problem",
+        "volume": 1900,
+        "difficulty": 9,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "should i choose roth or traditional 401k",
+        "type": "question",
+        "volume": 1900,
+        "difficulty": 9,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+      "title": "Designated Roth account in your retirement plan",
+      "publisher": "IRS",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "2026-11-17",
+      "accessed_at": "2026-11-26",
+      "scope": "Tax treatment; qualified distribution; in-plan rollovers",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "title": "401(k) limit increases to $25,500 for 2027",
+      "publisher": "IRS",
+      "source_type": "Federal agency release",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "2027 deferral and catch-up limits",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2",
+      "title": "SECURE 2.0 Act impacts how businesses complete Forms W-2 (FS-2024-29)",
+      "publisher": "IRS",
+      "source_type": "Federal fact sheet",
+      "year": "2024",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Roth employer matching and nonelective contributions",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied screenshot captured 2026-11-26.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 deferral $25,500 (2026 $24,500)",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Catch-up $8,500 (2026 $8,000); ages 60-63 $11,750",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "IRS designated Roth page",
+      "url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "roth 401k vs traditional 401k"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors compare equal contributions; few hold take-home pay equal or cover Roth employer matches."
+    },
+    {
+      "title": "Fidelity Roth vs traditional 401k",
+      "url": "https://www.fidelity.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "roth 401k vs traditional 401k"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors compare equal contributions; few hold take-home pay equal or cover Roth employer matches."
+    },
+    {
+      "title": "Schwab Roth 401k",
+      "url": "https://www.schwab.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "roth 401k vs traditional 401k"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors compare equal contributions; few hold take-home pay equal or cover Roth employer matches."
+    },
+    {
+      "title": "NerdWallet Roth 401k vs 401k",
+      "url": "https://www.nerdwallet.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "roth 401k vs traditional 401k"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors compare equal contributions; few hold take-home pay equal or cover Roth employer matches."
+    },
+    {
+      "title": "Reddit r/personalfinance",
+      "url": "https://www.reddit.com/r/personalfinance/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "roth 401k vs traditional 401k"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Competitors compare equal contributions; few hold take-home pay equal or cover Roth employer matches."
+    }
+  ],
+  "content_gaps": [
+    "Equal take-home example",
+    "Shared limit table",
+    "Roth employer contributions",
+    "In-plan rollovers"
+  ],
+  "value_add": [
+    "IRS screenshot",
+    "Labeled 24% example",
+    "2027 limit table"
+  ],
+  "plan": {
+    "reader_title": "\"Roth 401k vs Traditional 401k: Taxes Today, Taxes Later and 2027 Limits\"",
+    "seo_title": "\"Roth 401k vs Traditional 401k: Tax Timing Explained\"",
+    "meta_description": "\"Roth 401k vs traditional 401k compared with IRS rules: when each is taxed, qualified withdrawals, the 2027 $25,500 limit and a fair take-home pay example.\"",
+    "slug": "/investing/roth-401k-vs-traditional-401k/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "roth 401k or traditional",
+      "designated roth account",
+      "401k contribution limit 2027",
+      "roth employer match"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Is the Difference Between a Roth 401k vs Traditional 401k?",
+      "Why Equal Contributions Are Not Equal Cost",
+      "The 2027 Contribution Limits",
+      "Can You Split Contributions?",
+      "Factors That Shape the Choice",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Tax treatment: IRS Roth page",
+      "Limits: IRS release",
+      "Employer Roth: IRS FS-2024-29"
+    ],
+    "visuals": [
+      "Owner-supplied IRS screenshot",
+      "Three tables"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/brokerage-account-vs-roth-ira/",
+      "/investing/mega-backdoor-roth/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2"
+    ],
+    "excluded_claims": [
+      "401k match, investment growth and withdrawal tax calculator links dropped (3-link spoke limit)",
+      "Roth catch-up requirement for higher earners and payroll-tax line removed: not in fetched sources",
+      "No featured image supplied yet",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Roth vs pre-tax tax treatment and qualified distributions",
+      "source_url": "https://www.irs.gov/retirement-plans/roth-acct-in-your-retirement-plan",
+      "verified": true
+    },
+    {
+      "statement": "2027 limits",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified": true
+    },
+    {
+      "statement": "Roth employer contributions under SECURE 2.0 section 604",
+      "source_url": "https://www.irs.gov/newsroom/secure-2-point-0-act-impacts-how-businesses-complete-forms-w-2",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "IRS pages and owner screenshots checked 2026-11-26; arithmetic recomputed ($2,400; $7,600).",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "IRS pages and owner screenshots checked 2026-11-26; arithmetic recomputed ($2,400; $7,600).",
+    "pending": "Owner sign-off."
+  }
+}

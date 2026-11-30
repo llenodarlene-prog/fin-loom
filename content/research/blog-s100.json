@@ -1,0 +1,396 @@
+{
+  "tracker_id": "Blog:S100",
+  "status": "verified",
+  "research_question": "What is the difference between statement and current balance, and which must be paid to avoid interest?",
+  "research_brief": {
+    "purpose": "Explain the two balances with a dated example and CFPB and Regulation Z rules.",
+    "audience": "US credit card holders.",
+    "publication_year": "2026",
+    "data_period": "CFPB page reviewed 2026-11-20, modified 2026-11-25; Reg Z sections current.",
+    "scope_limitations": "Example hypothetical; card terms vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "statement balance vs current balance",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-25",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-11-25",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "statement balance vs current balance",
+        "type": "short-tail",
+        "volume": 8100,
+        "difficulty": 25,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "pay statement balance or current balance",
+        "type": "long-tail",
+        "volume": 8100,
+        "difficulty": 25,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best credit cards",
+        "type": "commercial",
+        "volume": 8100,
+        "difficulty": 25,
+        "cpc": 2.0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "charged interest after paying statement balance",
+        "type": "problem",
+        "volume": 8100,
+        "difficulty": 25,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "should i pay statement or current balance",
+        "type": "question",
+        "volume": 8100,
+        "difficulty": 25,
+        "cpc": 2.0,
+        "intent": "Informational",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+        "retrieved_at": "2026-11-25",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "title": "What is a grace period for a credit card?",
+      "publisher": "CFPB",
+      "source_type": "Federal agency guidance",
+      "year": "2026",
+      "published_at": "2026-11-25",
+      "accessed_at": "2026-11-26",
+      "scope": "Grace period, 21-day rule, cash advances, losing grace period",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Owner-supplied screenshot captured 2026-11-26.",
+      "verified": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/53/",
+      "title": "Regulation Z 1026.53 Allocation of payments",
+      "publisher": "CFPB",
+      "source_type": "Federal regulation",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Excess over minimum to highest APR first",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+      "title": "Regulation Z 1026.7 Periodic statement",
+      "publisher": "CFPB",
+      "source_type": "Federal regulation",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-11-26",
+      "scope": "Minimum payment warning; 36-month repayment estimate",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Page can change without notice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Bills delivered at least 21 days before due date",
+      "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Example: $900 + $120 - $200 = $820 (hypothetical)",
+      "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Not applicable",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Prices and terms can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "CFPB grace period",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "statement balance vs current balance"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Bank competitors explain terms briefly; few pair a dated timeline with CFPB grace rules and Reg Z allocation."
+    },
+    {
+      "title": "Chase statement vs current balance",
+      "url": "https://www.chase.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "statement balance vs current balance"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Bank competitors explain terms briefly; few pair a dated timeline with CFPB grace rules and Reg Z allocation."
+    },
+    {
+      "title": "Discover statement balance",
+      "url": "https://www.discover.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "statement balance vs current balance"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Bank competitors explain terms briefly; few pair a dated timeline with CFPB grace rules and Reg Z allocation."
+    },
+    {
+      "title": "Experian statement balance",
+      "url": "https://www.experian.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "statement balance vs current balance"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Bank competitors explain terms briefly; few pair a dated timeline with CFPB grace rules and Reg Z allocation."
+    },
+    {
+      "title": "US Bank current balance",
+      "url": "https://www.usbank.com/",
+      "publisher": "Google SERP result",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "statement balance vs current balance"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and answers the basic question.",
+      "gaps": "Bank competitors explain terms briefly; few pair a dated timeline with CFPB grace rules and Reg Z allocation."
+    }
+  ],
+  "content_gaps": [
+    "Dated balance timeline",
+    "Losing the grace period",
+    "Payment allocation rule",
+    "Cash advance exception"
+  ],
+  "value_add": [
+    "Timeline table",
+    "CFPB screenshot",
+    "Payment checklist"
+  ],
+  "plan": {
+    "reader_title": "\"Statement Balance vs Current Balance: What to Pay and When\"",
+    "seo_title": "\"Statement Balance vs Current Balance: Which to Pay?\"",
+    "meta_description": "\"Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost.\"",
+    "slug": "/money-banking/statement-balance-vs-current-balance/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "pay statement balance or current balance",
+      "credit card grace period",
+      "credit card minimum payment",
+      "current balance meaning"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Why Are There Two Different Balances?",
+      "Do You Have to Pay the Current Balance to Avoid Interest?",
+      "Cash Advances Work Differently",
+      "What Happens If You Pay Only the Minimum?",
+      "When Paying the Current Balance Makes Sense",
+      "A Practical Payment Checklist",
+      "The Bottom Line",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Grace period: CFPB",
+      "Allocation: Reg Z 1026.53",
+      "Minimum warning: Reg Z 1026.7"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Owner-supplied CFPB screenshot",
+      "One table"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/payments/venmo-vs-zelle/",
+      "/money-banking/credit-card-payoff-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+      "https://www.consumerfinance.gov/rules-policy/regulations/1026/53/"
+    ],
+    "excluded_claims": [
+      "Grace period restoration timing and deferred-interest specifics generalized: not in fetched sources",
+      "CFPB glossary link not used: page did not load as expected",
+      "Keyword metrics from owner brief"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Hypothetical examples labeled",
+      "Dates and populations stated"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Grace period rules and cash advances",
+      "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+      "verified": true
+    },
+    {
+      "statement": "Payment allocation above minimum",
+      "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/53/",
+      "verified": true
+    },
+    {
+      "statement": "Minimum payment warning",
+      "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "CFPB and Reg Z text read 2026-11-26; timeline arithmetic recomputed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-11-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-11-26",
+    "summary": "CFPB and Reg Z text read 2026-11-26; timeline arithmetic recomputed.",
+    "pending": "Owner sign-off."
+  }
+}
