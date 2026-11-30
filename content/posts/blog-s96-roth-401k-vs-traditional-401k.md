@@ -12,6 +12,8 @@ secondary_keywords: roth 401k or traditional; designated roth account; 401k cont
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/brokerage-account-vs-roth-ira/; /investing/mega-backdoor-roth/
 research_record: content/research/blog-s96.json
+image: /assets/images/posts/roth-401k-vs-traditional-401k/two-piggy-banks-paperwork-1600.jpg
+image_alt: A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

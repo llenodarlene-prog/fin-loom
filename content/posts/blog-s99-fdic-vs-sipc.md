@@ -12,6 +12,8 @@ secondary_keywords: sipc vs fdic; sipc coverage limit; fdic insurance limit; is 
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cd-ladder/; /money-banking/treasury-bills-vs-cd/
 research_record: content/research/blog-s99.json
+image: /assets/images/posts/fdic-vs-sipc/account-statement-review-1600.jpg
+image_alt: A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
