@@ -5,7 +5,7 @@ description: "FDIC vs SIPC explained with official sources: $250,000 deposit ins
 slug: /money-banking/fdic-vs-sipc/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S99
 primary_keyword: fdic vs sipc
 secondary_keywords: sipc vs fdic; sipc coverage limit; fdic insurance limit; is my brokerage account insured

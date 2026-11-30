@@ -5,7 +5,7 @@ description: "Roth 401k vs traditional 401k compared with IRS rules: when each i
 slug: /investing/roth-401k-vs-traditional-401k/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S96
 primary_keyword: roth 401k vs traditional 401k
 secondary_keywords: roth 401k or traditional; designated roth account; 401k contribution limit 2027; roth employer match

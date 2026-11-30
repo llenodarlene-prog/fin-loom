@@ -5,7 +5,7 @@ description: "Learn how a CD ladder works with a four-rung maturity schedule, No
 slug: /money-banking/cd-ladder/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S98
 primary_keyword: cd ladder
 secondary_keywords: how to build a cd ladder; cd ladder strategy; cd ladder example; cd rates 2026

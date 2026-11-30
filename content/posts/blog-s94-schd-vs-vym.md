@@ -5,7 +5,7 @@ description: "SCHD vs VYM compared with issuer data: the indexes each fund track
 slug: /investing/schd-vs-vym/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S94
 primary_keyword: schd vs vym
 secondary_keywords: vym vs schd; schd expense ratio; dividend etf comparison; high dividend yield etf
@@ -19,8 +19,8 @@ charts_pending: 0
 ai_exceptions: 
 ai_exception_reason: 
 author: Darlene Aberin
-published: 2026-11-30
-modified: 2026-11-30
+published: 2026-12-01
+modified: 2026-12-01
 ---
 
 # SCHD vs VYM: Dividend Screening, Yield and What the Fees Mean

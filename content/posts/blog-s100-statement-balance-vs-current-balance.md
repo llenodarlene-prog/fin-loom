@@ -5,7 +5,7 @@ description: "Statement balance vs current balance explained with CFPB rules: wh
 slug: /money-banking/statement-balance-vs-current-balance/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S100
 primary_keyword: statement balance vs current balance
 secondary_keywords: pay statement balance or current balance; credit card grace period; credit card minimum payment; current balance meaning

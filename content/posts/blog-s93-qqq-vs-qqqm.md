@@ -5,7 +5,7 @@ description: "QQQ vs QQQM compared with Invesco's own data: 0.18% vs 0.15% expen
 slug: /investing/qqq-vs-qqqm/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S93
 primary_keyword: qqq vs qqqm
 secondary_keywords: qqqm vs qqq; qqqm expense ratio; nasdaq 100 etf; qqq expense ratio
@@ -19,8 +19,8 @@ charts_pending: 0
 ai_exceptions: 
 ai_exception_reason: 
 author: Darlene Aberin
-published: 2026-11-30
-modified: 2026-11-30
+published: 2026-12-01
+modified: 2026-12-01
 ---
 
 # QQQ vs QQQM: Fees, Trading and the Cost of Holding Nasdaq-100 ETFs

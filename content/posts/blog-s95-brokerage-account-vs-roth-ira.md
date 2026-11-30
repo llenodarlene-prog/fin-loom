@@ -5,7 +5,7 @@ description: "Brokerage account vs Roth IRA compared with IRS sources: 2027 cont
 slug: /investing/brokerage-account-vs-roth-ira/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S95
 primary_keyword: brokerage account vs roth ira
 secondary_keywords: roth ira vs brokerage account; taxable brokerage account; roth ira contribution limit 2027; roth ira withdrawal rules
@@ -19,8 +19,8 @@ charts_pending: 0
 ai_exceptions: 
 ai_exception_reason: 
 author: Darlene Aberin
-published: 2026-12-01
-modified: 2026-12-01
+published: 2026-12-02
+modified: 2026-12-02
 ---
 
 # Brokerage Account vs Roth IRA: Taxes, Access and 2027 Rules

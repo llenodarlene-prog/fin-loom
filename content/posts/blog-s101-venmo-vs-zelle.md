@@ -5,7 +5,7 @@ description: "Venmo vs Zelle compared from each service's own terms: which payme
 slug: /payments/venmo-vs-zelle/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:S101
 primary_keyword: venmo vs zelle
 secondary_keywords: zelle vs venmo; venmo purchase protection; zelle scam refund; is zelle safe
