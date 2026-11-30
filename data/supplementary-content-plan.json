@@ -1674,6 +1674,24 @@
       "scheduled_publish": "2026-11-30",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S95",
+      "working_title": "\"Brokerage Account vs Roth IRA: Taxes, Access and 2027 Rules\"",
+      "primary_keyword": "brokerage account vs roth ira",
+      "secondary_keywords": "roth ira vs brokerage account; taxable brokerage account; roth ira contribution limit 2027; roth ira withdrawal rules",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/brokerage-account-vs-roth-ira/",
+      "seo_title": "\"Brokerage Account vs Roth IRA: Taxes and Withdrawals\"",
+      "meta_description": "\"Brokerage account vs Roth IRA compared with IRS sources: 2027 contribution limits and income phaseouts, how gains are taxed and the Roth withdrawal order.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-01",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -2946,6 +2964,19 @@
         "/investing/crypto-vs-stocks/",
         "/investing/qqq-vs-qqqm/",
         "/investing/qualified-dividends/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S95",
+      "url_slug": "/investing/brokerage-account-vs-roth-ira/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/capital-gains-tax-calculator/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/roth-401k-vs-traditional-401k/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
