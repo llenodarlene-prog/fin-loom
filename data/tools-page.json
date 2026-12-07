@@ -272,6 +272,27 @@
           "icon": "building-bank",
           "text": "Size a commercial mortgage and see the payment, balloon, DSCR and debt yield.",
           "published": "2026-11-28"
+        },
+        {
+          "title": "FHA Loan Calculator",
+          "url": "/money-banking/fha-loan-calculator/",
+          "icon": "home-dollar",
+          "text": "Estimate an FHA payment with the upfront and annual mortgage insurance HUD sets.",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Reverse Mortgage Calculator",
+          "url": "/money-banking/reverse-mortgage-calculator/",
+          "icon": "home-dollar",
+          "text": "Estimate HECM funds from your home value, lending limit, costs and existing mortgage.",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Currency Converter",
+          "url": "/payments/currency-converter/",
+          "icon": "repeat",
+          "text": "Convert money at your quoted rate and see how fees and markups change what you get.",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -438,6 +459,27 @@
           "icon": "calendar-dollar",
           "text": "Compare a monthly pension with a lump-sum offer and find the return the lump sum needs.",
           "published": "2026-11-28"
+        },
+        {
+          "title": "Federal Employee Retirement Calculator",
+          "url": "/investing/federal-employee-retirement-calculator/",
+          "icon": "building-bank",
+          "text": "Estimate your FERS basic annuity from your high-3 salary and years of service.",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Military Retirement Calculator",
+          "url": "/investing/military-retirement-calculator/",
+          "icon": "user-check",
+          "text": "Estimate monthly retired pay under High-3 or the Blended Retirement System.",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Ethereum Gas Fee Calculator",
+          "url": "/crypto/ethereum-gas-fee-calculator/",
+          "icon": "coins",
+          "text": "Turn gas used and gwei prices into a fee in ETH and dollars.",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -482,6 +524,20 @@
           "icon": "cash",
           "text": "See the fee and net amount on a payment at Stripe and Venmo published rates or your own rate.",
           "published": "2026-11-20"
+        },
+        {
+          "title": "Take-Home Pay Calculator",
+          "url": "/money-banking/take-home-pay-calculator/",
+          "icon": "wallet",
+          "text": "Estimate your 2026 paycheck after federal tax, Social Security, Medicare and state tax.",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Social Security Benefits Tax Calculator",
+          "url": "/money-banking/social-security-benefits-tax-calculator/",
+          "icon": "receipt-tax",
+          "text": "See how much of your Social Security benefits are taxable under the IRS formula.",
+          "published": "2026-12-08"
         }
       ]
     },
