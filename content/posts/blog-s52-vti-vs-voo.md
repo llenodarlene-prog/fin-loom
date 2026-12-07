@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-15
-modified: 2026-11-15
+modified: 2026-12-07
 ---
 
 # VTI vs VOO in 2026: Total Market Coverage or the S&P 500?
@@ -31,7 +31,7 @@ The answer depends less on recent performance than on which part of the market y
 
 ## Key Takeaways
 
-- VTI held 3,519 stocks and VOO held 505 on September 30, 2026, according to Vanguard's fact sheets.
+- VTI held 3,511 stocks and VOO held 506 on October 31, 2026, according to Vanguard's fund pages.
 - Both list a 0.03% expense ratio as of April 28, 2026, so cost does not separate them.
 - Their top 10 holdings are the same companies, making up 36.1% of VTI and 40.6% of VOO.
 - VTI adds small and mid-sized companies, but they are a modest share of its value.
@@ -39,7 +39,7 @@ The answer depends less on recent performance than on which part of the market y
 
 ## VTI vs VOO at a Glance
 
-The table compares the two funds using Vanguard's own data. Holdings and weights are as of September 30, 2026, and they change over time.
+The table compares the two funds using Vanguard's own data. Holdings counts are as of October 31, 2026, and weights are as of September 30, 2026. Both change over time.
 
 | Question | VTI | VOO |
 |---|---|---|
@@ -47,11 +47,11 @@ The table compares the two funds using Vanguard's own data. Holdings and weights
 | Main exposure | The whole U.S. stock market | Large companies in the S&P 500 |
 | Benchmark | Morningstar US Total Market Index | S&P 500 Index |
 | Expense ratio | 0.03% (as of April 28, 2026) | 0.03% (as of April 28, 2026) |
-| Number of stocks | 3,519 | 505 |
+| Number of stocks (Oct 31, 2026) | 3,511 | 506 |
 | Top 10 as share of assets | 36.1% | 40.6% |
 | Fund launched | May 24, 2001 | September 7, 2010 |
 
-The figures come from [Vanguard's VTI fact sheet](https://fund-docs.vanguard.com/F0970.pdf) and [VOO fact sheet](https://fund-docs.vanguard.com/F0968.pdf), both dated September 30, 2026, and from Vanguard's fund data for expense ratios and launch dates.
+The figures come from [Vanguard's VTI fact sheet](https://fund-docs.vanguard.com/F0970.pdf) and [VOO fact sheet](https://fund-docs.vanguard.com/F0968.pdf), both dated September 30, 2026, and from Vanguard's fund pages for holdings counts as of October 31, 2026, expense ratios and launch dates.
 
 ## Why Two Funds With Different Holding Counts Behave Alike
 
@@ -78,7 +78,7 @@ Because these companies dominate both funds, a rally or sell-off led by a few la
 
 ### Coverage Versus Weight
 
-A useful way to frame VTI vs VOO is coverage versus weight. VTI covers far more companies, while VOO puts its whole portfolio in the large-company segment. VTI does not split money equally across its 3,519 stocks, and VOO does not hold the smaller companies outside its index. The difference sits in the smaller-company slice. Dividing VTI's top-10 weight by VOO's (36.1 by 40.6) gives about 0.89, which suggests that roughly 11% of VTI sits outside the S&P 500. That is our estimate from the fact sheets, not a Vanguard figure, but it shows the slice is a minority rather than half the fund.
+A useful way to frame VTI vs VOO is coverage versus weight. VTI covers far more companies, while VOO puts its whole portfolio in the large-company segment. VTI does not split money equally across its 3,511 stocks, and VOO does not hold the smaller companies outside its index. The difference sits in the smaller-company slice. Dividing VTI's top-10 weight by VOO's (36.1 by 40.6) gives about 0.89, which suggests that roughly 11% of VTI sits outside the S&P 500. That is our estimate from the fact sheets, not a Vanguard figure, but it shows the slice is a minority rather than half the fund.
 
 ### Does Owning Both Add Diversification?
 
@@ -90,7 +90,7 @@ Vanguard publishes a fact sheet for each fund every quarter. Knowing what the ma
 
 ### Holdings Count and Top-10 Weight
 
-The holdings count tells you how many stocks the fund owns on the date shown. The top-10 weight tells you how much of the fund sits in its 10 biggest positions. Read them together. A large count with a high top-10 weight still means a concentrated fund, which is why 3,519 stocks in VTI do not spread risk evenly across thousands of companies.
+The holdings count tells you how many stocks the fund owns on the date shown. The top-10 weight tells you how much of the fund sits in its 10 biggest positions. Read them together. A large count with a high top-10 weight still means a concentrated fund, which is why 3,511 stocks in VTI do not spread risk evenly across thousands of companies.
 
 ### Sector Weights and the As-Of Date
 
@@ -192,7 +192,7 @@ Not necessarily. VTI owns more companies, including smaller ones, while VOO owns
 
 ### Is VTI More Diversified Than VOO?
 
-By holdings count, yes: 3,519 against 505 in September 2026. But both weight by market value and share a top 10, so the gain is smaller than it looks.
+By holdings count, yes: 3,511 against 506 on October 31, 2026. But both weight by market value and share a top 10, so the gain is smaller than it looks.
 
 ### Can I Own Both VTI and VOO?
 
