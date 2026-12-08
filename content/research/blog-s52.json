@@ -174,7 +174,7 @@
   ],
   "statistics": [
     {
-      "claim": "VTI held 3,519 stocks; top 10 were 36.1% of assets on Sept 30, 2026.",
+      "claim": "VTI held 3,511 stocks on Oct 31, 2026 (Vanguard VTI fund page, owner screenshot captured Nov 2026); top 10 were 36.1% of assets on Sept 30, 2026.",
       "source_url": "https://fund-docs.vanguard.com/F0970.pdf",
       "data_year": "2026",
       "geography": "United States",
@@ -190,7 +190,7 @@
       "verified": true
     },
     {
-      "claim": "VOO held 505 stocks; top 10 were 40.6%; information technology 39.7% on Sept 30, 2026.",
+      "claim": "VOO held 506 stocks on Oct 31, 2026 (Vanguard VOO fund page, owner screenshot captured Nov 2026); top 10 were 40.6%; information technology 39.7% on Sept 30, 2026.",
       "source_url": "https://fund-docs.vanguard.com/F0968.pdf",
       "data_year": "2026",
       "geography": "United States",
@@ -422,7 +422,7 @@
   },
   "claims": [
     {
-      "statement": "VTI held 3,519 stocks and VOO held 505 on September 30, 2026.",
+      "statement": "VTI held 3,511 stocks and VOO held 506 on October 31, 2026.",
       "source_url": "https://fund-docs.vanguard.com/F0970.pdf",
       "verified": true
     },
