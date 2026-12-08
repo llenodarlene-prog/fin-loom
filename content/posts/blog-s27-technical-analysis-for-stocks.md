@@ -10,7 +10,7 @@ tracker_id: Blog:S27
 primary_keyword: technical analysis for stocks
 secondary_keywords: stock technical analysis; technical indicators for stocks; does technical analysis work; stock exchange technical analysis
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/best-stock-analysis-apps/; /markets-stocks/stock-analysis-fundamentals/
+approved_internal_links: /markets-stocks/best-stock-analysis-apps/; /markets-stocks/position-size-calculator/; /markets-stocks/stock-analysis-fundamentals/
 research_record: content/research/blog-s27.json
 image: /assets/images/posts/technical-analysis-for-stocks/laptop-phone-trading-charts-1600.jpg
 image_alt: A laptop and phone showing stock charts and market heatmaps on a desk with a bull figurine and city view
@@ -191,7 +191,7 @@ A strong technical breakout does not prove a business is healthy, and strong fun
 
 ## Use Technical Signals to Define Risk, Not Certainty
 
-Technical analysis becomes more disciplined when indicators define scenarios instead of predictions. A written plan can state the trend being followed, the price that would show the idea is wrong, recent volatility, the expected holding period, the position size, and the most capital that can be lost.
+Technical analysis becomes more disciplined when indicators define scenarios instead of predictions. A written plan can state the trend being followed, the price that would show the idea is wrong, recent volatility, the expected holding period, the [position size](/markets-stocks/position-size-calculator/), and the most capital that can be lost.
 
 ### Planning Before Entering
 

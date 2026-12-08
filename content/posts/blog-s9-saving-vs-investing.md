@@ -10,7 +10,7 @@ tracker_id: Blog:S9
 primary_keyword: saving vs investing
 secondary_keywords: 
 cluster: Money & Banking
-approved_internal_links: /investing/per-capita-gdp-explained/; /money-banking/apy-calculator/; /money-banking/apy-meaning/; /money-banking/apy-vs-interest-rate/; /money-banking/average-credit-card-debt-statistics/; /money-banking/best-budgeting-apps/; /money-banking/best-hsa-accounts/; /money-banking/cd-ladder/; /money-banking/checking-vs-savings-account/; /money-banking/cpi-vs-ppi-vs-pce/; /money-banking/credit-card-delinquency-rate-statistics/; /money-banking/credit-union-vs-bank/; /money-banking/fdic-vs-sipc/; /money-banking/high-yield-savings-account-vs-cd/; /money-banking/high-yield-savings-vs-money-market-account/; /money-banking/hsa-investment-options/; /money-banking/hsa-vs-fsa/; /money-banking/hsa-vs-hra/; /money-banking/hsa-vs-ppo/; /money-banking/identity-theft-statistics/; /money-banking/inflation-rate-by-year/; /money-banking/money-market-account-vs-money-market-fund/; /money-banking/money-market-vs-cd/; /money-banking/net-worth-by-age-statistics/; /money-banking/rogue-ai-agent-banking-liability/; /money-banking/savings-interest-calculator/; /money-banking/statement-balance-vs-current-balance/; /money-banking/treasury-bills-vs-cd/; /money-banking/what-is-a-credit-score/; /payments/can-a-wire-transfer-be-reversed/
+approved_internal_links: /investing/per-capita-gdp-explained/; /money-banking/apy-calculator/; /money-banking/apy-meaning/; /money-banking/apy-vs-interest-rate/; /money-banking/average-credit-card-debt-statistics/; /money-banking/best-budgeting-apps/; /money-banking/best-hsa-accounts/; /money-banking/cd-ladder/; /money-banking/checking-vs-savings-account/; /money-banking/cpi-vs-ppi-vs-pce/; /money-banking/credit-card-delinquency-rate-statistics/; /money-banking/credit-union-vs-bank/; /money-banking/emergency-fund-calculator/; /money-banking/fdic-vs-sipc/; /money-banking/high-yield-savings-account-vs-cd/; /money-banking/high-yield-savings-vs-money-market-account/; /money-banking/hsa-investment-options/; /money-banking/hsa-vs-fsa/; /money-banking/hsa-vs-hra/; /money-banking/hsa-vs-ppo/; /money-banking/identity-theft-statistics/; /money-banking/inflation-calculator/; /money-banking/inflation-rate-by-year/; /money-banking/money-market-account-vs-money-market-fund/; /money-banking/money-market-vs-cd/; /money-banking/net-worth-by-age-statistics/; /money-banking/rogue-ai-agent-banking-liability/; /money-banking/savings-interest-calculator/; /money-banking/statement-balance-vs-current-balance/; /money-banking/treasury-bills-vs-cd/; /money-banking/what-is-a-credit-score/; /payments/can-a-wire-transfer-be-reversed/
 research_record: content/research/blog-s9.json
 image: /assets/images/posts/saving-vs-investing/reviewing-financial-plan-1600.jpg
 image_alt: Two people reviewing printed financial charts at a desk with a tablet and coffee
@@ -136,7 +136,7 @@ The right amount varies. A household with stable dual incomes may need a differe
 - Housing costs
 - Access to other liquidity
 
-The emergency fund should not be optimized for maximum return. Availability is the return.
+The [emergency fund](/money-banking/emergency-fund-calculator/) should not be optimized for maximum return. Availability is the return.
 
 Where that money sits still affects what it earns. FinLoom's comparisons of [checking vs savings accounts](/money-banking/checking-vs-savings-account/), [high-yield savings vs money market accounts](/money-banking/high-yield-savings-vs-money-market-account/) and [money market vs CD](/money-banking/money-market-vs-cd/) explain how access, rates and penalties differ, and the guide to [credit union vs bank](/money-banking/credit-union-vs-bank/) covers how deposit insurance works at each.
 
@@ -146,7 +146,7 @@ Cash held in CDs can be staggered: a [CD ladder](/money-banking/cd-ladder/) spre
 
 ## Inflation Creates the Cost of Excess Cash
 
-Cash is stable in nominal terms. Its purchasing power, however, is not guaranteed.
+Cash is stable in nominal terms. Its [purchasing power](/money-banking/inflation-calculator/), however, is not guaranteed.
 
 If prices rise faster than the savings yield, the account loses purchasing power. The [inflation rate year by year](/money-banking/inflation-rate-by-year/) shows how widely that pace has swung, from -0.4% in 2009 to 8.0% in 2022. This is why Investor.gov warns that a savings account may fail to keep up with inflation over long periods. The effect compounds. Inflation is one economy-wide measure, and [per capita GDP](/investing/per-capita-gdp-explained/) explains another, including what it misses.
 

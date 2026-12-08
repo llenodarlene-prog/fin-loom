@@ -1923,7 +1923,8 @@
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
         "/investing/bitcoin-allocation/",
-        "/investing/crypto-vs-stocks/"
+        "/investing/crypto-vs-stocks/",
+        "/markets-stocks/position-size-calculator/"
       ],
       "silo_role": "Bridge",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -1946,6 +1947,7 @@
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/credit-card-delinquency-rate-statistics/",
         "/money-banking/credit-union-vs-bank/",
+        "/money-banking/emergency-fund-calculator/",
         "/money-banking/fdic-vs-sipc/",
         "/money-banking/high-yield-savings-account-vs-cd/",
         "/money-banking/high-yield-savings-vs-money-market-account/",
@@ -1954,6 +1956,7 @@
         "/money-banking/hsa-vs-hra/",
         "/money-banking/hsa-vs-ppo/",
         "/money-banking/identity-theft-statistics/",
+        "/money-banking/inflation-calculator/",
         "/money-banking/inflation-rate-by-year/",
         "/money-banking/money-market-account-vs-money-market-fund/",
         "/money-banking/money-market-vs-cd/",
@@ -2064,6 +2067,7 @@
         "/markets-stocks/best-stock-screeners-compared/",
         "/markets-stocks/companies-with-biggest-market-caps/",
         "/markets-stocks/equity-research-reports/",
+        "/markets-stocks/financial-ratio-analyzer/",
         "/markets-stocks/forrester-research-stock/",
         "/markets-stocks/google-revenue-statistics/",
         "/markets-stocks/highest-yield-dividend-stocks/",
@@ -2222,6 +2226,7 @@
       "primary_silo_hub": "/markets-stocks/",
       "approved_outbound_targets": [
         "/markets-stocks/best-stock-analysis-apps/",
+        "/markets-stocks/position-size-calculator/",
         "/markets-stocks/stock-analysis-fundamentals/"
       ],
       "silo_role": "Supporting",
