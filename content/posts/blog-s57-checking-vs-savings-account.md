@@ -10,7 +10,7 @@ tracker_id: Blog:S57
 primary_keyword: checking vs savings account
 secondary_keywords: savings vs checking account; checking or savings account; difference between checking and savings account; checking vs savings account interest
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/credit-union-vs-bank/; /money-banking/high-yield-savings-vs-money-market-account/
+approved_internal_links: /money-banking/bank-fee-comparison/; /money-banking/credit-union-vs-bank/; /money-banking/high-yield-savings-vs-money-market-account/; /money-banking/saving-vs-investing/
 research_record: content/research/blog-s57.json
 image: /assets/images/posts/checking-vs-savings-account/bank-cards-coin-jars-laptop-1600.jpg
 image_alt: Two bank cards on a desk beside jars of coins, a laptop with charts, a notebook and a calculator
@@ -108,7 +108,7 @@ The CFPB lists cases where an institution may hold deposits for more than one bu
 
 ## Fees and Overdrafts
 
-Checking accounts are more likely to carry monthly fees, often waived with direct deposit or a minimum balance. They also carry overdraft risk. The [CFPB's overdraft guide](https://www.consumerfinance.gov/consumer-tools/bank-accounts/know-your-overdraft-options/) says many banks and credit unions charge $30 or more per overdraft, and some charge several in one day.
+Checking accounts are more likely to carry [monthly fees](/money-banking/bank-fee-comparison/), often waived with direct deposit or a minimum balance. They also carry overdraft risk. The [CFPB's overdraft guide](https://www.consumerfinance.gov/consumer-tools/bank-accounts/know-your-overdraft-options/) says many banks and credit unions charge $30 or more per overdraft, and some charge several in one day.
 
 Savings accounts may charge a monthly fee if the balance drops below a minimum, and some charge for excess transfers. Overdrafts are rare because there is no debit card or checkbook in most cases.
 

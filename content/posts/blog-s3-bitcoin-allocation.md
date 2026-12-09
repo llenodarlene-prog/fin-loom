@@ -10,7 +10,7 @@ tracker_id: Blog:S3
 primary_keyword: bitcoin allocation
 secondary_keywords: bitcoin portfolio allocation; bitcoin diversification; bitcoin in a portfolio; crypto allocation
 cluster: Investing
-approved_internal_links: /crypto/crypto-custody/; /investing/crypto-vs-stocks/
+approved_internal_links: /crypto/crypto-allocation-calculator/; /crypto/crypto-custody/; /investing/crypto-vs-stocks/; /investing/portfolio-rebalancing-calculator/
 research_record: content/research/blog-s3.json
 image: /assets/images/posts/bitcoin-allocation/portfolio-allocation-report-1600.jpg
 image_alt: A laptop and printed report showing a sample portfolio allocation pie chart, with a gold coin beside them
@@ -101,11 +101,11 @@ Low correlation does not mean low risk. An asset can move independently of stock
 
 Consider a simplified example. A portfolio has 59% equities, 39% bonds, and 2% Bitcoin.
 
-If Bitcoin falls 50% while the other assets are unchanged, the direct portfolio impact is roughly 1 percentage point before rebalancing or interaction effects. If Bitcoin later grows enough to become 8% of the portfolio and then falls 50%, the direct impact is roughly 4 percentage points. The asset’s changing weight is important.
+If Bitcoin falls 50% while the other assets are unchanged, the [direct portfolio impact](/crypto/crypto-allocation-calculator/) is roughly 1 percentage point before rebalancing or interaction effects. If Bitcoin later grows enough to become 8% of the portfolio and then falls 50%, the direct impact is roughly 4 percentage points. The asset’s changing weight is important.
 
 ## Rebalancing Is Part of the Allocation Decision
 
-A Bitcoin target without a rebalancing rule is incomplete. Because the asset can move rapidly, a 1% target can become 2%, 3%, or more after a strong run.
+A Bitcoin target without a [rebalancing rule](/investing/portfolio-rebalancing-calculator/) is incomplete. Because the asset can move rapidly, a 1% target can become 2%, 3%, or more after a strong run.
 
 It can also shrink below the target after a decline. Common approaches include calendar rebalancing, threshold rebalancing, contribution-based rebalancing, and discretionary rebalancing.
 

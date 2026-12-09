@@ -10,7 +10,7 @@ tracker_id: Blog:S78
 primary_keyword: retirement savings by age
 secondary_keywords: average retirement savings by age; retirement savings by age 2025; median retirement savings; 401k balance by age
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /money-banking/net-worth-by-age-statistics/; /investing/401k-match-statistics/
+approved_internal_links: /investing/401k-calculator/; /investing/401k-match-statistics/; /investing/401k-withdrawal-tax-calculator/; /investing/crypto-vs-stocks/; /investing/pension-calculator/; /money-banking/net-worth-by-age-statistics/
 research_record: content/research/blog-s78.json
 image: /assets/images/posts/retirement-savings-by-age/coin-and-cash-jars-growth-chart-1600.jpg
 image_alt: Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart
@@ -106,7 +106,7 @@ Among the youngest families, participation in defined contribution plans and IRA
 
 ### Pensions Still Count
 
-Defined benefit pensions are held by around one-fourth of families, according to the survey. A pension can be a major retirement resource without appearing as an account balance. A household with a pension and modest 401(k) savings may be better placed than its balance alone suggests.
+Defined benefit pensions are held by around one-fourth of families, according to the survey. A [pension](/investing/pension-calculator/) can be a major retirement resource without appearing as an account balance. A household with a pension and modest 401(k) savings may be better placed than its balance alone suggests.
 
 ## What Do Plan Provider Surveys Add?
 
@@ -132,7 +132,7 @@ The [IRS's 2026 limits](https://www.irs.gov/retirement-plans/plan-participant-em
 
 ## Why Do Balances Rise With Age?
 
-Workers who have been saving longer usually have larger balances. Contributions, employer matches and investment growth all add up over time, while job changes, caregiving, debt and early withdrawals can interrupt the process.
+Workers who have been saving longer usually have larger balances. Contributions, employer matches and [investment growth all add up over time](/investing/401k-calculator/), while job changes, caregiving, debt and early withdrawals can interrupt the process.
 
 Age alone does not measure readiness. Expected spending, other income, debt, the planned retirement age, taxes and inflation all shape whether a balance is enough.
 
@@ -175,7 +175,7 @@ Many families hold more wealth in home equity than in retirement accounts, and s
 
 ### Liquidity Differences
 
-Retirement accounts often carry tax rules and penalties for early withdrawal. Home equity can only be reached by selling or borrowing. A household can have substantial wealth and still have little cash available for an emergency, which is why a separate cash reserve is common advice.
+Retirement accounts often carry tax rules and [penalties for early withdrawal](/investing/401k-withdrawal-tax-calculator/). Home equity can only be reached by selling or borrowing. A household can have substantial wealth and still have little cash available for an emergency, which is why a separate cash reserve is common advice.
 
 ### Using Both Measures
 

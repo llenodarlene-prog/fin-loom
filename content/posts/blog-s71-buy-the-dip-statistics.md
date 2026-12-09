@@ -10,7 +10,7 @@ tracker_id: Blog:S71
 primary_keyword: buy the dip
 secondary_keywords: buying the dip; buy the dip strategy; dollar cost averaging; should i buy the dip
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /markets-stocks/stock-market-return-by-year/; /markets-stocks/stock-market-crash-2026-statistics/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dollar-cost-averaging-calculator/; /markets-stocks/stock-market-crash-2026-statistics/; /markets-stocks/stock-market-return-by-year/
 research_record: content/research/blog-s71.json
 image: /assets/images/posts/buy-the-dip-statistics/gold-bull-v-shaped-recovery-1600.jpg
 image_alt: A gold bull statue and growing coin stacks with a seedling in front of a chart that falls and then recovers
@@ -185,7 +185,7 @@ Neither outcome could have been known in advance, and three sessions say nothing
 
 The first mistake is assuming every decline is a dip. Some are the start of longer falls. The second is trusting win rates that leave out losing cases or assume perfect timing. The third is using money needed soon.
 
-The fourth is buying more of one falling stock without checking concentration. The fifth is confusing dip buying with dollar-cost averaging. One reacts to price moves; the other invests on a fixed schedule. Knowing which you are doing makes it easier to buy the dip, or decline to, for the right reasons.
+The fourth is buying more of one falling stock without checking concentration. The fifth is confusing dip buying with [dollar-cost averaging](/investing/dollar-cost-averaging-calculator/). One reacts to price moves; the other invests on a fixed schedule. Knowing which you are doing makes it easier to buy the dip, or decline to, for the right reasons.
 
 ## Frequently Asked Questions
 

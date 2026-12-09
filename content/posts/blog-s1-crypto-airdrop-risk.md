@@ -10,7 +10,7 @@ tracker_id: Blog:S1
 primary_keyword: crypto airdrop
 secondary_keywords: airdrop scam; crypto airdrop scam; how to get crypto airdrop; token airdrop risk
 cluster: Crypto & Digital Assets
-approved_internal_links: /crypto/crypto-analytics-tools/; /crypto/crypto-custody/; /fintech/dao-governance/
+approved_internal_links: /crypto/crypto-analytics-tools/; /crypto/crypto-custody/; /crypto/ethereum-gas-fee-calculator/; /fintech/dao-governance/
 research_record: content/research/blog-s1.json
 image: /assets/images/posts/crypto-airdrop-risk/airdrop-claim-review-1600.jpg
 image_alt: A phone showing an airdrop claim screen beside a printed checklist titled Before You Claim, a hardware wallet, and a sample token overview
@@ -103,7 +103,7 @@ For high-value claims, open the project website manually from a known bookmark o
 
 ## Understand What the Wallet Is Asking You to Sign
 
-Many users focus on transaction fees and ignore permissions, which is backwards. A gas fee is visible, but a harmful approval may be far more consequential.
+Many users focus on transaction fees and ignore permissions, which is backwards. A [gas fee](/crypto/ethereum-gas-fee-calculator/) is visible, but a harmful approval may be far more consequential.
 
 Crypto drainers commonly rely on social engineering that persuades users to connect a wallet and approve a transaction or permission they do not fully understand. [Chainalysis describes crypto drainers](https://www.chainalysis.com/blog/crypto-drainers/) as phishing tools designed for web3 that can entice users to connect a wallet and grant permissions allowing funds to be moved.
 

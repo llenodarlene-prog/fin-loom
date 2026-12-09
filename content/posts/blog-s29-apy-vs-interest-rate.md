@@ -10,7 +10,7 @@ tracker_id: Blog:S29
 primary_keyword: apy vs interest rate
 secondary_keywords: interest rate vs APY; APY and interest rate difference; savings interest rate vs APY
 cluster: Money & Banking
-approved_internal_links: /money-banking/apy-calculator/; /money-banking/apy-meaning/; /money-banking/saving-vs-investing/
+approved_internal_links: /money-banking/apy-calculator/; /money-banking/apy-meaning/; /money-banking/daily-compound-interest-calculator/; /money-banking/saving-vs-investing/
 research_record: content/research/blog-s29.json
 image: /assets/images/posts/apy-vs-interest-rate/laptop-two-growth-charts-1600.jpg
 image_alt: A laptop on a marble desk showing two side-by-side bar charts, one gray and one purple, with a calculator, mug, and notebook
@@ -64,7 +64,7 @@ A worked example makes the APY vs interest rate distinction concrete. Assume thr
 | Monthly | 4.00% | 4.074% | $407.42 |
 | Daily | 4.00% | 4.081% | $408.08 |
 
-These are Fin Loom calculations using the standard compounding formula. The daily-compounding account earns about $8 more than the annually compounded one over a year on $10,000. The difference is modest, but APY makes it visible without anyone having to work out the compounding schedule by hand.
+These are Fin Loom calculations using the standard compounding formula. The [daily-compounding](/money-banking/daily-compound-interest-calculator/) account earns about $8 more than the annually compounded one over a year on $10,000. The difference is modest, but APY makes it visible without anyone having to work out the compounding schedule by hand.
 
 ### The Gap Grows With Larger Balances
 

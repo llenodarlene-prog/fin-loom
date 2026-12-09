@@ -183,9 +183,11 @@ because they carry no topical context.
                                             related silo, where it helps
                                             the reader
 
-  Normal posts           Spokes             2 to 3 internal links total;
+  Normal posts           Spokes             2 to 3 internal post links;
                                             pillars may exceed this to
-                                            cover all spokes
+                                            cover all spokes. Contextual
+                                            calculator links are exempt
+                                            (owner rule, 2026-12-09)
   ------------------------------------------------------------------------
 
 **How to write a contextual link**

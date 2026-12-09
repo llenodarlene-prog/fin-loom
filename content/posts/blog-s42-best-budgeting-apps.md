@@ -10,7 +10,7 @@ tracker_id: Blog:S42
 primary_keyword: best budgeting apps
 secondary_keywords: best budget apps; budgeting app for couples; best free budgeting app; zero-based budgeting app
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/; /money-banking/hsa-vs-fsa/
+approved_internal_links: /money-banking/budget-planner/; /money-banking/hsa-vs-fsa/; /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/
 research_record: content/research/blog-s42.json
 image: /assets/images/posts/best-budgeting-apps/phone-tablet-budget-dashboard-1600.jpg
 image_alt: A phone and tablet showing budget charts and spending categories on a sunny desk with a calculator, notebook and piggy bank
@@ -192,7 +192,7 @@ The easiest way to narrow the best budgeting apps is to start with the money pro
 | I want a simple spending limit and debt tools | PocketGuard |
 | I want free net-worth and investment tracking too | Empower |
 
-A paid app is not automatically better. If you only review spending once a month, a spreadsheet or your bank's own tools may be enough. Paying $80 to $150 a year makes more sense when the app changes decisions, saves time, helps a household coordinate, or replaces several tools.
+A paid app is not automatically better. If you only review spending once a month, a spreadsheet, a free [budget planner](/money-banking/budget-planner/) or your bank's own tools may be enough. Paying $80 to $150 a year makes more sense when the app changes decisions, saves time, helps a household coordinate, or replaces several tools.
 
 Budgeting also works best alongside a plan for what the money is for. FinLoom's guide to [saving vs investing](/money-banking/saving-vs-investing/) explains how time horizon decides whether spare cash belongs in savings or in the market.
 
