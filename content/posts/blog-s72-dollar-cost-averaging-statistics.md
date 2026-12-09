@@ -10,7 +10,7 @@ tracker_id: Blog:S72
 primary_keyword: dollar cost averaging
 secondary_keywords: dollar-cost averaging; dca investing; lump sum vs dollar cost averaging; dollar cost averaging statistics
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/expense-ratio-statistics/; /investing/dollar-cost-averaging-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dollar-cost-averaging-calculator/; /investing/expense-ratio-statistics/; /markets-stocks/stock-average-calculator/
 research_record: content/research/blog-s72.json
 image: /assets/images/posts/dollar-cost-averaging-statistics/calendar-laptop-rising-chart-1600.jpg
 image_alt: A laptop showing a calendar icon, coins and a rising bar chart beside a notebook and coffee mug on a desk
@@ -39,7 +39,7 @@ A regular contribution can make investing easier to keep up. It cannot make a ma
 
 ## What Is Dollar Cost Averaging?
 
-Dollar cost averaging means putting the same dollar amount into an investment on a fixed schedule, such as $500 on the first of every month. Because the amount stays fixed while the price moves, each contribution buys more shares when the price is low and fewer when it is high.
+[Dollar cost averaging](/investing/dollar-cost-averaging-calculator/) means putting the same dollar amount into an investment on a fixed schedule, such as $500 on the first of every month. Because the amount stays fixed while the price moves, each contribution buys more shares when the price is low and fewer when it is high.
 
 The term covers two quite different situations. One is a worker investing part of every paycheck. The other is an investor who already holds a large sum and chooses to feed it into the market in slices. Most of the debate, and most of the research, concerns the second case.
 
@@ -100,7 +100,7 @@ The example below is hypothetical. It shows the mechanism, not a market result. 
 | Third | $25 | $200 | 8.000 |
 | **Total** | Varies | **$600** | **30.500** |
 
-The average cost per share is about $19.67, which is $600 divided by 30.5 shares. The simple average of the three prices is $20.33. The investor paid less per share than the average price because the fixed $200 bought more shares at $16.
+The [average cost per share](/markets-stocks/stock-average-calculator/) is about $19.67, which is $600 divided by 30.5 shares. The simple average of the three prices is $20.33. The investor paid less per share than the average price because the fixed $200 bought more shares at $16.
 
 ### What the Example Shows
 

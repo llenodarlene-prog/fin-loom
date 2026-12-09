@@ -10,7 +10,7 @@ tracker_id: Blog:S34
 primary_keyword: what is a wire transfer
 secondary_keywords: wire transfer what is it; how does a wire transfer work; bank wire transfer; wire transfer meaning
 cluster: Payments
-approved_internal_links: /payments/ach-vs-wire-transfer/; /payments/how-long-does-a-wire-transfer-take/; /payments/paypal-statistics/
+approved_internal_links: /money-banking/iban-checker/; /payments/ach-vs-wire-transfer/; /payments/currency-converter/; /payments/how-long-does-a-wire-transfer-take/; /payments/paypal-statistics/
 research_record: content/research/blog-s34.json
 image: /assets/images/posts/what-is-a-wire-transfer/laptop-bank-to-bank-dollar-transfer-1600.jpg
 image_alt: A laptop screen showing money moving between two bank buildings through a dollar symbol and padlock icons
@@ -116,7 +116,7 @@ These identifiers do different jobs, and mixing them up is a common cause of fai
 - **SWIFT or BIC Code:** Identifies a financial institution in international payment messages.
 - **IBAN:** Identifies a specific account under the banking format of countries that use it.
 
-A SWIFT code points to a bank, while an IBAN points to an account at that bank. A U.S. domestic wire normally relies on the routing number and the account number instead.
+A SWIFT code points to a bank, while an [IBAN](/money-banking/iban-checker/) points to an account at that bank. A U.S. domestic wire normally relies on the routing number and the account number instead.
 
 ## How Long Does a Domestic Wire Take?
 
@@ -160,7 +160,7 @@ For an important wire, confirm the account details through a phone number or con
 
 ## Remittance Protections for International Consumer Wires
 
-Some international transfers sent by consumers count as remittance transfers under federal rules. The CFPB says that, when the rules apply, the provider generally must disclose fees and taxes, the exchange rate, the amount to be delivered, when the money will be available, the sender's right to cancel, and what to do in case of an error.
+Some international transfers sent by consumers count as remittance transfers under federal rules. The CFPB says that, when the rules apply, the provider generally must disclose fees and taxes, the [exchange rate](/payments/currency-converter/), the amount to be delivered, when the money will be available, the sender's right to cancel, and what to do in case of an error.
 
 ### The 30-Minute Cancellation Window
 

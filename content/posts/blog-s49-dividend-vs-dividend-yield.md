@@ -10,7 +10,7 @@ tracker_id: Blog:S49
 primary_keyword: dividend and dividend yield
 secondary_keywords: dividend vs dividend yield; how to calculate dividend yield; dividend yield formula; what is a good dividend yield
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/qualified-dividends/; /investing/dividend-reinvestment-plan-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dividend-reinvestment-plan-calculator/; /investing/dividend-yield-calculator/; /investing/qualified-dividends/
 research_record: content/research/blog-s49.json
 image: /assets/images/posts/dividend-vs-dividend-yield/coin-stacks-percent-chart-1600.jpg
 image_alt: Rising stacks of coins behind a printed bar chart with a percentage ring, a calculator and a pen
@@ -74,7 +74,7 @@ A stock paying $0.50 a quarter has a yearly regular dividend of $2.00. At a $50 
 dividend-yield-price-sensitivity
 ```
 
-The same calculation at different prices shows how sensitive yield is to the share price. These figures are hypothetical and do not describe any real stock.
+The same [dividend yield calculation](/investing/dividend-yield-calculator/) at different prices shows how sensitive yield is to the share price. These figures are hypothetical and do not describe any real stock.
 
 | Share price | Yearly dividend per share | Indicated yield |
 |---|---|---|

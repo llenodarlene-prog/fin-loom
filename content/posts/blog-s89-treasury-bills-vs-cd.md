@@ -40,7 +40,7 @@ This guide compares them using primary sources. TreasuryDirect explains how bill
 
 ## What Is the Difference Between Treasury Bills vs CD?
 
-In any treasury bills vs cd comparison, a Treasury bill is the short-term loan to the U.S. government. [TreasuryDirect's Treasury bill page](https://www.treasurydirect.gov/marketable-securities/treasury-bills/) says bills are sold for terms from four weeks to 52 weeks. They are sold at a discount or at par, and when a bill matures, you are paid its face value. The gap between the price and face value is your interest.
+In any treasury bills vs cd comparison, a Treasury bill is the short-term loan to the U.S. government. [TreasuryDirect's Treasury bill page](https://www.treasurydirect.gov/marketable-securities/treasury-bills/) says bills are sold for terms from four weeks to 52 weeks. They are sold at a discount or at par, and when a bill matures, you are paid its face value. The [gap between the price and face value](/investing/treasury-bill-calculator/) is your interest.
 
 A CD is a time deposit at a bank or credit union. You deposit money for a set term and earn a stated rate. The FDIC lists certificates of deposit among the deposit products it insures. If you withdraw early, the bank usually charges a penalty set in the account terms.
 

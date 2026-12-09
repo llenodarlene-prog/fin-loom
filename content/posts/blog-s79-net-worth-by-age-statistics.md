@@ -10,7 +10,7 @@ tracker_id: Blog:S79
 primary_keyword: net worth by age
 secondary_keywords: average net worth by age; median net worth by age; net worth by age 2025; household net worth
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /investing/retirement-savings-by-age/
+approved_internal_links: /investing/retirement-savings-by-age/; /money-banking/average-credit-card-debt-statistics/; /money-banking/net-worth-calculator/; /money-banking/saving-vs-investing/
 research_record: content/research/blog-s79.json
 image: /assets/images/posts/net-worth-by-age-statistics/calculator-notebook-coins-desk-1600.jpg
 image_alt: A calculator, an open notebook with a pen, a few coins and a coffee mug on a wooden desk by a window
@@ -39,7 +39,7 @@ The newest official benchmark for net worth by age is the Federal Reserve's 2025
 
 ## What Is the Median Net Worth in America in 2025?
 
-The [Federal Reserve's 2025 SCF release](https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm) reported median family net worth of $215,900 and mean net worth of about $1.24 million. Net worth equals a family's total assets minus its debts.
+The [Federal Reserve's 2025 SCF release](https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm) reported median family net worth of $215,900 and mean net worth of about $1.24 million. Net worth equals a family's [total assets minus its debts](/money-banking/net-worth-calculator/).
 
 The Fed's full report, [Changes in U.S. Family Finances from 2022 to 2025](https://www.federalreserve.gov/publications/files/scf26.pdf), says real median net worth rose 2% between the surveys, while real mean net worth rose 7%. It describes wealth inequality as little changed since 2022.
 

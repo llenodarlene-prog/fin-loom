@@ -10,7 +10,7 @@ tracker_id: Blog:S68
 primary_keyword: stock market return by year
 secondary_keywords: s&p 500 returns by year; s&p 500 historical returns; average stock market return; what is the average stock market return per year
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stock-market-crash-history-statistics/; /investing/buy-the-dip-statistics/
+approved_internal_links: /investing/buy-the-dip-statistics/; /investing/cagr-calculator/; /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stock-market-crash-history-statistics/
 research_record: content/research/blog-s68.json
 image: /assets/images/posts/stock-market-return-by-year/coins-hourglass-rising-chart-1600.jpg
 image_alt: Rising stacks of gold coins beside an hourglass, a globe and books in front of a rising market chart
@@ -88,7 +88,7 @@ Another provider might show -37.0% for 2008 or 26.3% for 2023. Small gaps like t
 
 ## Long-Run Averages Since 1928
 
-Damodaran's dataset reaches back to 1928. By our calculation from that series, the S&P 500's simple average annual return from 1928 to 2025 was about 11.9%, and its compound annual growth rate was about 10.0%. Over those 98 years, 26 had a negative total return.
+Damodaran's dataset reaches back to 1928. By our calculation from that series, the S&P 500's simple average annual return from 1928 to 2025 was about 11.9%, and its [compound annual growth rate](/investing/cagr-calculator/) was about 10.0%. Over those 98 years, 26 had a negative total return.
 
 The two averages answer different questions. The simple average adds up each year's return and divides by the number of years. The compound rate is the steady yearly return that would turn the same starting amount into the same ending amount. The compound rate is lower because losses hurt more than equal gains help.
 

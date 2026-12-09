@@ -10,7 +10,7 @@ tracker_id: Blog:S94
 primary_keyword: schd vs vym
 secondary_keywords: vym vs schd; schd expense ratio; dividend etf comparison; high dividend yield etf
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/qqq-vs-qqqm/; /investing/qualified-dividends/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dividend-total-return-calculator/; /investing/qqq-vs-qqqm/; /investing/qualified-dividends/
 research_record: content/research/blog-s94.json
 image: /assets/images/posts/schd-vs-vym/dividend-temples-vines-1600.jpg
 image_alt: Two classical building models with gold columns and growing vines beside dividend charts on a desk
@@ -132,7 +132,7 @@ The dates also help with fair comparison. Vanguard labels its figure with a date
 
 ## Total Return vs Income
 
-A fund paying larger dividends can still deliver a lower total return if its share price rises more slowly or falls. Total return combines price changes and reinvested distributions, which is what an investor earns overall. Comparing one fund's yield with another fund's price change is not a valid comparison.
+A fund paying larger dividends can still deliver a lower total return if its share price rises more slowly or falls. [Total return](/investing/dividend-total-return-calculator/) combines price changes and reinvested distributions, which is what an investor earns overall. Comparing one fund's yield with another fund's price change is not a valid comparison.
 
 A fair performance comparison uses total-return figures over the same start and end dates, with distributions reinvested, net of fees. Issuer pages and fact sheets publish standardized returns that follow these conventions. This guide does not rank the two funds' past returns, because past results do not predict future ones.
 

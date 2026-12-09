@@ -427,7 +427,9 @@
     "internal_links": [
       "/payments/ach-vs-wire-transfer/",
       "/payments/how-long-does-a-wire-transfer-take/",
-      "/payments/paypal-statistics/"
+      "/payments/paypal-statistics/",
+      "/money-banking/iban-checker/",
+      "/payments/currency-converter/"
     ],
     "external_link_opportunities": [
       "CFPB wire transfer definition",
