@@ -10,7 +10,7 @@ tracker_id: Blog:S31
 primary_keyword: what is a credit score
 secondary_keywords: credit score meaning; credit score factors; FICO score; credit score range
 cluster: Money & Banking
-approved_internal_links: /money-banking/identity-theft-statistics/; /money-banking/rogue-ai-agent-banking-liability/; /money-banking/saving-vs-investing/
+approved_internal_links: /money-banking/auto-loan-calculator/; /money-banking/credit-utilization-calculator/; /money-banking/identity-theft-statistics/; /money-banking/rogue-ai-agent-banking-liability/; /money-banking/saving-vs-investing/
 research_record: content/research/blog-s31.json
 image: /assets/images/posts/what-is-a-credit-score/tablet-score-gauge-card-1600.jpg
 image_alt: A tablet showing a red-to-green score gauge beside a credit card, pen and coffee mug on a desk
@@ -134,7 +134,7 @@ The report is the data record, and the score is a model's numerical reading of i
 
 ## How Lenders Use Credit Scores
 
-The CFPB says companies use credit scores when making decisions about mortgages, credit cards, auto loans, and other credit products. Scores can also influence the interest rate offered, the credit limit, and other loan terms.
+The CFPB says companies use credit scores when making decisions about mortgages, credit cards, [auto loans](/money-banking/auto-loan-calculator/), and other credit products. Scores can also influence the interest rate offered, the credit limit, and other loan terms.
 
 A higher score can make it easier to qualify and may help a borrower receive better terms, but underwriting rules vary by lender and product. The CFPB also notes that because lenders use different scores, a borrower might qualify for lower rates with one lender and not another, so it can pay to shop around.
 
@@ -156,7 +156,7 @@ The most reliable approach is to focus on the underlying behavior rather than ch
 
 ### Habits Scoring Models Reward
 
-That generally means paying bills on time, keeping revolving balances manageable, avoiding unnecessary credit applications, keeping established accounts open when it makes sense, and checking credit reports for errors. These map directly onto the two largest FICO categories, payment history and amounts owed.
+That generally means paying bills on time, keeping [revolving balances manageable](/money-banking/credit-utilization-calculator/), avoiding unnecessary credit applications, keeping established accounts open when it makes sense, and checking credit reports for errors. These map directly onto the two largest FICO categories, payment history and amounts owed.
 
 ### How Credit Fits a Wider Plan
 

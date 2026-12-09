@@ -10,7 +10,7 @@ tracker_id: Blog:S36
 primary_keyword: dividend reinvestment plan calculator
 secondary_keywords: DRIP calculator; dividend reinvestment calculator; dividend calculator with reinvestment; dividend compounding calculator
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/index-fund-vs-mutual-fund/; /investing/qualified-dividends/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dividend-income-planner/; /investing/index-fund-vs-mutual-fund/; /investing/qualified-dividends/
 research_record: content/research/blog-s36.json
 image: /assets/images/posts/dividend-reinvestment-plan-calculator/laptop-reinvestment-cycle-coin-stacks-1600.jpg
 image_alt: A laptop showing a circular reinvestment icon and a rising bar chart beside growing stacks of coins and a calculator
@@ -47,7 +47,7 @@ A DRIP uses each cash dividend to buy more shares of the same investment instead
 
 The mechanism is simple enough to follow by hand. Suppose an investor owns 100 shares of a company that pays a quarterly dividend of $0.50 per share. The quarterly dividend is 100 × $0.50, or $50. If the stock trades at $50 when the dividend is reinvested, that $50 buys exactly one more share.
 
-The investor now owns 101 shares. If the dividend stays at $0.50 per share, the next payment is 101 × $0.50, or $50.50. That extra 50 cents is small, but it repeats and builds with every payment period. Over many years, repeated reinvestment can steadily raise both the share count and the dividend income.
+The investor now owns 101 shares. If the dividend stays at $0.50 per share, the next payment is 101 × $0.50, or $50.50. That extra 50 cents is small, but it repeats and builds with every payment period. Over many years, repeated reinvestment can steadily raise both the share count and the [dividend income](/investing/dividend-income-planner/).
 
 ### Why the First Payment Looks Different
 

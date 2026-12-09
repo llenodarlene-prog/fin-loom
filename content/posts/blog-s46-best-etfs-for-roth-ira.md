@@ -10,7 +10,7 @@ tracker_id: Blog:S46
 primary_keyword: best etfs for roth ira
 secondary_keywords: best etf for roth ira; roth ira etfs; vti vs voo roth ira; roth ira contribution limit 2026
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/best-sp500-index-funds/; /investing/dividend-vs-dividend-yield/
+approved_internal_links: /investing/best-sp500-index-funds/; /investing/crypto-vs-stocks/; /investing/dividend-vs-dividend-yield/; /investing/portfolio-rebalancing-calculator/
 research_record: content/research/blog-s46.json
 image: /assets/images/posts/best-etfs-for-roth-ira/tablet-allocation-wooden-blocks-1600.jpg
 image_alt: A tablet showing a pie chart and growth chart behind five wooden blocks with chart, globe, target, leaf and people icons
@@ -110,7 +110,7 @@ This structure uses VT for worldwide stocks and adds a bond fund only if appropr
 
 ### Two-Fund Global Stock Approach
 
-This structure pairs VTI with VXUS, so you set the U.S. and international shares yourself. It costs about the same as VT, but you rebalance between the two funds when their weights drift. Some investors prefer that control, while others find the extra decision a reason to stop investing regularly.
+This structure pairs VTI with VXUS, so you set the U.S. and international shares yourself. It costs about the same as VT, but you [rebalance between the two funds](/investing/portfolio-rebalancing-calculator/) when their weights drift. Some investors prefer that control, while others find the extra decision a reason to stop investing regularly.
 
 ### Stock and Bond Approach
 

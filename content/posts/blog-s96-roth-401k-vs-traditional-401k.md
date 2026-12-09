@@ -10,7 +10,7 @@ tracker_id: Blog:S96
 primary_keyword: roth 401k vs traditional 401k
 secondary_keywords: roth 401k or traditional; designated roth account; 401k contribution limit 2027; roth employer match
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/brokerage-account-vs-roth-ira/; /investing/mega-backdoor-roth/
+approved_internal_links: /investing/brokerage-account-vs-roth-ira/; /investing/crypto-vs-stocks/; /investing/mega-backdoor-roth/; /money-banking/take-home-pay-calculator/
 research_record: content/research/blog-s96.json
 image: /assets/images/posts/roth-401k-vs-traditional-401k/two-piggy-banks-paperwork-1600.jpg
 image_alt: A woman at a kitchen table comparing paperwork between two piggy banks with stacks of coins
@@ -81,7 +81,7 @@ The gap between the two last rows is the tax saved today. That saving is real mo
 
 ### A Fairer Comparison
 
-Holding take-home pay equal gives a fairer test. If a worker can afford a $7,600 drop in take-home pay, they could defer $10,000 traditional or $7,600 Roth. Both cost the same today under these assumptions. The traditional account starts larger but owes tax later. The Roth account starts smaller but its qualified withdrawals are tax free.
+Holding [take-home pay](/money-banking/take-home-pay-calculator/) equal gives a fairer test. If a worker can afford a $7,600 drop in take-home pay, they could defer $10,000 traditional or $7,600 Roth. Both cost the same today under these assumptions. The traditional account starts larger but owes tax later. The Roth account starts smaller but its qualified withdrawals are tax free.
 
 Which ends up with more spendable money depends mainly on the tax rate when the traditional money is withdrawn. If that rate is lower than today's, traditional tends to come out ahead. If it is higher, Roth tends to. If the rates are equal, the two can end up very close. This is the core of the Roth 401k vs traditional 401k decision.
 

@@ -10,7 +10,7 @@ tracker_id: Blog:S100
 primary_keyword: statement balance vs current balance
 secondary_keywords: pay statement balance or current balance; credit card grace period; credit card minimum payment; current balance meaning
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /payments/venmo-vs-zelle/; /money-banking/credit-card-payoff-calculator/
+approved_internal_links: /money-banking/balance-transfer-calculator/; /money-banking/credit-card-payoff-calculator/; /money-banking/credit-utilization-calculator/; /money-banking/saving-vs-investing/; /payments/venmo-vs-zelle/
 research_record: content/research/blog-s100.json
 image: /assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-1600.jpg
 image_alt: A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline
@@ -91,7 +91,7 @@ That is an important exception in the statement balance vs current balance quest
 
 ### Promotional and Mixed Balances
 
-Cards with a promotional rate on a balance transfer, or with balances at different rates, add complexity. The card's terms describe how interest and payments work for each balance. Reading the statement's breakdown by balance type shows what each part costs.
+Cards with a promotional rate on a [balance transfer](/money-banking/balance-transfer-calculator/), or with balances at different rates, add complexity. The card's terms describe how interest and payments work for each balance. Reading the statement's breakdown by balance type shows what each part costs.
 
 Deferred-interest offers deserve extra care, because their terms decide what happens if the balance is not paid in full by the end date. The specific offer terms explain the rules.
 
@@ -139,7 +139,7 @@ Statements also include a repayment estimate showing how long payoff would take 
 
 ## When Paying the Current Balance Makes Sense
 
-Paying the full current balance can still be useful. It can simplify budgeting by clearing everything at once. It can also lower the balance the issuer reports to credit bureaus, depending on when the issuer reports, which can affect credit utilization.
+Paying the full current balance can still be useful. It can simplify budgeting by clearing everything at once. It can also lower the balance the issuer reports to credit bureaus, depending on when the issuer reports, which can affect [credit utilization](/money-banking/credit-utilization-calculator/).
 
 It is not required to avoid purchase interest when the grace period is in place. The trade-off is cash flow: paying early ties up money before it is due. For someone with tight timing between paychecks, paying the statement balance on the due date may fit better.
 

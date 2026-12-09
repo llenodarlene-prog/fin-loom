@@ -10,7 +10,7 @@ tracker_id: Blog:S80
 primary_keyword: roth ira vs traditional ira
 secondary_keywords: roth vs traditional ira; traditional ira vs roth ira; roth ira income limits 2026; ira contribution limit 2026
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-match-statistics/; /investing/roth-vs-traditional-ira-calculator/
+approved_internal_links: /investing/401k-match-statistics/; /investing/crypto-vs-stocks/; /investing/rmd-calculator/; /investing/roth-vs-traditional-ira-calculator/
 research_record: content/research/blog-s80.json
 image: /assets/images/posts/roth-ira-vs-traditional-ira/coin-jar-and-locked-folder-1600.jpg
 image_alt: A glass jar of coins beside a blue folder with a gold padlock, a calendar, a calculator and a notebook on a desk
@@ -84,7 +84,7 @@ Anyone with compensation can contribute to a traditional IRA, but the deduction 
 
 ## Which Saves More Tax?
 
-There is no universal winner in the Roth IRA vs traditional IRA comparison. A deductible traditional contribution lowers taxable income now. A Roth contribution uses after-tax money but can shield qualified withdrawals later. The relative benefit depends on the tax rate today and the rate that applies when money comes out.
+There is no universal winner in the Roth IRA vs traditional IRA comparison. A deductible traditional contribution lowers taxable income now. A Roth contribution uses after-tax money but can shield qualified withdrawals later. The relative benefit depends on [the tax rate today and the rate that applies when money comes out](/investing/roth-vs-traditional-ira-calculator/).
 
 ### A Labeled Example With Different Rates
 
@@ -161,7 +161,7 @@ The IRS says deductible contributions and earnings withdrawn from a traditional 
 
 ### Required Minimum Distributions
 
-Traditional IRA owners must begin taking required minimum distributions at an age set by law, and the starting age has changed in recent years. Roth IRAs do not require distributions for the original owner, according to the IRS. That gives Roth owners more control over when to draw down.
+Traditional IRA owners must begin taking [required minimum distributions](/investing/rmd-calculator/) at an age set by law, and the starting age has changed in recent years. Roth IRAs do not require distributions for the original owner, according to the IRS. That gives Roth owners more control over when to draw down.
 
 ## How Do Workplace Plans Fit In?
 

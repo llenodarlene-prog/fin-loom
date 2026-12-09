@@ -10,7 +10,7 @@ tracker_id: Blog:S14
 primary_keyword: Apple statistics
 secondary_keywords: 
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/stock-analysis-fundamentals/; /payments/paypal-statistics/
+approved_internal_links: /fintech/profit-margin-calculator/; /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/stock-analysis-fundamentals/; /payments/paypal-statistics/
 research_record: content/research/blog-s14.json
 image: /assets/images/posts/apple-statistics/laptop-reports-and-reading-glasses-1600.jpg
 image_alt: A laptop showing a price chart beside a newspaper, printed reports, and reading glasses on a marble desk
@@ -206,7 +206,7 @@ The investment thesis is therefore different. AI may help Apple: increase device
 
 Not every dollar of Apple revenue has the same margin. Services typically carry different economics from devices.
 
-Product mix therefore affects gross margin. If Services grows faster than hardware, total company margin can benefit.
+Product mix therefore affects [gross margin](/fintech/profit-margin-calculator/). If Services grows faster than hardware, total company margin can benefit.
 
 If lower-margin products grow faster, the opposite can occur. This is why [fundamental analysis](/markets-stocks/stock-analysis-fundamentals/) looks at company performance through revenue mix and margin quality rather than only total sales growth.
 

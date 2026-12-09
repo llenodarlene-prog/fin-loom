@@ -10,7 +10,7 @@ tracker_id: Blog:S41
 primary_keyword: inflation rate year by year
 secondary_keywords: US inflation rate by year; historical inflation rates; CPI by year; inflation history
 cluster: Money & Banking
-approved_internal_links: /money-banking/apy-meaning/; /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/
+approved_internal_links: /money-banking/apy-meaning/; /money-banking/inflation-calculator/; /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/
 research_record: content/research/blog-s41.json
 image: /assets/images/posts/inflation-rate-by-year/grocery-basket-capitol-inflation-chart-1600.jpg
 image_alt: A grocery basket beside a calculator and a laptop with a rising price chart, the U.S. Capitol behind them
@@ -198,7 +198,7 @@ The [Federal Reserve's longer-run inflation goal](https://www.federalreserve.gov
 
 ## What the Inflation Rate Year by Year Means for Savings
 
-Inflation erodes the purchasing power of cash over time. When the inflation rate year by year runs above the interest a savings balance earns, the balance buys less each year even as its dollar value grows. A savings account's annual yield, explained in [APY meaning](/money-banking/apy-meaning/), is easier to judge once it is set beside the inflation rate for the same period.
+Inflation [erodes the purchasing power of cash](/money-banking/inflation-calculator/) over time. When the inflation rate year by year runs above the interest a savings balance earns, the balance buys less each year even as its dollar value grows. A savings account's annual yield, explained in [APY meaning](/money-banking/apy-meaning/), is easier to judge once it is set beside the inflation rate for the same period.
 
 As an illustration, $10,000 earning 3.0% for one year would hold about $10,300. If prices rose 3.7% over the same year, that $10,300 would buy roughly what $9,932 bought a year earlier, a Fin Loom calculation. The dollar balance grew, but its purchasing power fell slightly.
 
