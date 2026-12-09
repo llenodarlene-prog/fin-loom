@@ -113,4 +113,4 @@ The latest version will be published on this page with the updated date.
 
 Questions about this Privacy Policy may be sent to:
 
-[finloom@gmail.com](mailto:finloom@gmail.com)
+[finloom53@gmail.com](mailto:finloom53@gmail.com)
