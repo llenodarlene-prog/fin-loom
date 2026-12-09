@@ -2,7 +2,8 @@
   "name": "Darlene Aberin",
   "role": "Content Writer and Researcher",
   "photo": { "src": "/assets/images/authors/darlene-aberin-400.jpg", "width": 400, "height": 400, "alt": "Darlene Aberin, Fin Loom content writer and researcher, smiling in a beige blazer" },
-  "email": "darleneaberin@gmail.com",
+  "email": "finloom53@gmail.com",
+  "secondary_email": "darleneaberin@gmail.com",
   "email_label": "Email Darlene",
   "email_subject": "Writing opportunity or editorial collaboration",
   "topics": ["Fintech", "Investing Platforms", "Payments", "Consumer Finance"],
@@ -22,7 +23,7 @@
     "Based in Albay, Philippines, Darlene enjoys books, gardening, travel, and spending time with her family."
   ],
   "contact_heading": "Work With Darlene",
-  "contact_copy": "For writing opportunities or editorial collaborations, contact [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).",
+  "contact_copy": "For writing opportunities or editorial collaborations, contact [finloom53@gmail.com](mailto:finloom53@gmail.com) or Darlene directly at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).",
   "posts_heading": "Latest by Darlene",
   "posts_limit": 6
 }
