@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-20
+modified: 2026-12-09
 ---
 
 # Identity Theft Statistics and Fraud Losses: What FTC Consumer Sentinel Data Shows
@@ -41,6 +41,8 @@ Reliable identity theft statistics preserve those definitions. The latest Federa
 - **Share of reports:** Nearly one in three fraud reports involved imposter scams.
 - **Bank impersonation:** Bank impersonation produced the highest reported losses among business impersonators.
 - **Consumer Sentinel:** More than 9.2 million fraud, identity theft, financial, and Do Not Call reports were added to the FTC Consumer Sentinel Network in fiscal 2025.
+- **Identity theft reports:** The FTC says Consumer Sentinel took in nearly 1.4 million identity theft reports in calendar 2025, out of more than 6.2 million total reports.
+- **Data breaches:** The Identity Theft Resource Center counted 1,803 U.S. data compromises in the first half of 2026, with an estimated 471.2 million victim notices.
 - **Definitions:** Identity theft statistics and fraud statistics measure different things and should not be treated as interchangeable.
 - **How harm occurs:** Financial harm often occurs through a combination of compromised identity data, social engineering, payment access, and account takeover.
 
@@ -56,6 +58,10 @@ The table gathers the headline identity theft statistics from the FTC's [June 20
 | Government impersonator losses | About $920M | 2025 |
 | Consumer Sentinel reports added | More than 9.2M | FY2025 |
 | Law enforcement users with CSN access | Nearly 2,400 | FY2025 |
+| Identity theft reports to Consumer Sentinel | Nearly 1.4M | 2025 |
+| Fraud losses reported by people 60 and older | Over $3B | 2025 |
+| U.S. data compromises (ITRC) | 1,803 | H1 2026 |
+| Data breach victim notices (ITRC) | About 471.2M | H1 2026 |
 
 ## Reported Fraud Losses Reached About $16 Billion
 
@@ -108,6 +114,24 @@ The FTC's Consumer Sentinel Network is a database used by law enforcement. In fi
 That number should not be quoted as “9.2 million identity-theft cases.” It includes several categories.
 
 This is an example of why source definitions are important. Large numbers attract attention, but accurate labels protect credibility.
+
+## What Changed in Late 2026
+
+Two new reports and a run of financial-sector breaches added detail after this page first published. The figures below come from the FTC's October 2026 report to Congress and the Identity Theft Resource Center's midyear breach report, and each keeps its own date range.
+
+### Older Adults Reported Over $3 Billion in Fraud Losses
+
+The FTC's [October 2026 report on protecting older consumers](https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf) says Consumer Sentinel took in more than 6.2 million reports in calendar 2025. Over 3 million were about fraud and nearly 1.4 million were about identity theft. Reported losses from people 60 and older totaled over $3 billion, up from about $2.4 billion in 2024. The agency also estimates the full cost of fraud to older adults in 2025 at $13.3 billion to $119.5 billion, depending on method, because most fraud goes unreported.
+
+### Data Compromises Are on a Record Pace
+
+The Identity Theft Resource Center recorded 1,803 U.S. data compromises in the first half of 2026, with an estimated 471.2 million victim notices. That victim total already passed the whole of 2025. Financial services was the most targeted sector by count, with 387 compromises. Only 24% of breach notices said how the attack happened, the lowest share the ITRC has recorded, which leaves consumers guessing about their risk.
+
+### Recent Breaches at Financial Firms
+
+November 2026 brought several incidents tied to financial companies. Osaic Wealth told clients an unauthorized party was in its systems from November 1 to 9, and its Oregon filing lists 3,336,120 people affected, with names, Social Security numbers and account numbers involved. Separately, Malwarebytes reported on November 20 that a ransomware group leaked marketing data linked to JPMorgan Chase, Visa and Mastercard customers through third-party vendors. The companies said payment networks and card numbers were not affected.
+
+These incidents show why exposed names and emails still carry risk. A scammer who knows which bank or card you use can write a far more convincing phishing message, so treat unexpected contact about an account with extra care.
 
 ## Financial Identity Theft Can Take Several Forms
 
@@ -360,6 +384,10 @@ No. Fraud is the broader category. Identity theft specifically involves someone 
 
 The FTC said bank impersonators produced the highest reported losses among business impersonation scams in 2025. Business impersonation overall accounted for nearly $1 billion in reported losses.
 
+### How Many Identity Theft Reports Did the FTC Get in 2025?
+
+The FTC says Consumer Sentinel took in nearly 1.4 million identity theft reports in calendar 2025, part of more than 6.2 million total consumer reports that year.
+
 ### What Should I Do If My Identity Is Stolen?
 
 Contact the affected institutions, secure your accounts, review your credit reports, and consider a credit freeze. Then use IdentityTheft.gov to build a step-by-step recovery plan.
@@ -367,6 +395,10 @@ Contact the affected institutions, secure your accounts, review your credit repo
 ## Resources
 
 - [FTC Identity Theft](https://www.ftc.gov/news-events/topics/identity-theft)
+- [FTC: Protecting Older Consumers 2025-2026, October 2026](https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf)
+- [Identity Theft Resource Center: H1 2026 Data Breach Report](https://www.idtheftcenter.org/wp-content/uploads/2026/07/ITRC-H1-2026-Data-Breach-Report.pdf)
+- [Malwarebytes: Data Linked to Visa, Mastercard and JPMorgan Customers Leaked, November 2026](https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers)
+- [OpenClassActions: Osaic Wealth Data Breach Notice, December 2026](https://openclassactions.com/news/data-breaches/osaic-wealth-data-breach-notice-2026.php)
 - [FTC: 2025 Imposter Scam Losses](https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025)
 - [IdentityTheft.gov](https://www.identitytheft.gov/)
 - [FTC FY2025 Annual Performance Report](https://www.ftc.gov/reports/annual-performance-report-fiscal-year-2025-annual-performance-plan-fiscal-years-2026-2027)
