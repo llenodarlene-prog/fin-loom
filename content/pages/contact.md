@@ -9,6 +9,6 @@ template: contact
 draft: false
 ---
 
-Email: [finloom@gmail.com](mailto:finloom@gmail.com)
+Email: [finloom53@gmail.com](mailto:finloom53@gmail.com)
 
 This page is rendered by `scripts/lib/pages.mjs` from `data/contact-page.json`. Edit the copy there, not here.
