@@ -19,7 +19,8 @@ const formatDate = value => {
   return Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 };
 export function postCard(post, nav, { size = 'standard' } = {}) {
-  const date = post.modified || post.published;
+  // Owner rule 2026-12-14: listings show the day a post went live (its scheduled publish date), not its last update.
+  const date = post.published || post.modified;
   const label = sectionLabel(post.slug, nav);
   // The featured image links to the post; the title link carries the accessible name, so the image link is hidden from assistive tech.
   const small = String(post.image || '').replace(/-1600.(jpg|png|webp)$/, '-800.$1');

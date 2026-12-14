@@ -49,7 +49,7 @@ When the owner supplies blogs or articles, treat them as researched and fact-che
 ## Technical and deployment rules
 
 - Canonical URL and `og:url` must exactly equal the production URL plus approved slug.
-- Published articles require truthful `published` and `modified` ISO dates, Article schema, and a verified author.
+- Published articles require truthful `published` and `modified` ISO dates, Article schema, and a verified author. The `published` date is always the day the post goes live (its scheduled date); listings and bylines show that date. If a post is rescheduled, move `published` to the new go-live day and set `modified` to the same day or later (owner rule, 2026-12-14, enforced by the build).
 - Every informative image requires a tracked asset, local file, dimensions, rights status, and useful alt text.
 - Articles and blogs that list, review, compare, or highlight a tool, app, or platform include a real screenshot of each product covered, with a caption naming the product and capture date (owner rule, 2026-11-01). Follow `docs/CONTENT-WORKFLOW.md` ("Tool and app screenshots"): real public screens or owner-supplied captures only, no personal data, no bypassing logins or bot protection, and every screenshot registered in `data/assets.json`.
 - Never commit secrets or generate SSH host keys dynamically. Use the pinned `SSH_KNOWN_HOSTS` environment secret.
