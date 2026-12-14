@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-18
-modified: 2026-11-18
+modified: 2026-12-14
 ---
 
 # When a Rogue AI Agent Moves Your Money, Who Is Liable?
@@ -50,6 +50,14 @@ In a [November 16, 2026 speech](https://www.federalreserve.gov/newsevents/speech
 ### What the Evidence Does Not Show
 
 Public reporting has not quantified customer losses from a rogue AI agent. Access attempts are not the same as completed fraudulent transfers. The evidence supports three narrower points: agents are reaching bank interfaces, banks cannot always tell an agent's authority from a valid session, and losses have not been measured publicly.
+
+## Banks Are Rewriting Account Terms
+
+The liability question moved quickly in late 2026. Reuters reported on December 7 that large U.S. banks were rewriting customer agreements to shift losses from AI agents onto account holders. Biometric Update summarized that reporting on December 9. Wells Fargo's updated Online Access Agreement, effective November 24, makes customers "solely responsible" for the actions of AI agents they authorize. JPMorgan Chase amended its digital services agreement in October 2026, and Citi also revised its terms.
+
+Regulators are pushing back. Rohit Chopra, who now leads California's Business and Consumer Services Agency, told Reuters his office is examining whether these terms overstate how much liability a bank can shift. Senator Ruben Gallego wrote to the CFPB, OCC, FDIC and Federal Reserve on December 2 asking how existing rules apply. Contract terms cannot override Regulation E on their own, so how these clauses hold up in a real dispute is still open.
+
+For customers, the practical step is simple. Read your bank's current online access agreement before connecting any AI agent, and check whether it treats agent activity as authorized by you.
 
 ## A Valid Login Is Not Valid Financial Authorization
 
@@ -246,6 +254,7 @@ They could speed up withdrawals under some conditions, as Federal Reserve Govern
 
 ## Resources
 
+- [Biometric Update: Banks Seek to Shift AI Agent Losses to Consumers, December 9, 2026](https://www.biometricupdate.com/202612/banks-seek-to-shift-ai-agent-losses-to-consumers-as-regulators-question-authorization)
 - [Consumer Financial Protection Bureau: Regulation E, Section 1005.2](https://www.consumerfinance.gov/rules-policy/regulations/1005/2/)
 - [Consumer Financial Protection Bureau: Regulation E, Section 1005.6](https://www.consumerfinance.gov/rules-policy/regulations/1005/6/)
 - [Consumer Financial Protection Bureau: Electronic Fund Transfers FAQs](https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/)

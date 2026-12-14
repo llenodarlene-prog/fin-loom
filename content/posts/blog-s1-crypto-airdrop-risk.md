@@ -19,7 +19,7 @@ ai_exceptions: unlock
 ai_exception_reason: Unlock is the standard technical term for scheduled token releases and is used in that sense only.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-14
 ---
 
 # Crypto Airdrop Risk: How to Evaluate Tokens Before You Claim
@@ -33,6 +33,8 @@ That makes crypto airdrop research different from checking whether a token is â€
 The risk is not theoretical. In June 2025, the [FBI warned that criminals were using NFT airdrops disguised as rewards](https://www.fbi.gov/investigate/cyber/alerts/2025/cybercriminals-defraud-hedera-hashgraph-network-non-custodial-wallet-users-through-nonfungible-token-airdrops-disguised-as-free-rewards) to direct users toward malicious links and collect credentials or wallet access.
 
 In its [2026 crypto crime reporting](https://www.chainalysis.com/blog/crypto-scams-2026/), Chainalysis estimated that scams received at least $14 billion on-chain in 2025 and projected the figure could rise above $17 billion as more illicit addresses were identified. Those totals cover many scam types, not airdrops alone, but they show the scale of the environment in which airdrop scams operate.
+
+FBI complaint data points the same way. The FBI's 2025 Internet Crime Report, published in April 2026, logged 181,565 complaints involving cryptocurrency with about $11.4 billion in reported losses, a 21% rise in complaints from 2024. Cryptocurrency investment fraud alone accounted for $7.2 billion, the largest source of reported losses that year.
 
 A sensible approach is therefore to treat every airdrop as two separate questions. First: is the claim process safe enough to interact with? Second: even if it is legitimate, is the token economically worth your attention?
 
@@ -356,6 +358,7 @@ Often, yes. Unexpected tokens do not need any interaction from you. If the token
 
 The following sources provide the primary evidence used to verify the claims and frameworks above.
 
+- [FBI: 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf), April 2026
 - [FBI: Cyber Criminals Defraud Hedera Hashgraph Network Non-Custodial Wallet Users Through Nonfungible Token Airdrops Disguised as Free Rewards](https://www.fbi.gov/investigate/cyber/alerts/2025/cybercriminals-defraud-hedera-hashgraph-network-non-custodial-wallet-users-through-nonfungible-token-airdrops-disguised-as-free-rewards), June 3, 2025
 - [Chainalysis: 2026 Crypto Crime Report, Scams](https://www.chainalysis.com/blog/crypto-scams-2026/), January 13, 2026
 - [Chainalysis: Understanding Crypto Drainers](https://www.chainalysis.com/blog/crypto-drainers/), May 16, 2024

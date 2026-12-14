@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-27
-modified: 2026-10-27
+modified: 2026-12-14
 ---
 
 # What Is a Wire Transfer? How Bank Wires Work
@@ -150,6 +150,8 @@ A card payment can often be disputed through the card issuer. A completed wire h
 
 Many wire losses come from changed payment instructions rather than from any fault in the settlement system. The system can work exactly as designed while sending money to the wrong person.
 
+The scale is large. The FBI's 2025 Internet Crime Report, published in April 2026, logged 24,768 business email compromise complaints with about $3.05 billion in reported losses, the second-largest loss category after investment fraud. Those are reported figures only, so the true total is likely higher.
+
 ### Common Fraud Patterns
 
 Typical schemes include fake real estate closing instructions, compromised vendor email accounts, impersonated executives asking for urgent payments, altered invoices, and requests to "update" bank details. Each one tries to get the sender to approve a real wire to an account the criminal controls, usually under time pressure.
@@ -238,6 +240,7 @@ No. SWIFT is a global messaging network that carries payment instructions betwee
 
 ## Resources
 
+- [FBI: 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf), April 2026
 - [CFPB: What Is a Wire Transfer?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-wire-transfer-en-1163/)
 - [Federal Reserve Financial Services: Fedwire Funds Service Business Continuity Guide](https://www.frbservices.org/financial-services/fedwire-funds-service/fedwire-funds-service-business-continuity-guide/)
 - [Federal Reserve Financial Services: Fedwire Funds Service](https://www.frbservices.org/financial-services/fedwire-funds-service/)
