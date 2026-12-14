@@ -130,12 +130,14 @@ for (const file of sourceFiles) {
   assertUniqueRoute(metadata.slug, file, sourceRoutes);
   parsed.push({ ...metadata, body, source: file, article: ['article', 'blog'].includes(String(metadata.type).toLowerCase()) });
 }
-const publishedPosts = parsed.filter(page => page.article && page.draft !== true).sort((a, b) => String(b.modified || b.published).localeCompare(String(a.modified || a.published)));
+const publishedPosts = parsed.filter(page => page.article && page.draft !== true).sort((a, b) => String(b.published || b.modified).localeCompare(String(a.published || a.modified)));
 const pages = [];
 for (const page of parsed) {
   const { body, source, article, ...metadata } = page;
   const url = canonical(metadata.slug);
   if (article && metadata.draft !== true) for (const field of ['published', 'modified', 'author']) if (!metadata[field]) throw new Error(`${source}: published content missing ${field}`);
+  // Owner rule 2026-12-14: the shown date is the day the post goes live, so an update can never predate it.
+  if (article && metadata.draft !== true && String(metadata.modified) < String(metadata.published)) throw new Error(`${source}: modified ${metadata.modified} is earlier than published ${metadata.published}; when a post is rescheduled, set modified to the new publish date`);
   const featured = metadata.image ? assetFor(metadata.image) : null;
   if (metadata.image && !featured) throw new Error(`${source}: featured image ${metadata.image} is not registered in data/assets.json`);
   const hub = nav.primary.find(item => item.url !== '/' && metadata.slug.startsWith(item.url));
