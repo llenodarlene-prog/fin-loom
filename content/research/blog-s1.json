@@ -117,6 +117,19 @@
       "method": "Law enforcement public service announcement",
       "limitations": "The FBI page blocks automated access; content confirmed from the identical announcement published by IC3 as PSA250603",
       "verified": true
+    },
+    {
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+      "title": "Federal Bureau of Investigation Internet Crime Report 2025",
+      "publisher": "FBI Internet Crime Complaint Center",
+      "source_type": "Federal law enforcement annual report",
+      "year": "2025",
+      "published_at": "2026-04-16",
+      "accessed_at": "2026-12-14",
+      "scope": "Complaints and losses reported to IC3 in calendar 2025",
+      "method": "Victim complaints filed with IC3",
+      "limitations": "Reported complaints only; many victims do not report",
+      "verified": true
     }
   ],
   "statistics": [

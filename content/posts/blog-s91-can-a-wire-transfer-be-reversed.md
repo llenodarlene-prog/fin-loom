@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-29
-modified: 2026-11-29
+modified: 2026-12-14
 ---
 
 # Can a Wire Transfer Be Reversed? Cancellation, Recall and Error Rights
@@ -133,7 +133,9 @@ Next, report fraud to the FBI. The [FBI's Internet Crime Complaint Center](https
 
 ### How Common Wire Fraud Losses Are
 
-IC3's site shows loss data reported for 2020 to 2024 and says that over $50 billion was reported lost over that period. That total covers many types of cyber-enabled crime, not just wire fraud. It still shows why scammers favor fast, final payment methods.
+The FBI's 2025 Internet Crime Report, published in April 2026, counted 1,008,597 complaints and about $20.9 billion in reported losses, up 26% from 2024. Business email compromise alone accounted for about $3.05 billion. That total covers many types of cyber-enabled crime, not just wire fraud. It still shows why scammers favor fast, final payment methods.
+
+Fast reporting can still help. The same report says IC3's Recovery Asset Team worked 3,900 incidents in 2025 involving about $1.16 billion in attempted theft and helped freeze about $679 million, a 58% success rate. The FBI's advice is to contact your bank for a recall and file an IC3 complaint right away.
 
 Payment fraud spans many channels. The [PayPal statistics](/payments/paypal-statistics/) guide looks at one large digital payment network, which operates under different rules from wires. Comparing how each payment method handles disputes helps explain why wires are a favorite target when scammers want money that cannot be recalled.
 
@@ -181,6 +183,7 @@ Regulation E gives senders 180 days from the disclosed date of availability to r
 
 ## Resources
 
+- [FBI: 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf), April 2026
 - [Federal Reserve: Fedwire Funds Services](https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm)
 - [CFPB: Can I Cancel an International Money Transfer?](https://www.consumerfinance.gov/ask-cfpb/can-i-cancel-an-international-money-transfer-en-1737/)
 - [CFPB: Regulation E, Section 1005.3](https://www.consumerfinance.gov/rules-policy/regulations/1005/3/)
