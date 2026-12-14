@@ -209,6 +209,19 @@
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Page can change without notice.",
       "verified": true
+    },
+    {
+      "url": "https://www.biometricupdate.com/202612/banks-seek-to-shift-ai-agent-losses-to-consumers-as-regulators-question-authorization",
+      "title": "Banks seek to shift AI agent losses to consumers as regulators question authorization",
+      "publisher": "Biometric Update",
+      "source_type": "Trade news report summarizing Reuters",
+      "year": "2026",
+      "published_at": "2026-12-09",
+      "accessed_at": "2026-12-14",
+      "scope": "Bank agreement changes on AI agent liability, late 2026",
+      "method": "Reporting citing Reuters (Dec 7, 2026) and bank agreements",
+      "limitations": "Secondary summary of Reuters reporting",
+      "verified": true
     }
   ],
   "statistics": [
