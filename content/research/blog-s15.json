@@ -182,6 +182,32 @@
       "method": "Summary of client notice and state filings",
       "limitations": "Secondary summary; count from Oregon DOJ filing",
       "verified": true
+    },
+    {
+      "url": "https://openclassactions.com/news/data-breaches/avant-data-breach-notice-2026.php",
+      "title": "Avant Data Breach Notice",
+      "publisher": "OpenClassActions",
+      "source_type": "Legal news summary of breach filings",
+      "year": "2026",
+      "published_at": "2026-12-09",
+      "accessed_at": "2026-12-14",
+      "scope": "Avant breach, April to October 2026, notices December 7",
+      "method": "Summary of consumer notice and Oregon DOJ filing",
+      "limitations": "Secondary summary; count from Oregon DOJ filing",
+      "verified": true
+    },
+    {
+      "url": "https://fedscoop.com/scams-fraud-federal-government-gao-report/",
+      "title": "Federal efforts to fight scams still insufficient after GAO report",
+      "publisher": "FedScoop",
+      "source_type": "News report on GAO-27-108925",
+      "year": "2026",
+      "published_at": "2026-12-08",
+      "accessed_at": "2026-12-14",
+      "scope": "GAO follow-up on federal anti-scam recommendations",
+      "method": "Reporting on GAO report",
+      "limitations": "Secondary coverage of GAO report",
+      "verified": true
     }
   ],
   "statistics": [

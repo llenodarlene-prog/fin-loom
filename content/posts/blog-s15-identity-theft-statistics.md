@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-12-09
+modified: 2026-12-14
 ---
 
 # Identity Theft Statistics and Fraud Losses: What FTC Consumer Sentinel Data Shows
@@ -129,9 +129,9 @@ The Identity Theft Resource Center recorded 1,803 U.S. data compromises in the f
 
 ### Recent Breaches at Financial Firms
 
-November 2026 brought several incidents tied to financial companies. Osaic Wealth told clients an unauthorized party was in its systems from November 1 to 9, and its Oregon filing lists 3,336,120 people affected, with names, Social Security numbers and account numbers involved. Separately, Malwarebytes reported on November 20 that a ransomware group leaked marketing data linked to JPMorgan Chase, Visa and Mastercard customers through third-party vendors. The companies said payment networks and card numbers were not affected.
+Late 2026 brought several incidents tied to financial companies. The largest so far is at Avant, an online lender. Its December 7 notice says an intruder used a vendor's login to reach customer data between April and October, and its Oregon filing lists 10,986,148 people. The data can include Social Security numbers, birth dates and bank account numbers. Osaic Wealth told clients an unauthorized party was in its systems from November 1 to 9, and its Oregon filing lists 3,336,120 people affected, with names, Social Security numbers and account numbers involved. In November, Malwarebytes reported on November 20 that a ransomware group leaked marketing data linked to JPMorgan Chase, Visa and Mastercard customers through third-party vendors. The companies said payment networks and card numbers were not affected.
 
-These incidents show why exposed names and emails still carry risk. A scammer who knows which bank or card you use can write a far more convincing phishing message, so treat unexpected contact about an account with extra care.
+These incidents show why exposed names and emails still carry risk. A scammer who knows which bank or card you use can write a far more convincing phishing message, so treat unexpected contact about an account with extra care. Government follow-up is also slow: a GAO report covered by FedScoop on December 8 found the FBI, CFPB and FTC had made limited progress on 16 earlier anti-scam recommendations.
 
 ## Financial Identity Theft Can Take Several Forms
 
@@ -399,6 +399,8 @@ Contact the affected institutions, secure your accounts, review your credit repo
 - [Identity Theft Resource Center: H1 2026 Data Breach Report](https://www.idtheftcenter.org/wp-content/uploads/2026/07/ITRC-H1-2026-Data-Breach-Report.pdf)
 - [Malwarebytes: Data Linked to Visa, Mastercard and JPMorgan Customers Leaked, November 2026](https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers)
 - [OpenClassActions: Osaic Wealth Data Breach Notice, December 2026](https://openclassactions.com/news/data-breaches/osaic-wealth-data-breach-notice-2026.php)
+- [OpenClassActions: Avant Data Breach Notice, December 2026](https://openclassactions.com/news/data-breaches/avant-data-breach-notice-2026.php)
+- [FedScoop: Federal Efforts to Fight Scams Still Insufficient After GAO Report, December 2026](https://fedscoop.com/scams-fraud-federal-government-gao-report/)
 - [FTC: 2025 Imposter Scam Losses](https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025)
 - [IdentityTheft.gov](https://www.identitytheft.gov/)
 - [FTC FY2025 Annual Performance Report](https://www.ftc.gov/reports/annual-performance-report-fiscal-year-2025-annual-performance-plan-fiscal-years-2026-2027)
