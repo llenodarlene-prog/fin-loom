@@ -3618,5 +3618,45 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
     "alt_guidance": "A card payment terminal on a cafe counter beside a printed receipt, a notebook, a calculator and a coffee cup"
+  },
+  {
+    "path": "/assets/images/screenshots/richmond-fed-fednow-rtp-table-1600.jpg",
+    "title": "Screenshot: Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28, captured 2026-12-09",
+    "alt_guidance": "Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/richmond-fed-fednow-rtp-table-800.jpg",
+    "title": "Screenshot: Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28, captured 2026-12-09",
+    "alt_guidance": "Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/clearing-house-rtp-q3-2026-volume-1600.jpg",
+    "title": "Screenshot: The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.theclearinghouse.org/payment-systems/rtp, captured 2026-12-09",
+    "alt_guidance": "The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/clearing-house-rtp-q3-2026-volume-800.jpg",
+    "title": "Screenshot: The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.theclearinghouse.org/payment-systems/rtp, captured 2026-12-09",
+    "alt_guidance": "The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026"
   }
 ]

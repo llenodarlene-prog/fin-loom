@@ -34,8 +34,8 @@ Both rails work around the clock, and both settle payments with finality. The re
 - **Two operators, one job:** FedNow is a Federal Reserve service launched in July 2023, while RTP is a private network The Clearing House launched in November 2017.
 - **Same hours and limits:** both run 24/7/365, and the Richmond Fed says both raised their transaction limit from $1 million to $10 million in 2025.
 - **Different settlement:** RTP settles from a prefunded joint account, while FedNow settles in each bank's own Federal Reserve master account.
-- **FedNow has more members:** the Richmond Fed counted 1,725 FedNow institutions and 1,193 RTP institutions in the first quarter of 2026.
-- **RTP moves far more payments:** in that same quarter RTP handled 128 million transactions worth $480 billion, against 2.73 million FedNow transactions worth $271.25 billion.
+- **FedNow has more members:** the Richmond Fed counted 1,725 FedNow institutions in the first quarter of 2026 and 1,193 on RTP's June 11, 2026 roster.
+- **RTP moves far more payments:** in the first quarter of 2026 RTP handled 128 million transactions worth $480 billion, against 2.73 million FedNow transactions worth $271.25 billion.
 - **Your bank decides the experience:** limits, fees and features you see depend on how your bank sets up each service.
 
 ## FedNow vs RTP at a Glance
@@ -49,7 +49,7 @@ The table below sets out the main FedNow vs RTP differences in one place. The op
 | Hours | 24/7/365 | 24/7/365 |
 | Settlement | Each bank's Federal Reserve master account | Prefunded joint account at the Federal Reserve |
 | Transaction limit | Up to $10 million (raised in 2025) | Up to $10 million (raised in 2025) |
-| Member institutions, Q1 2026 | 1,725 | 1,193 |
+| Member institutions | 1,725 (Q1 2026) | 1,193 (roster as of June 11, 2026) |
 | Transactions, Q1 2026 | 2.73 million | 128 million |
 | Value, Q1 2026 | $271.25 billion | $480 billion |
 | Average payment, Q1 2026 | $99,414 | $3,750 |
@@ -84,7 +84,7 @@ FedNow settles payments directly in each bank's Federal Reserve master account, 
 
 Adoption can be measured in two ways: how many institutions joined, and how much money they send. The two measures point in opposite directions, so both are needed.
 
-| Members, Q1 2026 | FedNow | RTP | Both |
+| Members | FedNow (Q1 2026) | RTP (June 11, 2026 roster) | Both |
 |---|---|---|---|
 | Banks | 1,155 | 753 | 532 |
 | Credit unions | 570 | 440 | 305 |
@@ -93,7 +93,9 @@ Adoption can be measured in two ways: how many institutions joined, and how much
 | Share of U.S. credit unions | 13.0% | 10.1% | 7.0% |
 | Share of all U.S. institutions | 19.7% | 13.6% | 9.6% |
 
-The Richmond Fed built this table from Federal Reserve Financial Services, The Clearing House and bank and credit union call reports. Despite being newer, FedNow had enrolled more banks and more credit unions than RTP by the first quarter of 2026.
+The Richmond Fed built this table from Federal Reserve Financial Services, The Clearing House and bank and credit union call reports. Despite being newer, FedNow had enrolled more banks and more credit unions than RTP. The study used FedNow data for the first quarter of 2026 and RTP's member roster as of June 11, 2026.
+
+![Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions](/assets/images/screenshots/richmond-fed-fednow-rtp-table-1600.jpg "Screenshot: Richmond Fed Economic Brief No. 26-28, August 2026, Table 1. FedNow data for Q1 2026; RTP roster as of June 11, 2026. Captured December 9, 2026.")
 
 ### Heavy Overlap Between the Two Rails
 
@@ -114,6 +116,8 @@ The Richmond Fed's figures for the first quarter of 2026 compare the two rails o
 ### RTP's Later Figures, Labeled Separately
 
 The [Clearing House's RTP network page](https://www.theclearinghouse.org/payment-systems/rtp) reports 150 million transactions worth $621 billion in the third quarter of 2026. It also lists a daily average value of $6.9 billion and over 1,440 participants as of November 2026. These are later, company-reported figures. They should not be set beside the Richmond Fed's FedNow numbers as if both covered the same quarter, because they do not.
+
+![The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026](/assets/images/screenshots/clearing-house-rtp-q3-2026-volume-1600.jpg "Screenshot: The Clearing House, The RTP Network, Q3 2026 figures, captured December 9, 2026.")
 
 ## What the Average Payment Size Tells You
 
@@ -199,7 +203,7 @@ No. FedNow is operated by the Federal Reserve Banks, while RTP is operated by Th
 
 ### Which Has More Members, FedNow or RTP?
 
-FedNow had more member institutions, 1,725 against 1,193 in the first quarter of 2026. RTP still carried far more transactions and value in that same quarter.
+FedNow had more members: 1,725 in early 2026 against 1,193 on RTP's June 2026 roster. RTP still carried far more transactions and value in the first quarter.
 
 ### What Is the Transaction Limit on FedNow and RTP?
 
