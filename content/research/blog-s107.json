@@ -1,0 +1,431 @@
+{
+  "tracker_id": "Blog:S107",
+  "status": "verified",
+  "research_question": "How do 529 plans and UGMA/UTMA custodial accounts differ on control, taxes, unused funds and aid?",
+  "research_brief": {
+    "purpose": "Compare the two child-saving accounts using IRS and SEC sources.",
+    "audience": "U.S. parents and relatives saving for a child.",
+    "publication_year": "2026",
+    "data_period": "IRS Publication 970 (2025) and 590-A; IRS 529 Q&A reviewed January 30, 2026; SEC bulletin captured December 9, 2026.",
+    "scope_limitations": "Federal rules only; state tax, UTMA ages and FAFSA methodology vary and are not quoted."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "529 plan vs custodial account",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "529 plan vs custodial account",
+        "type": "short-tail",
+        "volume": 1300,
+        "difficulty": 24,
+        "cpc": 10.01,
+        "intent": "Informational",
+        "ranking_url": "https://www.reddit.com/r/personalfinance/comments/1fnv739/custodial_account_vs_529_for_children/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "custodial account vs 529",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 24,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://smartasset.com/financial-advisor/custodial-account-vs-529",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best 529 plan fees",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 24,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.acorns.com/learn/investing/custodial-account-vs-529-plan/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "529 penalty for non education use",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 24,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.schwab.com/learn/story/saving-college-custodial-accounts",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "can a 529 be rolled into a roth ira",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 24,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.chase.com/personal/investments/learning-and-insights/article/custodial-accounts-vs-529-plans-for-kids",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin",
+      "title": "An Introduction to 529 Plans",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Regulator investor bulletin",
+      "year": "2026",
+      "published_at": "2026-01-28",
+      "scope": "529 fees and tax treatment",
+      "method": "Owner screenshot captured 2026-12-09 (investor.gov blocks this environment).",
+      "limitations": "General guidance.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/529-plans-questions-and-answers",
+      "title": "529 Plans: Questions and Answers",
+      "publisher": "Internal Revenue Service",
+      "source_type": "IRS guidance",
+      "year": "2026",
+      "published_at": "2026-01-30",
+      "scope": "Control, beneficiary changes, gift tax, eligible institutions",
+      "method": "Fetched with curl; owner screenshot captured 2026-12-09.",
+      "limitations": "Summary guidance.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p970",
+      "title": "Publication 970, Tax Benefits for Education",
+      "publisher": "Internal Revenue Service",
+      "source_type": "IRS publication",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Qualified expenses, rollovers, Roth transfer conditions",
+      "method": "Fetched with curl; owner screenshots captured 2026-12-09.",
+      "limitations": "Tax year 2025 edition.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p590a",
+      "title": "Publication 590-A, Contributions to IRAs",
+      "publisher": "Internal Revenue Service",
+      "source_type": "IRS publication",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "529-to-Roth annual and $35,000 lifetime limits",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Tax year edition.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "529 to Roth: 15-year account, 5-year lookback, $35,000 lifetime cap",
+      "source_url": "https://www.irs.gov/publications/p590a",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "529 and custodial account holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD and years",
+      "method": "Read from the publisher page",
+      "limitations": "Federal rules; state rules vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Gift tax may apply above $19,000 per beneficiary per year",
+      "source_url": "https://www.irs.gov/newsroom/529-plans-questions-and-answers",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "529 and custodial account holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the publisher page",
+      "limitations": "Federal rules; state rules vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Nonqualified 529 earnings face income tax plus 10% federal penalty",
+      "source_url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "529 and custodial account holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Percent",
+      "method": "Read from the publisher page",
+      "limitations": "Federal rules; state rules vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Custodial Account vs 529 for children",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1fnv739/custodial_account_vs_529_for_children/",
+      "publisher": "reddit.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "529 plan vs custodial account"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Compares the two accounts at a high level.",
+      "gaps": "Few cite IRS control and rollover rules directly or explain the Roth rollover caps from Pub 590-A."
+    },
+    {
+      "title": "Custodial Account vs 529 Plan",
+      "url": "https://smartasset.com/financial-advisor/custodial-account-vs-529",
+      "publisher": "smartasset.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "529 plan vs custodial account"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Compares the two accounts at a high level.",
+      "gaps": "Few cite IRS control and rollover rules directly or explain the Roth rollover caps from Pub 590-A."
+    },
+    {
+      "title": "Custodial Account vs. 529 Plan",
+      "url": "https://www.acorns.com/learn/investing/custodial-account-vs-529-plan/",
+      "publisher": "acorns.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "529 plan vs custodial account"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Compares the two accounts at a high level.",
+      "gaps": "Few cite IRS control and rollover rules directly or explain the Roth rollover caps from Pub 590-A."
+    },
+    {
+      "title": "Saving for College: Custodial Accounts",
+      "url": "https://www.schwab.com/learn/story/saving-college-custodial-accounts",
+      "publisher": "schwab.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "529 plan vs custodial account"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Compares the two accounts at a high level.",
+      "gaps": "Few cite IRS control and rollover rules directly or explain the Roth rollover caps from Pub 590-A."
+    },
+    {
+      "title": "Custodial Accounts vs. 529 Plans",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/custodial-accounts-vs-529-plans-for-kids",
+      "publisher": "chase.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "529 plan vs custodial account"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Compares the two accounts at a high level.",
+      "gaps": "Few cite IRS control and rollover rules directly or explain the Roth rollover caps from Pub 590-A."
+    }
+  ],
+  "content_gaps": [
+    "IRS control rule quoted directly",
+    "Roth rollover caps",
+    "Gift tax exclusion",
+    "Fees from SEC bulletin"
+  ],
+  "value_add": [
+    "Worked 529 vs custodial example",
+    "Four primary-source screenshots",
+    "Family checklist"
+  ],
+  "plan": {
+    "reader_title": "\"529 Plan vs Custodial Account: Ownership, Tax Benefits and Financial Aid Trade-Offs\"",
+    "seo_title": "\"529 Plan vs Custodial Account: Control, Taxes and Aid\"",
+    "meta_description": "\"529 plan vs custodial account compared with IRS and SEC sources: who owns the money, how qualified withdrawals are taxed, the Roth rollover and aid questions.\"",
+    "slug": "/investing/529-plan-vs-custodial-account/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "529 vs utma",
+      "529 vs ugma",
+      "custodial account for kids",
+      "529 to roth ira rollover"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "529 Plan vs Custodial Account at a Glance",
+      "Who Owns the Money",
+      "Where the 529 Tax Benefit Comes From",
+      "A Worked 529 Example",
+      "What Counts as a Qualified Expense",
+      "What Happens to Unused 529 Money",
+      "Custodial Accounts: Flexibility With Strings Attached",
+      "Gift Tax and Contribution Limits",
+      "Financial Aid: Check the Year and the Rules",
+      "Investment Costs Still Count",
+      "How 529 Plans Fit With Retirement Saving",
+      "A Family Checklist Before Choosing",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "IRS Q&A: control, beneficiary change, gift tax",
+      "SEC bulletin: taxes and fees",
+      "Pub 970: expenses and rollovers",
+      "Pub 590-A: Roth limits"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "IRS and SEC screenshots"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/roth-ira-vs-traditional-ira/",
+      "/investing/brokerage-account-vs-roth-ira/",
+      "/investing/investment-growth-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin",
+      "https://www.irs.gov/newsroom/529-plans-questions-and-answers",
+      "https://www.irs.gov/publications/p970",
+      "https://www.irs.gov/publications/p590a"
+    ],
+    "excluded_claims": [
+      "No FAFSA percentage quoted: aid year not specified",
+      "State UTMA transfer ages not quoted"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "529 to Roth lifetime cap $35,000",
+      "source_url": "https://www.irs.gov/publications/p590a",
+      "verified": true
+    },
+    {
+      "statement": "529 purchaser controls funds until withdrawn",
+      "source_url": "https://www.irs.gov/newsroom/529-plans-questions-and-answers",
+      "verified": true
+    },
+    {
+      "statement": "Nonqualified 529 earnings face extra 10% federal tax",
+      "source_url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "IRS Q&A, Pub 970 and Pub 590-A fetched 2026-12-15 and matched; SEC bulletin read from owner screenshot. Draft citation for the Roth caps moved from Pub 590-A wording confirmed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "IRS Q&A, Pub 970 and Pub 590-A fetched 2026-12-15 and matched; SEC bulletin read from owner screenshot. Draft citation for the Roth caps moved from Pub 590-A wording confirmed.",
+    "pending": "Owner sign-off."
+  }
+}

@@ -10,7 +10,7 @@ tracker_id: Blog:S95
 primary_keyword: brokerage account vs roth ira
 secondary_keywords: roth ira vs brokerage account; taxable brokerage account; roth ira contribution limit 2027; roth ira withdrawal rules
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-401k-vs-traditional-401k/; /investing/capital-gains-tax-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-401k-vs-traditional-401k/; /investing/capital-gains-tax-calculator/; /investing/529-plan-vs-custodial-account/
 research_record: content/research/blog-s95.json
 image: /assets/images/posts/brokerage-account-vs-roth-ira/two-account-growth-charts-1600.jpg
 image_alt: A laptop showing two growth charts side by side with reports, a calculator and a city view behind
@@ -87,7 +87,7 @@ The ranges rise a little each year, so the brokerage account vs Roth IRA answer 
 
 IRA contributions generally require taxable compensation, such as wages or self-employment income. The IRS page on [traditional and Roth IRAs](https://www.irs.gov/retirement-plans/traditional-and-roth-iras) summarizes how the accounts work and links to the full rules. Investment income alone generally does not qualify someone to contribute.
 
-A brokerage account has no such requirement. Anyone who meets the firm's account rules can open one and deposit money, whether it comes from work, savings, a gift or an inheritance. That flexibility is one reason the two accounts often sit side by side.
+A brokerage account has no such requirement. Anyone who meets the firm's account rules can open one and deposit money, whether it comes from work, savings, [a gift](/investing/529-plan-vs-custodial-account/) or an inheritance. That flexibility is one reason the two accounts often sit side by side.
 
 ## How Gains Are Taxed in Each Account
 
