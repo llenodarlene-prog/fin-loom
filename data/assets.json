@@ -2958,5 +2958,85 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
     "alt_guidance": "Customers paying by card and phone at a busy cafe counter while a staff member records orders"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-pricing-domestic-cards-1600.jpg",
+    "title": "Screenshot: Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://stripe.com/pricing, captured 2026-12-09",
+    "alt_guidance": "Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-pricing-domestic-cards-800.jpg",
+    "title": "Screenshot: Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://stripe.com/pricing, captured 2026-12-09",
+    "alt_guidance": "Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards"
+  },
+  {
+    "path": "/assets/images/screenshots/square-free-plan-fees-1600.jpg",
+    "title": "Screenshot: Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://squareup.com/us/en/pricing, captured 2026-12-09",
+    "alt_guidance": "Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online"
+  },
+  {
+    "path": "/assets/images/screenshots/square-free-plan-fees-800.jpg",
+    "title": "Screenshot: Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://squareup.com/us/en/pricing, captured 2026-12-09",
+    "alt_guidance": "Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online"
+  },
+  {
+    "path": "/assets/images/screenshots/finloom-stripe-square-fee-table-1600.jpg",
+    "title": "Screenshot: FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom original calculation from published US rates captured 2026-12-09, supplied by the site owner",
+    "alt_guidance": "FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars"
+  },
+  {
+    "path": "/assets/images/screenshots/finloom-stripe-square-fee-table-800.jpg",
+    "title": "Screenshot: FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom original calculation from published US rates captured 2026-12-09, supplied by the site owner",
+    "alt_guidance": "FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars"
+  },
+  {
+    "path": "/assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg",
+    "title": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer",
+    "use": "Featured image for stripe-vs-square",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer"
+  },
+  {
+    "path": "/assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-800.jpg",
+    "title": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer",
+    "use": "Featured image for stripe-vs-square",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer"
   }
 ]

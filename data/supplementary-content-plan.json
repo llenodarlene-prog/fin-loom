@@ -1818,6 +1818,24 @@
       "scheduled_publish": "2026-12-16",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S103",
+      "working_title": "\"Stripe vs Square Fees in 2026: What a Merchant Pays at Different Ticket Sizes\"",
+      "primary_keyword": "stripe vs square",
+      "secondary_keywords": "square vs stripe; stripe vs square fees; square processing fees; stripe processing fees",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/stripe-vs-square/",
+      "seo_title": "\"Stripe vs Square Fees: What Merchants Pay per Sale in 2026\"",
+      "meta_description": "\"Stripe vs Square compared with published U.S. rates: worked fees at $10 to $1,000 tickets, in-person vs online pricing, paid plans and costs a rate table leaves out.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-17",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -2017,6 +2035,7 @@
         "/payments/can-a-wire-transfer-be-reversed/",
         "/payments/fednow-vs-rtp/",
         "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/stripe-vs-square/",
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/"
       ],
@@ -3233,8 +3252,21 @@
       "url_slug": "/payments/fednow-vs-rtp/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/ach-vs-wire-transfer/",
         "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/paypal-statistics/",
+        "/payments/stripe-vs-square/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S103",
+      "url_slug": "/payments/stripe-vs-square/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/ach-vs-wire-transfer/",
+        "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/"
       ],
       "silo_role": "Supporting",

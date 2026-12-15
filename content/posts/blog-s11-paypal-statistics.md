@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -283,7 +283,7 @@ Consumers often think of PayPal as a wallet. Merchants experience it as a conver
 - International acceptance
 - Integration complexity
 
-If PayPal improves consumer conversion enough, a merchant may accept a higher processing cost. If conversion differences shrink, price competition becomes more important. The merchant side of the network therefore determines how defensible PayPal's economics remain.
+If PayPal improves consumer conversion enough, a merchant may accept a higher [processing cost](/payments/stripe-vs-square/). If conversion differences shrink, price competition becomes more important. The merchant side of the network therefore determines how defensible PayPal's economics remain.
 
 ## Real-Time Bank Payments Could Change the Competitive Structure
 

@@ -10,7 +10,7 @@ tracker_id: Blog:S102
 primary_keyword: fednow vs rtp
 secondary_keywords: rtp vs fednow; fednow vs rtp comparison; instant payments; real-time payments network
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/
+approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/stripe-vs-square/
 research_record: content/research/blog-s102.json
 image: /assets/images/posts/fednow-vs-rtp/cafe-checkout-counter-1600.jpg
 image_alt: Customers paying by card and phone at a busy cafe counter while a staff member records orders
@@ -137,7 +137,7 @@ In 2023, monthly fast payments per person reached 35 in Thailand through PromptP
 
 ### Very Different Payment Sizes
 
-The average payment abroad is small. The Richmond Fed cites averages of around $60 for PromptPay, $92 for Pix, $57 for Swish and $6 for UPI. Those systems carry everyday purchases and transfers between people. U.S. instant payments, at $3,750 on RTP and $99,414 on FedNow, still lean toward larger business payments. Card networks and apps continue to handle most small U.S. purchases.
+The average payment abroad is small. The Richmond Fed cites averages of around $60 for PromptPay, $92 for Pix, $57 for Swish and $6 for UPI. Those systems carry everyday purchases and transfers between people. U.S. instant payments, at $3,750 on RTP and $99,414 on FedNow, still lean toward larger business payments. Card networks and apps continue to handle most [small U.S. purchases](/payments/stripe-vs-square/).
 
 ## Does Either Rail Show Up in Your Banking App?
 
@@ -157,7 +157,7 @@ Instant payments do not replace ACH, wires or cards overnight. Each rail has its
 
 ### Compared With ACH and Wires
 
-ACH batches payments and settles them on a schedule, which is cheap and familiar but not instant. Wires move large sums the same day during operating hours. Instant rails combine speed with 24/7 availability. FinLoom's comparison of [ACH vs wire transfer](/payments/ach-vs-wire-transfer/) covers how those two older rails differ on speed, cost and the ability to recover a mistaken payment.
+ACH batches payments and settles them on a schedule, which is cheap and familiar but not instant. Wires move large sums the same day during operating hours. Instant rails combine speed with 24/7 availability. The two older rails also differ on cost and on how easily a mistaken payment can be recovered.
 
 ### Compared With Cards and Payment Apps
 
