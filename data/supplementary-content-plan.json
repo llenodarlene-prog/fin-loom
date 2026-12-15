@@ -1836,6 +1836,42 @@
       "scheduled_publish": "2026-12-17",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S104",
+      "working_title": "\"USDC vs USDT: Reserve Reporting, Direct Redemption and Holder Risk\"",
+      "primary_keyword": "usdc vs usdt",
+      "secondary_keywords": "usdt vs usdc; usdc reserves; tether reserves; stablecoin redemption",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/usdc-vs-usdt/",
+      "seo_title": "\"USDC vs USDT: Reserves, Redemption Rules and Holder Risk\"",
+      "meta_description": "\"USDC vs USDT compared from each issuer's disclosures: reserve size and mix, who can redeem directly, Tether's fees, and the risks a holder still carries.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-18",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S105",
+      "working_title": "\"Stablecoin Statistics in 2026: Supply, Reserves and Transactions Are Not Adoption\"",
+      "primary_keyword": "stablecoin statistics",
+      "secondary_keywords": "stablecoin market cap; stablecoin supply; usdt supply; usdc circulation",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/stablecoin-statistics/",
+      "seo_title": "\"Stablecoin Statistics 2026: Supply, Reserves and Transfers\"",
+      "meta_description": "\"Stablecoin statistics explained with dated Circle and Tether figures: why supply, reserves and on-chain transfers measure different things, and how to read them.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-19",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -1887,7 +1923,9 @@
       "primary_silo_hub": "/crypto/",
       "approved_outbound_targets": [
         "/crypto/crypto-airdrop-risk/",
-        "/crypto/crypto-analytics-tools/"
+        "/crypto/crypto-analytics-tools/",
+        "/crypto/stablecoin-statistics/",
+        "/crypto/usdc-vs-usdt/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -1898,7 +1936,8 @@
       "url_slug": "/fintech/dao-governance/",
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
-        "/crypto/crypto-custody/"
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -3271,6 +3310,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S104",
+      "url_slug": "/crypto/usdc-vs-usdt/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-airdrop-risk/",
+        "/crypto/crypto-custody/",
+        "/crypto/stablecoin-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S105",
+      "url_slug": "/crypto/stablecoin-statistics/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-analytics-tools/",
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
     }
   ]
 }

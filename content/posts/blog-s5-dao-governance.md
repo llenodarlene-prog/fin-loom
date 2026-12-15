@@ -10,7 +10,7 @@ tracker_id: Blog:S5
 primary_keyword: DAO governance
 secondary_keywords: DAO governance model; token voting; governance token; Uniswap governance
 cluster: Fintech
-approved_internal_links: /crypto/crypto-custody/
+approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/
 research_record: content/research/blog-s5.json
 image: /assets/images/posts/dao-governance/governance-proposal-vote-1600.jpg
 image_alt: A laptop and phone showing a sample governance proposal and vote screen, with printed proposal documents
@@ -201,7 +201,7 @@ This is where decentralized finance becomes more than a technology label. Govern
 
 ## Treasury Governance Deserves Its Own Analysis
 
-A DAO treasury can hold stablecoins, governance tokens, protocol assets, or investments. Who controls the keys to those assets is a [crypto custody](/crypto/crypto-custody/) question as much as a governance one. Governance determines:
+A DAO treasury can hold [stablecoins](/crypto/usdc-vs-usdt/), governance tokens, protocol assets, or investments. Who controls the keys to those assets is a [crypto custody](/crypto/crypto-custody/) question as much as a governance one. Governance determines:
 
 - Who proposes spending
 - Who approves spending

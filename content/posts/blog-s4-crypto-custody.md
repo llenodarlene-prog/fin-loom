@@ -10,7 +10,7 @@ tracker_id: Blog:S4
 primary_keyword: crypto custody
 secondary_keywords: institutional crypto custody; crypto custody services; self custody crypto; bank crypto custody
 cluster: Crypto & Digital Assets
-approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/
+approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/
 research_record: content/research/blog-s4.json
 image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
 image_alt: A hardware wallet and a handwritten seed backup card beside a laptop showing a sample account overview
@@ -204,7 +204,7 @@ Insurance may cover specific forms of theft or employee misconduct while excludi
 
 ## Proof of Reserves Is Not Full Custody Due Diligence
 
-After failures among crypto firms, proof-of-reserves systems became more common. On-chain evidence of this kind is read with the same [crypto analytics tools](/crypto/crypto-analytics-tools/) investors use for token research. Reserve evidence can help show that certain on-chain assets exist. It does not automatically prove:
+After failures among crypto firms, proof-of-reserves systems became more common. [On-chain evidence](/crypto/stablecoin-statistics/) of this kind is read with the same [crypto analytics tools](/crypto/crypto-analytics-tools/) investors use for token research. [Reserve evidence](/crypto/usdc-vs-usdt/) can help show that certain on-chain assets exist. It does not automatically prove:
 
 - Liabilities
 - Legal ownership

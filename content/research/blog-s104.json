@@ -1,0 +1,428 @@
+{
+  "tracker_id": "Blog:S104",
+  "status": "verified",
+  "research_question": "How do USDC and USDT differ on reserves, redemption access and holder risk?",
+  "research_brief": {
+    "purpose": "Compare the two largest dollar stablecoins using each issuer's own terms and reserve disclosures.",
+    "audience": "U.S. readers holding or considering dollar stablecoins.",
+    "publication_year": "2026",
+    "data_period": "Circle reserves as of December 3, 2026; Tether attestation as of September 30, 2026; terms retrieved December 9 and 15, 2026.",
+    "scope_limitations": "Issuer-reported figures on different dates; exchange pricing not quoted; no assessment of solvency beyond disclosures."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "usdc vs usdt",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "usdc vs usdt",
+        "type": "short-tail",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "usdc vs usdt difference",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "usdc vs usdt fees",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "usdc vs usdt safety",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "usdc vs usdt which is safer",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.circle.com/legal/usdc-terms",
+      "title": "USDC Terms",
+      "publisher": "Circle",
+      "source_type": "Issuer terms",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Redemption eligibility and interest",
+      "method": "Fetched with curl and read as text; owner screenshot captured 2026-12-09.",
+      "limitations": "Terms can change.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.circle.com/transparency",
+      "title": "Transparency and Stability",
+      "publisher": "Circle",
+      "source_type": "Issuer reserve page",
+      "year": "2026",
+      "published_at": "2026-12-03",
+      "scope": "USDC circulation, reserves, issuance and redemption",
+      "method": "Owner screenshot captured 2026-12-09; page text fetched 2026-12-15.",
+      "limitations": "Weekly snapshot; figures loaded by script.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://tether.to/en/fees/",
+      "title": "Fees",
+      "publisher": "Tether",
+      "source_type": "Issuer fee page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Minimum, redemption, acquisition and verification fees",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Applies to verified direct customers.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "title": "Tether Q3 2026 attestation announcement",
+      "publisher": "Tether",
+      "source_type": "Issuer announcement",
+      "year": "2026",
+      "published_at": "2026-10-30",
+      "scope": "Assets, liabilities, excess reserves and T-bill holdings as of Sept 30, 2026",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Management assertion summarized by issuer.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "USDC $67.2B circulation, $67.5B reserves as of Dec 3, 2026",
+      "source_url": "https://www.circle.com/transparency",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Token holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported; dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Tether assets $191.45B, token liabilities $183.47B, excess $7.95B as of Sept 30, 2026",
+      "source_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Token holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported; dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Tether redemption fee greater of $1,000 or 0.1%, $100,000 minimum",
+      "source_url": "https://tether.to/en/fees/",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Token holders",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD and percent",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported; dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "USDC Vs USDT",
+      "url": "https://blog.snappyexchange.com/usdc-vs-usdt/",
+      "publisher": "blog.snappyexchange.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "usdc vs usdt"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Explains both tokens in general terms.",
+      "gaps": "Few quote dated issuer reserves, Circle Mint eligibility or Tether's redemption fee schedule."
+    },
+    {
+      "title": "USDT vs USDC Difference",
+      "url": "https://bittime.com/en/blog/Perbedaan-USDT-vs-USDC",
+      "publisher": "bittime.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "usdc vs usdt"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Explains both tokens in general terms.",
+      "gaps": "Few quote dated issuer reserves, Circle Mint eligibility or Tether's redemption fee schedule."
+    },
+    {
+      "title": "USDT vs USDC: Key Differences",
+      "url": "https://archlending.com/blog/usdt-vs-usdc/",
+      "publisher": "archlending.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "usdc vs usdt"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Explains both tokens in general terms.",
+      "gaps": "Few quote dated issuer reserves, Circle Mint eligibility or Tether's redemption fee schedule."
+    },
+    {
+      "title": "Circle Transparency",
+      "url": "https://www.circle.com/transparency",
+      "publisher": "circle.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "usdc vs usdt"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Explains both tokens in general terms.",
+      "gaps": "Few quote dated issuer reserves, Circle Mint eligibility or Tether's redemption fee schedule."
+    },
+    {
+      "title": "Tether Fees",
+      "url": "https://tether.to/en/fees/",
+      "publisher": "tether.to",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "usdc vs usdt"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Explains both tokens in general terms.",
+      "gaps": "Few quote dated issuer reserves, Circle Mint eligibility or Tether's redemption fee schedule."
+    }
+  ],
+  "content_gaps": [
+    "Dated reserve figures for both issuers",
+    "Direct redemption eligibility",
+    "Fee weight by redemption size",
+    "Holder risks beyond the issuer"
+  ],
+  "value_add": [
+    "Redemption fee calculation",
+    "Reserve ratio with date caveats",
+    "Three issuer screenshots"
+  ],
+  "plan": {
+    "reader_title": "\"USDC vs USDT: Reserve Reporting, Direct Redemption and Holder Risk\"",
+    "seo_title": "\"USDC vs USDT: Reserves, Redemption Rules and Holder Risk\"",
+    "meta_description": "\"USDC vs USDT compared from each issuer's disclosures: reserve size and mix, who can redeem directly, Tether's fees, and the risks a holder still carries.\"",
+    "slug": "/crypto/usdc-vs-usdt/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "usdt vs usdc",
+      "usdc reserves",
+      "tether reserves",
+      "stablecoin redemption"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "USDC vs USDT at a Glance",
+      "How Each Issuer Reports Reserves",
+      "What a Reserve Ratio Shows",
+      "The Redemption Gap",
+      "What Tether's Fee Costs at Different Sizes",
+      "How Most People Actually Exit",
+      "Holding Risks Beyond the Issuer",
+      "Do Holders Earn Interest?",
+      "Why Neither Token Is a Bank Deposit",
+      "How the Two Fit the Wider Stablecoin Market",
+      "A Holder's Checklist",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Circle terms: Mint eligibility, no interest",
+      "Circle reserves: Dec 3 figures",
+      "Tether fees and Q3 attestation"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Circle and Tether screenshots"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/crypto-airdrop-risk/",
+      "/crypto/stablecoin-statistics/"
+    ],
+    "external_link_opportunities": [
+      "https://www.circle.com/legal/usdc-terms",
+      "https://www.circle.com/transparency",
+      "https://tether.to/en/fees/",
+      "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/"
+    ],
+    "excluded_claims": [
+      "Draft reference to a September 2026 Circle report replaced with the dated Dec 3 figures shown",
+      "No exchange conversion prices quoted"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Circle redeems only via Circle Mint account in good standing",
+      "source_url": "https://www.circle.com/legal/usdc-terms",
+      "verified": true
+    },
+    {
+      "statement": "Tether redemption fee greater of $1,000 or 0.1%",
+      "source_url": "https://tether.to/en/fees/",
+      "verified": true
+    },
+    {
+      "statement": "Tether assets $191.45B vs token liabilities $183.47B",
+      "source_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Circle terms, Tether fees and Tether Q3 announcement fetched 2026-12-15 and matched the draft; Circle reserves read from owner screenshot dated Dec 3, 2026.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Circle terms, Tether fees and Tether Q3 announcement fetched 2026-12-15 and matched the draft; Circle reserves read from owner screenshot dated Dec 3, 2026.",
+    "pending": "Owner sign-off."
+  }
+}

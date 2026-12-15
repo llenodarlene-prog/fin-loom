@@ -3038,5 +3038,125 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
     "alt_guidance": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-reserves-dec-2026-1600.jpg",
+    "title": "Screenshot: Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/transparency, captured 2026-12-09",
+    "alt_guidance": "Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-reserves-dec-2026-800.jpg",
+    "title": "Screenshot: Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/transparency, captured 2026-12-09",
+    "alt_guidance": "Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-terms-redemption-1600.jpg",
+    "title": "Screenshot: Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/legal/usdc-terms, captured 2026-12-09",
+    "alt_guidance": "Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-terms-redemption-800.jpg",
+    "title": "Screenshot: Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/legal/usdc-terms, captured 2026-12-09",
+    "alt_guidance": "Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-redemption-fees-1600.jpg",
+    "title": "Screenshot: Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.to/en/fees/, captured 2026-12-09",
+    "alt_guidance": "Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-redemption-fees-800.jpg",
+    "title": "Screenshot: Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.to/en/fees/, captured 2026-12-09",
+    "alt_guidance": "Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent"
+  },
+  {
+    "path": "/assets/images/posts/usdc-vs-usdt/analyst-two-monitors-1600.jpg",
+    "title": "An analyst at a desk reviewing data tables on two computer monitors",
+    "use": "Featured image for usdc-vs-usdt",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "An analyst at a desk reviewing data tables on two computer monitors"
+  },
+  {
+    "path": "/assets/images/posts/usdc-vs-usdt/analyst-two-monitors-800.jpg",
+    "title": "An analyst at a desk reviewing data tables on two computer monitors",
+    "use": "Featured image for usdc-vs-usdt",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "An analyst at a desk reviewing data tables on two computer monitors"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-q3-2026-reserves-1600.jpg",
+    "title": "Screenshot: Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/, captured 2026-12-09",
+    "alt_guidance": "Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-q3-2026-reserves-800.jpg",
+    "title": "Screenshot: Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/, captured 2026-12-09",
+    "alt_guidance": "Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-statistics/analyst-dashboard-monitors-1600.jpg",
+    "title": "A man at an office desk studying charts and data tables on two dashboard monitors",
+    "use": "Featured image for stablecoin-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A man at an office desk studying charts and data tables on two dashboard monitors"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-statistics/analyst-dashboard-monitors-800.jpg",
+    "title": "A man at an office desk studying charts and data tables on two dashboard monitors",
+    "use": "Featured image for stablecoin-statistics",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A man at an office desk studying charts and data tables on two dashboard monitors"
   }
 ]
