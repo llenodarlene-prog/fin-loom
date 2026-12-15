@@ -434,7 +434,9 @@
       "/payments/venmo-vs-zelle/",
       "/payments/what-is-a-wire-transfer/",
       "/payments/fednow-vs-rtp/",
-      "/payments/stripe-vs-square/"
+      "/payments/stripe-vs-square/",
+      "/payments/plaid-business-model/",
+      "/payments/payment-processing-statistics/"
     ],
     "external_link_opportunities": [
       "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm",

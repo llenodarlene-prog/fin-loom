@@ -1,0 +1,407 @@
+{
+  "tracker_id": "Blog:S110",
+  "status": "verified",
+  "research_question": "Who pays Plaid, and how does it bill for financial data and payment products?",
+  "research_brief": {
+    "purpose": "Explain Plaid's plans and billing models from its own pricing page and documentation.",
+    "audience": "Consumers curious about account linking and businesses building financial apps.",
+    "publication_year": "2026",
+    "data_period": "Plaid pricing page and billing docs read December 9 and 15, 2026.",
+    "scope_limitations": "Detailed prices are behind production access or sales and are not quoted; example cost is an assumption."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "plaid business model",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "plaid business model",
+        "type": "short-tail",
+        "volume": 30,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://plaid.com/pricing/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is plaid business model",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://plaid.com/pricing/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "plaid pricing",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://plaid.com/pricing/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "plaid subscription fee charges",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://plaid.com/pricing/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is plaid free for consumers",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://plaid.com/pricing/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://plaid.com/pricing/",
+      "title": "Pricing",
+      "publisher": "Plaid",
+      "source_type": "Company pricing page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Plans, product availability, consumer cost",
+      "method": "Fetched with curl; owner screenshots captured 2026-12-09.",
+      "limitations": "Detailed prices not public.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://plaid.com/docs/account/billing/",
+      "title": "Pricing and billing",
+      "publisher": "Plaid Docs",
+      "source_type": "Company documentation",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Plans, pricing models, subscription rules, Transfer fees",
+      "method": "Fetched with curl and read as text; owner screenshot captured 2026-12-09.",
+      "limitations": "Agreement governs actual pricing.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://plaid.com/products/",
+      "title": "Products",
+      "publisher": "Plaid",
+      "source_type": "Company product page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Product catalog",
+      "method": "Fetched with curl (HTTP 200).",
+      "limitations": "Marketing page.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Trial plan limited to 10 production Items",
+      "source_url": "https://plaid.com/docs/account/billing/",
+      "data_year": "2026",
+      "geography": "United States and Canada",
+      "population": "Plaid customers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Items",
+      "method": "Read from the publisher page",
+      "limitations": "General guidance; customer agreements govern pricing.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Subscription fee continues while a valid access token exists",
+      "source_url": "https://plaid.com/docs/account/billing/",
+      "data_year": "2026",
+      "geography": "United States and Canada",
+      "population": "Plaid customers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule",
+      "method": "Read from the publisher page",
+      "limitations": "General guidance; customer agreements govern pricing.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Consumers connect accounts through Plaid at no cost",
+      "source_url": "https://plaid.com/pricing/",
+      "data_year": "2026",
+      "geography": "United States and Canada",
+      "population": "Plaid customers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule",
+      "method": "Read from the publisher page",
+      "limitations": "General guidance; customer agreements govern pricing.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Plaid pricing",
+      "url": "https://plaid.com/pricing/",
+      "publisher": "plaid.com",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Page sections"
+      ],
+      "coverage": [
+        "plaid business model"
+      ],
+      "sources": [
+        "Plaid"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Company documentation"
+      ],
+      "covered_well": "Describes plans or billing.",
+      "gaps": "Does not explain for a general reader who pays and how subscription billing drives app costs."
+    },
+    {
+      "title": "Plaid billing docs",
+      "url": "https://plaid.com/docs/account/billing/",
+      "publisher": "plaid.com",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Page sections"
+      ],
+      "coverage": [
+        "plaid business model"
+      ],
+      "sources": [
+        "Plaid"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Company documentation"
+      ],
+      "covered_well": "Describes plans or billing.",
+      "gaps": "Does not explain for a general reader who pays and how subscription billing drives app costs."
+    },
+    {
+      "title": "Plaid products",
+      "url": "https://plaid.com/products/",
+      "publisher": "plaid.com",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Page sections"
+      ],
+      "coverage": [
+        "plaid business model"
+      ],
+      "sources": [
+        "Plaid"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Company documentation"
+      ],
+      "covered_well": "Describes plans or billing.",
+      "gaps": "Does not explain for a general reader who pays and how subscription billing drives app costs."
+    },
+    {
+      "title": "FinLoom embedded finance vs BaaS",
+      "url": "https://finloom.org/money-banking/embedded-finance-vs-baas/",
+      "publisher": "finloom.org",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Page sections"
+      ],
+      "coverage": [
+        "plaid business model"
+      ],
+      "sources": [
+        "Plaid"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Company documentation"
+      ],
+      "covered_well": "Describes plans or billing.",
+      "gaps": "Does not explain for a general reader who pays and how subscription billing drives app costs."
+    },
+    {
+      "title": "FinLoom PayPal statistics",
+      "url": "https://finloom.org/payments/paypal-statistics/",
+      "publisher": "finloom.org",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Page sections"
+      ],
+      "coverage": [
+        "plaid business model"
+      ],
+      "sources": [
+        "Plaid"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Company documentation"
+      ],
+      "covered_well": "Describes plans or billing.",
+      "gaps": "Does not explain for a general reader who pays and how subscription billing drives app costs."
+    }
+  ],
+  "content_gaps": [
+    "Who pays versus who connects",
+    "Subscription billing pitfalls",
+    "Transfer fee structure",
+    "Consumer permission controls"
+  ],
+  "value_add": [
+    "Plan comparison",
+    "Billing model map",
+    "Three Plaid screenshots"
+  ],
+  "plan": {
+    "reader_title": "\"Plaid Business Model: Who Pays for Financial Data Connections?\"",
+    "seo_title": "\"Plaid Business Model: How Plaid Makes Money From Apps\"",
+    "meta_description": "\"The Plaid business model explained from Plaid's pricing and billing docs: who pays, its four plans, and its one-time, subscription and per-request fees.\"",
+    "slug": "/payments/plaid-business-model/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "how does plaid make money",
+      "plaid pricing",
+      "plaid fees",
+      "is plaid free"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Plaid Business Model at a Glance",
+      "The Customer Is the App, Not the User",
+      "Four Pricing Plans",
+      "How Plaid Bills: Product by Product",
+      "Why Subscription Billing Shapes App Costs",
+      "Moving Money Is a Separate Product",
+      "What Plaid Sells Beyond Account Linking",
+      "Where Plaid Sits in the Fintech Stack",
+      "Permissions and Privacy Are Part of the Model",
+      "Questions to Ask Before Building With Plaid",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Pricing page: plans, consumer cost, product grid",
+      "Billing docs: plans, models, subscription and Transfer rules"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Plaid pricing, billing and catalog screenshots"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/money-banking/embedded-finance-vs-baas/",
+      "/payments/payment-processing-statistics/"
+    ],
+    "external_link_opportunities": [
+      "https://plaid.com/pricing/",
+      "https://plaid.com/docs/account/billing/",
+      "https://plaid.com/products/"
+    ],
+    "excluded_claims": [
+      "Owner image of an older Plaid pricing layout (Free up to 100 items, $500+/month) not used: superseded by current page showing Pay as You Go, Growth and Custom and a 10-Item Trial",
+      "No per-product prices quoted"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Plaid Trial plan limited to 10 production Items",
+      "source_url": "https://plaid.com/docs/account/billing/",
+      "verified": true
+    },
+    {
+      "statement": "Plaid is free for consumers",
+      "source_url": "https://plaid.com/pricing/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Plaid pricing and billing docs fetched 2026-12-15 and matched the owner draft; an older pricing image conflicted with the current page and was not used.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Plaid pricing and billing docs fetched 2026-12-15 and matched the owner draft; an older pricing image conflicted with the current page and was not used.",
+    "pending": "Owner sign-off."
+  }
+}

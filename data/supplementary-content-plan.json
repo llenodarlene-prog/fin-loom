@@ -1908,6 +1908,78 @@
       "scheduled_publish": "2026-12-21",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S108",
+      "working_title": "\"Chime Business Model: How Chime Makes Money From Payments and Bank Partners\"",
+      "primary_keyword": "chime business model",
+      "secondary_keywords": "how does chime make money; chime revenue; chime interchange; is chime a bank",
+      "cluster": "Money and Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/chime-business-model/",
+      "seo_title": "\"Chime Business Model: How Chime Makes Money in 2026\"",
+      "meta_description": "\"The Chime business model explained from its SEC filings: 2025 payments and platform revenue, the role of its two partner banks, active members and the risks behind it.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-22",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S109",
+      "working_title": "\"Embedded Finance vs Banking as a Service: Who Owns the Customer and the Risk?\"",
+      "primary_keyword": "embedded finance vs banking as a service",
+      "secondary_keywords": "embedded finance vs baas; banking as a service; baas bank partner; pass-through deposit insurance",
+      "cluster": "Money and Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/embedded-finance-vs-baas/",
+      "seo_title": "\"Embedded Finance vs Banking as a Service: Who Holds Risk\"",
+      "meta_description": "\"Embedded finance vs banking as a service explained with the 2024 joint statement from U.S. bank regulators: who holds deposits, keeps the ledger and carries the risk.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-23",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S110",
+      "working_title": "\"Plaid Business Model: Who Pays for Financial Data Connections?\"",
+      "primary_keyword": "plaid business model",
+      "secondary_keywords": "how does plaid make money; plaid pricing; plaid fees; is plaid free",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/plaid-business-model/",
+      "seo_title": "\"Plaid Business Model: How Plaid Makes Money From Apps\"",
+      "meta_description": "\"The Plaid business model explained from Plaid's pricing and billing docs: who pays, its four plans, and its one-time, subscription and per-request fees.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-24",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S111",
+      "working_title": "\"Payment Processing Statistics: Why Volume, Transactions and Fees Tell Different Stories\"",
+      "primary_keyword": "payment processing statistics",
+      "secondary_keywords": "visa payments volume; card transaction statistics; visa processed transactions; payment processing fees",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/payment-processing-statistics/",
+      "seo_title": "\"Payment Processing Statistics: Volume, Transactions, Fees\"",
+      "meta_description": "\"Payment processing statistics explained with Visa's fiscal 2026 filing: $15.3 trillion of volume, 281 billion transactions, and why revenue is far smaller.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-25",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -2060,9 +2132,11 @@
         "/money-banking/best-hsa-accounts/",
         "/money-banking/cd-ladder/",
         "/money-banking/checking-vs-savings-account/",
+        "/money-banking/chime-business-model/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/credit-card-delinquency-rate-statistics/",
         "/money-banking/credit-union-vs-bank/",
+        "/money-banking/embedded-finance-vs-baas/",
         "/money-banking/emergency-fund-calculator/",
         "/money-banking/fdic-vs-sipc/",
         "/money-banking/high-yield-savings-account-vs-cd/",
@@ -2112,6 +2186,8 @@
         "/payments/can-a-wire-transfer-be-reversed/",
         "/payments/fednow-vs-rtp/",
         "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/payment-processing-statistics/",
+        "/payments/plaid-business-model/",
         "/payments/stripe-vs-square/",
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/"
@@ -2984,6 +3060,7 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/money-banking/cd-interest-calculator/",
+        "/money-banking/chime-business-model/",
         "/money-banking/money-market-account-vs-money-market-fund/",
         "/money-banking/saving-vs-investing/"
       ],
@@ -3403,6 +3480,58 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S108",
+      "url_slug": "/money-banking/chime-business-model/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/checking-vs-savings-account/",
+        "/money-banking/embedded-finance-vs-baas/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S109",
+      "url_slug": "/money-banking/embedded-finance-vs-baas/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/chime-business-model/",
+        "/money-banking/saving-vs-investing/",
+        "/payments/plaid-business-model/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S110",
+      "url_slug": "/payments/plaid-business-model/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/money-banking/embedded-finance-vs-baas/",
+        "/payments/payment-processing-statistics/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S111",
+      "url_slug": "/payments/payment-processing-statistics/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/paypal-statistics/",
+        "/payments/plaid-business-model/",
+        "/payments/stripe-vs-square/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
     }
   ]
 }

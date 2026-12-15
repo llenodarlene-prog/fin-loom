@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/; /payments/plaid-business-model/; /payments/payment-processing-statistics/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -144,7 +144,7 @@ PayPal once defined the online-wallet category for many consumers. Today, the ma
 - Local payment methods
 - Merchant-built checkout systems
 
-Competition now happens at multiple layers. A consumer may choose a wallet, and a merchant may choose a payment processor. Meanwhile, a platform may choose an orchestration layer, and a bank may provide the funding source. One of those rivals is profiled in [Apple statistics](/markets-stocks/apple-statistics/), which break down Apple's product and Services revenue.
+Competition now happens at multiple layers. A consumer may choose a wallet, and a merchant may choose a [payment processor](/payments/payment-processing-statistics/). Meanwhile, a platform may choose an orchestration layer, and a bank may provide the funding source. One of those rivals is profiled in [Apple statistics](/markets-stocks/apple-statistics/), which break down Apple's product and Services revenue.
 
 The card networks may still sit underneath the transaction. That is why understanding the broader digital payments market is more informative than measuring PayPal only by wallet users. Payment economics increasingly depend on who controls checkout, processing, funding, fraud, settlement, and the customer relationship.
 
@@ -297,7 +297,7 @@ Wire finality cuts both ways. [Can a wire transfer be reversed](/payments/can-a-
 
 Person-to-person apps carry their own rules. [Venmo vs Zelle](/payments/venmo-vs-zelle/) compares which payments each service protects and what each says about scams and mistaken transfers.
 
-It can also face competitors that move money directly between bank accounts at lower cost. The long-term winners may be platforms that abstract the rail from the consumer.
+It can also face competitors that [move money directly between bank accounts](/payments/plaid-business-model/) at lower cost. The long-term winners may be platforms that abstract the rail from the consumer.
 
 The user chooses PayPal. PayPal chooses the most appropriate underlying funding and settlement path.
 
