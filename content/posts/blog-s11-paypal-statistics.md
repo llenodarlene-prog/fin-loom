@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -287,7 +287,7 @@ If PayPal improves consumer conversion enough, a merchant may accept a higher pr
 
 ## Real-Time Bank Payments Could Change the Competitive Structure
 
-Account-to-account payments are becoming faster in many markets. These rails can reduce dependence on cards for some transactions.
+[Account-to-account payments](/payments/fednow-vs-rtp/) are becoming faster in many markets. These rails can reduce dependence on cards for some transactions.
 
 That creates both opportunity and risk for PayPal. PayPal can integrate alternative funding sources.
 

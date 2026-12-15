@@ -1800,6 +1800,24 @@
       "scheduled_publish": "2026-12-05",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S102",
+      "working_title": "\"FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models\"",
+      "primary_keyword": "fednow vs rtp",
+      "secondary_keywords": "rtp vs fednow; fednow vs rtp comparison; instant payments; real-time payments network",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/fednow-vs-rtp/",
+      "seo_title": "\"FedNow vs RTP: How the Two Instant Payment Rails Differ\"",
+      "meta_description": "\"FedNow vs RTP compared with 2026 data: who runs each rail, how settlement and liquidity work, how many institutions joined, and how much money each one moves.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-16",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -1997,6 +2015,7 @@
         "/money-banking/identity-theft-statistics/",
         "/payments/ach-vs-wire-transfer/",
         "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/fednow-vs-rtp/",
         "/payments/how-long-does-a-wire-transfer-take/",
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/"
@@ -2310,7 +2329,7 @@
       "url_slug": "/payments/ach-vs-wire-transfer/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/",
         "/payments/what-is-a-wire-transfer/"
       ],
@@ -3203,6 +3222,19 @@
       "approved_outbound_targets": [
         "/money-banking/statement-balance-vs-current-balance/",
         "/payments/ach-vs-wire-transfer/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S102",
+      "url_slug": "/payments/fednow-vs-rtp/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/ach-vs-wire-transfer/",
+        "/payments/can-a-wire-transfer-be-reversed/",
         "/payments/paypal-statistics/"
       ],
       "silo_role": "Supporting",
