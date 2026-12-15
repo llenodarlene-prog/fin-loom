@@ -1872,6 +1872,24 @@
       "scheduled_publish": "2026-12-19",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S106",
+      "working_title": "\"Tokenized Treasury Funds: What Investors Own, How Yield Works and Where Liquidity Can Fail\"",
+      "primary_keyword": "tokenized treasury funds",
+      "secondary_keywords": "tokenized treasuries; tokenized money market fund; benji token; tokenized securities",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/tokenized-treasury-funds/",
+      "seo_title": "\"Tokenized Treasury Funds: What You Own and How Yield Works\"",
+      "meta_description": "\"Tokenized Treasury funds explained with the SEC's 2026 staff statement and the BENJI fund: what a token represents, how yield accrues and where liquidity stalls.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-20",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -1925,6 +1943,7 @@
         "/crypto/crypto-airdrop-risk/",
         "/crypto/crypto-analytics-tools/",
         "/crypto/stablecoin-statistics/",
+        "/crypto/tokenized-treasury-funds/",
         "/crypto/usdc-vs-usdt/"
       ],
       "silo_role": "Hub",
@@ -3118,6 +3137,7 @@
       "url_slug": "/money-banking/treasury-bills-vs-cd/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
+        "/crypto/tokenized-treasury-funds/",
         "/investing/treasury-bill-calculator/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/saving-vs-investing/"
@@ -3333,6 +3353,19 @@
         "/crypto/crypto-analytics-tools/",
         "/crypto/crypto-custody/",
         "/crypto/usdc-vs-usdt/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S106",
+      "url_slug": "/crypto/tokenized-treasury-funds/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/",
+        "/money-banking/treasury-bills-vs-cd/"
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"

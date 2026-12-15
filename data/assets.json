@@ -3158,5 +3158,85 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
     "alt_guidance": "A man at an office desk studying charts and data tables on two dashboard monitors"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-issuer-1600.jpg",
+    "title": "Screenshot: SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-issuer-800.jpg",
+    "title": "Screenshot: SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-third-party-1600.jpg",
+    "title": "Screenshot: SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-third-party-800.jpg",
+    "title": "Screenshot: SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models"
+  },
+  {
+    "path": "/assets/images/screenshots/franklin-benji-one-share-one-token-1600.jpg",
+    "title": "Screenshot: Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://digitalassets.franklintempleton.com/benji/, captured 2026-12-09",
+    "alt_guidance": "Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record"
+  },
+  {
+    "path": "/assets/images/screenshots/franklin-benji-one-share-one-token-800.jpg",
+    "title": "Screenshot: Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://digitalassets.franklintempleton.com/benji/, captured 2026-12-09",
+    "alt_guidance": "Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record"
+  },
+  {
+    "path": "/assets/images/posts/tokenized-treasury-funds/reviewing-financial-charts-1600.jpg",
+    "title": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs",
+    "use": "Featured image for tokenized-treasury-funds",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs"
+  },
+  {
+    "path": "/assets/images/posts/tokenized-treasury-funds/reviewing-financial-charts-800.jpg",
+    "title": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs",
+    "use": "Featured image for tokenized-treasury-funds",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs"
   }
 ]

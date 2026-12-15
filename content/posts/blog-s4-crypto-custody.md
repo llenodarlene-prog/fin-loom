@@ -10,7 +10,7 @@ tracker_id: Blog:S4
 primary_keyword: crypto custody
 secondary_keywords: institutional crypto custody; crypto custody services; self custody crypto; bank crypto custody
 cluster: Crypto & Digital Assets
-approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/
+approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/; /crypto/tokenized-treasury-funds/
 research_record: content/research/blog-s4.json
 image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
 image_alt: A hardware wallet and a handwritten seed backup card beside a laptop showing a sample account overview
@@ -29,7 +29,7 @@ Crypto custody sounds like a simple question: who holds the asset? Technically, 
 
 In May 2025, the [Office of the Comptroller of the Currency clarified](https://www.occ.treas.gov/news-issuances/news-releases/2025/nr-occ-2025-42.html) that U.S. national banks and federal savings associations may provide crypto-asset custody and execution services, including through appropriately managed sub-custodians. On October 1, 2026, the [U.S. Securities and Exchange Commission proposed new rules and amendments](https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal) addressing how registered investment advisers and regulated funds may custody crypto assets. The proposal would, subject to conditions, allow certain self-custody arrangements and use of state trust companies.
 
-Those developments do not make custody risk disappear. They show that crypto custody is being pulled into the questions that apply to any safeguarded asset, such as who controls it, how it is recorded, and what happens when something fails.
+Those developments do not make custody risk disappear. They show that crypto custody is being pulled into the questions that apply to any safeguarded asset, such as who controls it, [how it is recorded](/crypto/tokenized-treasury-funds/), and what happens when something fails.
 
 For individuals, the custody decision may be a hardware wallet versus an exchange. For institutions, it is a far larger undertaking that brings in multiple signers, regulatory status, insurance, and governance.
 
