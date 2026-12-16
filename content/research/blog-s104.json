@@ -332,9 +332,9 @@
     "Three issuer screenshots"
   ],
   "plan": {
-    "reader_title": "\"USDC vs USDT: Reserve Reporting, Direct Redemption and Holder Risk\"",
-    "seo_title": "\"USDC vs USDT: Reserves, Redemption Rules and Holder Risk\"",
-    "meta_description": "\"USDC vs USDT compared from each issuer's disclosures: reserve size and mix, who can redeem directly, Tether's fees, and the risks a holder still carries.\"",
+    "reader_title": "USDC vs USDT: Reserve Reporting, Direct Redemption and Holder Risk",
+    "seo_title": "USDC vs USDT: Reserves, Redemption Rules and Holder Risk",
+    "meta_description": "USDC vs USDT compared from each issuer's disclosures: reserve size and mix, who can redeem directly, Tether's fees, and the risks a holder still carries.",
     "slug": "/crypto/usdc-vs-usdt/",
     "search_intent": "Informational",
     "secondary_keywords": [
