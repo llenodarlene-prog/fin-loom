@@ -61,11 +61,16 @@ await cp('assets', path.join(dist, 'assets'), { recursive: true, filter: source 
 const analytics = (await readOptionalJson('data/analytics.json')) || {};
 const tagId = String(analytics.google_tag_id || '');
 if (tagId && !/^GTM-[A-Z0-9]{6,10}$/.test(tagId)) throw new Error(`data/analytics.json: invalid Google tag ID ${tagId}`);
-const analyticsTag = tagId && (analytics.environments || []).includes(buildEnv) ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${tagId}"></script>
-  <script>
+// The container loads after the page's load event (in idle time when available), so its ~80KB of script
+// never competes with first paint or interactivity. Page views still record once it runs.
+const analyticsTag = tagId && (analytics.environments || []).includes(buildEnv) ? `<script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    window.addEventListener('load', function () {
+      var go = function () { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=${tagId}'; document.head.appendChild(s); };
+      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 }); else setTimeout(go, 1);
+    });
   </script>` : '';
 const [base, headerTemplate, footerTemplate] = await Promise.all([
   readFile('src/layouts/base.html', 'utf8'), readFile('src/partials/header.html', 'utf8'), readFile('src/partials/footer.html', 'utf8')
@@ -116,7 +121,18 @@ const parsed = [];
 const orgEmail = (await readOptionalJson('data/release.json'))?.contact?.email || '';
 // Verified authors with a bio page get a Person url in Article schema.
 const authorPhotos = { [authorCopy?.name]: authorCopy?.photo?.src };
-const authorUrls = Object.fromEntries(Object.values((await readOptionalJson('data/authors.json')) || {}).filter(a => a.verified && a.url).map(a => [a.name, `${siteUrl}${a.url}`]));
+const verifiedAuthors = Object.values((await readOptionalJson('data/authors.json')) || {}).filter(a => a.verified && a.url);
+const authorUrls = Object.fromEntries(verifiedAuthors.map(a => [a.name, `${siteUrl}${a.url}`]));
+// One Person node per verified author (owner-supplied facts only), shared by posts and the profile page.
+const authorPeople = Object.fromEntries(verifiedAuthors.map(a => [a.name, {
+  '@type': 'Person', '@id': `${siteUrl}${a.url}#person`, name: a.name, url: `${siteUrl}${a.url}`,
+  ...(a.job_title ? { jobTitle: a.job_title } : {}),
+  ...(authorPhotos[a.name] ? { image: `${siteUrl}${authorPhotos[a.name]}` } : {}),
+  ...(a.same_as?.length ? { sameAs: a.same_as } : {}),
+  ...(authorCopy?.name === a.name && authorCopy.topics ? { knowsAbout: authorCopy.topics } : {}),
+  worksFor: { '@id': `${siteUrl}/#organization` }
+}]));
+const reviewer = verifiedAuthors.find(a => a.reviewer)?.name;
 const sourceRoutes = new Map();
 // Production omits drafts and approved posts whose publication date has not arrived; their routes are
 // remembered so links to them can be unlinked below. Staging shows both so they can be reviewed.
@@ -146,7 +162,7 @@ for (const page of parsed) {
   // Hubs list their live posts as hasPart; scheduled posts join on their publish date (SOP step 5).
   const hubParts = metadata.schema === 'CollectionPage' ? publishedPosts.filter(post => post.slug.startsWith(metadata.slug) && publicationState(post, today) === 'live') : [];
   const breadcrumbList = { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: crumbs.map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, name: crumb.name, item: crumb.url })) };
-  const schema = article ? articleSchema({ metadata, url, site, siteUrl, image: featured, body, crumbs, logo: logoImage, hubUrl, email: orgEmail, authorUrl: authorUrls[metadata.author] }) : {
+  const schema = article ? articleSchema({ metadata, url, site, siteUrl, image: featured, body, crumbs, logo: logoImage, hubUrl, email: orgEmail, authorUrl: authorUrls[metadata.author], person: authorPeople[metadata.author], reviewer: authorPeople[reviewer] }) : {
     '@context': 'https://schema.org',
     '@graph': [
       organizationNode({ site, siteUrl, logo: logoImage, email: orgEmail }),
@@ -155,9 +171,11 @@ for (const page of parsed) {
         '@type': metadata.schema || 'WebPage', '@id': `${url}#webpage`, name: metadata.title, description: metadata.description,
         url, isPartOf: { '@id': `${siteUrl}/#website` }, inLanguage: site.locale || 'en-US',
         ...(metadata.slug !== '/' ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
+        ...(metadata.schema === 'ProfilePage' && authorPeople[authorCopy?.name] ? { mainEntity: { '@id': authorPeople[authorCopy.name]['@id'] } } : {}),
         ...(hubParts.length ? { hasPart: hubParts.map(post => ({ '@type': post.schema === 'BlogPosting' ? 'BlogPosting' : 'Article', '@id': `${canonical(post.slug)}#article`, headline: post.title, url: canonical(post.slug) })) } : {})
       },
       ...(metadata.slug !== '/' ? [breadcrumbList] : []),
+      ...(metadata.schema === 'ProfilePage' && authorPeople[authorCopy?.name] ? [authorPeople[authorCopy.name]] : []),
       // Calculator pages describe the tool itself as a free, browser-based finance application.
       ...(/^```calculator\s*$/m.test(body) ? [{ '@type': 'WebApplication', '@id': `${url}#app`, name: metadata.title, description: metadata.description, url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: { '@id': `${siteUrl}/#organization` }, mainEntityOfPage: { '@id': `${url}#webpage` }, inLanguage: site.locale || 'en-US' }] : []),
       ...(metadata.template === 'faq' && faqCopies[metadata.faq] ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faqCopies[metadata.faq].topics.flatMap(topic => topic.questions).map(q => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: faqPlainAnswer(q) } })) }] : [])
@@ -191,7 +209,7 @@ for (const page of parsed) {
       const name = authorHref ? `<a href="${escapeHtml(authorHref)}" rel="author">${escapeHtml(metadata.author)}</a>` : escapeHtml(metadata.author);
       const avatar = authorHref && authorPhotos[metadata.author] ? `<img class="byline-photo" src="${escapeHtml(authorPhotos[metadata.author])}" width="40" height="40" alt="${escapeHtml(`Portrait of ${metadata.author}`)}" decoding="async">` : '';
       const updated = metadata.modified && metadata.modified !== metadata.published ? ` <span aria-hidden="true">·</span> Updated <time datetime="${escapeHtml(metadata.modified)}">${when(metadata.modified)}</time>` : '';
-      renderedBody = renderedBody.replace(/(<\/h1>)/, `$1<p class="byline">${avatar}<span>By ${name} <span aria-hidden="true">·</span> <time datetime="${escapeHtml(metadata.published)}">${when(metadata.published)}</time>${updated}</span></p>`);
+      renderedBody = renderedBody.replace(/(<\/h1>)/, `$1<p class="byline">${avatar}<span>By ${name} <span aria-hidden="true">·</span> <time datetime="${escapeHtml(metadata.published)}">${when(metadata.published)}</time>${updated}${reviewer ? ` <span aria-hidden="true">·</span> <a href="/editorial-policy/">Fact-checked</a>` : ''}</span></p>`);
     }
     // The featured image follows the byline, or the H1 when a post has no byline.
     if (featured) renderedBody = renderedBody.replace(renderedBody.includes('<p class="byline">') ? /<p class="byline">[\s\S]*?<\/span><\/p>/ : /<\/h1>/, match => `${match}${figure({ alt: metadata.image_alt || featured.alt, src: featured.path, caption: '' }, { eager: true, className: 'post-featured' })}`);
