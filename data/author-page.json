@@ -1,17 +1,43 @@
 {
   "name": "Darlene Aberin",
   "role": "Content Writer and Researcher",
-  "photo": { "src": "/assets/images/authors/darlene-aberin-400.jpg", "width": 400, "height": 400, "alt": "Darlene Aberin, Fin Loom content writer and researcher, smiling in a beige blazer" },
+  "photo": {
+    "src": "/assets/images/authors/darlene-aberin-400.jpg",
+    "width": 400,
+    "height": 400,
+    "alt": "Darlene Aberin, Fin Loom content writer and researcher, smiling in a beige blazer"
+  },
   "email": "finloom53@gmail.com",
   "secondary_email": "darleneaberin@gmail.com",
   "email_label": "Email Darlene",
   "email_subject": "Writing opportunity or editorial collaboration",
-  "topics": ["Fintech", "Investing Platforms", "Payments", "Consumer Finance"],
+  "topics": [
+    "Fintech",
+    "Investing Platforms",
+    "Payments",
+    "Consumer Finance"
+  ],
   "facts": [
-    { "label": "Based in", "value": "Albay, Philippines" },
-    { "label": "Background", "value": "Registered nurse by training" },
-    { "label": "Experience", "value": "Over five years in content writing and digital marketing" },
-    { "label": "Covers", "value": "Fintech business models, investing platforms, payments, and consumer financial behavior" }
+    {
+      "label": "Based in",
+      "value": "Albay, Philippines"
+    },
+    {
+      "label": "Background",
+      "value": "Registered nurse by training"
+    },
+    {
+      "label": "Experience",
+      "value": "Over five years in content writing and digital marketing"
+    },
+    {
+      "label": "Covers",
+      "value": "Fintech business models, investing platforms, payments, and consumer financial behavior"
+    },
+    {
+      "label": "Reviews",
+      "value": "Fact-checks every Fin Loom post before it publishes"
+    }
   ],
   "intro": "Darlene Aberin’s financial writing experience spans fintech business models, investing platforms, payments, and consumer financial behavior. At FinLoom, she draws on that work to explain how financial services operate and how customers use them.",
   "bio_heading": "About Darlene",
@@ -25,5 +51,15 @@
   "contact_heading": "Work With Darlene",
   "contact_copy": "For writing opportunities or editorial collaborations, contact [finloom53@gmail.com](mailto:finloom53@gmail.com) or Darlene directly at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).",
   "posts_heading": "Latest by Darlene",
-  "posts_limit": 6
+  "posts_limit": 6,
+  "profiles": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/darlene-aberin-a8565221b/"
+    },
+    {
+      "label": "Muck Rack",
+      "url": "https://muckrack.com/darlene-lleno/articles"
+    }
+  ]
 }

@@ -345,9 +345,9 @@
     "Worked bill and CD example"
   ],
   "plan": {
-    "reader_title": "\"Treasury Bills vs CD: Rates, Pricing, Taxes and Access Compared\"",
-    "seo_title": "\"Treasury Bills vs CD: 2026 Rates, Taxes and Access\"",
-    "meta_description": "\"Compare treasury bills vs cd with November 2026 FDIC and FRED data, the TreasuryDirect discount formula, state tax rules and early access trade-offs.\"",
+    "reader_title": "Treasury Bills vs CD: Rates, Pricing, Taxes and Access Compared",
+    "seo_title": "Treasury Bills vs CD: 2026 Rates, Taxes and Access",
+    "meta_description": "Compare treasury bills vs cd with November 2026 FDIC and FRED data, the TreasuryDirect discount formula, state tax rules and early access trade-offs.",
     "slug": "/money-banking/treasury-bills-vs-cd/",
     "search_intent": "Commercial",
     "secondary_keywords": [

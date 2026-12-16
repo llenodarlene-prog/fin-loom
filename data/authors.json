@@ -12,6 +12,14 @@
     "publishable": true,
     "verified_by": "Site owner instruction",
     "verified_at": "2026-10-04",
-    "url": "/authors/darlene-aberin/"
+    "url": "/authors/darlene-aberin/",
+    "job_title": "Content Writer, Researcher and Editor",
+    "same_as": [
+      "https://www.linkedin.com/in/darlene-aberin-a8565221b/",
+      "https://muckrack.com/darlene-lleno/articles"
+    ],
+    "same_as_supplied": "Site owner, 2026-12-16",
+    "reviewer": true,
+    "reviewer_note": "Site owner instruction 2026-12-16: Darlene Aberin reviews and fact-checks every published post."
   }
 }

@@ -39,6 +39,10 @@
           "url": "/about/"
         },
         {
+          "label": "Editorial Policy",
+          "url": "/editorial-policy/"
+        },
+        {
           "label": "Contact Us",
           "url": "/contact/"
         },

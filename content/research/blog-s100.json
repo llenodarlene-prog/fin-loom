@@ -303,9 +303,9 @@
     "Payment checklist"
   ],
   "plan": {
-    "reader_title": "\"Statement Balance vs Current Balance: What to Pay and When\"",
-    "seo_title": "\"Statement Balance vs Current Balance: Which to Pay?\"",
-    "meta_description": "\"Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost.\"",
+    "reader_title": "Statement Balance vs Current Balance: What to Pay and When",
+    "seo_title": "Statement Balance vs Current Balance: Which to Pay?",
+    "meta_description": "Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost.",
     "slug": "/money-banking/statement-balance-vs-current-balance/",
     "search_intent": "Informational",
     "secondary_keywords": [
