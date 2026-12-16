@@ -43,6 +43,8 @@ export function organizationNode({ site, siteUrl, logo, email }) {
   return {
     '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: site.name, url: `${siteUrl}/`,
     ...(site.description ? { description: site.description } : {}), ...(site.tagline ? { slogan: site.tagline } : {}), ...(email ? { email } : {}),
+    ...(site.organization?.address ? { address: { '@type': 'PostalAddress', ...site.organization.address } } : {}),
+    ...(site.organization?.same_as?.length ? { sameAs: site.organization.same_as } : {}),
     ...(logo ? { logo: { '@type': 'ImageObject', url: `${siteUrl}${logo.path}`, width: logo.width, height: logo.height } } : {})
   };
 }
