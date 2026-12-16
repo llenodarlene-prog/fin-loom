@@ -36,6 +36,7 @@ User-agent: CCBot
 Allow: /
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: {{SITE_URL}}/sitemap.xml

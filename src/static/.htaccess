@@ -6,11 +6,22 @@ ErrorDocument 404 /404/
   # One canonical host: send www.finloom.org to https://finloom.org with a single 301.
   RewriteCond %{HTTP_HOST} ^www\.finloom\.org$ [NC]
   RewriteRule ^ https://finloom.org%{REQUEST_URI} [R=301,L]
+  # Agents asking for Markdown (Accept: text/markdown) get the page's index.md when one exists.
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.md -f
+  RewriteRule ^(.*?)/?$ $1/index.md [L]
 </IfModule>
+AddType text/markdown .md
+AddCharset utf-8 .md
 {{REDIRECTS}}
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Strict-Transport-Security "max-age=31536000"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header append Vary Accept
+  <If "%{REQUEST_URI} == '/' || %{REQUEST_URI} == '/index.html' || %{REQUEST_URI} == '/index.md'">
+    Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+  </If>
 </IfModule>

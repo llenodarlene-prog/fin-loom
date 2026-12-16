@@ -231,6 +231,13 @@ for (const page of parsed) {
   const target = metadata.slug === '/' ? path.join(dist, 'index.html') : path.join(dist, cleanSlug(metadata.slug), 'index.html');
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, html);
+  // Agents that send Accept: text/markdown get this Markdown copy (see .htaccess). Only Markdown-authored
+  // pages and posts have one; links to posts that are not live yet become plain text, as in the HTML.
+  if (!designed && metadata.noindex !== true) {
+    const md = body.replace(/^```(?:calculator|chart)[\s\S]*?^```\s*$/gm, '').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => excludedDraftRoutes.has(href.split('#')[0]) ? text : `[${text}](${siteUrl}${href})`).replace(/\n{3,}/g, '\n\n').trim();
+    const head = [/^# /m.test(md) ? '' : `# ${metadata.title}\n`, `Source: ${url}`, metadata.author ? `Author: ${metadata.author}` : '', metadata.published ? `Published: ${metadata.published}${metadata.modified && metadata.modified !== metadata.published ? ` (updated ${metadata.modified})` : ''}` : ''].filter(Boolean).join('\n');
+    await writeFile(target.replace(/index\.html$/, 'index.md'), `${head}\n\n${md}\n\n---\n${footerCopy.disclaimer}\n`);
+  }
   pages.push({ ...metadata, source, url, article });
 }
 
@@ -249,6 +256,8 @@ for (const item of nav.primary.filter(entry => entry.url !== '/' && livePosts.so
   llms.push('');
 }
 await writeFile(path.join(dist, 'llms.txt'), llms.join('\n'));
+// The homepage is a designed page, so its Markdown copy is the llms.txt site map.
+await writeFile(path.join(dist, 'index.md'), llms.join('\n'));
 const robotsText = await readFile(indexable ? 'src/static/robots-production.txt' : 'src/static/robots-staging.txt', 'utf8');
 await writeFile(path.join(dist, 'robots.txt'), robotsText.replaceAll('{{SITE_URL}}', siteUrl));
 const htaccess = await readFile('src/static/.htaccess', 'utf8');
