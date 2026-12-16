@@ -2938,5 +2938,725 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-20 (AI-generated editorial image)",
     "alt_guidance": "Two friends at a cafe table using their phones to split a bill, with a receipt between them"
+  },
+  {
+    "path": "/assets/images/posts/fednow-vs-rtp/cafe-checkout-counter-1600.jpg",
+    "title": "Customers paying by card and phone at a busy cafe counter while a staff member records orders",
+    "use": "Featured image for fednow-vs-rtp",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "Customers paying by card and phone at a busy cafe counter while a staff member records orders"
+  },
+  {
+    "path": "/assets/images/posts/fednow-vs-rtp/cafe-checkout-counter-800.jpg",
+    "title": "Customers paying by card and phone at a busy cafe counter while a staff member records orders",
+    "use": "Featured image for fednow-vs-rtp",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "Customers paying by card and phone at a busy cafe counter while a staff member records orders"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-pricing-domestic-cards-1600.jpg",
+    "title": "Screenshot: Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://stripe.com/pricing, captured 2026-12-09",
+    "alt_guidance": "Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-pricing-domestic-cards-800.jpg",
+    "title": "Screenshot: Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://stripe.com/pricing, captured 2026-12-09",
+    "alt_guidance": "Stripe pricing page showing 2.9% plus 30 cents per successful transaction for domestic cards"
+  },
+  {
+    "path": "/assets/images/screenshots/square-free-plan-fees-1600.jpg",
+    "title": "Screenshot: Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://squareup.com/us/en/pricing, captured 2026-12-09",
+    "alt_guidance": "Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online"
+  },
+  {
+    "path": "/assets/images/screenshots/square-free-plan-fees-800.jpg",
+    "title": "Screenshot: Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://squareup.com/us/en/pricing, captured 2026-12-09",
+    "alt_guidance": "Square pricing page showing the Square Free plan with 2.6% plus 15 cents for tap, dip or swipe and 3.3% plus 30 cents online"
+  },
+  {
+    "path": "/assets/images/screenshots/finloom-stripe-square-fee-table-1600.jpg",
+    "title": "Screenshot: FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom original calculation from published US rates captured 2026-12-09, supplied by the site owner",
+    "alt_guidance": "FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars"
+  },
+  {
+    "path": "/assets/images/screenshots/finloom-stripe-square-fee-table-800.jpg",
+    "title": "Screenshot: FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom original calculation from published US rates captured 2026-12-09, supplied by the site owner",
+    "alt_guidance": "FinLoom calculation table of Stripe and Square Free fees at ticket sizes from 10 to 1,000 dollars"
+  },
+  {
+    "path": "/assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg",
+    "title": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer",
+    "use": "Featured image for stripe-vs-square",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer"
+  },
+  {
+    "path": "/assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-800.jpg",
+    "title": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer",
+    "use": "Featured image for stripe-vs-square",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-reserves-dec-2026-1600.jpg",
+    "title": "Screenshot: Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/transparency, captured 2026-12-09",
+    "alt_guidance": "Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-reserves-dec-2026-800.jpg",
+    "title": "Screenshot: Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/transparency, captured 2026-12-09",
+    "alt_guidance": "Circle transparency page showing USDC reserves composition as of December 3, 2026, with 67.2 billion dollars in circulation and 67.5 billion dollars of total reserves"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-terms-redemption-1600.jpg",
+    "title": "Screenshot: Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/legal/usdc-terms, captured 2026-12-09",
+    "alt_guidance": "Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing"
+  },
+  {
+    "path": "/assets/images/screenshots/circle-usdc-terms-redemption-800.jpg",
+    "title": "Screenshot: Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.circle.com/legal/usdc-terms, captured 2026-12-09",
+    "alt_guidance": "Circle USDC terms stating that holders may only redeem USDC for U.S. dollars through a Circle Mint account in good standing"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-redemption-fees-1600.jpg",
+    "title": "Screenshot: Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.to/en/fees/, captured 2026-12-09",
+    "alt_guidance": "Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-redemption-fees-800.jpg",
+    "title": "Screenshot: Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.to/en/fees/, captured 2026-12-09",
+    "alt_guidance": "Tether fees page listing a 100,000 dollar minimum and a redemption fee of the greater of 1,000 dollars or 0.1 percent"
+  },
+  {
+    "path": "/assets/images/posts/usdc-vs-usdt/analyst-two-monitors-1600.jpg",
+    "title": "An analyst at a desk reviewing data tables on two computer monitors",
+    "use": "Featured image for usdc-vs-usdt",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "An analyst at a desk reviewing data tables on two computer monitors"
+  },
+  {
+    "path": "/assets/images/posts/usdc-vs-usdt/analyst-two-monitors-800.jpg",
+    "title": "An analyst at a desk reviewing data tables on two computer monitors",
+    "use": "Featured image for usdc-vs-usdt",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "An analyst at a desk reviewing data tables on two computer monitors"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-q3-2026-reserves-1600.jpg",
+    "title": "Screenshot: Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/, captured 2026-12-09",
+    "alt_guidance": "Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/tether-q3-2026-reserves-800.jpg",
+    "title": "Screenshot: Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/, captured 2026-12-09",
+    "alt_guidance": "Tether third quarter 2026 announcement showing reserve assets and the excess reserve buffer as of September 30, 2026"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-statistics/analyst-dashboard-monitors-1600.jpg",
+    "title": "A man at an office desk studying charts and data tables on two dashboard monitors",
+    "use": "Featured image for stablecoin-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A man at an office desk studying charts and data tables on two dashboard monitors"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-statistics/analyst-dashboard-monitors-800.jpg",
+    "title": "A man at an office desk studying charts and data tables on two dashboard monitors",
+    "use": "Featured image for stablecoin-statistics",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A man at an office desk studying charts and data tables on two dashboard monitors"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-issuer-1600.jpg",
+    "title": "Screenshot: SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-issuer-800.jpg",
+    "title": "Screenshot: SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement on tokenized securities dated January 28, 2026, describing the two categories and issuer-sponsored tokenized securities"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-third-party-1600.jpg",
+    "title": "Screenshot: SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-tokenized-securities-third-party-800.jpg",
+    "title": "Screenshot: SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities, captured 2026-12-09",
+    "alt_guidance": "SEC statement section on third party-sponsored tokenized securities describing custodial and synthetic models"
+  },
+  {
+    "path": "/assets/images/screenshots/franklin-benji-one-share-one-token-1600.jpg",
+    "title": "Screenshot: Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://digitalassets.franklintempleton.com/benji/, captured 2026-12-09",
+    "alt_guidance": "Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record"
+  },
+  {
+    "path": "/assets/images/screenshots/franklin-benji-one-share-one-token-800.jpg",
+    "title": "Screenshot: Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://digitalassets.franklintempleton.com/benji/, captured 2026-12-09",
+    "alt_guidance": "Franklin Templeton BENJI page stating that one share of FOBXX equals one BENJI token and that the transfer agent maintains the official ownership record"
+  },
+  {
+    "path": "/assets/images/posts/tokenized-treasury-funds/reviewing-financial-charts-1600.jpg",
+    "title": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs",
+    "use": "Featured image for tokenized-treasury-funds",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs"
+  },
+  {
+    "path": "/assets/images/posts/tokenized-treasury-funds/reviewing-financial-charts-800.jpg",
+    "title": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs",
+    "use": "Featured image for tokenized-treasury-funds",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a desk reviewing printed financial charts with a pen, a calculator and a laptop showing graphs"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-529-control-beneficiary-1600.jpg",
+    "title": "Screenshot: IRS 529 plans questions and answers explaining that the purchaser controls the funds and can change the beneficiary to another family member",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/529-plans-questions-and-answers, captured 2026-12-09",
+    "alt_guidance": "IRS 529 plans questions and answers explaining that the purchaser controls the funds and can change the beneficiary to another family member"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-529-control-beneficiary-800.jpg",
+    "title": "Screenshot: IRS 529 plans questions and answers explaining that the purchaser controls the funds and can change the beneficiary to another family member",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/newsroom/529-plans-questions-and-answers, captured 2026-12-09",
+    "alt_guidance": "IRS 529 plans questions and answers explaining that the purchaser controls the funds and can change the beneficiary to another family member"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-529-tax-benefits-1600.jpg",
+    "title": "Screenshot: SEC investor bulletin explaining how 529 plans affect federal and state income taxes, including the 10 percent penalty on nonqualified earnings",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin, captured 2026-12-09",
+    "alt_guidance": "SEC investor bulletin explaining how 529 plans affect federal and state income taxes, including the 10 percent penalty on nonqualified earnings"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-529-tax-benefits-800.jpg",
+    "title": "Screenshot: SEC investor bulletin explaining how 529 plans affect federal and state income taxes, including the 10 percent penalty on nonqualified earnings",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin, captured 2026-12-09",
+    "alt_guidance": "SEC investor bulletin explaining how 529 plans affect federal and state income taxes, including the 10 percent penalty on nonqualified earnings"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-pub-970-qualified-expenses-1600.jpg",
+    "title": "Screenshot: IRS Publication 970 section describing qualified higher education expenses for a qualified tuition program",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/publications/p970, captured 2026-12-09",
+    "alt_guidance": "IRS Publication 970 section describing qualified higher education expenses for a qualified tuition program"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-pub-970-qualified-expenses-800.jpg",
+    "title": "Screenshot: IRS Publication 970 section describing qualified higher education expenses for a qualified tuition program",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/publications/p970, captured 2026-12-09",
+    "alt_guidance": "IRS Publication 970 section describing qualified higher education expenses for a qualified tuition program"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-pub-970-roth-rollover-1600.jpg",
+    "title": "Screenshot: IRS Publication 970 section on rollovers from a qualified tuition program, including the Roth IRA transfer conditions",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/publications/p970, captured 2026-12-09",
+    "alt_guidance": "IRS Publication 970 section on rollovers from a qualified tuition program, including the Roth IRA transfer conditions"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-pub-970-roth-rollover-800.jpg",
+    "title": "Screenshot: IRS Publication 970 section on rollovers from a qualified tuition program, including the Roth IRA transfer conditions",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.irs.gov/publications/p970, captured 2026-12-09",
+    "alt_guidance": "IRS Publication 970 section on rollovers from a qualified tuition program, including the Roth IRA transfer conditions"
+  },
+  {
+    "path": "/assets/images/posts/529-plan-vs-custodial-account/coin-into-gold-piggy-bank-1600.jpg",
+    "title": "A hand dropping a coin into a gold piggy bank on a desk covered with financial charts and loose coins",
+    "use": "Featured image for 529-plan-vs-custodial-account",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-15",
+    "alt_guidance": "A hand dropping a coin into a gold piggy bank on a desk covered with financial charts and loose coins"
+  },
+  {
+    "path": "/assets/images/posts/529-plan-vs-custodial-account/coin-into-gold-piggy-bank-800.jpg",
+    "title": "A hand dropping a coin into a gold piggy bank on a desk covered with financial charts and loose coins",
+    "use": "Featured image for 529-plan-vs-custodial-account",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-15",
+    "alt_guidance": "A hand dropping a coin into a gold piggy bank on a desk covered with financial charts and loose coins"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10k-2025-revenue-1600.jpg",
+    "title": "Screenshot: Chime 2025 Form 10-K revenue table showing payments revenue and platform-related revenue for 2025 and 2024",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm, captured 2026-12-09",
+    "alt_guidance": "Chime 2025 Form 10-K revenue table showing payments revenue and platform-related revenue for 2025 and 2024"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10k-2025-revenue-800.jpg",
+    "title": "Screenshot: Chime 2025 Form 10-K revenue table showing payments revenue and platform-related revenue for 2025 and 2024",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm, captured 2026-12-09",
+    "alt_guidance": "Chime 2025 Form 10-K revenue table showing payments revenue and platform-related revenue for 2025 and 2024"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10k-bank-partnerships-1600.jpg",
+    "title": "Screenshot: Chime 2025 Form 10-K section on bank partnerships naming The Bancorp Bank and Stride Bank",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm, captured 2026-12-09",
+    "alt_guidance": "Chime 2025 Form 10-K section on bank partnerships naming The Bancorp Bank and Stride Bank"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10k-bank-partnerships-800.jpg",
+    "title": "Screenshot: Chime 2025 Form 10-K section on bank partnerships naming The Bancorp Bank and Stride Bank",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm, captured 2026-12-09",
+    "alt_guidance": "Chime 2025 Form 10-K section on bank partnerships naming The Bancorp Bank and Stride Bank"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10q-active-members-1600.jpg",
+    "title": "Screenshot: Chime quarterly report defining Active Members and Average Revenue per Active Member, with figures for the quarter ended September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Chime quarterly report defining Active Members and Average Revenue per Active Member, with figures for the quarter ended September 30, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-10q-active-members-800.jpg",
+    "title": "Screenshot: Chime quarterly report defining Active Members and Average Revenue per Active Member, with figures for the quarter ended September 30, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Chime quarterly report defining Active Members and Average Revenue per Active Member, with figures for the quarter ended September 30, 2026"
+  },
+  {
+    "path": "/assets/images/posts/chime-business-model/banking-app-and-green-card-1600.jpg",
+    "title": "A smartphone showing a banking app with recent transactions next to a green debit card on a wooden kitchen table",
+    "use": "Featured image for chime-business-model",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A smartphone showing a banking app with recent transactions next to a green debit card on a wooden kitchen table"
+  },
+  {
+    "path": "/assets/images/posts/chime-business-model/banking-app-and-green-card-800.jpg",
+    "title": "A smartphone showing a banking app with recent transactions next to a green debit card on a wooden kitchen table",
+    "use": "Featured image for chime-business-model",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A smartphone showing a banking app with recent transactions next to a green debit card on a wooden kitchen table"
+  },
+  {
+    "path": "/assets/images/screenshots/joint-statement-third-party-deposits-1600.jpg",
+    "title": "Screenshot: First page of the July 25, 2024 joint statement from the Federal Reserve, FDIC and OCC on banks' arrangements with third parties to deliver deposit products",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public document https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf, captured 2026-12-09",
+    "alt_guidance": "First page of the July 25, 2024 joint statement from the Federal Reserve, FDIC and OCC on banks' arrangements with third parties to deliver deposit products"
+  },
+  {
+    "path": "/assets/images/screenshots/joint-statement-third-party-deposits-800.jpg",
+    "title": "Screenshot: First page of the July 25, 2024 joint statement from the Federal Reserve, FDIC and OCC on banks' arrangements with third parties to deliver deposit products",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public document https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf, captured 2026-12-09",
+    "alt_guidance": "First page of the July 25, 2024 joint statement from the Federal Reserve, FDIC and OCC on banks' arrangements with third parties to deliver deposit products"
+  },
+  {
+    "path": "/assets/images/screenshots/fed-sr-24-5-cover-letter-1600.jpg",
+    "title": "Screenshot: Federal Reserve SR 24-5 letter transmitting the joint statement on banks' arrangements with third parties to deliver deposit products",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm, captured 2026-12-09",
+    "alt_guidance": "Federal Reserve SR 24-5 letter transmitting the joint statement on banks' arrangements with third parties to deliver deposit products"
+  },
+  {
+    "path": "/assets/images/screenshots/fed-sr-24-5-cover-letter-800.jpg",
+    "title": "Screenshot: Federal Reserve SR 24-5 letter transmitting the joint statement on banks' arrangements with third parties to deliver deposit products",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm, captured 2026-12-09",
+    "alt_guidance": "Federal Reserve SR 24-5 letter transmitting the joint statement on banks' arrangements with third parties to deliver deposit products"
+  },
+  {
+    "path": "/assets/images/posts/embedded-finance-vs-baas/laptop-bank-selection-1600.jpg",
+    "title": "A laptop on a desk showing a list of banks to choose from, next to a phone, a notebook and a coffee mug",
+    "use": "Featured image for embedded-finance-vs-baas",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A laptop on a desk showing a list of banks to choose from, next to a phone, a notebook and a coffee mug"
+  },
+  {
+    "path": "/assets/images/posts/embedded-finance-vs-baas/laptop-bank-selection-800.jpg",
+    "title": "A laptop on a desk showing a list of banks to choose from, next to a phone, a notebook and a coffee mug",
+    "use": "Featured image for embedded-finance-vs-baas",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A laptop on a desk showing a list of banks to choose from, next to a phone, a notebook and a coffee mug"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-pricing-plans-1600.jpg",
+    "title": "Screenshot: Plaid pricing page showing Pay as You Go, Growth and Custom plans",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/pricing/, captured 2026-12-09",
+    "alt_guidance": "Plaid pricing page showing Pay as You Go, Growth and Custom plans"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-pricing-plans-800.jpg",
+    "title": "Screenshot: Plaid pricing page showing Pay as You Go, Growth and Custom plans",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/pricing/, captured 2026-12-09",
+    "alt_guidance": "Plaid pricing page showing Pay as You Go, Growth and Custom plans"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-billing-models-1600.jpg",
+    "title": "Screenshot: Plaid billing documentation describing its pricing models by product",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/docs/account/billing/, captured 2026-12-09",
+    "alt_guidance": "Plaid billing documentation describing its pricing models by product"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-billing-models-800.jpg",
+    "title": "Screenshot: Plaid billing documentation describing its pricing models by product",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/docs/account/billing/, captured 2026-12-09",
+    "alt_guidance": "Plaid billing documentation describing its pricing models by product"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-product-catalog-1600.jpg",
+    "title": "Screenshot: Plaid pricing page product catalog comparing which products are included on each plan",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/pricing/, captured 2026-12-09",
+    "alt_guidance": "Plaid pricing page product catalog comparing which products are included on each plan"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-product-catalog-800.jpg",
+    "title": "Screenshot: Plaid pricing page product catalog comparing which products are included on each plan",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://plaid.com/pricing/, captured 2026-12-09",
+    "alt_guidance": "Plaid pricing page product catalog comparing which products are included on each plan"
+  },
+  {
+    "path": "/assets/images/posts/plaid-business-model/connect-bank-account-laptop-1600.jpg",
+    "title": "A woman at a kitchen table looking at a laptop screen that asks her to connect a bank account",
+    "use": "Featured image for plaid-business-model",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a kitchen table looking at a laptop screen that asks her to connect a bank account"
+  },
+  {
+    "path": "/assets/images/posts/plaid-business-model/connect-bank-account-laptop-800.jpg",
+    "title": "A woman at a kitchen table looking at a laptop screen that asks her to connect a bank account",
+    "use": "Featured image for plaid-business-model",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A woman at a kitchen table looking at a laptop screen that asks her to connect a bank account"
+  },
+  {
+    "path": "/assets/images/screenshots/visa-10k-2026-payments-volume-1600.jpg",
+    "title": "Screenshot: Visa fiscal 2026 Form 10-K table of nominal payments and cash volume for the U.S., international and Visa total",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Visa fiscal 2026 Form 10-K table of nominal payments and cash volume for the U.S., international and Visa total"
+  },
+  {
+    "path": "/assets/images/screenshots/visa-10k-2026-payments-volume-800.jpg",
+    "title": "Screenshot: Visa fiscal 2026 Form 10-K table of nominal payments and cash volume for the U.S., international and Visa total",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Visa fiscal 2026 Form 10-K table of nominal payments and cash volume for the U.S., international and Visa total"
+  },
+  {
+    "path": "/assets/images/screenshots/visa-10k-2026-processed-transactions-1600.jpg",
+    "title": "Screenshot: Visa fiscal 2026 Form 10-K table showing 281,331 million processed transactions and net revenue by region",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Visa fiscal 2026 Form 10-K table showing 281,331 million processed transactions and net revenue by region"
+  },
+  {
+    "path": "/assets/images/screenshots/visa-10k-2026-processed-transactions-800.jpg",
+    "title": "Screenshot: Visa fiscal 2026 Form 10-K table showing 281,331 million processed transactions and net revenue by region",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of SEC EDGAR filing https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm, captured 2026-12-09",
+    "alt_guidance": "Visa fiscal 2026 Form 10-K table showing 281,331 million processed transactions and net revenue by region"
+  },
+  {
+    "path": "/assets/images/posts/payment-processing-statistics/card-terminal-and-receipt-1600.jpg",
+    "title": "A card payment terminal on a cafe counter beside a printed receipt, a notebook, a calculator and a coffee cup",
+    "use": "Featured image for payment-processing-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A card payment terminal on a cafe counter beside a printed receipt, a notebook, a calculator and a coffee cup"
+  },
+  {
+    "path": "/assets/images/posts/payment-processing-statistics/card-terminal-and-receipt-800.jpg",
+    "title": "A card payment terminal on a cafe counter beside a printed receipt, a notebook, a calculator and a coffee cup",
+    "use": "Featured image for payment-processing-statistics",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "FinLoom Files, supplied by the site owner 2026-12-14 (AI-generated editorial image)",
+    "alt_guidance": "A card payment terminal on a cafe counter beside a printed receipt, a notebook, a calculator and a coffee cup"
+  },
+  {
+    "path": "/assets/images/screenshots/richmond-fed-fednow-rtp-table-1600.jpg",
+    "title": "Screenshot: Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28, captured 2026-12-09",
+    "alt_guidance": "Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/richmond-fed-fednow-rtp-table-800.jpg",
+    "title": "Screenshot: Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28, captured 2026-12-09",
+    "alt_guidance": "Richmond Fed Economic Brief Table 1 comparing FedNow and RTP member banks and credit unions and their share of U.S. institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/clearing-house-rtp-q3-2026-volume-1600.jpg",
+    "title": "Screenshot: The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.theclearinghouse.org/payment-systems/rtp, captured 2026-12-09",
+    "alt_guidance": "The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/clearing-house-rtp-q3-2026-volume-800.jpg",
+    "title": "Screenshot: The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied editorial screenshot of public page https://www.theclearinghouse.org/payment-systems/rtp, captured 2026-12-09",
+    "alt_guidance": "The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026"
   }
 ]

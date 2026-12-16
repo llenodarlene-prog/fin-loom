@@ -1,0 +1,410 @@
+{
+  "tracker_id": "Blog:S103",
+  "status": "verified",
+  "research_question": "What do Stripe and Square charge a U.S. merchant at different ticket sizes and payment channels?",
+  "research_brief": {
+    "purpose": "Compare published U.S. Stripe and Square rates with worked, labeled calculations.",
+    "audience": "U.S. small business owners choosing a card processor.",
+    "publication_year": "2026",
+    "data_period": "Provider pricing pages captured December 9, 2026 and rechecked December 15, 2026.",
+    "scope_limitations": "Base published rates only; excludes international, dispute, hardware and negotiated pricing. Examples are calculations, not quotes."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "stripe vs square",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "stripe vs square",
+        "type": "short-tail",
+        "volume": 2900,
+        "difficulty": 20,
+        "cpc": 16.81,
+        "intent": "Commercial",
+        "ranking_url": "https://www.reddit.com/r/SaaS/comments/1nww0x6/stripe_vs_square_vs_other_for_saas_that_allows/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stripe vs square fees",
+        "type": "commercial",
+        "volume": 480,
+        "difficulty": 27,
+        "cpc": 14.64,
+        "intent": "Commercial",
+        "ranking_url": "https://tipalti.com/blog/best-online-payment-software/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stripe vs square for small business",
+        "type": "long-tail",
+        "volume": 140,
+        "difficulty": 29,
+        "cpc": 16.05,
+        "intent": "Commercial",
+        "ranking_url": "https://kinsta.com/blog/stripe-vs-square/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stripe vs square processing fees",
+        "type": "problem",
+        "volume": 20,
+        "difficulty": 25,
+        "cpc": 23.11,
+        "intent": "Commercial",
+        "ranking_url": "https://synder.com/blog/square-vs-stripe/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stripe vs square for online payments",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 22,
+        "cpc": 14.01,
+        "intent": "Commercial",
+        "ranking_url": "https://wpforms.com/stripe-vs-square/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://stripe.com/pricing",
+      "title": "Stripe Pricing and Fees",
+      "publisher": "Stripe",
+      "source_type": "Provider pricing page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "U.S. domestic card and Terminal rates",
+      "method": "Fetched with curl and read as text; owner screenshot captured 2026-12-09.",
+      "limitations": "Rates can change; international surcharges not modeled.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "title": "What are Square's fees?",
+      "publisher": "Square",
+      "source_type": "Provider help article",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Square Free, Plus and Premium processing fees by channel",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "U.S. rates only.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://squareup.com/us/en/pricing",
+      "title": "Square Processing Fees, Plans, and Software Pricing",
+      "publisher": "Square",
+      "source_type": "Provider pricing page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Plan prices and processing fees",
+      "method": "Fetched with curl; owner screenshot captured 2026-12-09.",
+      "limitations": "U.S. rates only.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Stripe 2.9% + $0.30 domestic cards online; 2.7% + $0.05 Terminal",
+      "source_url": "https://stripe.com/pricing",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. merchants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Percent plus fixed fee",
+      "method": "Read from the publisher page",
+      "limitations": "Published base rates; plans and extra charges vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Square Free 2.6% + 15c in person; 3.3% + 30c online; 2.9% + 30c API",
+      "source_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. merchants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Percent plus fixed fee",
+      "method": "Read from the publisher page",
+      "limitations": "Published base rates; plans and extra charges vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Square Plus $49/mo, Premium $149/mo per location",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. merchants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per month",
+      "method": "Read from the publisher page",
+      "limitations": "Published base rates; plans and extra charges vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Stripe vs Square vs Other for SaaS",
+      "url": "https://www.reddit.com/r/SaaS/comments/1nww0x6/stripe_vs_square_vs_other_for_saas_that_allows/",
+      "publisher": "reddit.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "stripe vs square"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and lists headline rates.",
+      "gaps": "Few separate Square's online, invoice and API rates or show fees by ticket size and plan break-even."
+    },
+    {
+      "title": "Stripe vs. Square vs. Paypal",
+      "url": "https://tipalti.com/blog/best-online-payment-software/",
+      "publisher": "tipalti.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "stripe vs square"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and lists headline rates.",
+      "gaps": "Few separate Square's online, invoice and API rates or show fees by ticket size and plan break-even."
+    },
+    {
+      "title": "Stripe vs Square: Which one to choose",
+      "url": "https://synder.com/blog/square-vs-stripe/",
+      "publisher": "synder.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "stripe vs square"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and lists headline rates.",
+      "gaps": "Few separate Square's online, invoice and API rates or show fees by ticket size and plan break-even."
+    },
+    {
+      "title": "Stripe vs Square: Which Payment Gateway",
+      "url": "https://kinsta.com/blog/stripe-vs-square/",
+      "publisher": "kinsta.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "stripe vs square"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and lists headline rates.",
+      "gaps": "Few separate Square's online, invoice and API rates or show fees by ticket size and plan break-even."
+    },
+    {
+      "title": "Stripe vs. Square for Small Business",
+      "url": "https://wpforms.com/stripe-vs-square/",
+      "publisher": "wpforms.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "stripe vs square"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and lists headline rates.",
+      "gaps": "Few separate Square's online, invoice and API rates or show fees by ticket size and plan break-even."
+    }
+  ],
+  "content_gaps": [
+    "Fees by ticket size and channel",
+    "Square plan break-even",
+    "ACH alternative cost",
+    "Monthly cost model"
+  ],
+  "value_add": [
+    "Audited six-ticket fee table",
+    "Plan break-even calculation",
+    "Three provider screenshots"
+  ],
+  "plan": {
+    "reader_title": "\"Stripe vs Square Fees in 2026: What a Merchant Pays at Different Ticket Sizes\"",
+    "seo_title": "\"Stripe vs Square Fees: What Merchants Pay per Sale in 2026\"",
+    "meta_description": "\"Stripe vs Square compared with published U.S. rates: worked fees at $10 to $1,000 tickets, in-person vs online pricing, paid plans and costs a rate table leaves out.\"",
+    "slug": "/payments/stripe-vs-square/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "square vs stripe",
+      "stripe vs square fees",
+      "square processing fees",
+      "stripe processing fees"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Stripe vs Square: Published U.S. Rates",
+      "Worked Fees at Six Ticket Sizes",
+      "Why Payment Channel Comes Before Price",
+      "Fixed Fees and the Small-Ticket Problem",
+      "When Square's Paid Plans Pay Off",
+      "Build a Monthly Cost Model",
+      "Costs a Rate Table Leaves Out",
+      "How Fees Affect Profit per Sale",
+      "Three Merchant Scenarios",
+      "Alternatives to Card Payments",
+      "A Seven-Step Checklist Before You Choose",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Stripe pricing: online and Terminal rates",
+      "Square help article: plan-by-plan rates",
+      "Square pricing: plan fees"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Stripe and Square screenshots",
+      "FinLoom fee calculation table"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/fednow-vs-rtp/",
+      "/payments/ach-vs-wire-transfer/"
+    ],
+    "external_link_opportunities": [
+      "https://stripe.com/pricing",
+      "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "https://squareup.com/us/en/pricing"
+    ],
+    "excluded_claims": [
+      "Unverified conversion and approval-rate claims removed",
+      "UK, Canada and Australia rates not covered"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Stripe 2.9% + $0.30 domestic cards",
+      "source_url": "https://stripe.com/pricing",
+      "verified": true
+    },
+    {
+      "statement": "Square Free 2.6% + 15c in person, 3.3% + 30c online",
+      "source_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Stripe and Square pages fetched 2026-12-15; all owner draft rates and the audited fee table matched. Added Stripe Terminal, Square Plus/Premium and ACH rates from the same pages.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Stripe and Square pages fetched 2026-12-15; all owner draft rates and the audited fee table matched. Added Stripe Terminal, Square Plus/Premium and ACH rates from the same pages.",
+    "pending": "Owner sign-off."
+  }
+}

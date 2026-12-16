@@ -1800,6 +1800,186 @@
       "scheduled_publish": "2026-12-05",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S102",
+      "working_title": "\"FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models\"",
+      "primary_keyword": "fednow vs rtp",
+      "secondary_keywords": "rtp vs fednow; fednow vs rtp comparison; instant payments; real-time payments network",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/fednow-vs-rtp/",
+      "seo_title": "\"FedNow vs RTP: How the Two Instant Payment Rails Differ\"",
+      "meta_description": "\"FedNow vs RTP compared with 2026 data: who runs each rail, how settlement and liquidity work, how many institutions joined, and how much money each one moves.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-16",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S103",
+      "working_title": "\"Stripe vs Square Fees in 2026: What a Merchant Pays at Different Ticket Sizes\"",
+      "primary_keyword": "stripe vs square",
+      "secondary_keywords": "square vs stripe; stripe vs square fees; square processing fees; stripe processing fees",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/stripe-vs-square/",
+      "seo_title": "\"Stripe vs Square Fees: What Merchants Pay per Sale in 2026\"",
+      "meta_description": "\"Stripe vs Square compared with published U.S. rates: worked fees at $10 to $1,000 tickets, in-person vs online pricing, paid plans and costs a rate table leaves out.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-17",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S104",
+      "working_title": "\"USDC vs USDT: Reserve Reporting, Direct Redemption and Holder Risk\"",
+      "primary_keyword": "usdc vs usdt",
+      "secondary_keywords": "usdt vs usdc; usdc reserves; tether reserves; stablecoin redemption",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/usdc-vs-usdt/",
+      "seo_title": "\"USDC vs USDT: Reserves, Redemption Rules and Holder Risk\"",
+      "meta_description": "\"USDC vs USDT compared from each issuer's disclosures: reserve size and mix, who can redeem directly, Tether's fees, and the risks a holder still carries.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-18",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S105",
+      "working_title": "\"Stablecoin Statistics in 2026: Supply, Reserves and Transactions Are Not Adoption\"",
+      "primary_keyword": "stablecoin statistics",
+      "secondary_keywords": "stablecoin market cap; stablecoin supply; usdt supply; usdc circulation",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/stablecoin-statistics/",
+      "seo_title": "\"Stablecoin Statistics 2026: Supply, Reserves and Transfers\"",
+      "meta_description": "\"Stablecoin statistics explained with dated Circle and Tether figures: why supply, reserves and on-chain transfers measure different things, and how to read them.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-19",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S106",
+      "working_title": "\"Tokenized Treasury Funds: What Investors Own, How Yield Works and Where Liquidity Can Fail\"",
+      "primary_keyword": "tokenized treasury funds",
+      "secondary_keywords": "tokenized treasuries; tokenized money market fund; benji token; tokenized securities",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/tokenized-treasury-funds/",
+      "seo_title": "\"Tokenized Treasury Funds: What You Own and How Yield Works\"",
+      "meta_description": "\"Tokenized Treasury funds explained with the SEC's 2026 staff statement and the BENJI fund: what a token represents, how yield accrues and where liquidity stalls.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-20",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S107",
+      "working_title": "\"529 Plan vs Custodial Account: Ownership, Tax Benefits and Financial Aid Trade-Offs\"",
+      "primary_keyword": "529 plan vs custodial account",
+      "secondary_keywords": "529 vs utma; 529 vs ugma; custodial account for kids; 529 to roth ira rollover",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/529-plan-vs-custodial-account/",
+      "seo_title": "\"529 Plan vs Custodial Account: Control, Taxes and Aid\"",
+      "meta_description": "\"529 plan vs custodial account compared with IRS and SEC sources: who owns the money, how qualified withdrawals are taxed, the Roth rollover and aid questions.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-21",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S108",
+      "working_title": "\"Chime Business Model: How Chime Makes Money From Payments and Bank Partners\"",
+      "primary_keyword": "chime business model",
+      "secondary_keywords": "how does chime make money; chime revenue; chime interchange; is chime a bank",
+      "cluster": "Money and Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/chime-business-model/",
+      "seo_title": "\"Chime Business Model: How Chime Makes Money in 2026\"",
+      "meta_description": "\"The Chime business model explained from its SEC filings: 2025 payments and platform revenue, the role of its two partner banks, active members and the risks behind it.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-22",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S109",
+      "working_title": "\"Embedded Finance vs Banking as a Service: Who Owns the Customer and the Risk?\"",
+      "primary_keyword": "embedded finance vs banking as a service",
+      "secondary_keywords": "embedded finance vs baas; banking as a service; baas bank partner; pass-through deposit insurance",
+      "cluster": "Money and Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/embedded-finance-vs-baas/",
+      "seo_title": "\"Embedded Finance vs Banking as a Service: Who Holds Risk\"",
+      "meta_description": "\"Embedded finance vs banking as a service explained with the 2024 joint statement from U.S. bank regulators: who holds deposits, keeps the ledger and carries the risk.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-23",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S110",
+      "working_title": "\"Plaid Business Model: Who Pays for Financial Data Connections?\"",
+      "primary_keyword": "plaid business model",
+      "secondary_keywords": "how does plaid make money; plaid pricing; plaid fees; is plaid free",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/plaid-business-model/",
+      "seo_title": "\"Plaid Business Model: How Plaid Makes Money From Apps\"",
+      "meta_description": "\"The Plaid business model explained from Plaid's pricing and billing docs: who pays, its four plans, and its one-time, subscription and per-request fees.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-24",
+      "min_words": 2500,
+      "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S111",
+      "working_title": "\"Payment Processing Statistics: Why Volume, Transactions and Fees Tell Different Stories\"",
+      "primary_keyword": "payment processing statistics",
+      "secondary_keywords": "visa payments volume; card transaction statistics; visa processed transactions; payment processing fees",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/payment-processing-statistics/",
+      "seo_title": "\"Payment Processing Statistics: Volume, Transactions, Fees\"",
+      "meta_description": "\"Payment processing statistics explained with Visa's fiscal 2026 filing: $15.3 trillion of volume, 281 billion transactions, and why revenue is far smaller.\"",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied draft (Batch 6); final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-25",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -1851,7 +2031,10 @@
       "primary_silo_hub": "/crypto/",
       "approved_outbound_targets": [
         "/crypto/crypto-airdrop-risk/",
-        "/crypto/crypto-analytics-tools/"
+        "/crypto/crypto-analytics-tools/",
+        "/crypto/stablecoin-statistics/",
+        "/crypto/tokenized-treasury-funds/",
+        "/crypto/usdc-vs-usdt/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -1862,7 +2045,8 @@
       "url_slug": "/fintech/dao-governance/",
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
-        "/crypto/crypto-custody/"
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -1874,6 +2058,7 @@
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
         "/investing/401k-match-statistics/",
+        "/investing/529-plan-vs-custodial-account/",
         "/investing/best-etfs-for-roth-ira/",
         "/investing/best-investment-apps/",
         "/investing/best-sp500-index-funds/",
@@ -1947,9 +2132,11 @@
         "/money-banking/best-hsa-accounts/",
         "/money-banking/cd-ladder/",
         "/money-banking/checking-vs-savings-account/",
+        "/money-banking/chime-business-model/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/credit-card-delinquency-rate-statistics/",
         "/money-banking/credit-union-vs-bank/",
+        "/money-banking/embedded-finance-vs-baas/",
         "/money-banking/emergency-fund-calculator/",
         "/money-banking/fdic-vs-sipc/",
         "/money-banking/high-yield-savings-account-vs-cd/",
@@ -1997,7 +2184,11 @@
         "/money-banking/identity-theft-statistics/",
         "/payments/ach-vs-wire-transfer/",
         "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/fednow-vs-rtp/",
         "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/payment-processing-statistics/",
+        "/payments/plaid-business-model/",
+        "/payments/stripe-vs-square/",
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/"
       ],
@@ -2310,7 +2501,7 @@
       "url_slug": "/payments/ach-vs-wire-transfer/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/how-long-does-a-wire-transfer-take/",
+        "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/",
         "/payments/what-is-a-wire-transfer/"
       ],
@@ -2869,6 +3060,7 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/money-banking/cd-interest-calculator/",
+        "/money-banking/chime-business-model/",
         "/money-banking/money-market-account-vs-money-market-fund/",
         "/money-banking/saving-vs-investing/"
       ],
@@ -3041,6 +3233,7 @@
       "url_slug": "/money-banking/treasury-bills-vs-cd/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
+        "/crypto/tokenized-treasury-funds/",
         "/investing/treasury-bill-calculator/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/saving-vs-investing/"
@@ -3120,6 +3313,7 @@
       "url_slug": "/investing/brokerage-account-vs-roth-ira/",
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
+        "/investing/529-plan-vs-custodial-account/",
         "/investing/capital-gains-tax-calculator/",
         "/investing/crypto-vs-stocks/",
         "/investing/roth-401k-vs-traditional-401k/"
@@ -3204,6 +3398,137 @@
         "/money-banking/statement-balance-vs-current-balance/",
         "/payments/ach-vs-wire-transfer/",
         "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S102",
+      "url_slug": "/payments/fednow-vs-rtp/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/paypal-statistics/",
+        "/payments/stripe-vs-square/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S103",
+      "url_slug": "/payments/stripe-vs-square/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/ach-vs-wire-transfer/",
+        "/payments/fednow-vs-rtp/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S104",
+      "url_slug": "/crypto/usdc-vs-usdt/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-airdrop-risk/",
+        "/crypto/crypto-custody/",
+        "/crypto/stablecoin-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S105",
+      "url_slug": "/crypto/stablecoin-statistics/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-analytics-tools/",
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S106",
+      "url_slug": "/crypto/tokenized-treasury-funds/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-custody/",
+        "/crypto/usdc-vs-usdt/",
+        "/money-banking/treasury-bills-vs-cd/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S107",
+      "url_slug": "/investing/529-plan-vs-custodial-account/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/brokerage-account-vs-roth-ira/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/investment-growth-calculator/",
+        "/investing/roth-ira-vs-traditional-ira/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S108",
+      "url_slug": "/money-banking/chime-business-model/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/checking-vs-savings-account/",
+        "/money-banking/embedded-finance-vs-baas/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S109",
+      "url_slug": "/money-banking/embedded-finance-vs-baas/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/chime-business-model/",
+        "/money-banking/saving-vs-investing/",
+        "/payments/plaid-business-model/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S110",
+      "url_slug": "/payments/plaid-business-model/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/money-banking/embedded-finance-vs-baas/",
+        "/payments/payment-processing-statistics/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S111",
+      "url_slug": "/payments/payment-processing-statistics/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/paypal-statistics/",
+        "/payments/plaid-business-model/",
+        "/payments/stripe-vs-square/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"

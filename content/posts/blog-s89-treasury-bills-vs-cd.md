@@ -10,7 +10,7 @@ tracker_id: Blog:S89
 primary_keyword: treasury bills vs cd
 secondary_keywords: t bills vs cds; treasury bill rates; cd rates 2026; t bill state tax
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cpi-vs-ppi-vs-pce/; /investing/treasury-bill-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cpi-vs-ppi-vs-pce/; /investing/treasury-bill-calculator/; /crypto/tokenized-treasury-funds/
 research_record: content/research/blog-s89.json
 image: /assets/images/posts/treasury-bills-vs-cd/treasury-bill-cd-certificates-1600.jpg
 image_alt: Two certificates on a desk, one from the U.S. Treasury and one from a bank
@@ -155,7 +155,7 @@ A CD usually carries an early withdrawal penalty. The size of the penalty depend
 
 Brokered CDs sit in between. They are bought through a brokerage, and instead of paying a penalty, you can try to sell them on the secondary market. Like a bill sold early, the price depends on market rates, and there may be no buyer at a good price.
 
-Bills held at a brokerage can be sold during market hours. For savers who value quick access, where the bill is held is part of the decision.
+Bills held at a brokerage can be sold during market hours. For savers who value quick access, [where the bill is held](/crypto/tokenized-treasury-funds/) is part of the decision.
 
 ### Matching the Term to the Need
 

@@ -1,0 +1,407 @@
+{
+  "tracker_id": "Blog:S105",
+  "status": "verified",
+  "research_question": "How should readers interpret stablecoin supply, reserve and transfer statistics?",
+  "research_brief": {
+    "purpose": "Explain stablecoin measures with dated issuer figures and show why transfers and addresses overstate adoption.",
+    "audience": "Readers following stablecoin market data.",
+    "publication_year": "2026",
+    "data_period": "Circle reserves as of December 3, 2026; Tether attestation as of September 30, 2026.",
+    "scope_limitations": "Issuer-reported figures on different dates; no third-party on-chain dataset used; worked examples are hypothetical."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "stablecoin statistics",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "stablecoin statistics",
+        "type": "short-tail",
+        "volume": 20,
+        "difficulty": 34,
+        "cpc": 4.49,
+        "intent": "Informational",
+        "ranking_url": "https://www.circle.com/transparency",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stablecoin market cap",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.circle.com/transparency",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "usdc circulation",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.circle.com/transparency",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "stablecoin transfer volume misleading",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.circle.com/transparency",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how much usdt is in circulation",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 34,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.circle.com/transparency",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.circle.com/transparency",
+      "title": "Transparency and Stability",
+      "publisher": "Circle",
+      "source_type": "Issuer reserve page",
+      "year": "2026",
+      "published_at": "2026-12-03",
+      "scope": "USDC circulation, reserves, issuance and redemption",
+      "method": "Owner screenshot captured 2026-12-09; page text fetched 2026-12-15.",
+      "limitations": "Weekly snapshot.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "title": "Tether Q3 2026 attestation announcement",
+      "publisher": "Tether",
+      "source_type": "Issuer announcement",
+      "year": "2026",
+      "published_at": "2026-10-30",
+      "scope": "Issuance, assets, liabilities, profit, T-bills",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Management assertion summarized by issuer.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.circle.com/legal/usdc-terms",
+      "title": "USDC Terms",
+      "publisher": "Circle",
+      "source_type": "Issuer terms",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Redemption and reserves",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Terms can change.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "USDC $67.2B circulation, $67.5B reserves, Dec 3, 2026",
+      "source_url": "https://www.circle.com/transparency",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Stablecoin issuers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "USDC 30-day issued $58.0B, redeemed $60.2B to Dec 3, 2026",
+      "source_url": "https://www.circle.com/transparency",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Stablecoin issuers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "USDT ~ $184B issued; $191.5B reserves; $7.95B excess, Sept 30, 2026",
+      "source_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Stablecoin issuers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from the issuer page",
+      "limitations": "Issuer-reported dated snapshot.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Circle Transparency",
+      "url": "https://www.circle.com/transparency",
+      "publisher": "circle.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from Ubersuggest"
+      ],
+      "coverage": [
+        "stablecoin statistics"
+      ],
+      "sources": [
+        "Not reviewed beyond the listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or data provider"
+      ],
+      "covered_well": "Publishes headline supply or reserve figures.",
+      "gaps": "Rarely separates stocks from flows or explains why transfers and addresses overstate adoption."
+    },
+    {
+      "title": "Tether Transparency",
+      "url": "https://tether.to/en/transparency/",
+      "publisher": "tether.to",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from Ubersuggest"
+      ],
+      "coverage": [
+        "stablecoin statistics"
+      ],
+      "sources": [
+        "Not reviewed beyond the listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or data provider"
+      ],
+      "covered_well": "Publishes headline supply or reserve figures.",
+      "gaps": "Rarely separates stocks from flows or explains why transfers and addresses overstate adoption."
+    },
+    {
+      "title": "Tether Q3 2026 announcement",
+      "url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "publisher": "tether.io",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from Ubersuggest"
+      ],
+      "coverage": [
+        "stablecoin statistics"
+      ],
+      "sources": [
+        "Not reviewed beyond the listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or data provider"
+      ],
+      "covered_well": "Publishes headline supply or reserve figures.",
+      "gaps": "Rarely separates stocks from flows or explains why transfers and addresses overstate adoption."
+    },
+    {
+      "title": "USDC Terms",
+      "url": "https://www.circle.com/legal/usdc-terms",
+      "publisher": "circle.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from Ubersuggest"
+      ],
+      "coverage": [
+        "stablecoin statistics"
+      ],
+      "sources": [
+        "Not reviewed beyond the listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or data provider"
+      ],
+      "covered_well": "Publishes headline supply or reserve figures.",
+      "gaps": "Rarely separates stocks from flows or explains why transfers and addresses overstate adoption."
+    },
+    {
+      "title": "Tether fees",
+      "url": "https://tether.to/en/fees/",
+      "publisher": "tether.to",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from Ubersuggest"
+      ],
+      "coverage": [
+        "stablecoin statistics"
+      ],
+      "sources": [
+        "Not reviewed beyond the listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or data provider"
+      ],
+      "covered_well": "Publishes headline supply or reserve figures.",
+      "gaps": "Rarely separates stocks from flows or explains why transfers and addresses overstate adoption."
+    }
+  ],
+  "content_gaps": [
+    "Stock versus flow distinction",
+    "Transfer double counting",
+    "Address versus user counts",
+    "Native versus bridged supply"
+  ],
+  "value_add": [
+    "Dated issuer table",
+    "Coverage ratios with caveats",
+    "Worked interpretation exercises"
+  ],
+  "plan": {
+    "reader_title": "\"Stablecoin Statistics in 2026: Supply, Reserves and Transactions Are Not Adoption\"",
+    "seo_title": "\"Stablecoin Statistics 2026: Supply, Reserves and Transfers\"",
+    "meta_description": "\"Stablecoin statistics explained with dated Circle and Tether figures: why supply, reserves and on-chain transfers measure different things, and how to read them.\"",
+    "slug": "/crypto/stablecoin-statistics/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "stablecoin market cap",
+      "stablecoin supply",
+      "usdt supply",
+      "usdc circulation"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Stablecoin Statistics at a Glance",
+      "Three Measures That Are Easy to Mix Up",
+      "What the Issuers Report",
+      "Reading Reserve Coverage Carefully",
+      "Why Transfer Volume Overstates Payments",
+      "Why Address Counts Are Not User Counts",
+      "Issuer Supply Versus On-Chain Supply",
+      "Three Worked Interpretation Exercises",
+      "Stablecoin Risk Has Several Layers",
+      "A Better Way to Track Stablecoins",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Circle reserves page: Dec 3 figures and flows",
+      "Tether Q3 announcement: issuance, reserves, profit"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Circle and Tether screenshots"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/usdc-vs-usdt/",
+      "/crypto/crypto-analytics-tools/"
+    ],
+    "external_link_opportunities": [
+      "https://www.circle.com/transparency",
+      "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "https://www.circle.com/legal/usdc-terms"
+    ],
+    "excluded_claims": [
+      "Draft's Sept 30 Circle figures ($73.879B circulation, $73.957B reserves) removed: not in the supplied evidence and not verifiable",
+      "No third-party transfer volume totals quoted"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "USDC $67.2B in circulation as of Dec 3, 2026",
+      "source_url": "https://www.circle.com/transparency",
+      "verified": true
+    },
+    {
+      "statement": "Tether $191.5B reserve assets as of Sept 30, 2026",
+      "source_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Tether Q3 page fetched 2026-12-15 and matched; Circle Dec 3 figures read from owner screenshot. Unverifiable Sept 30 Circle figures removed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Tether Q3 page fetched 2026-12-15 and matched; Circle Dec 3 figures read from owner screenshot. Unverifiable Sept 30 Circle figures removed.",
+    "pending": "Owner sign-off."
+  }
+}
