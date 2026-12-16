@@ -480,6 +480,20 @@
           "icon": "coins",
           "text": "Turn gas used and gwei prices into a fee in ETH and dollars.",
           "published": "2026-12-09"
+        },
+        {
+          "title": "529 vs Custodial Account Calculator",
+          "url": "/investing/529-calculator/",
+          "icon": "pig-money",
+          "text": "Project a 529 balance and compare it with a custodial account after tax on the gain.",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "USDT Redemption Fee Calculator",
+          "url": "/crypto/usdt-redemption-fee-calculator/",
+          "icon": "coins",
+          "text": "Work out Tether's direct redemption fee and compare it with selling on an exchange.",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -538,6 +552,20 @@
           "icon": "receipt-tax",
           "text": "See how much of your Social Security benefits are taxable under the IRS formula.",
           "published": "2026-12-08"
+        },
+        {
+          "title": "Stripe vs Square Fee Calculator",
+          "url": "/payments/stripe-vs-square-fee-calculator/",
+          "icon": "credit-card",
+          "text": "Compare a month of in-person and online card fees across Stripe and Square plans.",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "FedNow Fee Calculator",
+          "url": "/payments/fednow-fee-calculator/",
+          "icon": "building-bank",
+          "text": "Estimate a bank's monthly FedNow fees under the Federal Reserve's 2026 fee schedule.",
+          "published": "2026-12-17"
         }
       ]
     },

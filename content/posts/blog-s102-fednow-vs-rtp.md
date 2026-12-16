@@ -10,7 +10,7 @@ tracker_id: Blog:S102
 primary_keyword: fednow vs rtp
 secondary_keywords: rtp vs fednow; fednow vs rtp comparison; instant payments; real-time payments network
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/stripe-vs-square/
+approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/stripe-vs-square/; /payments/fednow-fee-calculator/
 research_record: content/research/blog-s102.json
 image: /assets/images/posts/fednow-vs-rtp/cafe-checkout-counter-1600.jpg
 image_alt: Customers paying by card and phone at a busy cafe counter while a staff member records orders
@@ -189,7 +189,7 @@ The first check is whether the business's bank, and its customers' or suppliers'
 
 ### Total Cost and Back-Office Work
 
-The network price is not the price a business pays. The Fed's [FedNow 2026 fee schedule](https://www.frbservices.org/resources/service-fees/fednow-2026/) charges banks $0.045 per credit transfer and $0.01 per request for payment, with the first 2,500 credit transfers each month discounted to zero in 2026. Banks and technology vendors often add their own charges on top. Data fields count as well. The Clearing House says RTP messages carry rich ISO 20022 data for real-time reconciliation, and the Richmond Fed notes both rails use commonly accepted messaging standards. Fraud controls, refund handling and reporting tools round out the list. A business that pays gig workers may value reliable weekend payouts more than a small difference in fees.
+The network price is not the price a business pays. The Fed's [FedNow 2026 fee schedule](https://www.frbservices.org/resources/service-fees/fednow-2026/) charges banks [$0.045 per credit transfer](/payments/fednow-fee-calculator/) and $0.01 per request for payment, with the first 2,500 credit transfers each month discounted to zero in 2026. Banks and technology vendors often add their own charges on top. Data fields count as well. The Clearing House says RTP messages carry rich ISO 20022 data for real-time reconciliation, and the Richmond Fed notes both rails use commonly accepted messaging standards. Fraud controls, refund handling and reporting tools round out the list. A business that pays gig workers may value reliable weekend payouts more than a small difference in fees.
 
 ## Frequently Asked Questions
 
