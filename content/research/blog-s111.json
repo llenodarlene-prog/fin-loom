@@ -1,0 +1,408 @@
+{
+  "tracker_id": "Blog:S111",
+  "status": "verified",
+  "research_question": "How should payments volume, processed transactions and revenue be read, using Visa fiscal 2026 data?",
+  "research_brief": {
+    "purpose": "Explain payments measures with Visa's fiscal 2026 Form 10-K.",
+    "audience": "Readers of payments data and small business owners.",
+    "publication_year": "2026",
+    "data_period": "Volume for 12 months ended June 30, 2026; transactions and revenue for fiscal year ended September 30, 2026.",
+    "scope_limitations": "One network; ratios mix periods and are labeled rough FinLoom calculations."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "payment processing statistics",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "payment processing statistics",
+        "type": "short-tail",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "merchant payment processing statistics",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "payment processing fees",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "why card volume is not revenue",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how many transactions does visa process",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "title": "Visa Form 10-K for fiscal 2026",
+      "publisher": "Visa Inc. via SEC EDGAR",
+      "source_type": "Annual report",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Payments and cash volume, processed transactions, net revenue by region",
+      "method": "Owner screenshots captured 2026-12-09 (sec.gov blocks this environment).",
+      "limitations": "Company-reported.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "title": "Visa company facts (XBRL)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "Structured filing data",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Net revenue FY2024 to FY2026",
+      "method": "Fetched JSON with curl 2026-12-15; $45,903M matched the 10-K.",
+      "limitations": "Totals only.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://stripe.com/pricing",
+      "title": "Stripe Pricing and Fees",
+      "publisher": "Stripe",
+      "source_type": "Provider pricing page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "2.9% + $0.30 domestic card rate",
+      "method": "Fetched with curl 2026-12-15.",
+      "limitations": "One provider.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Nominal payments volume $15,338B, 12 months ended June 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Visa network",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD billions",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; periods differ between volume and transactions.",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "281,331M processed transactions, FY ended Sept 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Visa network",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Transactions",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; periods differ between volume and transactions.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Net revenue $45,903M FY2026",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Visa network",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD millions",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; periods differ between volume and transactions.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Visa 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "publisher": "sec.gov",
+      "format": "Primary filing or page",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "payment processing statistics"
+      ],
+      "sources": [
+        "SEC or provider"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing or provider"
+      ],
+      "covered_well": "Reports figures.",
+      "gaps": "Raw sources do not explain why volume, transactions and revenue cannot be mixed."
+    },
+    {
+      "title": "Visa XBRL",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "publisher": "sec.gov",
+      "format": "Primary filing or page",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "payment processing statistics"
+      ],
+      "sources": [
+        "SEC or provider"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing or provider"
+      ],
+      "covered_well": "Reports figures.",
+      "gaps": "Raw sources do not explain why volume, transactions and revenue cannot be mixed."
+    },
+    {
+      "title": "Stripe pricing",
+      "url": "https://stripe.com/pricing",
+      "publisher": "stripe.com",
+      "format": "Primary filing or page",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "payment processing statistics"
+      ],
+      "sources": [
+        "SEC or provider"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing or provider"
+      ],
+      "covered_well": "Reports figures.",
+      "gaps": "Raw sources do not explain why volume, transactions and revenue cannot be mixed."
+    },
+    {
+      "title": "FinLoom PayPal statistics",
+      "url": "https://finloom.org/payments/paypal-statistics/",
+      "publisher": "finloom.org",
+      "format": "Primary filing or page",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "payment processing statistics"
+      ],
+      "sources": [
+        "SEC or provider"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing or provider"
+      ],
+      "covered_well": "Reports figures.",
+      "gaps": "Raw sources do not explain why volume, transactions and revenue cannot be mixed."
+    },
+    {
+      "title": "FinLoom Stripe vs Square",
+      "url": "https://finloom.org/payments/stripe-vs-square/",
+      "publisher": "finloom.org",
+      "format": "Primary filing or page",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "payment processing statistics"
+      ],
+      "sources": [
+        "SEC or provider"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing or provider"
+      ],
+      "covered_well": "Reports figures.",
+      "gaps": "Raw sources do not explain why volume, transactions and revenue cannot be mixed."
+    }
+  ],
+  "content_gaps": [
+    "Volume versus revenue",
+    "Different reporting periods",
+    "Fee components",
+    "Source hierarchy"
+  ],
+  "value_add": [
+    "Revenue share and per-transaction math",
+    "Card type and region breakdown",
+    "Two filing screenshots"
+  ],
+  "plan": {
+    "reader_title": "\"Payment Processing Statistics: Why Volume, Transactions and Fees Tell Different Stories\"",
+    "seo_title": "\"Payment Processing Statistics: Volume, Transactions, Fees\"",
+    "meta_description": "\"Payment processing statistics explained with Visa's fiscal 2026 filing: $15.3 trillion of volume, 281 billion transactions, and why revenue is far smaller.\"",
+    "slug": "/payments/payment-processing-statistics/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "visa payments volume",
+      "card transaction statistics",
+      "visa processed transactions",
+      "payment processing fees"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Payment Processing Statistics at a Glance",
+      "Three Measures That Are Easy to Confuse",
+      "Where Visa's Volume Comes From",
+      "Why Volume and Revenue Are Not the Same",
+      "The Merchant's Fee Has Several Parts",
+      "The Ticket-Size Effect",
+      "Common Mistakes With Payments Data",
+      "A Source Hierarchy for Payments Statistics",
+      "How to Build a Useful Payments Benchmark",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "10-K volume table, definitions and footnotes",
+      "10-K processed transactions and net revenue",
+      "XBRL revenue cross-check"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Two Visa filing screenshots"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/stripe-vs-square/",
+      "/payments/plaid-business-model/"
+    ],
+    "external_link_opportunities": [
+      "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "https://stripe.com/pricing"
+    ],
+    "excluded_claims": [
+      "Draft's $15.7 trillion payments volume corrected to $15.3 trillion ($15,338 billion) per the filing table",
+      "Draft's 355 billion Visa-branded transactions removed: not in the captured filing pages",
+      "Draft's $18 trillion rounded total replaced with exact $17,920 billion"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Visa payments volume $15.3T, 12 months ended June 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "verified": true
+    },
+    {
+      "statement": "Visa net revenue $45.9B FY2026",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Visa figures read from owner 10-K screenshots; net revenue cross-checked with SEC XBRL. Draft volume figure corrected and an uncaptured transaction count removed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Visa figures read from owner 10-K screenshots; net revenue cross-checked with SEC XBRL. Draft volume figure corrected and an uncaptured transaction count removed.",
+    "pending": "Owner sign-off."
+  }
+}

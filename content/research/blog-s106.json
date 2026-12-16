@@ -1,0 +1,390 @@
+{
+  "tracker_id": "Blog:S106",
+  "status": "verified",
+  "research_question": "What does an investor own in a tokenized Treasury fund, and how do yield and liquidity work?",
+  "research_brief": {
+    "purpose": "Explain tokenized fund structures using the SEC staff taxonomy and the BENJI example.",
+    "audience": "Investors and readers evaluating tokenized money market and Treasury products.",
+    "publication_year": "2026",
+    "data_period": "SEC staff statement of January 28, 2026; BENJI page retrieved December 9 and 15, 2026.",
+    "scope_limitations": "One issuer example; no yields quoted; staff statement is not a rule; prospectus not reviewed."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "tokenized treasury funds",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "tokenized treasury funds",
+        "type": "short-tail",
+        "volume": 20,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://digitalassets.franklintempleton.com/benji/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "tokenized treasury funds and money market funds",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://digitalassets.franklintempleton.com/benji/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "tokenized money market fund",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://digitalassets.franklintempleton.com/benji/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "tokenized treasury redemption risk",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://digitalassets.franklintempleton.com/benji/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what are tokenized treasury funds",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://digitalassets.franklintempleton.com/benji/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "title": "Statement on Tokenized Securities",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "SEC staff statement",
+      "year": "2026",
+      "published_at": "2026-01-28",
+      "scope": "Issuer-sponsored and third-party tokenized securities",
+      "method": "Owner screenshots captured 2026-12-09 (sec.gov blocks this environment).",
+      "limitations": "Staff views; not a rule or approval.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://digitalassets.franklintempleton.com/benji/",
+      "title": "Invest with Benji",
+      "publisher": "Franklin Templeton",
+      "source_type": "Issuer product page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "FOBXX share-token structure, transfer agent, yield accrual, timeline, networks",
+      "method": "Fetched with curl and read as text; owner screenshot captured 2026-12-09.",
+      "limitations": "Marketing page; prospectus governs.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "title": "Treasury Bills",
+      "publisher": "TreasuryDirect",
+      "source_type": "U.S. Treasury page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Direct Treasury bill purchase",
+      "method": "Verified for the FinLoom T-bills vs CD research record.",
+      "limitations": "General description.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "One share of FOBXX equals one BENJI token",
+      "source_url": "https://digitalassets.franklintempleton.com/benji/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Tokenized securities",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Ratio",
+      "method": "Read from the publisher page",
+      "limitations": "Product terms can change; staff views are not rules.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "SEC staff split tokenized securities into issuer-sponsored and third-party categories",
+      "source_url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Tokenized securities",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Classification",
+      "method": "Read from the publisher page",
+      "limitations": "Product terms can change; staff views are not rules.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "SEC statement on tokenized securities",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "publisher": "sec.gov",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level review"
+      ],
+      "coverage": [
+        "tokenized treasury funds"
+      ],
+      "sources": [
+        "Not reviewed beyond the page"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or regulator"
+      ],
+      "covered_well": "Explains a product or rule.",
+      "gaps": "Few separate token transfer from fund redemption or apply the SEC issuer and third-party categories."
+    },
+    {
+      "title": "Invest with Benji",
+      "url": "https://digitalassets.franklintempleton.com/benji/",
+      "publisher": "franklintempleton.com",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level review"
+      ],
+      "coverage": [
+        "tokenized treasury funds"
+      ],
+      "sources": [
+        "Not reviewed beyond the page"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or regulator"
+      ],
+      "covered_well": "Explains a product or rule.",
+      "gaps": "Few separate token transfer from fund redemption or apply the SEC issuer and third-party categories."
+    },
+    {
+      "title": "TreasuryDirect Treasury bills",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "publisher": "treasurydirect.gov",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level review"
+      ],
+      "coverage": [
+        "tokenized treasury funds"
+      ],
+      "sources": [
+        "Not reviewed beyond the page"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or regulator"
+      ],
+      "covered_well": "Explains a product or rule.",
+      "gaps": "Few separate token transfer from fund redemption or apply the SEC issuer and third-party categories."
+    },
+    {
+      "title": "FinLoom USDC vs USDT",
+      "url": "https://finloom.org/crypto/usdc-vs-usdt/",
+      "publisher": "finloom.org",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level review"
+      ],
+      "coverage": [
+        "tokenized treasury funds"
+      ],
+      "sources": [
+        "Not reviewed beyond the page"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or regulator"
+      ],
+      "covered_well": "Explains a product or rule.",
+      "gaps": "Few separate token transfer from fund redemption or apply the SEC issuer and third-party categories."
+    },
+    {
+      "title": "FinLoom crypto custody",
+      "url": "https://finloom.org/crypto/crypto-custody/",
+      "publisher": "finloom.org",
+      "format": "Primary or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level review"
+      ],
+      "coverage": [
+        "tokenized treasury funds"
+      ],
+      "sources": [
+        "Not reviewed beyond the page"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Issuer or regulator"
+      ],
+      "covered_well": "Explains a product or rule.",
+      "gaps": "Few separate token transfer from fund redemption or apply the SEC issuer and third-party categories."
+    }
+  ],
+  "content_gaps": [
+    "Issuer versus third-party structure",
+    "Transfer versus redemption",
+    "Yield accrual mechanics",
+    "Eligibility up front"
+  ],
+  "value_add": [
+    "SEC taxonomy summary",
+    "BENJI worked example",
+    "Five-part evaluation framework"
+  ],
+  "plan": {
+    "reader_title": "\"Tokenized Treasury Funds: What Investors Own, How Yield Works and Where Liquidity Can Fail\"",
+    "seo_title": "\"Tokenized Treasury Funds: What You Own and How Yield Works\"",
+    "meta_description": "\"Tokenized Treasury funds explained with the SEC's 2026 staff statement and the BENJI fund: what a token represents, how yield accrues and where liquidity stalls.\"",
+    "slug": "/crypto/tokenized-treasury-funds/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "tokenized treasuries",
+      "tokenized money market fund",
+      "benji token",
+      "tokenized securities"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Start With the Legal Structure",
+      "Issuer-Sponsored Versus Third-Party Tokens",
+      "A Working Example: Franklin Templeton's BENJI",
+      "Treasury Exposure Is Not a Treasury Guarantee",
+      "How Yield Is Generated and Paid",
+      "Where Liquidity Can Break Down",
+      "Custody, Keys and Transfer Controls",
+      "Who Can Actually Buy These Products",
+      "How Tokenized Funds Differ From Stablecoins",
+      "A Five-Part Evaluation Framework",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "SEC statement: categories and third-party risks",
+      "BENJI page: one share one token, transfer agent, daily yield, timeline"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "SEC and Franklin screenshots"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/usdc-vs-usdt/",
+      "/money-banking/treasury-bills-vs-cd/"
+    ],
+    "external_link_opportunities": [
+      "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "https://digitalassets.franklintempleton.com/benji/",
+      "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"
+    ],
+    "excluded_claims": [
+      "Draft's $1.98B BENJI AUM (Apr 29, 2026) and $211M P2P volume removed: press release loads only in a browser and could not be verified"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "One share of FOBXX equals one BENJI token",
+      "source_url": "https://digitalassets.franklintempleton.com/benji/",
+      "verified": true
+    },
+    {
+      "statement": "SEC staff identify issuer-sponsored and third-party tokenized securities",
+      "source_url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "BENJI page fetched 2026-12-15; SEC statement read from owner screenshots. Unverifiable press-release figures removed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "BENJI page fetched 2026-12-15; SEC statement read from owner screenshots. Unverifiable press-release figures removed.",
+    "pending": "Owner sign-off."
+  }
+}

@@ -10,7 +10,7 @@ tracker_id: Blog:S75
 primary_keyword: high yield savings account vs cd
 secondary_keywords: cd vs high yield savings; cd or high yield savings; savings account vs cd; cd early withdrawal penalty
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/money-market-account-vs-money-market-fund/; /money-banking/cd-interest-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/money-market-account-vs-money-market-fund/; /money-banking/cd-interest-calculator/; /money-banking/chime-business-model/
 research_record: content/research/blog-s75.json
 image: /assets/images/posts/high-yield-savings-account-vs-cd/jars-and-certificate-1600.jpg
 image_alt: A jar of coins and a clasped jar holding a folded certificate in front of a calendar and a laptop with a rising line
@@ -95,7 +95,7 @@ That is well above the 1.76% national 12-month CD average. Treasury bills and no
 
 ### Why the Gap Exists
 
-Banks set deposit rates based on their own funding needs, not only on market yields. A bank with plenty of deposits has little reason to pay up. Online banks that need deposits often pay closer to market rates, which is why the best offers sit far above the national average.
+Banks set deposit rates based on their own funding needs, not only on market yields. A bank with plenty of deposits has little reason to pay up. [Online banks](/money-banking/chime-business-model/) that need deposits often pay closer to market rates, which is why the best offers sit far above the national average.
 
 ### Using Treasuries as a Benchmark
 

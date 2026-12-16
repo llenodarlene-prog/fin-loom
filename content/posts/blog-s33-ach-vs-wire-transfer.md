@@ -10,7 +10,7 @@ tracker_id: Blog:S33
 primary_keyword: ach vs wire transfer
 secondary_keywords: wire transfer vs ACH; ACH transfer vs wire transfer; difference between ACH and wire transfer; ACH vs bank wire
 cluster: Payments
-approved_internal_links: /payments/how-long-does-a-wire-transfer-take/; /payments/paypal-statistics/; /payments/what-is-a-wire-transfer/
+approved_internal_links: /payments/paypal-statistics/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/
 research_record: content/research/blog-s33.json
 image: /assets/images/posts/ach-vs-wire-transfer/ach-batch-vs-wire-transfer-split-1600.jpg
 image_alt: A split desk scene with batched payment cards moving between banks on one side and a fast stream of dollar bills toward a speedometer on the other
@@ -108,7 +108,7 @@ The $5.31 million average is pulled up by large interbank and institutional paym
 
 ## Which Is Faster: ACH or Wire?
 
-A domestic wire can often arrive the same business day when the sender's bank receives the request before its cutoff time. Fedwire itself processes accepted payments in real time during its operating hours. Delays usually come from bank cutoffs, fraud checks, missing details, or weekends and holidays rather than from Fedwire. The detailed timing rules are covered in [how long a wire transfer takes](/payments/how-long-does-a-wire-transfer-take/), including cutoff times and international delays.
+A domestic wire can often arrive the same business day when the sender's bank receives the request before its cutoff time. Fedwire itself processes accepted payments in real time during its operating hours. Delays usually come from bank cutoffs, fraud checks, missing details, or weekends and holidays rather than from Fedwire. The detailed timing rules are covered in how long a wire transfer takes, including cutoff times and international delays.
 
 ### ACH Settlement Windows
 
@@ -223,7 +223,7 @@ For large transfers, wire instructions should be confirmed through a known phone
 
 ## ACH vs Wire Transfer Is Not the Only Choice
 
-U.S. payment options now go beyond ACH and wires. Instant payment systems such as FedNow and RTP, card networks, and fintech apps all move money between accounts. Nacha itself describes ACH, instant payments, cards, and wires as complementary options rather than rivals.
+U.S. payment options now go beyond ACH and wires. Instant payment systems such as [FedNow and RTP](/payments/fednow-vs-rtp/), card networks, and fintech apps all move money between accounts. Nacha itself describes ACH, instant payments, cards, and wires as complementary options rather than rivals.
 
 ### How Digital Payments Fit In
 

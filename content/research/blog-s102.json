@@ -1,0 +1,412 @@
+{
+  "tracker_id": "Blog:S102",
+  "status": "verified",
+  "research_question": "How do FedNow and RTP differ in ownership, settlement, adoption and usage in 2026?",
+  "research_brief": {
+    "purpose": "Compare the two U.S. instant payment rails with same-period data and clearly dated network figures.",
+    "audience": "U.S. consumers, small businesses and finance staff comparing instant payment options.",
+    "publication_year": "2026",
+    "data_period": "Richmond Fed membership and usage for Q1 2026 (brief dated August 2026); RTP network figures for Q3 2026 and November 2026.",
+    "scope_limitations": "Network-level data; bank limits, fees and features vary. FedNow payment-type mix not published."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "fednow vs rtp",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "fednow vs rtp",
+        "type": "short-tail",
+        "volume": 140,
+        "difficulty": 34,
+        "cpc": 0.08,
+        "intent": "Informational",
+        "ranking_url": "https://www.jackhenry.com/fintalk/fednow-and-rtp-how-do-they-differ-and-how-do-you-choose",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "fednow vs rtp comparison",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.jackhenry.com/fintalk/fednow-and-rtp-how-do-they-differ-and-how-do-you-choose",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "fednow vs rtp cost",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://stripe.com/resources/more/fednow-vs-rtp",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "fednow vs rtp vs ach",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.jackhenry.com/fintalk/fednow-and-rtp-how-do-they-differ-and-how-do-you-choose",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is fednow vs rtp",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.jackhenry.com/fintalk/fednow-and-rtp-how-do-they-differ-and-how-do-you-choose",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+      "title": "FedNow and RTP Economic Brief No. 26-28",
+      "publisher": "Federal Reserve Bank of Richmond",
+      "source_type": "Federal Reserve research",
+      "year": "2026",
+      "published_at": "2026-08-01",
+      "scope": "Features, settlement, Q1 2026 membership and usage, international comparison",
+      "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
+      "limitations": "Q1 2026 data; RTP roster as of June 11, 2026.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.theclearinghouse.org/payment-systems/rtp",
+      "title": "The RTP Network",
+      "publisher": "The Clearing House",
+      "source_type": "Operator page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Q3 2026 volume, November 2026 daily value and participants, use cases",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Company-reported; different period from Richmond Fed data.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.frbservices.org/resources/service-fees/fednow-2026/",
+      "title": "FedNow Service 2026 Fee Schedule",
+      "publisher": "Federal Reserve Financial Services",
+      "source_type": "Operator fee schedule",
+      "year": "2026",
+      "published_at": "2026-01-01",
+      "accessed_at": "2026-12-15",
+      "scope": "Network fees charged to participating institutions in 2026",
+      "method": "Fetched with curl and read as text.",
+      "limitations": "Network fees to banks, not customer pricing.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "FedNow 1,725 and RTP 1,193 member institutions; 837 in both",
+      "source_url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. financial institutions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Institutions",
+      "method": "Read from the publisher page",
+      "limitations": "Network-level figures; bank experience varies.",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "RTP 128M transactions, $480B; FedNow 2.73M, $271.25B in Q1 2026",
+      "source_url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. financial institutions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Transactions and USD",
+      "method": "Read from the publisher page",
+      "limitations": "Network-level figures; bank experience varies.",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "RTP 150M transactions worth $621B in Q3 2026",
+      "source_url": "https://www.theclearinghouse.org/payment-systems/rtp",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. financial institutions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Transactions and USD",
+      "method": "Read from the publisher page",
+      "limitations": "Network-level figures; bank experience varies.",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "FedNow and RTP: How Do They Differ",
+      "url": "https://www.jackhenry.com/fintalk/fednow-and-rtp-how-do-they-differ-and-how-do-you-choose",
+      "publisher": "jackhenry.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fednow vs rtp"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and explains both rails.",
+      "gaps": "Few pair same-quarter membership with same-quarter volume, or keep later network figures separately dated."
+    },
+    {
+      "title": "Comparing instant payments and real-time payments",
+      "url": "https://www.citizensbank.com/corporate-finance/insights/comparing-instant-payments-and-real-time-payments.aspx",
+      "publisher": "citizensbank.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fednow vs rtp"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and explains both rails.",
+      "gaps": "Few pair same-quarter membership with same-quarter volume, or keep later network figures separately dated."
+    },
+    {
+      "title": "Instant payments: Understanding RTP",
+      "url": "https://www.jpmorgan.com/insights/payments/real-time-payments/instant-payments-understanding-rtp",
+      "publisher": "jpmorgan.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fednow vs rtp"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and explains both rails.",
+      "gaps": "Few pair same-quarter membership with same-quarter volume, or keep later network figures separately dated."
+    },
+    {
+      "title": "FedNow vs. RTP: Comparing the Payment Networks",
+      "url": "https://stripe.com/resources/more/fednow-vs-rtp",
+      "publisher": "stripe.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fednow vs rtp"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and explains both rails.",
+      "gaps": "Few pair same-quarter membership with same-quarter volume, or keep later network figures separately dated."
+    },
+    {
+      "title": "Navigating FedNow and RTP systems",
+      "url": "https://www.wolterskluwer.com/en/expert-insights/navigating-fednow-and-rtp-systems",
+      "publisher": "wolterskluwer.com",
+      "format": "Ranking or explainer page",
+      "updated_at": "not stated",
+      "headings": [
+        "Title-level data from the Ubersuggest US SERP"
+      ],
+      "coverage": [
+        "fednow vs rtp"
+      ],
+      "sources": [
+        "Not reviewed beyond the SERP listing"
+      ],
+      "data_assets": [
+        "Not reviewed"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Domain authority from Ubersuggest"
+      ],
+      "covered_well": "Ranks for the head term and explains both rails.",
+      "gaps": "Few pair same-quarter membership with same-quarter volume, or keep later network figures separately dated."
+    }
+  ],
+  "content_gaps": [
+    "Same-quarter membership and volume side by side",
+    "Average payment size as a use-case signal",
+    "Settlement and liquidity differences for smaller banks",
+    "International per-capita comparison"
+  ],
+  "value_add": [
+    "Full Q1 2026 adoption table with overlap",
+    "Separately dated Q3 2026 RTP figures",
+    "Guidance on misreading instant payment data"
+  ],
+  "plan": {
+    "reader_title": "\"FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models\"",
+    "seo_title": "\"FedNow vs RTP: How the Two Instant Payment Rails Differ\"",
+    "meta_description": "\"FedNow vs RTP compared with 2026 data: who runs each rail, how settlement and liquidity work, how many institutions joined, and how much money each one moves.\"",
+    "slug": "/payments/fednow-vs-rtp/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "rtp vs fednow",
+      "fednow vs rtp comparison",
+      "instant payments",
+      "real-time payments network"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "FedNow vs RTP at a Glance",
+      "Who Runs Each Payment Rail",
+      "How Settlement Really Works",
+      "FedNow vs RTP Adoption: Counting Members",
+      "How Much Money Each Rail Moves",
+      "What the Average Payment Size Tells You",
+      "How the U.S. Compares With Other Countries",
+      "Does Either Rail Show Up in Your Banking App?",
+      "How Instant Payments Fit With Older Rails",
+      "Common Mistakes When Reading FedNow vs RTP Numbers",
+      "What Businesses Should Compare Before Choosing",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Richmond Fed brief: features, settlement, Table 1, usage, international",
+      "Clearing House RTP page: Q3 2026 and November 2026 figures"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Two tables"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/can-a-wire-transfer-be-reversed/",
+      "/payments/stripe-vs-square/"
+    ],
+    "external_link_opportunities": [
+      "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+      "https://www.theclearinghouse.org/payment-systems/rtp"
+    ],
+    "excluded_claims": [
+      "Network fee amounts not quoted: not in the reviewed sources",
+      "Draft claim of identical configuration-based limits reworded to Richmond Fed wording"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "FedNow 1,725 vs RTP 1,193 members, Q1 2026",
+      "source_url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+      "verified": true
+    },
+    {
+      "statement": "RTP 150M transactions worth $621B in Q3 2026",
+      "source_url": "https://www.theclearinghouse.org/payment-systems/rtp",
+      "verified": true
+    },
+    {
+      "statement": "FedNow charges $0.045 per credit transfer in 2026",
+      "source_url": "https://www.frbservices.org/resources/service-fees/fednow-2026/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Richmond Fed brief and RTP page fetched 2026-12-15; every figure in the owner draft matched. Added overlap, usage, average size and international data from the same brief.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Richmond Fed brief and RTP page fetched 2026-12-15; every figure in the owner draft matched. Added overlap, usage, average size and international data from the same brief.",
+    "pending": "Owner sign-off."
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "tracker_id": "Blog:S109",
+  "status": "verified",
+  "research_question": "How do embedded finance and banking as a service differ, and who carries deposit, ledger and compliance risk?",
+  "research_brief": {
+    "purpose": "Explain both terms using the July 2024 joint statement from U.S. bank regulators, with Chime as a disclosed example.",
+    "audience": "Consumers using fintech accounts and operators building them.",
+    "publication_year": "2026",
+    "data_period": "Joint statement and SR 24-5 dated July 25, 2024; Chime 10-K for 2025.",
+    "scope_limitations": "Statement reemphasizes existing guidance; program contracts vary; no revenue-split figures."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "embedded finance vs banking as a service",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "embedded finance vs banking as a service",
+        "type": "short-tail",
+        "volume": 40,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "embedded finance vs baas",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "baas bank partner",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "fintech app fdic insurance",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is pass-through deposit insurance",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "title": "Joint Statement on Banks' Arrangements with Third Parties to Deliver Bank Deposit Products and Services",
+      "publisher": "Federal Reserve, FDIC and OCC",
+      "source_type": "Interagency supervisory statement",
+      "year": "2024",
+      "published_at": "2024-07-25",
+      "scope": "Roles, operational, growth and deposit insurance risks",
+      "method": "Owner-supplied original 11-page PDF read with pdftotext; screenshot captured 2026-12-09.",
+      "limitations": "Not a new rule.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm",
+      "title": "SR 24-5",
+      "publisher": "Federal Reserve Board",
+      "source_type": "Supervision letter",
+      "year": "2024",
+      "published_at": "2024-07-25",
+      "scope": "Transmittal of the joint statement",
+      "method": "Owner screenshot captured 2026-12-09.",
+      "limitations": "Cover letter.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "title": "Chime Financial Form 10-K for 2025",
+      "publisher": "Chime Financial via SEC EDGAR",
+      "source_type": "Annual report",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Bank partnerships",
+      "method": "Owner screenshot captured 2026-12-09.",
+      "limitations": "Company-reported.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Joint statement says these arrangements are sometimes called banking-as-a-service or embedded finance",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "data_year": "2024",
+      "geography": "United States",
+      "population": "Banks and third-party deposit programs",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Definition",
+      "method": "Read from the source document",
+      "limitations": "Supervisory statement; not a new rule.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Pass-through insurance requires deposit at an IDI plus three recordkeeping and ownership conditions",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "data_year": "2024",
+      "geography": "United States",
+      "population": "Banks and third-party deposit programs",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Rule summary",
+      "method": "Read from the source document",
+      "limitations": "Supervisory statement; not a new rule.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Chime partners with The Bancorp Bank and Stride Bank",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Banks and third-party deposit programs",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Fact",
+      "method": "Read from the source document",
+      "limitations": "Supervisory statement; not a new rule.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Joint statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "publisher": "federalreserve.gov",
+      "format": "Primary document",
+      "updated_at": "not stated",
+      "headings": [
+        "Document sections"
+      ],
+      "coverage": [
+        "embedded finance vs banking as a service"
+      ],
+      "sources": [
+        "Regulators"
+      ],
+      "data_assets": [
+        "Not applicable"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulator or filing"
+      ],
+      "covered_well": "States risks and duties.",
+      "gaps": "Does not translate the roles into a customer and operator checklist."
+    },
+    {
+      "title": "SR 24-5",
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm",
+      "publisher": "federalreserve.gov",
+      "format": "Primary document",
+      "updated_at": "not stated",
+      "headings": [
+        "Document sections"
+      ],
+      "coverage": [
+        "embedded finance vs banking as a service"
+      ],
+      "sources": [
+        "Regulators"
+      ],
+      "data_assets": [
+        "Not applicable"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulator or filing"
+      ],
+      "covered_well": "States risks and duties.",
+      "gaps": "Does not translate the roles into a customer and operator checklist."
+    },
+    {
+      "title": "Chime 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "publisher": "sec.gov",
+      "format": "Primary document",
+      "updated_at": "not stated",
+      "headings": [
+        "Document sections"
+      ],
+      "coverage": [
+        "embedded finance vs banking as a service"
+      ],
+      "sources": [
+        "Regulators"
+      ],
+      "data_assets": [
+        "Not applicable"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulator or filing"
+      ],
+      "covered_well": "States risks and duties.",
+      "gaps": "Does not translate the roles into a customer and operator checklist."
+    },
+    {
+      "title": "FinLoom Chime business model",
+      "url": "https://finloom.org/money-banking/chime-business-model/",
+      "publisher": "finloom.org",
+      "format": "Primary document",
+      "updated_at": "not stated",
+      "headings": [
+        "Document sections"
+      ],
+      "coverage": [
+        "embedded finance vs banking as a service"
+      ],
+      "sources": [
+        "Regulators"
+      ],
+      "data_assets": [
+        "Not applicable"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulator or filing"
+      ],
+      "covered_well": "States risks and duties.",
+      "gaps": "Does not translate the roles into a customer and operator checklist."
+    },
+    {
+      "title": "FinLoom saving vs investing",
+      "url": "https://finloom.org/money-banking/saving-vs-investing/",
+      "publisher": "finloom.org",
+      "format": "Primary document",
+      "updated_at": "not stated",
+      "headings": [
+        "Document sections"
+      ],
+      "coverage": [
+        "embedded finance vs banking as a service"
+      ],
+      "sources": [
+        "Regulators"
+      ],
+      "data_assets": [
+        "Not applicable"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulator or filing"
+      ],
+      "covered_well": "States risks and duties.",
+      "gaps": "Does not translate the roles into a customer and operator checklist."
+    }
+  ],
+  "content_gaps": [
+    "Regulator definitions of both terms",
+    "Ledger and records risk",
+    "Pass-through insurance conditions",
+    "Customer checklist"
+  ],
+  "value_add": [
+    "Functional role map",
+    "Chime as disclosed example",
+    "Customer and operator checklists"
+  ],
+  "plan": {
+    "reader_title": "\"Embedded Finance vs Banking as a Service: Who Owns the Customer and the Risk?\"",
+    "seo_title": "\"Embedded Finance vs Banking as a Service: Who Holds Risk\"",
+    "meta_description": "\"Embedded finance vs banking as a service explained with the 2024 joint statement from U.S. bank regulators: who holds deposits, keeps the ledger and carries the risk.\"",
+    "slug": "/money-banking/embedded-finance-vs-baas/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "embedded finance vs baas",
+      "banking as a service",
+      "baas bank partner",
+      "pass-through deposit insurance"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Embedded Finance vs Banking as a Service at a Glance",
+      "One Product, Several Responsibilities",
+      "Why the Bank Stays Responsible",
+      "Why the Ledger Counts More Than the Branding",
+      "What Deposit Insurance Does and Does Not Cover",
+      "A Real Example: Chime and Its Partner Banks",
+      "How Revenue Gets Shared",
+      "Growth Can Outrun Controls",
+      "Data Connections Are a Separate Layer",
+      "A Checklist for Customers and Operators",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Joint statement: roles, risks, insurance",
+      "SR 24-5 transmittal",
+      "Chime 10-K partner banks"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Joint statement, SR 24-5 and Chime screenshots"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/chime-business-model/",
+      "/payments/plaid-business-model/"
+    ],
+    "external_link_opportunities": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm",
+      "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm"
+    ],
+    "excluded_claims": [
+      "No industry revenue-split percentages",
+      "Draft link to an unverified Fed guidance page replaced with the PDF and SR 24-5 URLs from the owner manifest"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Third-party use does not diminish bank responsibility",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20240725c1.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Fed transmitted the statement via SR 24-5 on July 25, 2024",
+      "source_url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2405.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Joint statement read in full from the owner-supplied PDF; every draft claim matched. Added pass-through insurance conditions and growth risks from the same document.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "Joint statement read in full from the owner-supplied PDF; every draft claim matched. Added pass-through insurance conditions and growth risks from the same document.",
+    "pending": "Owner sign-off."
+  }
+}

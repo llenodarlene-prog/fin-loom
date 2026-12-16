@@ -1,0 +1,407 @@
+{
+  "tracker_id": "Blog:S108",
+  "status": "verified",
+  "research_question": "How does Chime earn revenue, and what role do its partner banks play?",
+  "research_brief": {
+    "purpose": "Explain the Chime business model from its 2025 10-K and Q3 2026 10-Q.",
+    "audience": "Consumers and readers curious about banking apps.",
+    "publication_year": "2026",
+    "data_period": "Years ended December 31, 2024 and 2025; quarter ended September 30, 2026.",
+    "scope_limitations": "Company-reported figures and definitions; no profit analysis beyond stock compensation disclosure."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "chime business model",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "chime business model",
+        "type": "short-tail",
+        "volume": 40,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how does chime make money",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 39,
+        "cpc": 12.93,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "chime revenue",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how does chime make money without fees",
+        "type": "problem",
+        "volume": 50,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is chime a bank",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "title": "Chime Financial Form 10-K for 2025",
+      "publisher": "Chime Financial via SEC EDGAR",
+      "source_type": "Annual report",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Revenue, interchange shares, bank partners, stock compensation",
+      "method": "Owner screenshots captured 2026-12-09 (sec.gov blocks this environment); totals cross-checked with SEC XBRL API.",
+      "limitations": "Company-reported.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm",
+      "title": "Chime Financial Form 10-Q, quarter ended September 30, 2026",
+      "publisher": "Chime Financial via SEC EDGAR",
+      "source_type": "Quarterly report",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Active Members, ARPAM, definitions",
+      "method": "Owner screenshot captured 2026-12-09.",
+      "limitations": "Company-defined metrics.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    },
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001795586.json",
+      "title": "Chime Financial company facts (XBRL)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "Structured filing data",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Total revenues 2024 and 2025",
+      "method": "Fetched JSON with curl 2026-12-14; revenues matched the 10-K.",
+      "limitations": "Totals only.",
+      "accessed_at": "2026-12-15",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Total revenue $2,186.8M in 2025 vs $1,673.3M in 2024",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001795586.json",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Chime members",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD thousands",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; company-defined metrics.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Debit interchange 49% of 2025 revenue; credit 20%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Chime members",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Percent",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; company-defined metrics.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "10.9M Active Members and $270 ARPAM, Q3 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Chime members",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Members and USD",
+      "method": "Read from the SEC filing",
+      "limitations": "Company-reported; company-defined metrics.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Chime 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "publisher": "sec.gov",
+      "format": "Primary filing or data",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "chime business model"
+      ],
+      "sources": [
+        "SEC EDGAR"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing"
+      ],
+      "covered_well": "Reports revenue and metrics.",
+      "gaps": "Raw filings do not explain the bank partner split or member economics for general readers."
+    },
+    {
+      "title": "Chime 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm",
+      "publisher": "sec.gov",
+      "format": "Primary filing or data",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "chime business model"
+      ],
+      "sources": [
+        "SEC EDGAR"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing"
+      ],
+      "covered_well": "Reports revenue and metrics.",
+      "gaps": "Raw filings do not explain the bank partner split or member economics for general readers."
+    },
+    {
+      "title": "SEC XBRL company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001795586.json",
+      "publisher": "sec.gov",
+      "format": "Primary filing or data",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "chime business model"
+      ],
+      "sources": [
+        "SEC EDGAR"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing"
+      ],
+      "covered_well": "Reports revenue and metrics.",
+      "gaps": "Raw filings do not explain the bank partner split or member economics for general readers."
+    },
+    {
+      "title": "FinLoom checking vs savings",
+      "url": "https://finloom.org/money-banking/checking-vs-savings-account/",
+      "publisher": "finloom.org",
+      "format": "Primary filing or data",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "chime business model"
+      ],
+      "sources": [
+        "SEC EDGAR"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing"
+      ],
+      "covered_well": "Reports revenue and metrics.",
+      "gaps": "Raw filings do not explain the bank partner split or member economics for general readers."
+    },
+    {
+      "title": "FinLoom saving vs investing",
+      "url": "https://finloom.org/money-banking/saving-vs-investing/",
+      "publisher": "finloom.org",
+      "format": "Primary filing or data",
+      "updated_at": "not stated",
+      "headings": [
+        "Filing sections"
+      ],
+      "coverage": [
+        "chime business model"
+      ],
+      "sources": [
+        "SEC EDGAR"
+      ],
+      "data_assets": [
+        "Tables"
+      ],
+      "link_patterns": [
+        "Not reviewed"
+      ],
+      "trust_signals": [
+        "Regulatory filing"
+      ],
+      "covered_well": "Reports revenue and metrics.",
+      "gaps": "Raw filings do not explain the bank partner split or member economics for general readers."
+    }
+  ],
+  "content_gaps": [
+    "Revenue mix explained",
+    "Partner bank roles",
+    "ARPAM run-rate math",
+    "Stock compensation context"
+  ],
+  "value_add": [
+    "Three SEC filing screenshots",
+    "Run-rate calculation",
+    "Comparison with a traditional bank"
+  ],
+  "plan": {
+    "reader_title": "\"Chime Business Model: How Chime Makes Money From Payments and Bank Partners\"",
+    "seo_title": "\"Chime Business Model: How Chime Makes Money in 2026\"",
+    "meta_description": "\"The Chime business model explained from its SEC filings: 2025 payments and platform revenue, the role of its two partner banks, active members and the risks behind it.\"",
+    "slug": "/money-banking/chime-business-model/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "how does chime make money",
+      "chime revenue",
+      "chime interchange",
+      "is chime a bank"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Chime Business Model at a Glance",
+      "Where Payments Revenue Comes From",
+      "How Platform-Related Revenue Changes the Story",
+      "What the Partner Banks Do",
+      "Is Your Money Insured at Chime?",
+      "Active Members and Revenue per Member",
+      "A Simple Revenue Model",
+      "Costs Behind the Revenue",
+      "Risks Behind the Business Model",
+      "How Chime Compares With a Traditional Bank",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "10-K revenue table and interchange shares",
+      "10-K bank partnerships",
+      "10-Q Active Members and ARPAM"
+    ],
+    "visuals": [
+      "Owner-supplied featured image",
+      "Three filing screenshots"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/embedded-finance-vs-baas/",
+      "/money-banking/checking-vs-savings-account/"
+    ],
+    "external_link_opportunities": [
+      "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm",
+      "https://data.sec.gov/api/xbrl/companyfacts/CIK0001795586.json"
+    ],
+    "excluded_claims": [
+      "No profit or margin claims beyond the filings shown"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Chime 2025 total revenue $2.19B, up 31%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "verified": true
+    },
+    {
+      "statement": "10.9M Active Members, Q3 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "All draft figures matched the owner-supplied 10-K and 10-Q screenshots; total revenue cross-checked against SEC XBRL data on 2026-12-14.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-15",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-15",
+    "summary": "All draft figures matched the owner-supplied 10-K and 10-Q screenshots; total revenue cross-checked against SEC XBRL data on 2026-12-14.",
+    "pending": "Owner sign-off."
+  }
+}
