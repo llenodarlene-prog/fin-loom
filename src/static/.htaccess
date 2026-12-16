@@ -22,6 +22,6 @@ AddCharset utf-8 .md
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header append Vary Accept
   <If "%{REQUEST_URI} == '/' || %{REQUEST_URI} == '/index.html' || %{REQUEST_URI} == '/index.md'">
-    Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+    Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"'
   </If>
 </IfModule>
