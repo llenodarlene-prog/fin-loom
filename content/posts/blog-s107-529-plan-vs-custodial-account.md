@@ -10,7 +10,7 @@ tracker_id: Blog:S107
 primary_keyword: 529 plan vs custodial account
 secondary_keywords: 529 vs utma; 529 vs ugma; custodial account for kids; 529 to roth ira rollover
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /investing/brokerage-account-vs-roth-ira/; /investing/investment-growth-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /investing/brokerage-account-vs-roth-ira/; /investing/investment-growth-calculator/; /investing/529-calculator/
 research_record: content/research/blog-s107.json
 image: /assets/images/posts/529-plan-vs-custodial-account/coin-into-gold-piggy-bank-1600.jpg
 image_alt: A hand dropping a coin into a gold piggy bank on a desk covered with financial charts and loose coins
@@ -82,7 +82,7 @@ The same bulletin warns that withdrawals not used for those expenses are subject
 
 ## A Worked 529 Example
 
-A simple 529 plan vs custodial account example shows where the tax benefit applies and where it does not. The figures are hypothetical.
+A simple 529 plan vs custodial account example shows where the tax benefit applies and where it does not. FinLoom's [529 calculator](/investing/529-calculator/) runs the same comparison with your own numbers. The figures are hypothetical.
 
 ### Growth Used for School
 
