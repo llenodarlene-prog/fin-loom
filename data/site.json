@@ -30,5 +30,15 @@
   "launch_status": "ready",
   "verified_contact_details": true,
   "tracker_sha256": "3ba9d361b58edf27e92463febe968f71740860342674557209f521b62a034fc7",
-  "source_modified": "2026-09-22T17:43:01.793694"
+  "source_modified": "2026-09-22T17:43:01.793694",
+  "organization": {
+    "address": {
+      "addressRegion": "Albay",
+      "addressCountry": "PH"
+    },
+    "same_as": [
+      "https://www.linkedin.com/company/finloom/"
+    ],
+    "supplied": "Site owner, 2026-12-16"
+  }
 }
