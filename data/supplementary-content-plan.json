@@ -3409,6 +3409,7 @@
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
         "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/fednow-fee-calculator/",
         "/payments/paypal-statistics/",
         "/payments/stripe-vs-square/"
       ],
@@ -3423,7 +3424,8 @@
       "approved_outbound_targets": [
         "/payments/ach-vs-wire-transfer/",
         "/payments/fednow-vs-rtp/",
-        "/payments/paypal-statistics/"
+        "/payments/paypal-statistics/",
+        "/payments/stripe-vs-square-fee-calculator/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -3436,7 +3438,8 @@
       "approved_outbound_targets": [
         "/crypto/crypto-airdrop-risk/",
         "/crypto/crypto-custody/",
-        "/crypto/stablecoin-statistics/"
+        "/crypto/stablecoin-statistics/",
+        "/crypto/usdt-redemption-fee-calculator/"
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
@@ -3473,6 +3476,7 @@
       "url_slug": "/investing/529-plan-vs-custodial-account/",
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
+        "/investing/529-calculator/",
         "/investing/brokerage-account-vs-roth-ira/",
         "/investing/crypto-vs-stocks/",
         "/investing/investment-growth-calculator/",

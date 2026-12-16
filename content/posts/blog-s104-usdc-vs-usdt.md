@@ -10,7 +10,7 @@ tracker_id: Blog:S104
 primary_keyword: usdc vs usdt
 secondary_keywords: usdt vs usdc; usdc reserves; tether reserves; stablecoin redemption
 cluster: Crypto
-approved_internal_links: /crypto/crypto-custody/; /crypto/crypto-airdrop-risk/; /crypto/stablecoin-statistics/
+approved_internal_links: /crypto/crypto-custody/; /crypto/crypto-airdrop-risk/; /crypto/stablecoin-statistics/; /crypto/usdt-redemption-fee-calculator/
 research_record: content/research/blog-s104.json
 image: /assets/images/posts/usdc-vs-usdt/analyst-two-monitors-1600.jpg
 image_alt: An analyst at a desk reviewing data tables on two computer monitors
@@ -102,7 +102,7 @@ Because the fee has a $1,000 floor, its weight depends heavily on the amount red
 
 ### Small Institutional Redemptions
 
-At the $100,000 minimum, the greater-of rule produces a $1,000 fee, because 0.1% would only be $100. That is 1% of the amount redeemed. At $500,000, the fee is still $1,000, or 0.2%. These are FinLoom calculations from Tether's published schedule. They leave out bank wire charges, blockchain network fees and any timing costs on the way to a bank account.
+At the $100,000 minimum, the greater-of rule produces a $1,000 fee, because 0.1% would only be $100. That is 1% of the amount redeemed. At $500,000, the fee is still $1,000, or 0.2%. These are [FinLoom calculations](/crypto/usdt-redemption-fee-calculator/) from Tether's published schedule. They leave out bank wire charges, blockchain network fees and any timing costs on the way to a bank account.
 
 ### Large Institutional Redemptions
 

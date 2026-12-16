@@ -359,7 +359,8 @@
     "internal_links": [
       "/payments/paypal-statistics/",
       "/payments/fednow-vs-rtp/",
-      "/payments/ach-vs-wire-transfer/"
+      "/payments/ach-vs-wire-transfer/",
+      "/payments/stripe-vs-square-fee-calculator/"
     ],
     "external_link_opportunities": [
       "https://stripe.com/pricing",

@@ -10,7 +10,7 @@ tracker_id: Blog:S103
 primary_keyword: stripe vs square
 secondary_keywords: square vs stripe; stripe vs square fees; square processing fees; stripe processing fees
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/ach-vs-wire-transfer/
+approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/ach-vs-wire-transfer/; /payments/stripe-vs-square-fee-calculator/
 research_record: content/research/blog-s103.json
 image: /assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg
 image_alt: A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer
@@ -98,7 +98,7 @@ Consider two hypothetical merchants, each with $10,000 in monthly online sales a
 
 ## When Square's Paid Plans Pay Off
 
-Square also sells paid plans with lower card rates. Whether they help depends on monthly volume, which makes a simple break-even calculation useful.
+Square also sells paid plans with lower card rates. Whether they help depends on monthly volume, which makes a simple [break-even calculation](/payments/stripe-vs-square-fee-calculator/) useful.
 
 ### What the Plans Charge
 
