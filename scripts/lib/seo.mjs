@@ -47,7 +47,7 @@ export function organizationNode({ site, siteUrl, logo, email }) {
   };
 }
 
-export function articleSchema({ metadata, url, site, siteUrl, image, body, crumbs, logo, hubUrl, email, authorUrl }) {
+export function articleSchema({ metadata, url, site, siteUrl, image, body, crumbs, logo, hubUrl, email, authorUrl, person, reviewer }) {
   const orgId = `${siteUrl}/#organization`;
   const websiteId = `${siteUrl}/#website`;
   const pageId = `${url}#webpage`;
@@ -61,7 +61,8 @@ export function articleSchema({ metadata, url, site, siteUrl, image, body, crumb
     '@type': 'WebPage', '@id': pageId, url, name: metadata.title,
     description: metadata.description, isPartOf: { '@id': websiteId },
     breadcrumb: { '@id': `${url}#breadcrumb` }, mainEntity: { '@id': articleId },
-    inLanguage: site.locale || 'en-US'
+    inLanguage: site.locale || 'en-US',
+    ...(reviewer ? { reviewedBy: { '@id': reviewer['@id'] }, ...(metadata.modified ? { lastReviewed: metadata.modified } : {}) } : {})
   };
   const article = {
     '@type': metadata.schema === 'BlogPosting' ? 'BlogPosting' : 'Article',
@@ -75,7 +76,7 @@ export function articleSchema({ metadata, url, site, siteUrl, image, body, crumb
   if (image) article.image = { '@type': 'ImageObject', url: `${siteUrl}${image.path}`, width: image.width, height: image.height, caption: image.alt };
   if (metadata.published) article.datePublished = metadata.published;
   if (metadata.modified) article.dateModified = metadata.modified;
-  if (metadata.author) article.author = { '@type': 'Person', name: metadata.author, ...(authorUrl ? { url: authorUrl } : {}) };
+  if (metadata.author) article.author = person ? { '@id': person['@id'] } : { '@type': 'Person', name: metadata.author, ...(authorUrl ? { url: authorUrl } : {}) };
   const breadcrumb = {
     '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`,
     itemListElement: crumbs.map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, name: crumb.name, item: crumb.url }))
@@ -84,5 +85,6 @@ export function articleSchema({ metadata, url, site, siteUrl, image, body, crumb
   const graph = [article, breadcrumb];
   if (faq.length) graph.push({ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
   graph.push(organization, website, webpage);
+  for (const node of [person, reviewer]) if (node && !graph.some(n => n['@id'] === node['@id'])) graph.push(node);
   return { '@context': 'https://schema.org', '@graph': graph };
 }

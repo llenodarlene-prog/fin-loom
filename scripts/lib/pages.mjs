@@ -346,7 +346,7 @@ export function renderAuthor(copy, posts, nav) {
         <p>${inline(copy.contact_copy)}</p>
       </div>
       <aside class="author-facts" aria-label="At a glance" data-reveal>
-        <dl>${copy.facts.map(fact => `<div><dt>${escapeHtml(fact.label)}</dt><dd>${escapeHtml(fact.value)}</dd></div>`).join('')}</dl>
+        <dl>${copy.facts.map(fact => `<div><dt>${escapeHtml(fact.label)}</dt><dd>${escapeHtml(fact.value)}</dd></div>`).join('')}${copy.profiles?.length ? `<div><dt>Profiles</dt><dd>${copy.profiles.map(p => `<a href="${escapeHtml(p.url)}" rel="me noopener" target="_blank">${escapeHtml(p.label)}</a>`).join(', ')}</dd></div>` : ''}</dl>
       </aside>
     </div>
   </section>
