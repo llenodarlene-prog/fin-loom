@@ -16,6 +16,8 @@ export async function readContent(file) {
     if (split < 1) throw new Error(`${file}: invalid front matter line: ${line}`);
     const key = line.slice(0, split).trim();
     let value = line.slice(split + 1).trim();
+    // YAML-style quoted values ("..." or '...') are stored without their quotes so titles never render with literal quote marks.
+    if (value.length >= 2 && /^(["']).*\1$/.test(value)) value = value.slice(1, -1);
     if (/^(true|false)$/.test(value)) value = value === 'true';
     metadata[key] = value;
   }

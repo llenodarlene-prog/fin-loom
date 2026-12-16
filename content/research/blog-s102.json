@@ -319,9 +319,9 @@
     "Guidance on misreading instant payment data"
   ],
   "plan": {
-    "reader_title": "\"FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models\"",
-    "seo_title": "\"FedNow vs RTP: How the Two Instant Payment Rails Differ\"",
-    "meta_description": "\"FedNow vs RTP compared with 2026 data: who runs each rail, how settlement and liquidity work, how many institutions joined, and how much money each one moves.\"",
+    "reader_title": "FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models",
+    "seo_title": "FedNow vs RTP: How the Two Instant Payment Rails Differ",
+    "meta_description": "FedNow vs RTP compared with 2026 data: who runs each rail, how settlement and liquidity work, how many institutions joined, and how much money each one moves.",
     "slug": "/payments/fednow-vs-rtp/",
     "search_intent": "Informational",
     "secondary_keywords": [
