@@ -60,7 +60,7 @@ function mcp_tools(array $data, array $calcs): array {
     }
     if ($calcs) {
         $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates, not financial advice. Calculators: ";
-        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => $k . (isset($f['choices']) ? ' [' . implode('|', array_map(fn($v) => var_export($v, true), $f['choices'])) . ']' : " [{$f[0]}-{$f[1]}]") . (isset($f[2]) ? " {$f[2]}" : '') . (array_key_exists('default', $f) ? ' (optional)' : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
+        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => $k . (!empty($f['text']) ? ' [text]' : (isset($f['choices']) ? ' [' . implode('|', array_map(fn($v) => var_export($v, true), $f['choices'])) . ']' : " [{$f[0]}-{$f[1]}]")) . (isset($f[2]) ? " {$f[2]}" : '') . (array_key_exists('default', $f) ? ' (optional)' : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
         $tools[] = ['name' => 'run_calculator', 'title' => 'Run calculator', 'description' => trim($desc),
             'inputSchema' => ['type' => 'object', 'properties' => [
                 'calculator' => ['type' => 'string', 'enum' => array_keys($calcs)],
@@ -117,6 +117,10 @@ function tool_run_calculator(array $data, array $calcs, array $args): array {
         [$min, $max] = $field;
         $choices = $field['choices'] ?? null;
         $value = $given[$key] ?? ($field['default'] ?? null);
+        if (!empty($field['text'])) {
+            if (!is_string($value) || trim($value) === '' || strlen($value) > $field['text']) throw new InvalidArgumentException("$key is required text of up to {$field['text']} characters");
+            $in[$key] = $value; continue;
+        }
         if ($choices) {
             if (!in_array($value, $choices, true)) throw new InvalidArgumentException("$key must be one of: " . implode(', ', $choices));
             $in[$key] = $value; continue;

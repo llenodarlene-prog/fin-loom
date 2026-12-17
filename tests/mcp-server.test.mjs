@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { tools } from '../scripts/lib/calculators.mjs';
+import { tools, engine } from '../scripts/lib/calculators.mjs';
 
 // Runs PHP code with the given JSON on stdin and returns its JSON output.
 const php = (code, input) => JSON.parse(execFileSync('php', ['-r', code], { input: JSON.stringify(input), encoding: 'utf8' }));
@@ -85,12 +85,28 @@ const cases = {
   'credit-card-payoff': [e => o => { const b = e.payoff(o, 0); const r = e.payoff(o, o.extra); return { months: r.months, interest: r.interest, paid: r.paid, never: r.never, capped: r.capped, done: r.done, baseMonths: b.months, baseInterest: b.interest, baseDone: b.done, saved: b.done && r.done ? b.interest - r.interest : null }; },
     [{ balance: 5000, apr: 24, rule: 'fixed', minimum: 150, percent: 1, floor: 25, extra: 100 }, { balance: 8000, apr: 19.99, rule: 'percent', minimum: 25, percent: 1, floor: 35, extra: 0 }, { balance: 10000, apr: 30, rule: 'fixed', minimum: 100, percent: 1, floor: 25, extra: 0 }, { balance: 1, apr: 0, rule: 'fixed', minimum: 0.01, percent: 1, floor: 25, extra: 0 }]],
   'mortgage-payoff': [e => o => { const r = e.payoff(o, { year: 2026, month: 12 }); return { ok: r.ok, baseMonths: r.base.months ?? null, baseInterest: r.base.interest ?? null, fastMonths: r.fast.months ?? null, fastInterest: r.fast.interest ?? null, scheduled: r.scheduled, termMonths: r.termMonths, saved: r.saved, interestSaved: r.interestSaved }; },
-    [{ balance: 280000, apr: 6.5, termYears: 27, termMonths: 4, payment: 1896.2, extra: 200, lump: 10000, lumpMonth: 12 }, { balance: 50000, apr: 0, termYears: 5, termMonths: 0, payment: 833.34, extra: 0, lump: 0, lumpMonth: 1 }, { balance: 120000, apr: 4, termYears: 15, termMonths: 0, payment: 887.63, extra: 0, lump: 50000, lumpMonth: 1 }]]
+    [{ balance: 280000, apr: 6.5, termYears: 27, termMonths: 4, payment: 1896.2, extra: 200, lump: 10000, lumpMonth: 12 }, { balance: 50000, apr: 0, termYears: 5, termMonths: 0, payment: 833.34, extra: 0, lump: 0, lumpMonth: 1 }, { balance: 120000, apr: 4, termYears: 15, termMonths: 0, payment: 887.63, extra: 0, lump: 50000, lumpMonth: 1 }]],
+  apy: [e => o => { const r = e.apyGrowth(o.rate, o.periods, o.balance, o.years); return { apy: r.apy, interest: r.interest, end: r.end }; }, [{ rate: 4, periods: 12, balance: 10000, years: 1 }, { rate: 5.25, periods: 365, balance: 25000, years: 10 }, { rate: 0, periods: 1, balance: 0, years: 100 }]],
+  savings: [e => o => { const r = e.savingsGrowth(o.balance, o.apy, o.monthly, o.years, o.timing); return { end: r.end, contributions: r.contributions, interest: r.interest, interestShare: r.interestShare }; }, [{ balance: 5000, apy: 4.3, monthly: 200, years: 10, timing: 'end' }, { balance: 0, apy: 0, monthly: 0, years: 1, timing: 'start' }, { balance: 1000, apy: 12, monthly: 50, years: 3, timing: 'start' }]],
+  drip: [e => o => { const r = e.dripGrowth(o); const c = e.dripGrowth({ ...o, reinvest: false }); delete r.rows; return { ...r, endWithoutReinvesting: c.end }; }, [{ shares: 100, price: 50, dividend: 0.5, frequency: 4, dividendGrowth: 3, priceGrowth: 4, years: 20, monthly: 0, timing: 'end', reinvest: true }, { shares: 0, price: 10, dividend: 0.1, frequency: 12, dividendGrowth: -100, priceGrowth: -100, years: 2, monthly: 100, timing: 'start', reinvest: true }, { shares: 10, price: 200, dividend: 1, frequency: 1, dividendGrowth: 0, priceGrowth: 0, years: 1, monthly: 0, timing: 'end', reinvest: false }]],
+  'daily-compound': [e => o => { const r = e.compound(o); const cmp = e.compare(o); return { end: r.end, contributions: r.contributions, interest: r.interest, effectiveYield: r.effectiveYield, dailyStart: r.dailyStart, dailyEnd: r.dailyEnd, tooLarge: r.tooLarge, endIfDaily: cmp[0].result.end, endIfMonthly: cmp[1].result.end, endIfAnnual: cmp[2].result.end }; },
+    [{ balance: 10000, rate: 5, days: 365, periods: 365, contribution: 0, contributionFrequency: 'none' }, { balance: 500, rate: 8, days: 1000, periods: 12, contribution: 25, contributionFrequency: 'weekly' }, { balance: 0, rate: 3, days: 730, periods: 4, contribution: 100, contributionFrequency: 'monthly' }, { balance: 100, rate: 0, days: 1, periods: 1, contribution: 5, contributionFrequency: 'daily' }]],
+  withdrawal: [e => o => { const r = e.run(o); delete r.rows; delete r.mode; delete r.years; if (!('payment' in r)) r.payment = null; return r; },
+    [{ mode: 'a', balance: 500000, ret: 5, withdrawal: 2500, inflation: 3, growth: 3, years: 30, timing: 'start' }, { mode: 'a', balance: 100000, ret: 0, withdrawal: 1000, inflation: 0, growth: 0, years: 30, timing: 'end' }, { mode: 'b', balance: 750000, ret: 6, withdrawal: 0, inflation: 0, growth: 0, years: 25, timing: 'start' }, { mode: 'b', balance: 120000, ret: 0, withdrawal: 0, inflation: 0, growth: 0, years: 10, timing: 'end' }, { mode: 'a', balance: 1000000, ret: 8, withdrawal: 1000, inflation: 2, growth: 0, years: 30, timing: 'end' }]],
+  'card-compare': [e => o => { const cards = [1, 2, 3].map(n => ({ fee: o[`fee${n}`], apr: o[`apr${n}`], rewards: o[`rewards${n}`], bonus: o[`bonus${n}`] })); const r = e.compare({ cards, spend: o.spend, carry: o.carry }); const out = {}; for (const n of [1, 2, 3]) { const c = r.cards.find(x => x.n === n); out[`card${n}FirstYear`] = c ? c.year1 : null; out[`card${n}Ongoing`] = c ? c.ongoing : null; } out.bestFirstYear = r.best1 ? r.best1.n : null; out.bestOngoing = r.best2 ? r.best2.n : null; return out; },
+    [{ fee1: 95, apr1: 24.99, rewards1: 2, bonus1: 200, fee2: 0, apr2: 21.99, rewards2: 1.5, bonus2: 200, fee3: 0, apr3: 0, rewards3: 0, bonus3: 0, spend: 2000, carry: 0 }, { fee1: 0, apr1: 0, rewards1: 0, bonus1: 0, fee2: 0, apr2: 0, rewards2: 0, bonus2: 0, fee3: 0, apr3: 0, rewards3: 0, bonus3: 0, spend: 0, carry: 0 }, { fee1: 550, apr1: 29, rewards1: 3, bonus1: 750, fee2: 0, apr2: 18, rewards2: 1, bonus2: 0, fee3: 95, apr3: 22, rewards3: 2, bonus3: 0, spend: 3000, carry: 1500 }]],
+  'bank-fees': [e => o => { const acct = s => ({ monthly: o[`${s}monthly`], atm: o[`${s}atm`], overdraft: o[`${s}overdraft`], wire: o[`${s}wire`], other: o[`${s}other`], apy: o[`${s}apy`], waived: o[`${s}waived`] }); const r = e.compare({ a: acct('a'), b: acct('b'), atmUses: o.atmUses, overdrafts: o.overdrafts, wires: o.wires, balance: o.balance }); return { aFees: r.a.fees, aInterest: r.a.interest, aNet: r.a.net, bFees: r.b.fees, bInterest: r.b.interest, bNet: r.b.net, diff: r.diff }; },
+    [{ amonthly: 12, aatm: 3, aoverdraft: 35, awire: 25, aother: 0, aapy: 0.01, awaived: false, bmonthly: 0, batm: 0, boverdraft: 0, bwire: 15, bother: 0, bapy: 4, bwaived: false, atmUses: 2, overdrafts: 1, wires: 2, balance: 5000 }, { amonthly: 15, aatm: 0, aoverdraft: 0, awire: 0, aother: 50, aapy: 0, awaived: true, bmonthly: 5, batm: 2.5, boverdraft: 34, bwire: 30, bother: 0, bapy: 0.5, bwaived: false, atmUses: 0, overdrafts: 0, wires: 0, balance: 0 }]],
+  'stock-average': [e => o => { const purchases = Array.from({ length: 10 }, (_, i) => ({ shares: o[`shares${i + 1}`], price: o[`price${i + 1}`], fees: o[`fees${i + 1}`] })); const r = e.average(purchases, o.current > 0 ? o.current : null); delete r.rows; return r; },
+    [Object.assign({ current: 45 }, ...Array.from({ length: 10 }, (_, i) => ({ [`shares${i + 1}`]: i < 2 ? [100, 50][i] : 0, [`price${i + 1}`]: i < 2 ? [50, 40][i] : 0, [`fees${i + 1}`]: i === 0 ? 4.95 : 0 }))), Object.assign({ current: 0 }, ...Array.from({ length: 10 }, (_, i) => ({ [`shares${i + 1}`]: 3 + i, [`price${i + 1}`]: 10 * (i + 1), [`fees${i + 1}`]: 1 })))]],
+  'financial-ratios': [e => o => Object.fromEntries(e.ratios(o).map((r, k) => [['currentRatio', 'quickRatio', 'cashRatio', 'debtToEquity', 'liabilitiesToAssets', 'interestCoverage', 'operatingMargin', 'netMargin', 'returnOnEquity', 'returnOnAssets', 'assetTurnover'][k], r.value])),
+    [{ currentAssets: 500000, cash: 120000, inventory: 150000, currentLiabilities: 300000, totalAssets: 2000000, totalLiabilities: 1200000, equity: 800000, revenue: 3000000, operatingIncome: 400000, netIncome: 250000, interest: 50000 }, { currentAssets: 0, cash: 0, inventory: 0, currentLiabilities: 0, totalAssets: 0, totalLiabilities: 0, equity: -100000, revenue: 0, operatingIncome: -20000, netIncome: -30000, interest: 0 }]],
+  'iban-checker': [e => o => { const r = e.check(o.iban); delete r.steps; return r; }, [{ iban: 'GB82 WEST 1234 5698 7654 32' }, { iban: 'GB83WEST12345698765432' }, { iban: 'de89-3704-0044-0532-0130-00' }, { iban: 'hello' }]]
 };
 
 for (const [id, [pick, inputs]] of Object.entries(cases)) {
   test(`MCP ${id} calculator matches the website engine`, () => {
-    const fn = pick(tools[id]);
+    const fn = pick(tools[id] || engine);
     for (const o of inputs) {
       const js = fn(o); const out = runPhp(id, o);
       assert.ok(Object.keys(out).length > 0, `${id} returned nothing`);
@@ -106,7 +122,7 @@ for (const [id, [pick, inputs]] of Object.entries(cases)) {
 test('every runnable calculator has a matching test and points at the page that embeds it', async () => {
   const { readdirSync, readFileSync } = await import('node:fs');
   const ids = php(`$c = require 'src/mcp/calculators.php'; echo json_encode(array_map(fn($x) => $x['url'], $c));`, {});
-  const slugs = Object.fromEntries(readdirSync('content/pages').map(f => readFileSync(`content/pages/${f}`, 'utf8')).map(t => [(t.match(/^```calculator\s*\n\s*([a-z0-9-]+)/m) || [])[1], (t.match(/^slug: (.+)$/m) || [])[1]]).filter(([id]) => id));
+  const slugs = Object.fromEntries([...readdirSync('content/pages').map(f => `content/pages/${f}`), ...readdirSync('content/posts').map(f => `content/posts/${f}`)].map(f => readFileSync(f, 'utf8')).map(t => [(t.match(/^```calculator\s*\n\s*([a-z0-9-]+)/m) || [])[1], (t.match(/^slug: (.+)$/m) || [])[1]]).filter(([id]) => id));
   for (const [id, url] of Object.entries(ids)) {
     assert.ok(cases[id], `${id} has no matching test cases`);
     assert.equal(url, slugs[id], `${id} url`);
@@ -116,11 +132,11 @@ test('every runnable calculator has a matching test and points at the page that 
 test('MCP calculator limits match the website engines', () => {
   const limits = php(`$c = require 'src/mcp/calculators.php'; echo json_encode(array_map(fn($x) => array_map(fn($f) => [$f[0], $f[1]], $x['inputs']), $c));`, {});
   for (const id of Object.keys(limits)) {
-    if (!tools[id].LIMITS) continue;
+    if (!tools[id]?.LIMITS || Array.isArray(tools[id].LIMITS)) continue;
     // Some engines share one LIMITS range across several inputs.
     const n = (p, c) => Array.from({ length: c }, (_, i) => `${p}${i + 1}`);
     const budgetKeys = ['housing', 'utilities', 'food', 'transport', 'insurance', 'debt', 'saving', 'fun', 'misc'].flatMap(k => [`b${k}`, `a${k}`]);
-    const aliases = { 'expense-ratio': { fee: ['feeA', 'feeB'] }, dca: { price: ['start', 'end'] }, dti: { debt: ['housing', 'auto', 'student', 'cards', 'other'] }, 'credit-utilization': { limit: n('limit', 5), balance: n('balance', 5) }, 'budget-planner': { amount: budgetKeys }, 'goal-planner': { target: n('target', 4), months: n('months', 4), saved: n('saved', 4), monthly: n('monthly', 4) }, 'portfolio-rebalance': { value: n('value', 6), target: n('target', 6) }, 'stock-profit': { price: ['buy', 'sell'], fees: ['buyFees', 'sellFees'] }, 'debt-snowball': { balance: n('balance', 5), apr: n('apr', 5), minimum: n('minimum', 5) } };
+    const aliases = { 'expense-ratio': { fee: ['feeA', 'feeB'] }, dca: { price: ['start', 'end'] }, dti: { debt: ['housing', 'auto', 'student', 'cards', 'other'] }, 'credit-utilization': { limit: n('limit', 5), balance: n('balance', 5) }, 'budget-planner': { amount: budgetKeys }, 'goal-planner': { target: n('target', 4), months: n('months', 4), saved: n('saved', 4), monthly: n('monthly', 4) }, 'portfolio-rebalance': { value: n('value', 6), target: n('target', 6) }, 'stock-profit': { price: ['buy', 'sell'], fees: ['buyFees', 'sellFees'] }, 'debt-snowball': { balance: n('balance', 5), apr: n('apr', 5), minimum: n('minimum', 5) }, 'card-compare': { fee: n('fee', 3), apr: n('apr', 3), rewards: n('rewards', 3), bonus: n('bonus', 3) }, 'bank-fees': Object.fromEntries(['monthly', 'atm', 'overdraft', 'wire', 'other', 'apy'].map(k => [k, [`a${k}`, `b${k}`]])) };
     for (const [key, range] of Object.entries(tools[id].LIMITS)) for (const k of aliases[id]?.[key] || [key]) assert.deepEqual(limits[id][k], [...range], `${id}.${k}`);
   }
 });

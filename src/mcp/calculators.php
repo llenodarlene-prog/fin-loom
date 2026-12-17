@@ -691,4 +691,113 @@ return [
             return ['ok' => $ok, 'baseMonths' => $base[1], 'baseInterest' => $base[2], 'fastMonths' => $fast[1], 'fastInterest' => $fast[2], 'scheduled' => $sched, 'termMonths' => $tm, 'saved' => $ok ? $base[1] - $fast[1] : 0, 'interestSaved' => $ok ? $base[2] - $fast[2] : 0];
         },
     ],
+    // ---- Batch 6: remaining planners and worksheets (2026-12-17) ----
+    'apy' => [
+        'name' => 'APY Calculator', 'url' => '/money-banking/apy-calculator/', 'summary' => 'annual percentage yield from an interest rate and compounding frequency, and the growth of a deposit',
+        'inputs' => ['rate' => [0, 100, 'nominal interest rate %'], 'periods' => [0, 0, 'compounding periods per year', 'choices' => [365, 12, 4, 2, 1], 'default' => 12], 'balance' => [0, 100000000, 'deposit $', 'default' => 10000], 'years' => [1, 100, 'years', 'integer' => true, 'default' => 1]],
+        'run' => function (array $o): array { $y = (1 + $o['rate'] / 100 / $o['periods']) ** $o['periods'] - 1; $cur = $o['balance']; for ($k = 1; $k <= $o['years']; $k++) $cur = $cur * (1 + $y);
+            return ['apy' => $y, 'interest' => $cur - $o['balance'], 'end' => $cur]; },
+    ],
+    'savings' => [
+        'name' => 'Savings Interest Calculator', 'url' => '/money-banking/savings-interest-calculator/', 'summary' => 'savings growth from a starting balance, APY and monthly deposits',
+        'inputs' => ['balance' => [0, 100000000, 'starting balance $'], 'apy' => [0, 100, 'APY %'], 'monthly' => [0, 1000000, 'monthly deposit $', 'default' => 0], 'years' => [1, 100, 'years', 'integer' => true], 'timing' => [0, 0, 'deposit at the start or end of each month', 'choices' => ['start', 'end'], 'default' => 'end']],
+        'run' => function (array $o): array {
+            $r = (1 + $o['apy'] / 100) ** (1 / 12) - 1; $cur = $o['balance']; $contrib = 0.0;
+            for ($y = 1; $y <= $o['years']; $y++) for ($m = 0; $m < 12; $m++) { if ($o['timing'] === 'start') { $cur += $o['monthly']; $contrib += $o['monthly']; } $cur += $cur * $r; if ($o['timing'] !== 'start') { $cur += $o['monthly']; $contrib += $o['monthly']; } }
+            $int = $cur - $o['balance'] - $contrib;
+            return ['end' => $cur, 'contributions' => $contrib, 'interest' => $int, 'interestShare' => $cur > 0 ? $int / $cur : 0];
+        },
+    ],
+    'drip' => [
+        'name' => 'Dividend Reinvestment Plan Calculator', 'url' => '/investing/dividend-reinvestment-plan-calculator/', 'summary' => 'shares, value and dividend income when dividends are reinvested, versus taking them as cash',
+        'inputs' => ['shares' => [0, 100000000, 'starting shares'], 'price' => [0.01, 1000000, 'share price $'], 'dividend' => [0, 100000, 'dividend per share per payment $'], 'frequency' => [0, 0, 'dividend payments per year', 'choices' => [12, 4, 2, 1], 'default' => 4], 'dividendGrowth' => [-100, 100, 'yearly dividend growth %', 'default' => 0], 'priceGrowth' => [-100, 100, 'yearly share price growth %', 'default' => 0], 'years' => [1, 50, 'years', 'integer' => true], 'monthly' => [0, 1000000, 'monthly contribution $', 'default' => 0], 'timing' => [0, 0, 'contribution at the start or end of each month', 'choices' => ['start', 'end'], 'default' => 'end'], 'reinvest' => [0, 0, 'true to reinvest dividends', 'choices' => [true, false], 'default' => true]],
+        'rule' => fn(array $o) => $o['shares'] == 0 && !($o['monthly'] > 0) ? 'Enter starting shares or a monthly contribution.' : null,
+        'run' => function (array $o): array {
+            $sim = function ($reinvest) use ($o) {
+                $step = 12 / $o['frequency']; $pay = []; for ($m = $step; $m <= 12; $m += $step) $pay[] = $m;
+                $mr = $o['priceGrowth'] <= -100 ? -1 : (1 + $o['priceGrowth'] / 100) ** (1 / 12) - 1; $start = $o['shares'] * $o['price'];
+                $sh = $o['shares']; $price = $o['price']; $per = $o['dividend']; $cash = 0.0; $idle = 0.0; $paid = 0.0; $re = 0.0; $con = 0.0; $zero = false; $end = 0.0; $income = 0.0; $ok = true;
+                $buy = function ($amt) use (&$con, &$sh, &$idle, &$zero, &$price) { if ($amt <= 0) return; $con += $amt; if ($price > 0) $sh += $amt / $price; else { $idle += $amt; $zero = true; } };
+                for ($month = 1; $month <= $o['years'] * 12; $month++) {
+                    if ($o['timing'] === 'start') $buy($o['monthly']);
+                    if (in_array((($month - 1) % 12) + 1, $pay)) { $d = $sh * $per; $paid += $d; if ($reinvest && $price > 0) { $sh += $d / $price; $re += $d; } else { $cash += $d; if ($reinvest) $zero = true; } }
+                    if ($o['timing'] !== 'start') $buy($o['monthly']);
+                    $price = max(0, $price * (1 + $mr));
+                    if ($month % 12 === 0) { $end = $sh * $price + $cash + $idle; $income = $sh * $per * $o['frequency'];
+                        if (!is_finite($end) || !is_finite($sh) || $end > 1e15 || $paid > 1e15) $ok = false; if ($month < $o['years'] * 12) $per = max(0, $per * (1 + $o['dividendGrowth'] / 100)); }
+                }
+                $cap = $start + $con;
+                return ['shares' => $sh, 'end' => $end, 'stockValue' => $sh * $price, 'cash' => $cash, 'idle' => $idle, 'dividends' => $paid, 'reinvested' => $re, 'contributions' => $con, 'startValue' => $start, 'capital' => $cap, 'growth' => $end - $cap, 'endPrice' => $price, 'endDividend' => $per, 'income' => $income, 'yieldOnCapital' => $cap > 0 ? $income / $cap : 0, 'priceZero' => $zero, 'tooLarge' => !$ok];
+            };
+            return $sim($o['reinvest']) + ['endWithoutReinvesting' => $sim(false)['end']];
+        },
+    ],
+    'daily-compound' => [
+        'name' => 'Daily Compound Interest Calculator', 'url' => '/money-banking/daily-compound-interest-calculator/', 'summary' => 'growth of a balance compounded daily, monthly, quarterly or annually over a number of days, with optional contributions',
+        'inputs' => ['balance' => [0, 1000000000, 'starting balance $'], 'rate' => [0, 100, 'annual interest rate %'], 'days' => [1, 36500, 'number of days', 'integer' => true], 'periods' => [0, 0, 'compounding periods per year', 'choices' => [365, 12, 4, 1], 'default' => 365], 'contribution' => [0, 10000000, 'contribution amount $', 'default' => 0], 'contributionFrequency' => [0, 0, 'how often to contribute', 'choices' => ['none', 'daily', 'weekly', 'monthly'], 'default' => 'none']],
+        'run' => function (array $o): array {
+            $day = fn($d, $f) => $f === 'daily' ? true : ($f === 'weekly' ? $d % 7 === 0 : ($f === 'monthly' ? floor($d * 12 / 365) > floor(($d - 1) * 12 / 365) : false));
+            $sim = function ($n) use ($o, $day) { $g = (1 + $o['rate'] / 100 / $n) ** ($n / 365); $c = $o['contributionFrequency'] === 'none' ? 0 : $o['contribution']; $b = $o['balance']; $add = 0.0;
+                for ($d = 1; $d <= $o['days']; $d++) { $b *= $g; if ($c > 0 && $day($d, $o['contributionFrequency'])) { $b += $c; $add += $c; } } return [$b, $add, $g]; };
+            [$end, $add, $g] = $sim($o['periods']); $r = $o['rate'] / 100;
+            return ['end' => $end, 'contributions' => $add, 'interest' => $end - $o['balance'] - $add, 'effectiveYield' => (1 + $r / $o['periods']) ** $o['periods'] - 1, 'dailyStart' => $o['balance'] * ($g - 1), 'dailyEnd' => $end * ($g - 1), 'tooLarge' => !is_finite($end) || $end > 1e15, 'endIfDaily' => $sim(365)[0], 'endIfMonthly' => $sim(12)[0], 'endIfAnnual' => $sim(1)[0]];
+        },
+    ],
+    'withdrawal' => [
+        'name' => 'Investment Withdrawal Calculator', 'url' => '/investing/investment-withdrawal-calculator/', 'summary' => 'how long a balance lasts with monthly withdrawals (mode a), or the level withdrawal that spends it down over a set number of years (mode b)',
+        'inputs' => ['mode' => [0, 0, 'a: how long a set withdrawal lasts; b: withdrawal that lasts a set number of years', 'choices' => ['a', 'b'], 'default' => 'a'], 'balance' => [1, 1000000000000, 'starting balance $'], 'ret' => [-50, 50, 'annual return %'], 'withdrawal' => [0, 1000000000, 'monthly withdrawal $ (mode a)', 'default' => 0], 'inflation' => [-10, 30, 'inflation % (mode a)', 'default' => 0], 'growth' => [-50, 50, 'yearly withdrawal increase % (mode a)', 'default' => 0], 'years' => [1, 100, 'years the money should last (mode b)', 'integer' => true, 'default' => 30], 'timing' => [0, 0, 'withdraw at the start or end of each month', 'choices' => ['start', 'end'], 'default' => 'start']],
+        'rule' => fn(array $o) => $o['mode'] === 'a' && $o['withdrawal'] < 1 ? 'Enter a monthly withdrawal of at least $1 for mode a.' : null,
+        'run' => function (array $o): array {
+            $mrate = fn($p) => (1 + $p / 100) ** (1 / 12) - 1;
+            $project = function ($p) use ($mrate) { $rate = $mrate($p['ret']); $cap = $p['capYears'] * 12; $bal = $p['balance']; $wd = 0.0; $gr = 0.0; $last = 0.0; $dep = null;
+                $take = function ($amt) use (&$bal, &$wd, &$last) { $paid = min($amt, $bal); $bal -= $paid; $wd += $paid; if ($paid > 0) $last = $paid; return $paid < $amt - 1e-9; };
+                for ($m = 1; $m <= $cap; $m++) { $plan = $p['withdrawal'] * (1 + $p['growth'] / 100) ** floor(($m - 1) / 12); $short = false;
+                    if ($p['timing'] === 'start') $short = $take($plan); $e = $bal * $rate; $bal += $e; $gr += $e; if ($p['timing'] !== 'start' && !$short) $short = $take($plan);
+                    if ($bal <= 1e-6) $bal = 0; if ($dep === null && ($short || ($bal == 0 && $m < $cap))) $dep = $m; if ($dep !== null) break; }
+                $months = $dep === null ? $cap : $dep;
+                return ['depletedAt' => $dep, 'months' => $months, 'end' => $bal, 'withdrawn' => $wd, 'growth' => $gr, 'lastWithdrawal' => $last, 'lastReal' => $last / (1 + $p['inflation'] / 100) ** ($months / 12), 'firstYearRate' => $p['balance'] > 0 ? ($p['withdrawal'] * 12) / $p['balance'] : 0]; };
+            if ($o['mode'] === 'b') { $n = $o['years'] * 12; $i = $mrate($o['ret']); $pay = abs($i) < 1e-12 ? $o['balance'] / $n : $o['balance'] * $i / (1 - (1 + $i) ** -$n); if (abs($i) >= 1e-12 && $o['timing'] === 'start') $pay /= 1 + $i;
+                return $project(['balance' => $o['balance'], 'withdrawal' => $pay, 'ret' => $o['ret'], 'inflation' => 0, 'growth' => 0, 'timing' => $o['timing'], 'capYears' => $o['years']]) + ['payment' => $pay]; }
+            return $project($o + ['capYears' => 100]) + ['payment' => null];
+        },
+    ],
+    'card-compare' => [
+        'name' => 'Credit Card Comparison Worksheet', 'url' => '/money-banking/credit-card-comparison-worksheet/', 'summary' => 'first-year and ongoing value of up to three credit cards after fees, rewards, bonuses and interest',
+        'inputs' => array_merge(...array_map(fn($n) => ["fee$n" => [0, 10000, "card $n annual fee \$", 'default' => 0], "apr$n" => [0, 60, "card $n APR %", 'default' => 0], "rewards$n" => [0, 20, "card $n rewards rate %", 'default' => 0], "bonus$n" => [0, 10000, "card $n sign-up bonus \$", 'default' => 0]], range(1, 3))) + ['spend' => [0, 1000000, 'monthly card spending $', 'default' => 0], 'carry' => [0, 1000000, 'average balance carried $', 'default' => 0]],
+        'run' => function (array $o): array { $out = []; $b1 = null; $b2 = null;
+            for ($n = 1; $n <= 3; $n++) { if (!($o["fee$n"] || $o["apr$n"] || $o["rewards$n"] || $o["bonus$n"])) { $out["card{$n}FirstYear"] = null; $out["card{$n}Ongoing"] = null; continue; }
+                $ong = $o['spend'] * 12 * $o["rewards$n"] / 100 - $o["fee$n"] - $o['carry'] * $o["apr$n"] / 100; $y1 = $ong + $o["bonus$n"]; $out["card{$n}FirstYear"] = $y1; $out["card{$n}Ongoing"] = $ong;
+                if ($b1 === null || $y1 > $b1[1]) $b1 = [$n, $y1]; if ($b2 === null || $ong > $b2[1]) $b2 = [$n, $ong]; }
+            return $out + ['bestFirstYear' => $b1[0] ?? null, 'bestOngoing' => $b2[0] ?? null]; },
+    ],
+    'bank-fees' => [
+        'name' => 'Bank Fee Comparison Worksheet', 'url' => '/money-banking/bank-fee-comparison/', 'summary' => 'yearly fees minus interest for two bank accounts based on how you use them',
+        'inputs' => array_merge(...array_map(fn($s) => ["{$s}monthly" => [0, 1000, "account $s monthly fee \$", 'default' => 0], "{$s}atm" => [0, 100, "account $s out-of-network ATM fee \$", 'default' => 0], "{$s}overdraft" => [0, 100, "account $s overdraft fee \$", 'default' => 0], "{$s}wire" => [0, 200, "account $s wire fee \$", 'default' => 0], "{$s}other" => [0, 10000, "account $s other yearly fees \$", 'default' => 0], "{$s}apy" => [0, 20, "account $s APY %", 'default' => 0], "{$s}waived" => [0, 0, "true if account $s monthly fee is waived", 'choices' => [true, false], 'default' => false]], ['a', 'b'])) + ['atmUses' => [0, 100, 'ATM uses per month', 'default' => 0], 'overdrafts' => [0, 100, 'overdrafts per year', 'default' => 0], 'wires' => [0, 100, 'wires per year', 'default' => 0], 'balance' => [0, 100000000, 'average balance $', 'default' => 0]],
+        'run' => function (array $o): array { $acc = function ($s) use ($o) { $fees = ($o["{$s}waived"] ? 0 : $o["{$s}monthly"] * 12) + $o["{$s}atm"] * $o['atmUses'] * 12 + $o["{$s}overdraft"] * $o['overdrafts'] + $o["{$s}wire"] * $o['wires'] + $o["{$s}other"]; $int = $o['balance'] * $o["{$s}apy"] / 100; return [$fees, $int, $fees - $int]; };
+            $a = $acc('a'); $b = $acc('b'); return ['aFees' => $a[0], 'aInterest' => $a[1], 'aNet' => $a[2], 'bFees' => $b[0], 'bInterest' => $b[1], 'bNet' => $b[2], 'diff' => $a[2] - $b[2]]; },
+    ],
+    'stock-average' => [
+        'name' => 'Stock Average Cost Calculator', 'url' => '/markets-stocks/stock-average-calculator/', 'summary' => 'average cost per share across up to ten purchases, and gain or loss at a current price',
+        'inputs' => array_merge(...array_map(fn($n) => ["shares$n" => [0, 100000000, "purchase $n shares", 'default' => 0], "price$n" => [0, 1000000, "purchase $n price per share \$", 'default' => 0], "fees$n" => [0, 1000000, "purchase $n fees \$", 'default' => 0]], range(1, 10))) + ['current' => [0, 1000000, 'current share price $ (0 to skip)', 'default' => 0]],
+        'rule' => function (array $o) { $t = 0; for ($n = 1; $n <= 10; $n++) $t += $o["shares$n"]; return $t <= 0 ? 'Enter shares in at least one purchase.' : null; },
+        'run' => function (array $o): array { $sh = 0.0; $fees = 0.0; $inv = 0.0; for ($n = 1; $n <= 10; $n++) { $sh += $o["shares$n"]; $fees += $o["fees$n"]; $inv += $o["shares$n"] * $o["price$n"] + $o["fees$n"]; }
+            $avg = $sh > 0 ? $inv / $sh : 0; $has = $o['current'] > 0; $val = $has ? $sh * $o['current'] : null; $gain = $has ? $val - $inv : null;
+            return ['shares' => $sh, 'fees' => $fees, 'invested' => $inv, 'average' => $avg, 'averageBeforeFees' => $sh > 0 ? ($inv - $fees) / $sh : 0, 'breakEven' => $avg, 'current' => $has ? $o['current'] : null, 'value' => $val, 'gain' => $gain, 'gainPct' => $has && $inv > 0 ? $gain / $inv : null]; },
+    ],
+    'financial-ratios' => [
+        'name' => 'Financial Ratio Analyzer', 'url' => '/markets-stocks/financial-ratio-analyzer/', 'summary' => 'liquidity, leverage, profitability and efficiency ratios from balance sheet and income statement figures',
+        'inputs' => array_merge(...array_map(fn($k) => [$k => [-1e13, 1e13, "$k \$", 'default' => 0]], ['currentAssets', 'cash', 'inventory', 'currentLiabilities', 'totalAssets', 'totalLiabilities', 'equity', 'revenue', 'operatingIncome', 'netIncome', 'interest'])),
+        'run' => function (array $o): array { $div = fn($a, $b) => $b != 0 && is_finite($a) && is_finite($b) ? $a / $b : null;
+            return ['currentRatio' => $div($o['currentAssets'], $o['currentLiabilities']), 'quickRatio' => $div($o['currentAssets'] - $o['inventory'], $o['currentLiabilities']), 'cashRatio' => $div($o['cash'], $o['currentLiabilities']), 'debtToEquity' => $div($o['totalLiabilities'], $o['equity']), 'liabilitiesToAssets' => $div($o['totalLiabilities'], $o['totalAssets']), 'interestCoverage' => $div($o['operatingIncome'], $o['interest']), 'operatingMargin' => $div($o['operatingIncome'], $o['revenue']), 'netMargin' => $div($o['netIncome'], $o['revenue']), 'returnOnEquity' => $div($o['netIncome'], $o['equity']), 'returnOnAssets' => $div($o['netIncome'], $o['totalAssets']), 'assetTurnover' => $div($o['revenue'], $o['totalAssets'])]; },
+    ],
+    'iban-checker' => [
+        'name' => 'IBAN Checker', 'url' => '/money-banking/iban-checker/', 'summary' => 'checks an IBAN\'s format and MOD 97 check digits (does not confirm the account exists)',
+        'inputs' => ['iban' => [0, 0, 'IBAN to check', 'text' => 64]],
+        'run' => function (array $o): array {
+            $iban = strtoupper(preg_replace('/[\s-]/', '', $o['iban'])); $mod = function ($d) { $r = 0; foreach (str_split($d) as $ch) $r = ($r * 10 + (int) $ch) % 97; return $r; };
+            $num = fn($s) => preg_replace_callback('/[A-Z]/', fn($m) => (string) (ord($m[0]) - 55), $s); $struct = (bool) preg_match('/^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$/', $iban);
+            $rem = $struct ? $mod($num(substr($iban, 4) . substr($iban, 0, 4))) : null;
+            return ['iban' => $iban, 'valid' => $struct && $rem === 1, 'remainder' => $rem, 'country' => substr($iban, 0, 2), 'checkDigits' => substr($iban, 2, 2), 'expected' => $struct ? str_pad((string) (98 - $mod($num(substr($iban, 4) . substr($iban, 0, 2) . '00'))), 2, '0', STR_PAD_LEFT) : null, 'bban' => substr($iban, 4), 'grouped' => trim(preg_replace('/(.{4})/', '$1 ', $iban))];
+        },
+    ],
 ];
