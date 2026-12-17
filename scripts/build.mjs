@@ -148,6 +148,7 @@ for (const file of sourceFiles) {
 }
 const publishedPosts = parsed.filter(page => page.article && page.draft !== true).sort((a, b) => String(b.published || b.modified).localeCompare(String(a.published || a.modified)));
 const pages = [];
+const markdownPages = [];
 for (const page of parsed) {
   const { body, source, article, ...metadata } = page;
   const url = canonical(metadata.slug);
@@ -234,6 +235,7 @@ for (const page of parsed) {
   // Agents that send Accept: text/markdown get this Markdown copy (see .htaccess). Only Markdown-authored
   // pages and posts have one; links to posts that are not live yet become plain text, as in the HTML.
   if (!designed && metadata.noindex !== true) {
+    if (!/^```calculator\s*$/m.test(body) && metadata.slug !== '/404/') markdownPages.push({ ...metadata, body, url, article });
     const md = body.replace(/^```(?:calculator|chart)[\s\S]*?^```\s*$/gm, '').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => excludedDraftRoutes.has(href.split('#')[0]) ? text : `[${text}](${siteUrl}${href})`).replace(/\n{3,}/g, '\n\n').trim();
     const head = [/^# /m.test(md) ? '' : `# ${metadata.title}\n`, `Source: ${url}`, metadata.author ? `Author: ${metadata.author}` : '', metadata.published ? `Published: ${metadata.published}${metadata.modified && metadata.modified !== metadata.published ? ` (updated ${metadata.modified})` : ''}` : ''].filter(Boolean).join('\n');
     await writeFile(target.replace(/index\.html$/, 'index.md'), `${head}\n\n${md}\n\n---\n${footerCopy.disclaimer}\n`);
@@ -258,6 +260,32 @@ for (const item of nav.primary.filter(entry => entry.url !== '/' && livePosts.so
 await writeFile(path.join(dist, 'llms.txt'), llms.join('\n'));
 // The homepage is a designed page, so its Markdown copy is the llms.txt site map.
 await writeFile(path.join(dist, 'index.md'), llms.join('\n'));
+// MCP server (read-only): the shared PHP kit in mcp/, this site's search data, and its Server Card.
+const mcpConfig = await readOptionalJson('data/mcp.json');
+if (mcpConfig) {
+  const sectionOf = slug => nav.primary.find(item => item.url !== '/' && slug.startsWith(item.url))?.label || 'General';
+  const articles = markdownPages.filter(page => !page.article || publicationState(page, today) === 'live').map(page => ({
+    title: page.title, url: page.url, path: page.slug, section: sectionOf(page.slug), type: page.article ? 'article' : 'page',
+    ...(page.author ? { author: page.author } : {}), ...(page.published ? { published: page.published } : {}), ...(page.modified ? { modified: page.modified } : {}),
+    description: page.description, keywords: [page.primary_keyword, page.secondary_keywords].filter(Boolean).join('; '),
+    // Every distinct word of the body, so search finds topics a post covers beyond its title and summary.
+    terms: [...new Set(String(page.body || '').toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(w => w.length > 2))].join(' ')
+  }));
+  const calculators = toolsCopy.categories.flatMap(c => c.tools.filter(t => buildEnv !== 'production' || !t.published || t.published <= today).map(t => ({ id: t.url.split('/').filter(Boolean).pop().replace(/-calculator$/, ''), name: t.title, url: canonical(t.url), category: c.name, description: t.text })));
+  const mcpDir = path.join(dist, 'mcp');
+  await mkdir(mcpDir, { recursive: true });
+  await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
+  await cp('src/mcp/calculators.php', path.join(mcpDir, 'calculators.php'));
+  await writeFile(path.join(mcpDir, 'data.json'), JSON.stringify({ site: { name: site.name, url: siteUrl, disclaimer: footerCopy.disclaimer }, server: mcpConfig, articles, calculators }) + '\n');
+  const card = { $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version, description: mcpConfig.description, websiteUrl: `${siteUrl}/`,
+    ...(logoImage ? { icons: [{ src: `${siteUrl}${logoImage.path}`, mimeType: 'image/png' }] } : {}),
+    remotes: [{ type: 'streamable-http', url: `${siteUrl}/mcp/`, supportedProtocolVersions: ['2025-11-25', '2025-06-18', '2025-03-26'] }] };
+  const cardJson = JSON.stringify(card, null, 2) + '\n';
+  await mkdir(path.join(dist, '.well-known', 'mcp'), { recursive: true });
+  await writeFile(path.join(mcpDir, 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'mcp', 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'ai-catalog.json'), JSON.stringify({ entries: [{ type: 'application/mcp-server-card+json', url: `${siteUrl}/mcp/server-card` }] }, null, 2) + '\n');
+}
 const robotsText = await readFile(indexable ? 'src/static/robots-production.txt' : 'src/static/robots-staging.txt', 'utf8');
 await writeFile(path.join(dist, 'robots.txt'), robotsText.replaceAll('{{SITE_URL}}', siteUrl));
 const htaccess = await readFile('src/static/.htaccess', 'utf8');
