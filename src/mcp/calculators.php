@@ -314,4 +314,190 @@ return [
     'land-loan' => $vehicle('Land Loan Calculator', '/money-banking/land-loan-calculator/', 'monthly payment and total cost of a land loan with tax and fees', 30, false),
     'mobile-home-loan' => $vehicle('Mobile Home Loan Calculator', '/money-banking/mobile-home-loan-calculator/', 'monthly payment and total cost of a mobile home loan with tax and fees', 30, false),
     'motorcycle-loan' => $vehicle('Motorcycle Loan Calculator', '/money-banking/motorcycle-loan-calculator/', 'monthly payment and total cost of a motorcycle loan with tax and fees', 10, true),
+    // ---- Batch 3: multi-step calculators (2026-12-17) ----
+    '401k' => [
+        'name' => '401k Calculator', 'url' => '/investing/401k-calculator/', 'summary' => '401(k) balance at retirement from contributions, employer match, raises and returns',
+        'inputs' => ['age' => [16, 80, 'current age', 'integer' => true], 'retire' => [30, 85, 'retirement age', 'integer' => true], 'salary' => [1000, 10000000, 'annual salary $'], 'balance' => [0, 100000000, 'current balance $'], 'contrib' => [0, 100, 'your contribution % of salary'], 'match' => [0, 200, 'employer match % of your contribution'], 'matchLimit' => [0, 100, 'match applies up to % of salary'], 'raise' => [0, 20, 'yearly raise %'], 'ret' => [0, 20, 'annual return %']],
+        'rule' => fn(array $o) => $o['retire'] <= $o['age'] ? 'Retirement age must be above your current age.' : null,
+        'run' => function (array $o): array {
+            $years = $o['retire'] - $o['age']; $b = $o['balance']; $s = $o['salary']; $mine = 0.0; $theirs = 0.0;
+            $i = (1 + $o['ret'] / 100) ** (1 / 12) - 1;
+            for ($y = 1; $y <= $years; $y++) {
+                $c = $s * $o['contrib'] / 100; $e = $s * min($o['contrib'], $o['matchLimit']) / 100 * $o['match'] / 100;
+                for ($m = 0; $m < 12; $m++) $b = $b * (1 + $i) + ($c + $e) / 12;
+                $mine += $c; $theirs += $e; $s *= 1 + $o['raise'] / 100;
+            }
+            return ['years' => $years, 'end' => $b, 'mine' => $mine, 'theirs' => $theirs, 'growth' => $b - $o['balance'] - $mine - $theirs];
+        },
+    ],
+    '401k-loan' => [
+        'name' => '401(k) Loan Calculator', 'url' => '/investing/401k-loan-calculator/', 'summary' => '401(k) loan payment, interest and the market growth given up',
+        'inputs' => ['vested' => [0, 100000000, 'vested balance $'], 'amount' => [0, 50000, 'loan amount $'], 'rate' => [0, 20, 'loan rate %'], 'years' => [1, 30, 'repayment years', 'integer' => true], 'market' => [-10, 20, 'expected market return %'], 'freq' => [0, 0, 'payments per year', 'choices' => [12, 26, 52, 4], 'default' => 26], 'home' => [0, 0, 'true if the loan is for a home purchase', 'choices' => [true, false], 'default' => false]],
+        'rule' => function (array $o) { $max = min(50000, max(min(10000, $o['vested']), $o['vested'] * 0.5));
+            if ($o['amount'] > $max) return 'The IRS maximum for this vested balance is $' . number_format($max, 2) . '.';
+            return $o['years'] > 5 && !$o['home'] ? 'General-purpose 401(k) loans must be repaid within 5 years. Set home to true for a longer term.' : null; },
+        'run' => function (array $o): array {
+            $n = $o['years'] * $o['freq']; $i = $o['rate'] / 100 / $o['freq'];
+            $payment = $i == 0 ? $o['amount'] / $n : $o['amount'] * $i / (1 - (1 + $i) ** -$n);
+            $max = min(50000, max(min(10000, $o['vested']), $o['vested'] * 0.5));
+            $g = (1 + $o['market'] / 100) ** (1 / $o['freq']) - 1; $without = $o['amount']; $with = 0.0;
+            for ($k = 0; $k < $n; $k++) { $without *= 1 + $g; $with = $with * (1 + $g) + $payment; }
+            return ['payment' => $payment, 'totalPaid' => $payment * $n, 'interest' => $payment * $n - $o['amount'], 'n' => $n, 'max' => $max, 'over' => $o['amount'] > $max, 'opportunity' => $without - $with];
+        },
+    ],
+    'debt-consolidation' => [
+        'name' => 'Debt Consolidation Calculator', 'url' => '/money-banking/debt-consolidation-calculator/', 'summary' => 'interest on up to three debts versus one consolidation loan',
+        'inputs' => ['b1' => [0, 10000000, 'debt 1 balance $'], 'r1' => [0, 40, 'debt 1 rate %'], 'p1' => [0, 1000000, 'debt 1 monthly payment $'], 'b2' => [0, 10000000, 'debt 2 balance $', 'default' => 0], 'r2' => [0, 40, 'debt 2 rate %', 'default' => 0], 'p2' => [0, 1000000, 'debt 2 payment $', 'default' => 0], 'b3' => [0, 10000000, 'debt 3 balance $', 'default' => 0], 'r3' => [0, 40, 'debt 3 rate %', 'default' => 0], 'p3' => [0, 1000000, 'debt 3 payment $', 'default' => 0], 'rate' => [0, 40, 'new loan rate %'], 'years' => [1, 10, 'new loan years', 'integer' => true], 'fee' => [0, 15, 'origination fee %']],
+        'rule' => fn(array $o) => $o['b1'] + $o['b2'] + $o['b3'] <= 0 ? 'Enter at least one debt balance.' : null,
+        'run' => function (array $o) use ($pmt0): array {
+            $payoff = function ($b, $r, $p) { if ($b <= 0) return [0, 0.0, true]; $i = $r / 1200; if ($p <= $b * $i) return [null, null, false];
+                $bl = $b; $int = 0.0; $m = 0; while ($bl > 0.005 && $m < 1200) { $x = $bl * $i; $int += $x; $bl = $bl + $x - $p; $m++; } return [$m, $int, true]; };
+            $d = [$payoff($o['b1'], $o['r1'], $o['p1']), $payoff($o['b2'], $o['r2'], $o['p2']), $payoff($o['b3'], $o['r3'], $o['p3'])];
+            $ok = $d[0][2] && $d[1][2] && $d[2][2]; $balance = $o['b1'] + $o['b2'] + $o['b3'];
+            $oldPay = $o['p1'] * ($o['b1'] > 0) + $o['p2'] * ($o['b2'] > 0) + $o['p3'] * ($o['b3'] > 0);
+            $oldInterest = $ok ? $d[0][1] + $d[1][1] + $d[2][1] : null; $oldMonths = $ok ? max($d[0][0], $d[1][0], $d[2][0]) : null;
+            $loan = $balance / (1 - $o['fee'] / 100); $n = $o['years'] * 12; $newPay = $pmt0($loan, $o['rate'], $n); $newCost = $newPay * $n - $balance;
+            return ['balance' => $balance, 'oldPay' => $oldPay, 'ok' => $ok, 'oldInterest' => $oldInterest, 'oldMonths' => $oldMonths, 'loan' => $loan, 'newPay' => $newPay, 'newCost' => $newCost, 'saved' => $ok ? $oldInterest - $newCost : null];
+        },
+    ],
+    'pension' => [
+        'name' => 'Pension Calculator', 'url' => '/investing/pension-calculator/', 'summary' => 'value of a monthly pension versus a lump sum, and the break-even return',
+        'inputs' => ['monthly' => [1, 1000000, 'monthly pension $'], 'lump' => [1, 100000000, 'lump sum offer $'], 'years' => [1, 50, 'years of payments', 'integer' => true], 'ret' => [0, 20, 'return on the lump sum %'], 'cola' => [0, 10, 'yearly cost-of-living increase %', 'default' => 0]],
+        'run' => function (array $o): array {
+            $pvAt = function ($rate) use ($o) { $i = (1 + $rate / 100) ** (1 / 12) - 1; $pv = 0.0; $p = $o['monthly'];
+                for ($m = 1; $m <= $o['years'] * 12; $m++) { $pv += $p / (1 + $i) ** $m; if ($m % 12 === 0) $p *= 1 + $o['cola'] / 100; } return $pv; };
+            $pv = $pvAt($o['ret']); $total = $pvAt(0);
+            if ($pvAt(100) > $o['lump']) return ['pv' => $pv, 'total' => $total, 'breakeven' => null];
+            $lo = -50.0; $hi = 100.0; for ($k = 0; $k < 200; $k++) { $mid = ($lo + $hi) / 2; if ($pvAt($mid) > $o['lump']) $lo = $mid; else $hi = $mid; }
+            return ['pv' => $pv, 'total' => $total, 'breakeven' => ($lo + $hi) / 2];
+        },
+    ],
+    'rent-vs-buy' => [
+        'name' => 'Rent vs Buy Calculator', 'url' => '/money-banking/rent-vs-buy-calculator/', 'summary' => 'net cost of renting versus buying a home over a number of years',
+        'inputs' => ['rent' => [0, 1000000, 'monthly rent $'], 'rentGrowth' => [0, 20, 'yearly rent increase %'], 'price' => [10000, 100000000, 'home price $'], 'down' => [0, 100, 'down payment %'], 'rate' => [0, 20, '30-year mortgage rate %'], 'years' => [1, 30, 'years you stay', 'integer' => true], 'tax' => [0, 10, 'property tax % per year'], 'upkeep' => [0, 10, 'maintenance and insurance % per year'], 'growth' => [-10, 20, 'home price growth % per year'], 'invest' => [0, 20, 'return on invested down payment %'], 'sell' => [0, 15, 'selling costs %']],
+        'run' => function (array $o) use ($pmt0, $bal): array {
+            $loan = $o['price'] * (1 - $o['down'] / 100); $pay = $pmt0($loan, $o['rate'], 360); $months = $o['years'] * 12;
+            $rentPaid = 0.0; $rentM = $o['rent']; $ownCost = 0.0; $value = $o['price'];
+            for ($m = 1; $m <= $months; $m++) { $rentPaid += $rentM; if ($m % 12 === 0) $rentM *= 1 + $o['rentGrowth'] / 100;
+                $ownCost += $pay + $value * ($o['tax'] + $o['upkeep']) / 1200; $value *= (1 + $o['growth'] / 100) ** (1 / 12); }
+            $left = max($bal($loan, $o['rate'], 360, min($months, 360)), 0); $downAmt = $o['price'] - $loan;
+            $equity = $value * (1 - $o['sell'] / 100) - $left; $buyNet = $downAmt + $ownCost - $equity;
+            $opp = $downAmt * ((1 + $o['invest'] / 100) ** $o['years'] - 1); $rentNet = $rentPaid - $opp;
+            return ['pay' => $pay, 'rentPaid' => $rentPaid, 'ownCost' => $ownCost, 'value' => $value, 'equity' => $equity, 'buyNet' => $buyNet, 'rentNet' => $rentNet, 'opp' => $opp, 'diff' => $rentNet - $buyNet];
+        },
+    ],
+    'fers-retirement' => [
+        'name' => 'Federal Employee Retirement Calculator', 'url' => '/investing/federal-employee-retirement-calculator/', 'summary' => 'FERS basic annuity from high-3 salary, years of service and retirement age',
+        'inputs' => ['high3' => [1000, 10000000, 'high-3 average salary $'], 'years' => [1, 50, 'years of creditable service'], 'age' => [50, 80, 'age at retirement', 'integer' => true]],
+        'run' => function (array $o): array { $rate = $o['age'] >= 62 && $o['years'] >= 20 ? 0.011 : 0.01; $annual = $o['high3'] * $rate * $o['years'];
+            return ['rate' => $rate, 'annual' => $annual, 'monthly' => $annual / 12, 'pct' => $rate * $o['years']]; },
+    ],
+    'military-retirement' => [
+        'name' => 'Military Retirement Calculator', 'url' => '/investing/military-retirement-calculator/', 'summary' => 'military retired pay under High-3 or the Blended Retirement System',
+        'inputs' => ['high36' => [100, 100000, 'average of highest 36 months of basic pay $'], 'years' => [20, 40, 'years of service'], 'plan' => [0, 0, 'high3 or brs', 'choices' => ['high3', 'brs'], 'default' => 'high3']],
+        'run' => function (array $o): array { $per = $o['plan'] === 'brs' ? 0.02 : 0.025; $mult = $per * $o['years']; $monthly = $o['high36'] * $mult;
+            return ['per' => $per, 'mult' => $mult, 'monthly' => $monthly, 'annual' => $monthly * 12]; },
+    ],
+    'coast-fire' => [
+        'name' => 'Coast FIRE Calculator', 'url' => '/investing/coast-fire-calculator/', 'summary' => 'amount needed today to coast to a retirement target without new savings',
+        'inputs' => ['age' => [16, 80, 'current age', 'integer' => true], 'retire' => [30, 85, 'retirement age', 'integer' => true], 'spending' => [1000, 10000000, 'yearly spending in retirement $'], 'withdraw' => [1, 10, 'withdrawal rate %'], 'ret' => [-5, 15, 'annual return %'], 'inflation' => [0, 10, 'inflation %'], 'invested' => [0, 1000000000, 'invested today $']],
+        'rule' => fn(array $o) => $o['retire'] <= $o['age'] ? 'Enter a retirement age above your current age.' : null,
+        'run' => function (array $o): array {
+            $years = $o['retire'] - $o['age']; $r = (1 + $o['ret'] / 100) / (1 + $o['inflation'] / 100) - 1; $fire = $o['spending'] / ($o['withdraw'] / 100);
+            $target = $fire / (1 + $r) ** $years; $projected = $o['invested'] * (1 + $r) ** $years;
+            return ['years' => $years, 'real' => $r, 'fire' => $fire, 'target' => $target, 'projected' => $projected, 'gap' => $projected - $fire, 'reached' => $o['invested'] >= $target];
+        },
+    ],
+    'ss-breakeven' => [
+        'name' => 'Social Security Break-Even Calculator', 'url' => '/investing/social-security-break-even-calculator/', 'summary' => 'age when claiming Social Security later catches up with claiming earlier',
+        'inputs' => ['early' => [62, 70, 'earlier claiming age', 'integer' => true], 'late' => [62, 70, 'later claiming age', 'integer' => true], 'earlyBenefit' => [1, 100000, 'monthly benefit at the earlier age $'], 'lateBenefit' => [1, 100000, 'monthly benefit at the later age $'], 'cola' => [0, 10, 'yearly cost-of-living increase %'], 'horizon' => [70, 100, 'age to compare up to', 'integer' => true]],
+        'rule' => fn(array $o) => $o['late'] <= $o['early'] ? 'Enter a later claiming age than the first one.' : ($o['horizon'] <= $o['late'] ? 'Enter an age after the later claiming age.' : null),
+        'run' => function (array $o): array {
+            $a = 0.0; $b = 0.0; $cross = null; $g = $o['cola'] / 100;
+            for ($m = $o['early'] * 12; $m < $o['horizon'] * 12; $m++) { $yrs = floor(($m - $o['early'] * 12) / 12);
+                $a += $o['earlyBenefit'] * (1 + $g) ** $yrs; if ($m >= $o['late'] * 12) $b += $o['lateBenefit'] * (1 + $g) ** $yrs;
+                if ($cross === null && $m >= $o['late'] * 12 && $b >= $a) $cross = ($m + 1) / 12; }
+            return ['crossAge' => $cross, 'early' => $a, 'late' => $b, 'increase' => $o['lateBenefit'] / $o['earlyBenefit'] - 1];
+        },
+    ],
+    'cd-interest' => [
+        'name' => 'CD Interest Calculator', 'url' => '/money-banking/cd-interest-calculator/', 'summary' => 'CD interest at maturity and the result of an early withdrawal penalty',
+        'inputs' => ['deposit' => [1, 100000000, 'deposit $'], 'apy' => [0, 20, 'APY %'], 'term' => [1, 120, 'term in months', 'integer' => true], 'penalty' => [0, 60, 'early withdrawal penalty in months of interest', 'integer' => true, 'default' => 0], 'early' => [0, 120, 'month of early withdrawal (0 for none)', 'integer' => true, 'default' => 0]],
+        'rule' => fn(array $o) => $o['early'] >= $o['term'] && $o['early'] > 0 ? 'Enter a month before the end of the term, or 0.' : null,
+        'run' => function (array $o): array {
+            $grown = fn($p, $apy, $months) => $p * (1 + $apy / 100) ** ($months / 12);
+            $maturity = $grown($o['deposit'], $o['apy'], $o['term']); $early = $o['early'] > 0 && $o['early'] < $o['term'];
+            $earned = $early ? $grown($o['deposit'], $o['apy'], $o['early']) - $o['deposit'] : 0.0; $pen = $early ? $grown($o['deposit'], $o['apy'], $o['penalty']) - $o['deposit'] : 0.0;
+            return ['maturity' => $maturity, 'interest' => $maturity - $o['deposit'], 'early' => $early, 'earnedEarly' => $earned, 'penaltyCost' => $pen, 'earlyNet' => $earned - $pen, 'earlyBalance' => $o['deposit'] + $earned - $pen];
+        },
+    ],
+    'expense-ratio' => [
+        'name' => 'Expense Ratio Calculator', 'url' => '/investing/expense-ratio-calculator/', 'summary' => 'how two expense ratios change an investment balance and the fees paid',
+        'inputs' => ['start' => [0, 1000000000, 'starting amount $'], 'monthly' => [0, 10000000, 'monthly contribution $'], 'years' => [1, 60, 'years', 'integer' => true], 'rate' => [-20, 30, 'annual return before fees %'], 'feeA' => [0, 5, 'fund A expense ratio %'], 'feeB' => [0, 5, 'fund B expense ratio %']],
+        'run' => function (array $o): array {
+            $grow = function ($fee) use ($o) { $g = (1 + $o['rate'] / 100) ** (1 / 12) - 1; $f = $fee / 100 / 12; $bal = $o['start']; $fees = 0.0;
+                for ($y = 1; $y <= $o['years']; $y++) for ($m = 0; $m < 12; $m++) { $bal *= 1 + $g; $x = $bal * $f; $bal -= $x; $fees += $x; $bal += $o['monthly']; } return [$bal, $fees]; };
+            [$aB, $aF] = $grow($o['feeA']); [$bB, $bF] = $grow($o['feeB']);
+            return ['aBalance' => $aB, 'aFees' => $aF, 'bBalance' => $bB, 'bFees' => $bF, 'contributions' => $o['start'] + $o['monthly'] * 12 * $o['years'], 'gap' => $aB - $bB, 'feeGap' => $bF - $aF];
+        },
+    ],
+    'dca' => [
+        'name' => 'Dollar-Cost Averaging Calculator', 'url' => '/investing/dollar-cost-averaging-calculator/', 'summary' => 'dollar-cost averaging versus a lump sum along an illustrative price path that dips then recovers',
+        'inputs' => ['amount' => [1, 10000000, 'amount per purchase $'], 'periods' => [2, 120, 'number of purchases', 'integer' => true], 'start' => [0.01, 1000000, 'starting price $'], 'dip' => [0, 95, 'dip at the midpoint %'], 'end' => [0.01, 1000000, 'ending price $']],
+        'run' => function (array $o): array {
+            $low = $o['start'] * (1 - $o['dip'] / 100); $mid = (int) floor(($o['periods'] - 1) / 2); $prices = [];
+            for ($i = 0; $i < $o['periods']; $i++) $prices[] = $i <= $mid ? ($mid === 0 ? $o['start'] : $o['start'] + ($low - $o['start']) * ($i / $mid)) : $low + ($o['end'] - $low) * (($i - $mid) / ($o['periods'] - 1 - $mid));
+            $shares = 0.0; foreach ($prices as $p) $shares += $o['amount'] / $p;
+            $invested = $o['amount'] * $o['periods']; $value = $shares * $o['end']; $lumpShares = $invested / $o['start']; $lumpValue = $lumpShares * $o['end'];
+            return ['invested' => $invested, 'shares' => $shares, 'value' => $value, 'gain' => $value - $invested, 'avgCost' => $shares > 0 ? $invested / $shares : 0, 'avgPrice' => array_sum($prices) / count($prices), 'lumpShares' => $lumpShares, 'lumpValue' => $lumpValue, 'diff' => $value - $lumpValue, 'low' => min($prices)];
+        },
+    ],
+    'treasury-bill' => [
+        'name' => 'Treasury Bill Calculator', 'url' => '/investing/treasury-bill-calculator/', 'summary' => 'T-bill price, discount rate and investment (bond-equivalent) yield',
+        'inputs' => ['face' => [100, 100000000, 'face value $ (multiples of $100)'], 'mode' => [0, 0, 'enter a discount rate or a price', 'choices' => ['rate', 'price'], 'default' => 'rate'], 'rate' => [0, 25, 'discount rate % (when mode is rate)', 'default' => 0], 'price' => [50, 100, 'price per $100 (when mode is price)', 'default' => 100], 'days' => [1, 366, 'days to maturity', 'integer' => true], 'year' => [0, 0, 'days in the year', 'choices' => [365, 366], 'default' => 365]],
+        'rule' => fn(array $o) => fmod($o['face'], 100) != 0 ? 'Treasury bills are sold in $100 increments.' : null,
+        'run' => function (array $o): array {
+            $price = $o['mode'] === 'price' ? $o['price'] : 100 * (1 - ($o['rate'] / 100) * $o['days'] / 360);
+            $discount = $o['mode'] === 'price' ? ((100 - $o['price']) / 100) * (360 / $o['days']) * 100 : $o['rate'];
+            $r = $o['days']; $y = $o['year'];
+            if ($r <= $y / 2) $inv = ((100 - $price) / $price) * ($y / $r) * 100;
+            else { $a = $r / (2 * $y) - 0.25; $b = $r / $y; $c = ($price - 100) / $price; $inv = ((-$b + sqrt($b * $b - 4 * $a * $c)) / (2 * $a)) * 100; }
+            $cost = $o['face'] * $price / 100;
+            return ['price' => $price, 'discount' => $discount, 'cost' => $cost, 'interest' => $o['face'] - $cost, 'investment' => $inv, 'proceeds' => $o['face'], 'weeks' => $o['days'] / 7];
+        },
+    ],
+    'balance-transfer' => [
+        'name' => 'Balance Transfer Calculator', 'url' => '/money-banking/balance-transfer-calculator/', 'summary' => 'interest saved by moving a card balance to a promotional rate, after the transfer fee',
+        'inputs' => ['balance' => [1, 10000000, 'card balance $'], 'apr' => [0, 60, 'current APR %'], 'payment' => [1, 1000000, 'monthly payment $'], 'fee' => [0, 10, 'transfer fee %'], 'promo' => [0, 30, 'promotional APR %'], 'months' => [0, 60, 'promotional months', 'integer' => true], 'goto' => [0, 60, 'APR after the promotion %']],
+        'run' => function (array $o): array {
+            $sim = function ($start, $pay, $rateFor, $promoMonths) { $bal = $start; $m = 0; $int = 0.0; $at = null;
+                while ($bal > 0.005 && $m < 600) { $i = $bal * $rateFor($m) / 1200; if ($pay <= $i + 1e-9) return [$m, $int, false, true, $at];
+                    $bal = $bal + $i - min($pay, $bal + $i); $int += $i; $m++; if ($promoMonths !== null && $m === $promoMonths) $at = max(0, $bal); }
+                return [$m, $int, $bal <= 0.005, false, $at === null ? 0 : $at]; };
+            $stay = $sim($o['balance'], $o['payment'], fn($m) => $o['apr'], null); $fee = $o['balance'] * $o['fee'] / 100; $months = (int) $o['months'];
+            $move = $sim($o['balance'] + $fee, $o['payment'], fn($m) => $m < $months ? $o['promo'] : $o['goto'], $months);
+            $clear = $months > 0 ? ($o['promo'] == 0 ? ($o['balance'] + $fee) / $months : ($o['balance'] + $fee) * ($o['promo'] / 1200) / (1 - (1 + $o['promo'] / 1200) ** -$months)) : null;
+            return ['stayMonths' => $stay[0], 'stayInterest' => $stay[1], 'stayDone' => $stay[2], 'stayNever' => $stay[3], 'moveMonths' => $move[0], 'moveInterest' => $move[1], 'moveDone' => $move[2], 'moveNever' => $move[3], 'moveAtPromoEnd' => $move[4], 'fee' => $fee, 'stayCost' => $stay[1], 'moveCost' => $move[1] + $fee, 'savings' => $stay[1] - ($move[1] + $fee), 'clearInPromo' => $clear];
+        },
+    ],
+    'student-loan' => [
+        'name' => 'Student Loan Payoff Calculator', 'url' => '/money-banking/student-loan-payoff-calculator/', 'summary' => 'student loan payoff time and interest saved with extra monthly payments',
+        'inputs' => ['balance' => [1, 10000000, 'loan balance $'], 'rate' => [0, 30, 'interest rate %'], 'term' => [1, 30, 'repayment term years', 'integer' => true], 'extra' => [0, 100000, 'extra monthly payment $', 'default' => 0]],
+        'run' => function (array $o): array {
+            $i0 = $o['rate'] / 1200; $n = $o['term'] * 12; $payment = $i0 == 0 ? $o['balance'] / $n : $o['balance'] * $i0 / (1 - (1 + $i0) ** -$n);
+            $payoff = function ($pay) use ($o) { $bal = $o['balance']; $months = 0; $int = 0.0; while ($bal > 0.005 && $months < 600) { $i = $bal * $o['rate'] / 1200; $p = min($bal + $i, $pay); $bal = $bal + $i - $p; $months++; $int += $i; } return [$months, $int]; };
+            $base = $payoff($payment); $fast = $payoff($payment + $o['extra']);
+            return ['payment' => $payment, 'baseMonths' => $base[0], 'baseInterest' => $base[1], 'fastMonths' => $fast[0], 'fastInterest' => $fast[1], 'saved' => $base[1] - $fast[1], 'sooner' => $base[0] - $fast[0]];
+        },
+    ],
+    'emergency-fund' => [
+        'name' => 'Emergency Fund Calculator', 'url' => '/money-banking/emergency-fund-calculator/', 'summary' => 'emergency fund target and how long monthly deposits take to reach it',
+        'inputs' => ['expenses' => [1, 1000000, 'monthly essential expenses $'], 'months' => [1, 24, 'months of expenses to cover', 'integer' => true], 'saved' => [0, 100000000, 'already saved $', 'default' => 0], 'deposit' => [0, 1000000, 'monthly deposit $', 'default' => 0], 'apy' => [0, 20, 'savings APY %', 'default' => 0]],
+        'run' => function (array $o): array {
+            $target = $o['expenses'] * $o['months']; $rate = (1 + $o['apy'] / 100) ** (1 / 12) - 1; $bal = $o['saved']; $month = 0; $dep = 0.0;
+            while ($bal < $target && $month < 600 && ($o['deposit'] > 0 || ($rate > 0 && $bal > 0))) { $month++; $bal = $bal * (1 + $rate) + $o['deposit']; $dep += $o['deposit']; }
+            $reached = $bal >= $target; $already = $o['saved'] >= $target;
+            return ['target' => $target, 'shortfall' => max(0, $target - $o['saved']), 'reached' => $already || $reached, 'monthsToGoal' => $already ? 0 : ($reached ? $month : null), 'deposits' => $dep, 'interest' => $reached ? $bal - $o['saved'] - $dep : 0, 'covered' => $o['saved'] / $o['expenses'], 'progress' => min(1, $o['saved'] / $target)];
+        },
+    ],
 ];
