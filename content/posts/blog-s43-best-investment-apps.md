@@ -86,7 +86,7 @@ Fidelity earns the top spot because it does not force a choice between simplicit
 
 [Fidelity's commission schedule](https://www.fidelity.com/trading/commissions-margin-rates) lists $0 commissions for online U.S. stock, ETF and option trades, with a $0.65 fee per options contract. Its brokerage page says there is no minimum to open an account and that fractional investing starts at $1.
 
-![A person at a laptop on a wooden desk with the Fidelity All accounts dashboard on screen](/assets/images/posts/best-investment-apps/fidelity-official-image.jpg "Image: Fidelity official product image, from fidelity.com, downloaded November 6, 2026.")
+![Fidelity mobile app options chain for calls, showing strike prices, ask prices and the current share price](/assets/images/posts/best-investment-apps/fidelity-options-chain-official.jpg "Image: Fidelity mobile app options chain, official product image supplied December 17, 2026.")
 
 Fidelity Go adds a managed option. Fidelity lists $0 advisory fees on balances under $25,000 and 0.35% a year at $25,000 or more, when one-on-one financial coaching also becomes available. That fee applies to the managed service, not to a standard self-directed brokerage account.
 
@@ -118,7 +118,7 @@ SoFi Invest suits someone who is not yet sure whether to manage a portfolio pers
 
 SoFi's automated investing page states that the 0.25% fee is based on account value. Underlying fund expenses come on top of that fee, so the advisory charge is not the full cost of the managed portfolio.
 
-![SoFi Invest phone screen showing a portfolio balance chart and brokerage and Roth IRA account tiles](/assets/images/posts/best-investment-apps/sofi-invest-official-image.png "Image: SoFi Invest official product image, from sofi.com, supplied November 5, 2026.")
+![SoFi app home screen showing Banking, Invest and Student Loan balances, Relay spending and net worth insights, and a credit score](/assets/images/posts/best-investment-apps/sofi-app-home-official.jpg "Image: SoFi official product image of its app home screen, supplied December 17, 2026.")
 
 SoFi also makes sense for someone already using the company for banking or borrowing. Fewer financial apps is a practical convenience, though not an investment return.
 
@@ -150,7 +150,7 @@ Betterment is a clear example of a robo-advisor rather than an app-first brokera
 
 Betterment's fee disclosure states that Digital costs 0.25% a year for balances from $24,000 to $1 million or with at least $200 in monthly recurring deposits, and $5 a month otherwise. Premium costs 0.65% a year and includes access to its team of financial consultants.
 
-![Betterment automated investing screen on a phone with a goal progress forecast and projected balance](/assets/images/posts/best-investment-apps/betterment-official-image.png "Image: Betterment official product image showing a sample forecast, from betterment.com, supplied November 5, 2026.")
+![Betterment sample dashboard on desktop and phone, branded for a sample advisory firm, showing net worth, cash reserve, checking and investing accounts](/assets/images/posts/best-investment-apps/betterment-dashboard-official.jpg "Image: Betterment official product image showing a sample advisor-branded dashboard, supplied December 17, 2026.")
 
 The image above shows a sample goal forecast from Betterment's own marketing. Projections like these are estimates, not promised results. Underlying funds also charge their own expense ratios, so the advisory fee is not the entire cost.
 

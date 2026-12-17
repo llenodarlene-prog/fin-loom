@@ -117,7 +117,7 @@ Vanguard's fee page lists a $3,000 minimum for most index funds and most activel
 
 Vanguard's fee page states that its average mutual fund expense ratio is 84% less than the industry average. That is Vanguard's own figure, footnoted on its page, not an independent measurement. It describes Vanguard's lineup on average, not any single fund you might choose.
 
-![A person at a laptop on a wooden desk with the Fidelity All accounts dashboard on screen](/assets/images/posts/best-investment-apps/fidelity-official-image.jpg "Official Fidelity image of its All accounts dashboard, from fidelity.com, downloaded November 6, 2026.")
+![Fidelity mobile app options chain for calls, showing strike prices, ask prices and the current share price](/assets/images/posts/best-investment-apps/fidelity-options-chain-official.jpg "Image: Fidelity mobile app options chain, official product image supplied December 17, 2026.")
 
 ## Research Tools and Account Experience
 

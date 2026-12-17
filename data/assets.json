@@ -1380,16 +1380,6 @@
     "alt_guidance": "Empower Personal Dashboard showing net worth, linked cash and investment accounts, a monthly budget ring and cash flow bars"
   },
   {
-    "path": "/assets/images/posts/best-investment-apps/sofi-invest-official-image.png",
-    "title": "SoFi Invest official product image",
-    "use": "Inline product image in /investing/best-investment-apps/",
-    "width": 320,
-    "height": 499,
-    "rights_status": "approved",
-    "rights_source": "Official SoFi Invest product image from its public website https://www.sofi.com/invest/, supplied by the site owner 2026-11-05 for editorial use; captioned as an official image, not a FinLoom capture",
-    "alt_guidance": "SoFi Invest phone screen showing a portfolio balance chart and brokerage and Roth IRA account tiles"
-  },
-  {
     "path": "/assets/images/posts/best-investment-apps/acorns-official-image.png",
     "title": "Acorns official product image",
     "use": "Inline product image in /investing/best-investment-apps/",
@@ -1398,16 +1388,6 @@
     "rights_status": "approved",
     "rights_source": "Official Acorns product image from its public website https://www.acorns.com/, supplied by the site owner 2026-11-05 for editorial use; captioned as an official image, not a FinLoom capture",
     "alt_guidance": "Acorns Invest screen showing an account value chart, Round-Ups and transfer buttons, and a recurring daily investment setting"
-  },
-  {
-    "path": "/assets/images/posts/best-investment-apps/betterment-official-image.png",
-    "title": "Betterment official product image",
-    "use": "Inline product image in /investing/best-investment-apps/",
-    "width": 620,
-    "height": 800,
-    "rights_status": "approved",
-    "rights_source": "Official Betterment product image from its public website https://www.betterment.com/, supplied by the site owner 2026-11-05 for editorial use; captioned as an official image, not a FinLoom capture",
-    "alt_guidance": "Betterment automated investing screen on a phone with a goal progress forecast and projected balance"
   },
   {
     "path": "/assets/images/posts/best-investment-apps/public-official-image.png",
@@ -1538,16 +1518,6 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-05 (AI-generated editorial image)",
     "alt_guidance": "A laptop showing stock market charts and bar graphs on a marble desk by a window with a city skyline"
-  },
-  {
-    "path": "/assets/images/posts/best-investment-apps/fidelity-official-image.jpg",
-    "title": "Fidelity official product image",
-    "use": "Inline product image in /investing/best-investment-apps/",
-    "width": 568,
-    "height": 400,
-    "rights_status": "approved",
-    "rights_source": "Official Fidelity product image from its public brokerage account page https://www.fidelity.com/investing/brokerage-account (image file on fidelity.com), downloaded 2026-11-06 for editorial use; captioned as an official image",
-    "alt_guidance": "A person at a laptop on a wooden desk with the Fidelity All accounts dashboard on screen"
   },
   {
     "path": "/assets/images/posts/vti-vs-voo/laptop-candlestick-globe-books-1600.jpg",
@@ -3688,5 +3658,35 @@
     "rights_status": "approved",
     "rights_source": "Official Rocket Money product image from its public website https://www.rocketmoney.com/, retrieved 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
     "alt_guidance": "Rocket Money phone dashboard showing spending and account balances"
+  },
+  {
+    "path": "/assets/images/posts/best-investment-apps/sofi-app-home-official.jpg",
+    "title": "SoFi official product image",
+    "use": "Inline product image in /investing/best-investment-apps/",
+    "width": 1600,
+    "height": 840,
+    "rights_status": "approved",
+    "rights_source": "Official product image supplied by the site owner 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
+    "alt_guidance": "SoFi app home screen showing Banking, Invest and Student Loan balances, Relay spending and net worth insights, and a credit score"
+  },
+  {
+    "path": "/assets/images/posts/best-investment-apps/fidelity-options-chain-official.jpg",
+    "title": "Fidelity official product image",
+    "use": "Inline product image in /investing/best-investment-apps/ and /investing/fidelity-vs-vanguard/",
+    "width": 1560,
+    "height": 1156,
+    "rights_status": "approved",
+    "rights_source": "Official product image supplied by the site owner 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
+    "alt_guidance": "Fidelity mobile app options chain for calls, showing strike prices, ask prices and the current share price"
+  },
+  {
+    "path": "/assets/images/posts/best-investment-apps/betterment-dashboard-official.jpg",
+    "title": "Betterment official product image",
+    "use": "Inline product image in /investing/best-investment-apps/",
+    "width": 1352,
+    "height": 1012,
+    "rights_status": "approved",
+    "rights_source": "Official product image supplied by the site owner 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
+    "alt_guidance": "Betterment sample dashboard on desktop and phone, branded for a sample advisory firm, showing net worth, cash reserve, checking and investing accounts"
   }
 ]
