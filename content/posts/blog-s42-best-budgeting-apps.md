@@ -128,7 +128,7 @@ Rocket Money starts from a different problem than YNAB. Its main appeal is findi
 
 The free plan covers subscription tracking, spend reviews and bill reminders. Premium adds custom budget categories, goal plans, credit score tracking and real-time syncing, with a price you choose on a sliding scale. Premium+ costs a fixed $15 per month plus tax and adds Rowan, Rocket Money's AI assistant, eligible high-yield savings access, and bill negotiation without a separate success fee.
 
-![Rocket Money phone screen showing current spending this month against a budget line](/assets/images/posts/best-budgeting-apps/rocket-money-official-image.png "Image: Rocket Money official product image, from rocketmoney.com, supplied November 5, 2026.")
+![Rocket Money phone dashboard showing current spending this month against a budget line, account balances for checking, card balance, net cash, savings and investments](/assets/images/posts/best-budgeting-apps/rocket-money-app-dashboard.png "Image: Rocket Money official product image, from rocketmoney.com, retrieved December 17, 2026.")
 
 The bill-negotiation change makes older reviews out of date. According to [Rocket Money's help center](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost), bill negotiation became exclusive to Premium+ members on November 2, 2026. Negotiations submitted before that date finish under the old success-fee agreement.
 

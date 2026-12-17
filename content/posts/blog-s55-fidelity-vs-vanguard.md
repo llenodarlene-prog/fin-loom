@@ -83,7 +83,7 @@ For most people, choosing e-delivery removes the fee. It would be wrong to assum
 
 Fidelity's commissions page lists $0 for online U.S. stock, ETF and option trades, with a $0.65 fee per options contract, and no minimum to open an account. Fidelity also offers fractional shares. Trades placed with a representative and some bond trades carry separate charges, which the page details.
 
-![Vanguard's public fees page showing the account service fees section, which lists a $25 fee for each brokerage account and the ways to have it waived](/assets/images/screenshots/vanguard-fees-page.png "Screenshot: Vanguard mutual fund fees and minimums page, captured November 9, 2026.")
+![Vanguard mutual fund fees page showing expense ratios, a $25 account service fee for each brokerage account and how to avoid it, purchase and redemption fees, and minimum investments for Investor and Admiral Shares](/assets/images/screenshots/vanguard-fees-minimums-1600.jpg "Screenshot: Vanguard mutual fund fees and minimums page, captured December 17, 2026.")
 
 ## Costs Beyond the Headline Commission
 
