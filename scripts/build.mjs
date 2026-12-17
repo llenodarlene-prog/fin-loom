@@ -235,7 +235,7 @@ for (const page of parsed) {
   // Agents that send Accept: text/markdown get this Markdown copy (see .htaccess). Only Markdown-authored
   // pages and posts have one; links to posts that are not live yet become plain text, as in the HTML.
   if (!designed && metadata.noindex !== true) {
-    if (!/^```calculator\s*$/m.test(body) && metadata.slug !== '/404/') markdownPages.push({ ...metadata, url, article });
+    if (!/^```calculator\s*$/m.test(body) && metadata.slug !== '/404/') markdownPages.push({ ...metadata, body, url, article });
     const md = body.replace(/^```(?:calculator|chart)[\s\S]*?^```\s*$/gm, '').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => excludedDraftRoutes.has(href.split('#')[0]) ? text : `[${text}](${siteUrl}${href})`).replace(/\n{3,}/g, '\n\n').trim();
     const head = [/^# /m.test(md) ? '' : `# ${metadata.title}\n`, `Source: ${url}`, metadata.author ? `Author: ${metadata.author}` : '', metadata.published ? `Published: ${metadata.published}${metadata.modified && metadata.modified !== metadata.published ? ` (updated ${metadata.modified})` : ''}` : ''].filter(Boolean).join('\n');
     await writeFile(target.replace(/index\.html$/, 'index.md'), `${head}\n\n${md}\n\n---\n${footerCopy.disclaimer}\n`);
@@ -267,7 +267,9 @@ if (mcpConfig) {
   const articles = markdownPages.filter(page => !page.article || publicationState(page, today) === 'live').map(page => ({
     title: page.title, url: page.url, path: page.slug, section: sectionOf(page.slug), type: page.article ? 'article' : 'page',
     ...(page.author ? { author: page.author } : {}), ...(page.published ? { published: page.published } : {}), ...(page.modified ? { modified: page.modified } : {}),
-    description: page.description, keywords: [page.primary_keyword, page.secondary_keywords].filter(Boolean).join('; ')
+    description: page.description, keywords: [page.primary_keyword, page.secondary_keywords].filter(Boolean).join('; '),
+    // Every distinct word of the body, so search finds topics a post covers beyond its title and summary.
+    terms: [...new Set(String(page.body || '').toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(w => w.length > 2))].join(' ')
   }));
   const calculators = toolsCopy.categories.flatMap(c => c.tools.filter(t => buildEnv !== 'production' || !t.published || t.published <= today).map(t => ({ id: t.url.split('/').filter(Boolean).pop().replace(/-calculator$/, ''), name: t.title, url: canonical(t.url), category: c.name, description: t.text })));
   const mcpDir = path.join(dist, 'mcp');
