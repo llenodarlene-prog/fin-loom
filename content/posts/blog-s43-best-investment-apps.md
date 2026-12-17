@@ -103,7 +103,7 @@ Robinhood helped make commission-free mobile trading the industry norm, and its 
 
 The IRA match is the standout benefit for long-term investors. [Robinhood's IRA match FAQ](https://robinhood.com/us/en/support/articles/ira-match-faq/) says Gold members earn a 3% match on annual contributions to self-directed IRAs and other members earn 1%. It also says you must hold the assets that earned the match in your IRA for at least 5 years.
 
-![Robinhood Legend page showing a trader in front of six monitors with candlestick charts and order tables](/assets/images/posts/best-investment-apps/robinhood-legend-screenshot-1600.jpg "Screenshot: Robinhood Legend, captured November 6, 2026.")
+![Robinhood Legend desktop platform showing layout templates for stock and ETF trading, options trading, chart spotlight and watchlist monitoring](/assets/images/posts/best-investment-apps/robinhood-legend-templates-1600.jpg "Image: Robinhood Legend layout templates, product image from Robinhood's Legend page, retrieved December 17, 2026.")
 
 Gold costs $5 a month or $50 a year. Robinhood also offers Legend, a desktop platform for charting and active trading, and newer agent features. These tools add real capability, but they sit beside products whose risks are very different from buying a diversified fund each month.
 

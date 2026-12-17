@@ -88,7 +88,7 @@ Finviz is optimized around U.S. markets and fast screening rather than deep glob
 
 Koyfin treats screening as one part of a larger research workspace. It combines global equities, financial statements, analyst estimates, charts, macro data, watchlists, dashboards, filings, and portfolio tools.
 
-![Koyfin homepage with the headline A modern investment platform for advisors and investors above a preview of its market dashboard](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin, captured November 1, 2026.")
+![Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin homepage, captured December 17, 2026.")
 
 The free plan includes two years of financial data, one year of estimates, two screens, and limited dashboards. [Koyfin's 2026 pricing](https://www.koyfin.com/pricing/) lists Plus at **$39 per month** when billed annually and Premium at $79 per month.
 
@@ -106,7 +106,7 @@ The depth can be unnecessary for a casual investor whose main need is finding U.
 
 Morningstar Investor is strongest when screening is only the first stage of a long-term investment process. Its platform combines security screening with analyst ratings, research, fair-value thinking, and portfolio tools.
 
-![Morningstar Investor screener showing a Large-Growth Medalist fund screen with Medalist Ratings, star ratings, category and expense ratio columns](/assets/images/screenshots/morningstar-screenshot-1600.jpg "Screenshot: Morningstar Investor, captured November 4, 2026.")
+![Morningstar Investor screener showing a Large-Growth Medalist fund screen with Medalist Ratings, star ratings, category and expense ratio columns](/assets/images/screenshots/morningstar-investor-screener-1600.jpg "Screenshot: Morningstar Investor, captured November 4, 2026.")
 
 Morningstar Investor lists annual pricing at **$249**, equivalent to about $20.75 per month, or $34.95 on monthly billing.
 

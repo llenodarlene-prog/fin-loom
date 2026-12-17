@@ -178,9 +178,9 @@ Proprietary ratings and valuations are also worth reading critically. A fair val
 
 ## 7. Koyfin: Comparative Dashboards
 
-[Koyfin](https://www.koyfin.com/) describes itself as a modern investment platform for advisors and investors. Its homepage says users can research markets, analyze portfolios and create client-ready reports in one place, with access to live market data.
+[Koyfin](https://www.koyfin.com/) now describes itself as professional-grade investment research. Its homepage says users can get AI-powered answers about stocks, funds, markets or a portfolio, built on Koyfin's professional data and tools.
 
-![Koyfin homepage with the headline A modern investment platform for advisors and investors above a preview of its market dashboard](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin, captured November 1, 2026.")
+![Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin homepage, captured December 17, 2026.")
 
 Koyfin combines equities, financial statements, estimates, charts, macro data, dashboards, filings, transcripts and portfolio tools in one workspace. That breadth suits someone who wants to compare several companies or metrics on one screen.
 

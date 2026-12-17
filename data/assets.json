@@ -1061,23 +1061,23 @@
   },
   {
     "path": "/assets/images/screenshots/koyfin-screenshot-1600.jpg",
-    "title": "Screenshot of Koyfin",
-    "use": "Inline product screenshot in tool posts",
+    "title": "Screenshot: Koyfin homepage",
+    "use": "Inline product screenshot in S17, S20, S21, S92",
     "width": 1600,
-    "height": 1000,
+    "height": 900,
     "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Koyfin public page https://www.koyfin.com/, captured 2026-11-01",
-    "alt_guidance": "Koyfin homepage with the headline A modern investment platform for advisors and investors above a preview of its market dashboard"
+    "rights_source": "Editorial screenshot of the public Koyfin homepage https://www.koyfin.com/, captured 2026-12-17",
+    "alt_guidance": "Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel"
   },
   {
     "path": "/assets/images/screenshots/koyfin-screenshot-800.jpg",
-    "title": "Screenshot of Koyfin",
-    "use": "Inline product screenshot in tool posts",
+    "title": "Screenshot: Koyfin homepage",
+    "use": "Inline product screenshot in S17, S20, S21, S92",
     "width": 800,
-    "height": 500,
+    "height": 450,
     "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Koyfin public page https://www.koyfin.com/, captured 2026-11-01",
-    "alt_guidance": "Koyfin homepage with the headline A modern investment platform for advisors and investors above a preview of its market dashboard"
+    "rights_source": "Editorial screenshot of the public Koyfin homepage https://www.koyfin.com/, captured 2026-12-17",
+    "alt_guidance": "Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel"
   },
   {
     "path": "/assets/images/screenshots/tradingview-screenshot-1600.jpg",
@@ -1350,16 +1350,6 @@
     "alt_guidance": "Quicken Simplifi Spending Plan on a laptop and phone, showing income, bills, planned spending and the amount left this month"
   },
   {
-    "path": "/assets/images/posts/best-budgeting-apps/rocket-money-official-image.png",
-    "title": "Rocket Money official product image",
-    "use": "Inline product image in /money-banking/best-budgeting-apps/",
-    "width": 466,
-    "height": 245,
-    "rights_status": "approved",
-    "rights_source": "Official Rocket Money product image from its public website https://www.rocketmoney.com/, supplied by the site owner 2026-11-05 for editorial use; captioned as an official image, not a FinLoom capture",
-    "alt_guidance": "Rocket Money phone screen showing current spending this month against a budget line"
-  },
-  {
     "path": "/assets/images/posts/best-budgeting-apps/goodbudget-official-image.png",
     "title": "Goodbudget official product image",
     "use": "Inline product image in /money-banking/best-budgeting-apps/",
@@ -1550,26 +1540,6 @@
     "alt_guidance": "A laptop showing stock market charts and bar graphs on a marble desk by a window with a city skyline"
   },
   {
-    "path": "/assets/images/posts/best-investment-apps/robinhood-legend-screenshot-1600.jpg",
-    "title": "Screenshot of Robinhood Legend",
-    "use": "Inline product screenshot in /investing/best-investment-apps/",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Robinhood Legend public page https://robinhood.com/us/en/legend/, captured 2026-11-06",
-    "alt_guidance": "Robinhood Legend page showing a trader in front of six monitors with candlestick charts and order tables"
-  },
-  {
-    "path": "/assets/images/posts/best-investment-apps/robinhood-legend-screenshot-800.jpg",
-    "title": "Screenshot of Robinhood Legend",
-    "use": "Inline product screenshot in /investing/best-investment-apps/",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Robinhood Legend public page https://robinhood.com/us/en/legend/, captured 2026-11-06",
-    "alt_guidance": "Robinhood Legend page showing a trader in front of six monitors with candlestick charts and order tables"
-  },
-  {
     "path": "/assets/images/posts/best-investment-apps/fidelity-official-image.jpg",
     "title": "Fidelity official product image",
     "use": "Inline product image in /investing/best-investment-apps/",
@@ -1578,46 +1548,6 @@
     "rights_status": "approved",
     "rights_source": "Official Fidelity product image from its public brokerage account page https://www.fidelity.com/investing/brokerage-account (image file on fidelity.com), downloaded 2026-11-06 for editorial use; captioned as an official image",
     "alt_guidance": "A person at a laptop on a wooden desk with the Fidelity All accounts dashboard on screen"
-  },
-  {
-    "path": "/assets/images/posts/best-hsa-accounts/hsa-bank-screenshot-1600.jpg",
-    "title": "Screenshot of HSA Bank",
-    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
-    "width": 1600,
-    "height": 700,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of HSA Bank public page https://hsabank.com/Members/HSA-Investment-Options.html, captured 2026-11-06",
-    "alt_guidance": "HSA Bank investment options page with the headline Invest your HSA today to benefit tomorrow and a Start investing button"
-  },
-  {
-    "path": "/assets/images/posts/best-hsa-accounts/hsa-bank-screenshot-800.jpg",
-    "title": "Screenshot of HSA Bank",
-    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
-    "width": 800,
-    "height": 350,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of HSA Bank public page https://hsabank.com/Members/HSA-Investment-Options.html, captured 2026-11-06",
-    "alt_guidance": "HSA Bank investment options page with the headline Invest your HSA today to benefit tomorrow and a Start investing button"
-  },
-  {
-    "path": "/assets/images/posts/best-hsa-accounts/lively-screenshot-1600.jpg",
-    "title": "Screenshot of Lively",
-    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
-    "width": 1600,
-    "height": 640,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Lively public page https://livelyme.com/hsa/, captured 2026-11-06",
-    "alt_guidance": "Lively HSA page with the headline The HSA built for spenders, savers, and investors beside a dashboard showing spending, investment growth and account balances"
-  },
-  {
-    "path": "/assets/images/posts/best-hsa-accounts/lively-screenshot-800.jpg",
-    "title": "Screenshot of Lively",
-    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
-    "width": 800,
-    "height": 320,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Lively public page https://livelyme.com/hsa/, captured 2026-11-06",
-    "alt_guidance": "Lively HSA page with the headline The HSA built for spenders, savers, and investors beside a dashboard showing spending, investment growth and account balances"
   },
   {
     "path": "/assets/images/posts/vti-vs-voo/laptop-candlestick-globe-books-1600.jpg",
@@ -1798,16 +1728,6 @@
     "rights_status": "approved",
     "rights_source": "Editorial screenshot of Yahoo Finance public chart page https://finance.yahoo.com/quote/VOO/chart/, captured 2026-11-08",
     "alt_guidance": "Yahoo Finance one-year price chart for Vanguard S&P 500 ETF (VOO), showing the closing price on November 6, 2026"
-  },
-  {
-    "path": "/assets/images/screenshots/vanguard-fees-page.png",
-    "title": "Screenshot of Vanguard mutual fund fees page",
-    "use": "Inline product screenshot in /investing/fidelity-vs-vanguard/",
-    "width": 1280,
-    "height": 500,
-    "rights_status": "approved",
-    "rights_source": "Editorial screenshot of Vanguard public page https://investor.vanguard.com/investment-products/mutual-funds/fees, captured 2026-11-09; no personal data",
-    "alt_guidance": "Vanguard's public fees page showing the account service fees section, which lists a $25 fee for each brokerage account and the ways to have it waived"
   },
   {
     "path": "/assets/images/screenshots/yahoo-spy-1y-chart.png",
@@ -3658,5 +3578,115 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied editorial screenshot of public page https://www.theclearinghouse.org/payment-systems/rtp, captured 2026-12-09",
     "alt_guidance": "The Clearing House RTP network page showing 150 million transactions worth 621 billion dollars in the third quarter of 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/morningstar-investor-screener-1600.jpg",
+    "title": "Screenshot: Morningstar Investor screener",
+    "use": "Inline product screenshot in S17 and S24",
+    "width": 1600,
+    "height": 1066,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Morningstar Investor screenshot, 2026-11-04 (restored from commit 22c1735 after the shared file was overwritten for S92)",
+    "alt_guidance": "Morningstar Investor screener showing a Large-Growth Medalist fund screen"
+  },
+  {
+    "path": "/assets/images/posts/best-investment-apps/robinhood-legend-templates-1600.jpg",
+    "title": "Robinhood Legend layout templates (official product image)",
+    "use": "Inline product image in /investing/best-investment-apps/",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Official Robinhood product image displayed on its public Legend page https://robinhood.com/us/en/legend/, retrieved 2026-12-17 for editorial use; captioned as an official image",
+    "alt_guidance": "Robinhood Legend desktop platform showing layout templates"
+  },
+  {
+    "path": "/assets/images/posts/best-hsa-accounts/hsa-bank-invest-pricing-1600.jpg",
+    "title": "Screenshot: HSA Bank HSA Invest pricing",
+    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of HSA Bank public page https://www.hsabank.com/Members/HSA-Investment-Options.html, captured 2026-12-17",
+    "alt_guidance": "HSA Bank HSA Invest pricing table"
+  },
+  {
+    "path": "/assets/images/posts/best-hsa-accounts/lively-hsa-pricing-1600.jpg",
+    "title": "Screenshot: Lively HSA pricing",
+    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of the public Lively homepage https://livelyme.com/, captured 2026-12-17",
+    "alt_guidance": "Lively pricing section"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-fees-minimums-1600.jpg",
+    "title": "Screenshot: Vanguard mutual fund fees and minimums",
+    "use": "Inline source screenshot in S55",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of Vanguard public page https://investor.vanguard.com/investment-products/mutual-funds/fees, captured 2026-12-17",
+    "alt_guidance": "Vanguard mutual fund fees and minimums page"
+  },
+  {
+    "path": "/assets/images/screenshots/morningstar-investor-screener-800.jpg",
+    "title": "Screenshot: Morningstar Investor screener",
+    "use": "Inline product screenshot in S17 and S24",
+    "width": 800,
+    "height": 533,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Morningstar Investor screenshot, 2026-11-04 (restored from commit 22c1735 after the shared file was overwritten for S92)",
+    "alt_guidance": "Morningstar Investor screener showing a Large-Growth Medalist fund screen"
+  },
+  {
+    "path": "/assets/images/posts/best-investment-apps/robinhood-legend-templates-800.jpg",
+    "title": "Robinhood Legend layout templates (official product image)",
+    "use": "Inline product image in /investing/best-investment-apps/",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Official Robinhood product image displayed on its public Legend page https://robinhood.com/us/en/legend/, retrieved 2026-12-17 for editorial use; captioned as an official image",
+    "alt_guidance": "Robinhood Legend desktop platform showing layout templates"
+  },
+  {
+    "path": "/assets/images/posts/best-hsa-accounts/hsa-bank-invest-pricing-800.jpg",
+    "title": "Screenshot: HSA Bank HSA Invest pricing",
+    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of HSA Bank public page https://www.hsabank.com/Members/HSA-Investment-Options.html, captured 2026-12-17",
+    "alt_guidance": "HSA Bank HSA Invest pricing table"
+  },
+  {
+    "path": "/assets/images/posts/best-hsa-accounts/lively-hsa-pricing-800.jpg",
+    "title": "Screenshot: Lively HSA pricing",
+    "use": "Inline product screenshot in /money-banking/best-hsa-accounts/",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of the public Lively homepage https://livelyme.com/, captured 2026-12-17",
+    "alt_guidance": "Lively pricing section"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-fees-minimums-800.jpg",
+    "title": "Screenshot: Vanguard mutual fund fees and minimums",
+    "use": "Inline source screenshot in S55",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of Vanguard public page https://investor.vanguard.com/investment-products/mutual-funds/fees, captured 2026-12-17",
+    "alt_guidance": "Vanguard mutual fund fees and minimums page"
+  },
+  {
+    "path": "/assets/images/posts/best-budgeting-apps/rocket-money-app-dashboard.png",
+    "title": "Rocket Money official product image",
+    "use": "Inline product image in /money-banking/best-budgeting-apps/",
+    "width": 450,
+    "height": 920,
+    "rights_status": "approved",
+    "rights_source": "Official Rocket Money product image from its public website https://www.rocketmoney.com/, retrieved 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
+    "alt_guidance": "Rocket Money phone dashboard showing spending and account balances"
   }
 ]

@@ -103,7 +103,7 @@ Yahoo Finance does not offer the same depth of screening customization as specia
 
 Koyfin is useful when an investor wants the screen to lead directly into fundamental research, with financial statements, estimates, and charts in one workspace.
 
-![Koyfin homepage with the headline A modern investment platform for advisors and investors above a preview of its market dashboard](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin, captured November 1, 2026.")
+![Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin homepage, captured December 17, 2026.")
 
 Its free plan includes 2 years of financial data and 1 year of estimates, with limited screens and dashboards. The Plus plan, at $39 per month on annual billing, raises that to 10 years of financials and estimates with unlimited screens and watchlists.
 
