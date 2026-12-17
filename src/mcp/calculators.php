@@ -500,4 +500,195 @@ return [
             return ['target' => $target, 'shortfall' => max(0, $target - $o['saved']), 'reached' => $already || $reached, 'monthsToGoal' => $already ? 0 : ($reached ? $month : null), 'deposits' => $dep, 'interest' => $reached ? $bal - $o['saved'] - $dep : 0, 'covered' => $o['saved'] / $o['expenses'], 'progress' => min(1, $o['saved'] / $target)];
         },
     ],
+    // ---- Batch 4: planners and fee tools (2026-12-17) ----
+    'dti' => [
+        'name' => 'Debt-to-Income Ratio Calculator', 'url' => '/money-banking/debt-to-income-calculator/', 'summary' => 'debt-to-income ratio from monthly income and debt payments',
+        'inputs' => ['income' => [1, 100000000, 'gross monthly income $'], 'housing' => [0, 10000000, 'mortgage or rent $ per month', 'default' => 0], 'auto' => [0, 10000000, 'auto loans $ per month', 'default' => 0], 'student' => [0, 10000000, 'student loans $ per month', 'default' => 0], 'cards' => [0, 10000000, 'credit card minimums $ per month', 'default' => 0], 'other' => [0, 10000000, 'other debt payments $ per month', 'default' => 0]],
+        'run' => function (array $o): array { $total = $o['housing'] + $o['auto'] + $o['student'] + $o['cards'] + $o['other'];
+            return ['total' => $total, 'ratio' => $total / $o['income'], 'housing' => $o['housing'] / $o['income'], 'leftover' => $o['income'] - $total]; },
+    ],
+    'credit-utilization' => [
+        'name' => 'Credit Utilization Calculator', 'url' => '/money-banking/credit-utilization-calculator/', 'summary' => 'credit utilization across up to five cards and the pay-down needed for a target',
+        'inputs' => array_merge(...array_map(fn($n) => ["limit$n" => [0, 10000000, "card $n credit limit \$", 'default' => 0], "balance$n" => [0, 10000000, "card $n balance \$", 'default' => 0]], range(1, 5))) + ['target' => [1, 100, 'target utilization %', 'default' => 30]],
+        'run' => function (array $o): array {
+            $t = $o['target'] / 100; $tl = 0.0; $tb = 0.0; $over = 0; $hi = null;
+            for ($n = 1; $n <= 5; $n++) { $l = $o["limit$n"]; $b = $o["balance$n"]; if ($l <= 0 && $b <= 0) continue; $tl += $l; $tb += $b;
+                $r = $l > 0 ? $b / $l : null; if ($r !== null && $r > $t) $over++; if ($r !== null && ($hi === null || $r > $hi[1])) $hi = [$n, $r]; }
+            return ['totalLimit' => $tl, 'totalBalance' => $tb, 'overall' => $tl > 0 ? $tb / $tl : null, 'payDown' => max(0, $tb - $t * $tl), 'available' => max(0, $tl - $tb), 'over' => $over, 'highestCard' => $hi[0] ?? null, 'highestRatio' => $hi[1] ?? null];
+        },
+    ],
+    'net-worth' => [
+        'name' => 'Net Worth Calculator', 'url' => '/money-banking/net-worth-calculator/', 'summary' => 'net worth from assets and debts, compared with Federal Reserve SCF medians by age',
+        'inputs' => array_merge(...array_map(fn($k) => [$k => [0, 1000000000, str_replace('_', ' ', $k) . ' $', 'default' => 0]], ['cash', 'investments', 'retirement', 'home', 'vehicles', 'other', 'mortgage', 'auto', 'student', 'cards', 'loans'])) + ['age' => [0, 0, 'age group', 'choices' => ['all', 'u35', 'a35', 'a45', 'a55', 'a65', 'a75'], 'default' => 'all']],
+        'run' => function (array $o): array {
+            $scf = ['all' => ['All families', 215900, 1241500], 'u35' => ['Under 35', 33000, 135400], 'a35' => ['35 to 44', 155600, 681900], 'a45' => ['45 to 54', 253700, 1244500], 'a55' => ['55 to 64', 411900, 1878000], 'a65' => ['65 to 74', 431300, 1897600], 'a75' => ['75 and older', 504900, 1962200]];
+            $ta = $o['cash'] + $o['investments'] + $o['retirement'] + $o['home'] + $o['vehicles'] + $o['other']; $td = $o['mortgage'] + $o['auto'] + $o['student'] + $o['cards'] + $o['loans']; $g = $scf[$o['age']];
+            return ['totalAssets' => $ta, 'totalDebts' => $td, 'net' => $ta - $td, 'homeEquity' => $o['home'] - $o['mortgage'], 'liquid' => $o['cash'] + $o['investments'], 'debtRatio' => $ta > 0 ? $td / $ta : null, 'groupLabel' => $g[0], 'groupMedian' => $g[1], 'groupMean' => $g[2]];
+        },
+    ],
+    'budget-planner' => [
+        'name' => 'Budget Planner', 'url' => '/money-banking/budget-planner/', 'summary' => 'monthly budget versus actual spending across nine categories',
+        'inputs' => ['income' => [0, 10000000, 'monthly take-home income $', 'default' => 0]] + array_merge(...array_map(fn($k) => ["b$k" => [0, 10000000, "budget for $k \$", 'default' => 0], "a$k" => [0, 10000000, "actual spent on $k \$", 'default' => 0]], ['housing', 'utilities', 'food', 'transport', 'insurance', 'debt', 'saving', 'fun', 'misc'])),
+        'run' => function (array $o): array {
+            $tb = 0.0; $ta = 0.0; $over = 0;
+            foreach (['housing', 'utilities', 'food', 'transport', 'insurance', 'debt', 'saving', 'fun', 'misc'] as $k) { $tb += $o["b$k"]; $ta += $o["a$k"]; if ($o["b$k"] - $o["a$k"] < 0) $over++; }
+            $saved = $o['asaving'] + max(0, $o['income'] - $ta);
+            return ['totalBudget' => $tb, 'totalActual' => $ta, 'unbudgeted' => $o['income'] - $tb, 'left' => $o['income'] - $ta, 'savingsRate' => $o['income'] > 0 ? $saved / $o['income'] : 0, 'over' => $over];
+        },
+    ],
+    'goal-planner' => [
+        'name' => 'Financial Goal Planner', 'url' => '/money-banking/financial-goal-planner/', 'summary' => 'monthly saving needed for up to four goals and whether current plans are on track',
+        'inputs' => array_merge(...array_map(fn($n) => ["target$n" => [0, 100000000, "goal $n target \$", 'default' => 0], "months$n" => [0, 600, "goal $n months away", 'integer' => true, 'default' => 0], "saved$n" => [0, 100000000, "goal $n already saved \$", 'default' => 0], "monthly$n" => [0, 1000000, "goal $n planned monthly saving \$", 'default' => 0]], range(1, 4))) + ['apy' => [0, 20, 'savings APY %', 'default' => 0]],
+        'run' => function (array $o): array {
+            $i = (1 + $o['apy'] / 100) ** (1 / 12) - 1; $req = 0.0; $plan = 0.0; $on = 0; $count = 0;
+            for ($k = 1; $k <= 4; $k++) { if ($o["target$k"] <= 0) continue; $count++; $n = $o["months$k"]; $grow = (1 + $i) ** $n; $ann = $i == 0 ? $n : ($grow - 1) / $i; $from = $o["saved$k"] * $grow;
+                $r = $n > 0 ? max(0, ($o["target$k"] - $from) / $ann) : max(0, $o["target$k"] - $o["saved$k"]); $proj = $from + $o["monthly$k"] * $ann;
+                $req += $r; $plan += $o["monthly$k"]; if ($proj >= $o["target$k"] - 0.005) $on++; }
+            return ['goals' => $count, 'required' => $req, 'planned' => $plan, 'onTrack' => $on];
+        },
+    ],
+    'crypto-allocation' => [
+        'name' => 'Crypto Allocation Calculator', 'url' => '/crypto/crypto-allocation-calculator/', 'summary' => 'crypto share of a portfolio, the trade to reach a target and the effect of a price drop',
+        'inputs' => ['other' => [0, 10000000000, 'non-crypto investments $'], 'crypto' => [0, 10000000000, 'crypto holdings $'], 'target' => [0, 100, 'target crypto %'], 'drop' => [0, 100, 'crypto price drop to test %']],
+        'run' => function (array $o): array { $total = $o['other'] + $o['crypto']; $after = $o['other'] + $o['crypto'] * (1 - $o['drop'] / 100);
+            return ['total' => $total, 'weight' => $total > 0 ? $o['crypto'] / $total : 0, 'change' => $o['target'] / 100 * $total - $o['crypto'], 'afterDrop' => $after, 'portfolioMove' => $total > 0 ? $after / $total - 1 : 0]; },
+    ],
+    'portfolio-rebalance' => [
+        'name' => 'Portfolio Rebalancing Calculator', 'url' => '/investing/portfolio-rebalancing-calculator/', 'summary' => 'trades needed to bring up to six holdings back to target weights',
+        'inputs' => array_merge(...array_map(fn($n) => ["value$n" => [0, 10000000000, "holding $n value \$", 'default' => 0], "target$n" => [0, 100, "holding $n target %", 'default' => 0]], range(1, 6))) + ['cash' => [0, 10000000000, 'new cash to add $', 'default' => 0], 'band' => [0, 50, 'drift band in percentage points', 'default' => 0]],
+        'run' => function (array $o): array {
+            $h = []; for ($n = 1; $n <= 6; $n++) if ($o["value$n"] > 0 || $o["target$n"] > 0) $h[$n] = [$o["value$n"], $o["target$n"]];
+            $total = array_sum(array_column($h, 0)); $after = $total + $o['cash']; $buys = 0.0; $sells = 0.0; $out = 0; $largest = null; $lw = null;
+            foreach ($h as $n => [$v, $t]) { $w = $total > 0 ? $v / $total : 0; $trade = $t / 100 * $after - $v; $buys += max(0, $trade); $sells += max(0, -$trade);
+                if (abs($w - $t / 100) * 100 > $o['band']) $out++; if ($lw === null || $w > $lw) { $lw = $w; $largest = $n; } }
+            return ['total' => $total, 'after' => $after, 'targetSum' => array_sum(array_column($h, 1)), 'buys' => $buys, 'sells' => $sells, 'outside' => $out, 'largestHolding' => $largest];
+        },
+    ],
+    'dividend-income' => [
+        'name' => 'Dividend Income Planner', 'url' => '/investing/dividend-income-planner/', 'summary' => 'projected dividend income with contributions, dividend growth and reinvestment',
+        'inputs' => ['portfolio' => [0, 1000000000, 'portfolio value $'], 'yield' => [0.01, 20, 'dividend yield %'], 'growth' => [-20, 20, 'yearly dividend growth %', 'default' => 0], 'contribution' => [0, 10000000, 'yearly contribution $', 'default' => 0], 'years' => [1, 50, 'years', 'integer' => true], 'target' => [0, 100000000, 'income goal $ per year', 'default' => 0], 'reinvest' => [0, 0, 'true to reinvest dividends', 'choices' => [true, false], 'default' => true]],
+        'run' => function (array $o): array {
+            $value = $o['portfolio']; $y = $o['yield'] / 100; $total = 0.0; $first = null; $last = 0.0; $hit = null;
+            for ($yr = 1; $yr <= $o['years']; $yr++) { $inc = $value * $y; $total += $inc; if ($first === null) $first = $inc; $last = $inc;
+                if ($hit === null && $inc >= $o['target']) $hit = $yr; $value += $o['contribution'] + ($o['reinvest'] ? $inc : 0); $y *= 1 + $o['growth'] / 100; }
+            return ['first' => $first, 'last' => $last, 'total' => $total, 'needed' => $o['target'] / ($o['yield'] / 100), 'hitYear' => $o['target'] > 0 ? $hit : null];
+        },
+    ],
+    'college-529' => [
+        'name' => '529 vs Custodial Account Calculator', 'url' => '/investing/529-calculator/', 'summary' => '529 plan growth and after-tax value versus a custodial account',
+        'inputs' => ['start' => [0, 10000000, 'starting amount $'], 'monthly' => [0, 100000, 'monthly contribution $'], 'years' => [1, 40, 'years until college', 'integer' => true], 'ret' => [-10, 20, 'annual return %'], 'gainsRate' => [0, 50, 'capital gains tax rate on a custodial account %'], 'incomeRate' => [0, 60, 'income tax rate on nonqualified 529 earnings %']],
+        'run' => function (array $o): array {
+            $i = $o['ret'] / 100 / 12; $bal = $o['start']; for ($y = 1; $y <= $o['years']; $y++) for ($m = 0; $m < 12; $m++) $bal = $bal * (1 + $i) + $o['monthly'];
+            $contrib = $o['start'] + $o['monthly'] * 12 * $o['years']; $growth = $bal - $contrib; $gain = max(0, $growth); $custodial = $bal - $gain * ($o['gainsRate'] / 100);
+            return ['balance' => $bal, 'contrib' => $contrib, 'growth' => $growth, 'qualified' => $bal, 'nonqualified' => $bal - $gain * ($o['incomeRate'] / 100 + 0.10), 'custodial' => $custodial, 'edge' => $bal - $custodial];
+        },
+    ],
+    'processor-compare' => [
+        'name' => 'Stripe vs Square Fee Calculator', 'url' => '/payments/stripe-vs-square-fee-calculator/', 'summary' => 'monthly card processing cost on Stripe and Square plans at published U.S. rates',
+        'inputs' => ['inCount' => [0, 1000000, 'in-person transactions per month', 'integer' => true], 'inAvg' => [0, 1000000, 'average in-person ticket $'], 'onCount' => [0, 1000000, 'online transactions per month', 'integer' => true], 'onAvg' => [0, 1000000, 'average online ticket $'], 'api' => [0, 0, 'true if Square online payments use the API', 'choices' => [true, false], 'default' => false]],
+        'run' => function (array $o): array {
+            $plans = ['stripe' => [2.7, 0.05, 2.9, 0.30, 0], 'square-free' => [2.6, 0.15, 3.3, 0.30, 0], 'square-plus' => [2.5, 0.15, 2.9, 0.30, 49], 'square-premium' => [2.4, 0.15, 2.9, 0.30, 149]];
+            $sales = $o['inCount'] * $o['inAvg'] + $o['onCount'] * $o['onAvg']; $out = [];
+            foreach ($plans as $k => [$ip, $ifx, $op, $ofx, $plan]) { if ($k === 'square-free' && $o['api']) { $op = 2.9; $ofx = 0.30; }
+                $total = $o['inCount'] * ($o['inAvg'] * $ip / 100 + $ifx) + $o['onCount'] * ($o['onAvg'] * $op / 100 + $ofx) + $plan; $out[$k] = $total; }
+            asort($out); $best = array_key_first($out); $worst = array_key_last($out);
+            return ['stripe' => $out['stripe'], 'squareFree' => $out['square-free'], 'squarePlus' => $out['square-plus'], 'squarePremium' => $out['square-premium'], 'best' => $best, 'worst' => $worst, 'sales' => $sales];
+        },
+    ],
+    'usdt-redemption' => [
+        'name' => 'USDT Redemption Fee Calculator', 'url' => '/crypto/usdt-redemption-fee-calculator/', 'summary' => 'cost of redeeming USDT directly with Tether versus selling on an exchange',
+        'inputs' => ['amount' => [1, 10000000000, 'USDT amount'], 'spread' => [0, 10, 'exchange spread and trading fee %'], 'withdraw' => [0, 10000, 'exchange withdrawal fee $'], 'firstTime' => [0, 0, 'true if a first-time verification fee applies', 'choices' => [true, false], 'default' => false]],
+        'run' => function (array $o): array { $eligible = $o['amount'] >= 100000; $fee = max(1000, $o['amount'] * 0.001) + ($o['firstTime'] ? 150 : 0); $exFee = $o['amount'] * $o['spread'] / 100 + $o['withdraw'];
+            return ['eligible' => $eligible, 'fee' => $fee, 'direct' => $eligible ? $o['amount'] - $fee : null, 'directRate' => $eligible ? $fee / $o['amount'] : null, 'exFee' => $exFee, 'exchange' => $o['amount'] - $exFee, 'exRate' => $exFee / $o['amount']]; },
+    ],
+    'fednow-fees' => [
+        'name' => 'FedNow Fee Calculator', 'url' => '/payments/fednow-fee-calculator/', 'summary' => 'monthly FedNow Service fees for a bank under the 2026 fee schedule',
+        'inputs' => ['credit' => [0, 100000000, 'credit transfers sent per month', 'integer' => true], 'ret' => [0, 10000000, 'return requests per month', 'integer' => true], 'rfp' => [0, 10000000, 'requests for payment per month', 'integer' => true], 'lmt' => [0, 100000, 'liquidity management transfers per month', 'integer' => true], 'rtns' => [1, 100, 'routing transit numbers', 'integer' => true], 'discount' => [0, 0, 'true to apply the 2026 participation waiver and 2,500-transfer discount', 'choices' => [true, false], 'default' => true]],
+        'run' => function (array $o): array { $disc = $o['discount'] ? min($o['credit'], 2500) : 0; $credit = ($o['credit'] - $disc) * 0.045; $ret = $o['ret'] * 0.045; $rfp = $o['rfp'] * 0.01; $lmt = $o['lmt'] * 1; $part = $o['discount'] ? 0 : 25 * $o['rtns'];
+            $total = $credit + $ret + $rfp + $lmt + $part;
+            return ['discounted' => $disc, 'credit' => $credit, 'ret' => $ret, 'rfp' => $rfp, 'lmt' => $lmt, 'participation' => $part, 'total' => $total, 'perPayment' => $o['credit'] > 0 ? $total / $o['credit'] : 0, 'annual' => $total * 12]; },
+    ],
+    'payment-fees' => [
+        'name' => 'Payment Processing Fee Calculator', 'url' => '/payments/payment-processing-fee-calculator/', 'summary' => 'processing fee, net payout and the price to charge to cover fees for Stripe, Venmo or a custom rate',
+        'inputs' => ['amount' => [0.01, 10000000, 'payment amount $'], 'provider' => [0, 0, 'rate preset', 'choices' => ['stripe-online', 'stripe-international', 'stripe-in-person', 'venmo-business', 'venmo-tap', 'venmo-personal', 'custom'], 'default' => 'stripe-online'], 'pct' => [0, 20, 'custom percentage rate %', 'default' => 0], 'fixed' => [0, 100, 'custom fixed fee $', 'default' => 0], 'count' => [1, 1000000, 'payments per month', 'integer' => true, 'default' => 1]],
+        'run' => function (array $o): array {
+            $presets = ['stripe-online' => [2.9, 0.30], 'stripe-international' => [4.4, 0.30], 'stripe-in-person' => [2.7, 0.05], 'venmo-business' => [1.9, 0.10], 'venmo-tap' => [2.29, 0.09], 'venmo-personal' => [2.99, 0]];
+            [$pct, $fixed] = $o['provider'] === 'custom' ? [$o['pct'], $o['fixed']] : $presets[$o['provider']]; $fee = $o['amount'] * $pct / 100 + $fixed;
+            return ['pct' => $pct, 'fixed' => $fixed, 'fee' => $fee, 'net' => $o['amount'] - $fee, 'effective' => $fee / $o['amount'], 'charge' => ($o['amount'] + $fixed) / (1 - $pct / 100), 'monthlyFees' => $fee * $o['count'], 'monthlyNet' => ($o['amount'] - $fee) * $o['count']];
+        },
+    ],
+    'stock-profit' => [
+        'name' => 'Stock Profit Calculator', 'url' => '/markets-stocks/stock-profit-calculator/', 'summary' => 'gain or loss on a stock trade after buy and sell fees',
+        'inputs' => ['buy' => [0, 1000000, 'buy price per share $'], 'sell' => [0, 1000000, 'sell price per share $'], 'shares' => [0.0001, 1000000000, 'shares'], 'buyFees' => [0, 1000000, 'buy fees $', 'default' => 0], 'sellFees' => [0, 1000000, 'sell fees $', 'default' => 0]],
+        'rule' => fn(array $o) => $o['buy'] > 0 ? null : 'Enter a buy price above 0.',
+        'run' => function (array $o): array { $cost = $o['buy'] * $o['shares'] + $o['buyFees']; $proceeds = $o['sell'] * $o['shares'] - $o['sellFees']; $net = $proceeds - $cost;
+            return ['cost' => $cost, 'proceeds' => $proceeds, 'gross' => ($o['sell'] - $o['buy']) * $o['shares'], 'net' => $net, 'fees' => $o['buyFees'] + $o['sellFees'], 'returnPct' => $cost > 0 ? $net / $cost : 0, 'breakEven' => $o['shares'] > 0 ? ($cost + $o['sellFees']) / $o['shares'] : 0, 'perShare' => $o['shares'] > 0 ? $net / $o['shares'] : 0]; },
+    ],
+    'dividend-return' => [
+        'name' => 'Dividend Total Return Calculator', 'url' => '/investing/dividend-total-return-calculator/', 'summary' => 'total and annualized return on a stock including dividends, with or without reinvestment',
+        'inputs' => ['buy' => [0.01, 1000000, 'buy price per share $'], 'current' => [0, 1000000, 'current price per share $'], 'shares' => [0.0001, 100000000, 'shares'], 'years' => [0.01, 100, 'years held'], 'dividend' => [0, 100000, 'total dividends per share received $'], 'fees' => [0, 1000000000, 'fees $', 'default' => 0], 'reinvest' => [0, 0, 'true if dividends were reinvested', 'choices' => [true, false], 'default' => false]],
+        'run' => function (array $o): array {
+            $cost = $o['buy'] * $o['shares']; $start = $cost + $o['fees']; $priceGain = ($o['current'] - $o['buy']) * $o['shares']; $divs = $o['dividend'] * $o['shares']; $avg = ($o['buy'] + $o['current']) / 2;
+            $extra = $o['reinvest'] && $avg > 0 ? $divs / $avg : 0; $dv = $o['reinvest'] ? $extra * $o['current'] : $divs; $end = $o['current'] * $o['shares'] + $dv; $total = $end - $start;
+            return ['start' => $start, 'cost' => $cost, 'priceGain' => $priceGain, 'dividends' => $divs, 'dividendValue' => $dv, 'extraShares' => $extra, 'end' => $end, 'total' => $total, 'totalPct' => $start > 0 ? $total / $start : 0, 'annualized' => $start > 0 && $end > 0 ? ($end / $start) ** (1 / $o['years']) - 1 : null, 'fees' => $o['fees'], 'priceReturn' => $cost > 0 ? $priceGain / $cost : 0];
+        },
+    ],
+    // ---- Batch 5: debt payoff planners (2026-12-17) ----
+    'debt-snowball' => [
+        'name' => 'Debt Snowball Calculator', 'url' => '/money-banking/debt-snowball-calculator/', 'summary' => 'debt-free date and interest under the snowball and avalanche methods for up to five debts',
+        'inputs' => array_merge(...array_map(fn($n) => ["balance$n" => [0, 10000000, "debt $n balance \$", 'default' => 0], "apr$n" => [0, 100, "debt $n APR %", 'default' => 0], "minimum$n" => [0, 1000000, "debt $n minimum payment \$", 'default' => 0]], range(1, 5))) + ['budget' => [1, 10000000, 'total monthly budget for debt $'], 'strategy' => [0, 0, 'snowball or avalanche', 'choices' => ['snowball', 'avalanche'], 'default' => 'snowball']],
+        'rule' => function (array $o) { for ($n = 1; $n <= 5; $n++) if ($o["balance$n"] > 0 && $o["minimum$n"] <= 0) return "Enter the minimum payment for debt $n."; return null; },
+        'run' => function (array $o): array {
+            $run = function ($strategy) use ($o) {
+                $d = []; for ($n = 1; $n <= 5; $n++) if ($o["balance$n"] > 0) $d[] = ['b' => $o["balance$n"], 'apr' => $o["apr$n"], 'min' => $o["minimum$n"]];
+                $month = 0; $interest = 0.0; $stuck = false; $last = array_sum(array_column($d, 'b'));
+                $open = function () use (&$d) { foreach ($d as $x) if ($x['b'] > 0.005) return true; return false; };
+                while ($open() && $month < 600) {
+                    $month++; $acc = 0.0;
+                    foreach ($d as &$x) if ($x['b'] > 0.005) { $i = $x['b'] * $x['apr'] / 1200; $x['b'] += $i; $acc += $i; } unset($x);
+                    $cash = $o['budget'];
+                    foreach ($d as &$x) if ($x['b'] > 0.005) { $pay = min($x['min'], $x['b'], $cash); $x['b'] -= $pay; $cash -= $pay; } unset($x);
+                    $idx = array_keys(array_filter($d, fn($x) => $x['b'] > 0.005));
+                    usort($idx, $strategy === 'avalanche' ? fn($a, $b) => ($d[$b]['apr'] <=> $d[$a]['apr']) ?: ($d[$a]['b'] <=> $d[$b]['b']) : fn($a, $b) => ($d[$a]['b'] <=> $d[$b]['b']) ?: ($d[$b]['apr'] <=> $d[$a]['apr']));
+                    foreach ($idx as $k) { if ($cash <= 0) break; $pay = min($cash, $d[$k]['b']); $d[$k]['b'] -= $pay; $cash -= $pay; }
+                    foreach ($d as &$x) if ($x['b'] <= 0.005) $x['b'] = 0; unset($x);
+                    $interest += $acc; $total = array_sum(array_column($d, 'b'));
+                    if ($total >= $last - 1e-9) { $stuck = true; break; } $last = $total;
+                }
+                $done = !$stuck && !$open();
+                return [$month, $interest, $done, $stuck];
+            };
+            $s = $run('snowball'); $a = $run('avalanche'); $mins = 0.0; $total = 0.0;
+            for ($n = 1; $n <= 5; $n++) { $total += $o["balance$n"]; if ($o["balance$n"] > 0) $mins += $o["minimum$n"]; }
+            $c = $o['strategy'] === 'avalanche' ? $a : $s;
+            return ['snowballMonths' => $s[0], 'snowballInterest' => $s[1], 'snowballDone' => $s[2], 'snowballStuck' => $s[3], 'avalancheMonths' => $a[0], 'avalancheInterest' => $a[1], 'avalancheDone' => $a[2], 'avalancheStuck' => $a[3], 'chosenMonths' => $c[0], 'chosenInterest' => $c[1], 'minimums' => $mins, 'extra' => $o['budget'] - $mins, 'total' => $total];
+        },
+    ],
+    'credit-card-payoff' => [
+        'name' => 'Credit Card Payoff Calculator', 'url' => '/money-banking/credit-card-payoff-calculator/', 'summary' => 'months and interest to pay off a credit card, with and without an extra monthly payment',
+        'inputs' => ['balance' => [1, 100000000, 'card balance $'], 'apr' => [0, 100, 'APR %'], 'rule' => [0, 0, 'minimum payment rule', 'choices' => ['fixed', 'percent'], 'default' => 'fixed'], 'minimum' => [0.01, 10000000, 'fixed monthly payment $ (fixed rule)', 'default' => 25], 'percent' => [0.1, 100, 'minimum % of balance plus interest (percent rule)', 'default' => 1], 'floor' => [0, 1000000, 'minimum payment floor $ (percent rule)', 'default' => 25], 'extra' => [0, 10000000, 'extra monthly payment $', 'default' => 0]],
+        'run' => function (array $o): array {
+            $pay = function ($extra) use ($o) { $bal = $o['balance']; $int = 0.0; $paid = 0.0; $m = 0; $never = false;
+                while ($bal > 0.005 && $m < 600) { $i = $bal * $o['apr'] / 1200; $due = $bal + $i; $min = $o['rule'] === 'percent' ? max($o['floor'], $bal * $o['percent'] / 100 + $i) : $o['minimum'];
+                    $p = min($due, $min + $extra); if ($p <= $i + 1e-9) { $never = true; break; } $bal = $due - $p; if ($bal < 0.005) $bal = 0; $m++; $int += $i; $paid += $p; }
+                $capped = !$never && $bal > 0; return [$m, $int, $paid, $never, $capped, !$never && !$capped]; };
+            $b = $pay(0); $r = $pay($o['extra']);
+            return ['months' => $r[0], 'interest' => $r[1], 'paid' => $r[2], 'never' => $r[3], 'capped' => $r[4], 'done' => $r[5], 'baseMonths' => $b[0], 'baseInterest' => $b[1], 'baseDone' => $b[5], 'saved' => $b[5] && $r[5] ? $b[1] - $r[1] : null];
+        },
+    ],
+    'mortgage-payoff' => [
+        'name' => 'Mortgage Payoff Calculator', 'url' => '/money-banking/mortgage-payoff-calculator/', 'summary' => 'months and interest saved by paying extra on a mortgage, monthly or as a lump sum',
+        'inputs' => ['balance' => [1, 100000000, 'loan balance $'], 'apr' => [0, 30, 'interest rate %'], 'termYears' => [0, 50, 'remaining term years', 'integer' => true], 'termMonths' => [0, 11, 'remaining term extra months', 'integer' => true, 'default' => 0], 'payment' => [0.01, 10000000, 'current monthly principal and interest payment $'], 'extra' => [0, 10000000, 'extra monthly payment $', 'default' => 0], 'lump' => [0, 100000000, 'one-time extra payment $', 'default' => 0], 'lumpMonth' => [1, 600, 'month of the one-time payment', 'integer' => true, 'default' => 1]],
+        'rule' => fn(array $o) => $o['termYears'] * 12 + $o['termMonths'] < 1 ? 'Enter a remaining term of at least one month.' : ($o['payment'] <= $o['balance'] * $o['apr'] / 1200 ? 'The payment does not cover the first month\'s interest, so the balance would never be paid off.' : null),
+        'run' => function (array $o): array {
+            $am = function ($extra, $lump) use ($o) { $r = $o['apr'] / 1200; $bal = $o['balance']; $int = 0.0; $m = 0;
+                while ($bal > 1e-6 && $m < 1200) { $m++; $i = $bal * $r; $pay = $o['payment'] + $extra + ($lump && $m == $o['lumpMonth'] ? $lump : 0);
+                    if ($pay >= $bal + $i) $pay = $bal + $i; if ($pay <= $i && $m === 1 && !($lump && $o['lumpMonth'] == 1)) return [false, null, null];
+                    $bal -= $pay - $i; if ($bal > 1e-6 && $bal < max(1, $o['payment'] * 0.005)) { $pay += $bal; $bal = 0; } $int += $i; }
+                return [$bal <= 1e-6, $m, $int]; };
+            $base = $am(0, 0); $fast = $am($o['extra'], $o['lump']); $tm = $o['termYears'] * 12 + $o['termMonths']; $r = $o['apr'] / 1200;
+            $sched = $tm <= 0 ? 0 : ($r == 0 ? $o['balance'] / $tm : $o['balance'] * $r / (1 - (1 + $r) ** -$tm)); $ok = $base[0] && $fast[0];
+            return ['ok' => $ok, 'baseMonths' => $base[1], 'baseInterest' => $base[2], 'fastMonths' => $fast[1], 'fastInterest' => $fast[2], 'scheduled' => $sched, 'termMonths' => $tm, 'saved' => $ok ? $base[1] - $fast[1] : 0, 'interestSaved' => $ok ? $base[2] - $fast[2] : 0];
+        },
+    ],
 ];
