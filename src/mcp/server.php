@@ -8,7 +8,7 @@ declare(strict_types=1);
 const MCP_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26'];
 const MCP_RATE_LIMIT = 60; // requests per IP per minute
 
-$DATA = json_decode((string) file_get_contents(__DIR__ . '/data.json'), true) ?: [];
+$DATA = is_file(__DIR__ . '/data.json') ? (json_decode((string) file_get_contents(__DIR__ . '/data.json'), true) ?: []) : [];
 $CALCS = is_file(__DIR__ . '/calculators.php') ? require __DIR__ . '/calculators.php' : [];
 
 function mcp_send(int $status, ?array $body = null): void {
@@ -84,13 +84,13 @@ function tool_search(array $data, array $args): array {
     foreach ($data['articles'] ?? [] as $a) {
         if (!empty($args['section']) && $a['section'] !== $args['section']) continue;
         $score = 0;
-        $title = strtolower($a['title']); $kw = strtolower($a['keywords'] ?? ''); $desc = strtolower($a['description'] ?? '');
+        $title = strtolower($a['title']); $kw = strtolower($a['keywords'] ?? ''); $desc = strtolower($a['description'] ?? ''); $body = ' ' . ($a['terms'] ?? '') . ' ';
         if (str_contains($title, strtolower($query))) $score += 10;
-        foreach ($terms as $t) $score += (str_contains($title, $t) ? 3 : 0) + (str_contains($kw, $t) ? 2 : 0) + (str_contains($desc, $t) ? 1 : 0);
+        foreach ($terms as $t) $score += (str_contains($title, $t) ? 3 : 0) + (str_contains($kw, $t) ? 2 : 0) + (str_contains($desc, $t) ? 1 : 0) + (str_contains($body, " $t ") ? 1 : 0);
         if ($score > 0) $hits[] = [$score, $a];
     }
     usort($hits, fn($x, $y) => $y[0] <=> $x[0] ?: strcmp($y[1]['published'] ?? '', $x[1]['published'] ?? ''));
-    $results = array_map(fn($h) => array_diff_key($h[1], ['path' => 1, 'keywords' => 1]), array_slice($hits, 0, $limit));
+    $results = array_map(fn($h) => array_diff_key($h[1], ['path' => 1, 'keywords' => 1, 'terms' => 1]), array_slice($hits, 0, $limit));
     return ['query' => $query, 'count' => count($results), 'results' => $results];
 }
 
