@@ -86,7 +86,7 @@ For a spender, that difference is usually small, but it is worth knowing before 
 
 The standard annual asset-based fees are 0.10% for Choice, 0.25% for Select and 0.35% for Managed. HSA Bank's own example puts that at $1.00, $2.50 and $3.50 a year for every $1,000 invested. Fees are charged quarterly and may differ for employer-sponsored accounts.
 
-![HSA Bank investment options page with the headline Invest your HSA today to benefit tomorrow and a Start investing button](/assets/images/posts/best-hsa-accounts/hsa-bank-screenshot-1600.jpg "Screenshot: HSA Bank, captured November 6, 2026.")
+![HSA Bank HSA Invest pricing table listing annual fees of 0.10% for Choice, 0.25% for Select and 0.35% for Managed, with fees waived in quarters when the average cash balance is $7,500 or more](/assets/images/posts/best-hsa-accounts/hsa-bank-invest-pricing-1600.jpg "Screenshot: HSA Bank, HSA investment options page, captured December 17, 2026.")
 
 Two conditions are worth reading closely. Fees are waived for any quarter when your average HSA cash balance is $7,500 or more. HSA Bank also says you may need to keep a minimum cash balance before you can invest, and that employer plans may offer one or all of the options.
 
@@ -102,7 +102,7 @@ Lively's site describes its individual HSA as free for individuals and families,
 
 For investors, Lively lets you start from your first contribution with no cash threshold to reach first. You can pick your own investments through a Charles Schwab account or use a ready-made Devenir portfolio managed for you. Lively notes that an additional fee may apply when you choose to invest.
 
-![Lively HSA page with the headline The HSA built for spenders, savers, and investors beside a dashboard showing spending, investment growth and account balances](/assets/images/posts/best-hsa-accounts/lively-screenshot-1600.jpg "Screenshot: Lively, captured November 6, 2026.")
+![Lively pricing section showing $0.00 for individuals and families and $0.00 per employee per month for businesses, subject to a $200 monthly minimum](/assets/images/posts/best-hsa-accounts/lively-hsa-pricing-1600.jpg "Screenshot: Lively, HSA pricing, captured December 17, 2026.")
 
 Lively suits someone who mainly pays occasional medical bills and wants clear pricing, with the option to invest later. Before investing, check the fee for the Schwab or Devenir option you plan to use, since that is where costs appear.
 
