@@ -40,7 +40,23 @@ const cases = {
   'dividend-yield': [e => e.yieldCalc, [{ price: 52.3, dividend: 0.48, frequency: 4, invest: 10000 }, { price: 0.01, dividend: 0, frequency: 1, invest: 0 }]],
   'salary-hourly': [e => e.convert, [{ salary: 75000, hours: 40, days: 5, weeks: 52, pto: 15 }, { salary: 1, hours: 1, days: 7, weeks: 1, pto: 7 }]],
   'rental-property': [e => e.rental, [{ price: 300000, down: 25, rate: 7, term: 30, closing: 9000, rent: 2400, vacancy: 5, taxes: 3600, insurance: 1400, hoa: 0, maintenance: 8, management: 10 }, { price: 1000, down: 100, rate: 0, term: 1, closing: 0, rent: 0, vacancy: 0, taxes: 0, insurance: 0, hoa: 0, maintenance: 0, management: 0 }, { price: 200000, down: 0, rate: 0, term: 15, closing: 0, rent: 1500, vacancy: 100, taxes: 2000, insurance: 800, hoa: 50, maintenance: 5, management: 8 }]],
-  'options-profit': [e => e.calc, [{ kind: 'call', strike: 100, premium: 3.5, contracts: 2, price: 110, fees: 2.6 }, { kind: 'put', strike: 100, premium: 3.5, contracts: 2, price: 90, fees: 2.6 }, { kind: 'put', strike: 50, premium: 0, contracts: 1, price: 60, fees: 0 }]]
+  'options-profit': [e => e.calc, [{ kind: 'call', strike: 100, premium: 3.5, contracts: 2, price: 110, fees: 2.6 }, { kind: 'put', strike: 100, premium: 3.5, contracts: 2, price: 90, fees: 2.6 }, { kind: 'put', strike: 50, premium: 0, contracts: 1, price: 60, fees: 0 }]],
+  '401k': [e => e.calc, [{ age: 30, retire: 65, salary: 70000, balance: 25000, contrib: 8, match: 50, matchLimit: 6, raise: 3, ret: 7 }, { age: 16, retire: 30, salary: 1000, balance: 0, contrib: 0, match: 0, matchLimit: 0, raise: 0, ret: 0 }]],
+  '401k-loan': [e => e.loan, [{ vested: 80000, amount: 20000, rate: 8.5, years: 5, market: 7, freq: 26, home: false }, { vested: 15000, amount: 10000, rate: 0, years: 15, market: -5, freq: 12, home: true }, { vested: 200000, amount: 50000, rate: 9, years: 3, market: 0, freq: 52, home: false }]],
+  'debt-consolidation': [e => e.calc, [{ b1: 8000, r1: 24.99, p1: 250, b2: 4000, r2: 19.9, p2: 150, b3: 0, r3: 0, p3: 0, rate: 11, years: 4, fee: 5 }, { b1: 5000, r1: 30, p1: 100, b2: 0, r2: 0, p2: 0, b3: 0, r3: 0, p3: 0, rate: 12, years: 3, fee: 0 }, { b1: 1000, r1: 0, p1: 100, b2: 2000, r2: 10, p2: 300, b3: 500, r3: 5, p3: 50, rate: 0, years: 1, fee: 15 }]],
+  pension: [e => e.calc, [{ monthly: 2000, lump: 350000, years: 25, ret: 5, cola: 2 }, { monthly: 1, lump: 1, years: 1, ret: 0, cola: 0 }, { monthly: 500, lump: 1000000, years: 10, ret: 6, cola: 0 }]],
+  'rent-vs-buy': [e => e.calc, [{ rent: 2200, rentGrowth: 3, price: 450000, down: 20, rate: 6.5, years: 7, tax: 1.1, upkeep: 1, growth: 3, invest: 6, sell: 6 }, { rent: 0, rentGrowth: 0, price: 10000, down: 100, rate: 0, years: 30, tax: 0, upkeep: 0, growth: -10, invest: 0, sell: 15 }]],
+  'fers-retirement': [e => e.calc, [{ high3: 95000, years: 30, age: 62 }, { high3: 60000, years: 19.5, age: 65 }, { high3: 1000, years: 1, age: 50 }]],
+  'military-retirement': [e => e.calc, [{ high36: 7500, years: 20, plan: 'high3' }, { high36: 9000, years: 26, plan: 'brs' }]],
+  'coast-fire': [e => e.coast, [{ age: 30, retire: 65, spending: 60000, withdraw: 4, ret: 7, inflation: 3, invested: 150000 }, { age: 16, retire: 85, spending: 1000, withdraw: 10, ret: -5, inflation: 10, invested: 0 }]],
+  'ss-breakeven': [e => e.breakeven, [{ early: 62, late: 70, earlyBenefit: 1800, lateBenefit: 3200, cola: 2.5, horizon: 95 }, { early: 62, late: 63, earlyBenefit: 2000, lateBenefit: 2001, cola: 0, horizon: 70 }]],
+  'cd-interest': [e => e.cd, [{ deposit: 10000, apy: 4.5, term: 18, penalty: 6, early: 9 }, { deposit: 1, apy: 0, term: 1, penalty: 0, early: 0 }, { deposit: 5000, apy: 1, term: 60, penalty: 12, early: 3 }]],
+  'expense-ratio': [e => o => { const r = e.compare(o); return { aBalance: r.a.balance, aFees: r.a.fees, bBalance: r.b.balance, bFees: r.b.fees, contributions: r.contributions, gap: r.gap, feeGap: r.feeGap }; }, [{ start: 10000, monthly: 500, years: 30, rate: 7, feeA: 0.03, feeB: 0.75 }, { start: 0, monthly: 0, years: 1, rate: -20, feeA: 0, feeB: 5 }]],
+  dca: [e => e.dca, [{ amount: 500, periods: 12, start: 100, dip: 30, end: 110 }, { amount: 1, periods: 2, start: 0.01, dip: 0, end: 1000000 }, { amount: 250, periods: 7, start: 50, dip: 95, end: 20 }]],
+  'treasury-bill': [e => e.bill, [{ face: 10000, mode: 'rate', rate: 4.2, price: 100, days: 182, year: 365 }, { face: 1000, mode: 'price', rate: 0, price: 98.75, days: 364, year: 366 }, { face: 100, mode: 'rate', rate: 0, price: 100, days: 1, year: 365 }]],
+  'balance-transfer': [e => o => { const r = e.compare(o); return { stayMonths: r.stay.months, stayInterest: r.stay.interest, stayDone: r.stay.done, stayNever: r.stay.never, moveMonths: r.move.months, moveInterest: r.move.interest, moveDone: r.move.done, moveNever: r.move.never, moveAtPromoEnd: r.move.atPromoEnd, fee: r.fee, stayCost: r.stayCost, moveCost: r.moveCost, savings: r.savings, clearInPromo: r.clearInPromo }; }, [{ balance: 6000, apr: 24.99, payment: 300, fee: 3, promo: 0, months: 18, goto: 22 }, { balance: 10000, apr: 29, payment: 200, fee: 5, promo: 3.99, months: 12, goto: 30 }, { balance: 1000, apr: 0, payment: 1000, fee: 0, promo: 0, months: 0, goto: 0 }]],
+  'student-loan': [e => o => { const r = e.plan(o); return { payment: r.payment, baseMonths: r.base.months, baseInterest: r.base.interest, fastMonths: r.fast.months, fastInterest: r.fast.interest, saved: r.saved, sooner: r.sooner }; }, [{ balance: 35000, rate: 6.53, term: 10, extra: 150 }, { balance: 1, rate: 0, term: 1, extra: 0 }]],
+  'emergency-fund': [e => e.plan, [{ expenses: 3500, months: 6, saved: 4000, deposit: 400, apy: 4 }, { expenses: 1000, months: 3, saved: 5000, deposit: 0, apy: 0 }, { expenses: 2000, months: 12, saved: 0, deposit: 0, apy: 5 }, { expenses: 500, months: 24, saved: 100, deposit: 0, apy: 3 }]]
 };
 
 for (const [id, [pick, inputs]] of Object.entries(cases)) {
@@ -50,6 +66,7 @@ for (const [id, [pick, inputs]] of Object.entries(cases)) {
       const js = fn(o); const out = runPhp(id, o);
       assert.ok(Object.keys(out).length > 0, `${id} returned nothing`);
       for (const [key, value] of Object.entries(out)) {
+        if (value === null && typeof js[key] === 'number' && !Number.isFinite(js[key])) continue; // PHP reports a never-ending case as null
         if (value === null || typeof value !== 'number') assert.equal(value, js[key], `${id}.${key} for ${JSON.stringify(o)}`);
         else near(value, js[key], `${id}.${key} for ${JSON.stringify(o)}`);
       }
@@ -71,7 +88,9 @@ test('MCP calculator limits match the website engines', () => {
   const limits = php(`$c = require 'src/mcp/calculators.php'; echo json_encode(array_map(fn($x) => array_map(fn($f) => [$f[0], $f[1]], $x['inputs']), $c));`, {});
   for (const id of Object.keys(limits)) {
     if (!tools[id].LIMITS) continue;
-    for (const [key, range] of Object.entries(tools[id].LIMITS)) assert.deepEqual(limits[id][key], [...range], `${id}.${key}`);
+    // Some engines share one LIMITS range across several inputs.
+    const aliases = { 'expense-ratio': { fee: ['feeA', 'feeB'] }, dca: { price: ['start', 'end'] } };
+    for (const [key, range] of Object.entries(tools[id].LIMITS)) for (const k of aliases[id]?.[key] || [key]) assert.deepEqual(limits[id][k], [...range], `${id}.${k}`);
   }
 });
 
