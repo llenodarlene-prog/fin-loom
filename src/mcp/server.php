@@ -60,7 +60,7 @@ function mcp_tools(array $data, array $calcs): array {
     }
     if ($calcs) {
         $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates, not financial advice. Calculators: ";
-        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
+        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => $k . (isset($f['choices']) ? ' [' . implode('|', array_map(fn($v) => var_export($v, true), $f['choices'])) . ']' : " [{$f[0]}-{$f[1]}]") . (isset($f[2]) ? " {$f[2]}" : '') . (array_key_exists('default', $f) ? ' (optional)' : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
         $tools[] = ['name' => 'run_calculator', 'title' => 'Run calculator', 'description' => trim($desc),
             'inputSchema' => ['type' => 'object', 'properties' => [
                 'calculator' => ['type' => 'string', 'enum' => array_keys($calcs)],
@@ -127,6 +127,7 @@ function tool_run_calculator(array $data, array $calcs, array $args): array {
         if (!empty($field['integer']) && floor($value) !== $value) throw new InvalidArgumentException("$key must be a whole number");
         $in[$key] = $value;
     }
+    if (isset($c['rule']) && ($problem = ($c['rule'])($in))) throw new InvalidArgumentException($problem);
     return ['calculator' => $id, 'name' => $c['name'], 'url' => ($data['site']['url'] ?? '') . $c['url'], 'inputs' => $in, 'results' => ($c['run'])($in),
         'note' => 'Illustrative estimate from the inputs given. ' . ($data['site']['disclaimer'] ?? '')];
 }

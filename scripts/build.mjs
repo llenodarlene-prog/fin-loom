@@ -271,7 +271,9 @@ if (mcpConfig) {
     // Every distinct word of the body, so search finds topics a post covers beyond its title and summary.
     terms: [...new Set(String(page.body || '').toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(w => w.length > 2))].join(' ')
   }));
-  const calculators = toolsCopy.categories.flatMap(c => c.tools.filter(t => buildEnv !== 'production' || !t.published || t.published <= today).map(t => ({ id: t.url.split('/').filter(Boolean).pop().replace(/-calculator$/, ''), name: t.title, url: canonical(t.url), category: c.name, description: t.text })));
+  // A tool's id is the calculator engine its page embeds, which is also its key in calculators.php.
+  const engineBySlug = new Map(parsed.map(page => [page.slug, (String(page.body).match(/^```calculator\s*\n\s*([a-z0-9-]+)/m) || [])[1]]).filter(([, id]) => id));
+  const calculators = toolsCopy.categories.flatMap(c => c.tools.filter(t => buildEnv !== 'production' || !t.published || t.published <= today).map(t => ({ id: engineBySlug.get(t.url) || t.url.split('/').filter(Boolean).pop().replace(/-calculator$/, ''), name: t.title, url: canonical(t.url), category: c.name, description: t.text })));
   const mcpDir = path.join(dist, 'mcp');
   await mkdir(mcpDir, { recursive: true });
   await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
