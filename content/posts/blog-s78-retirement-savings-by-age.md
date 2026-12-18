@@ -12,8 +12,8 @@ secondary_keywords: average retirement savings by age; retirement savings by age
 cluster: Investing
 approved_internal_links: /investing/401k-calculator/; /investing/401k-match-statistics/; /investing/401k-withdrawal-tax-calculator/; /investing/crypto-vs-stocks/; /investing/pension-calculator/; /money-banking/net-worth-by-age-statistics/
 research_record: content/research/blog-s78.json
-image: /assets/images/posts/retirement-savings-by-age/coin-and-cash-jars-growth-chart-1600.jpg
-image_alt: Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart
+image: /assets/images/posts/retirement-savings-by-age/three-generations-reviewing-savings-1600.jpg
+image_alt: Three adults of different generations at a kitchen table reviewing charts on a tablet, with papers, a calculator and envelopes
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

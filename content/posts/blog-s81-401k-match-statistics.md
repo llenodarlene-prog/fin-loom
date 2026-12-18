@@ -12,8 +12,8 @@ secondary_keywords: 401(k) match; employer 401k match; average 401k match; 401k 
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /investing/401k-match-calculator/
 research_record: content/research/blog-s81.json
-image: /assets/images/posts/401k-match-statistics/coin-jar-folder-calendar-1600.jpg
-image_alt: A glass jar of coins in front of a blue folder with a padlock, beside a calendar, calculator and notebook on a desk
+image: /assets/images/posts/401k-match-statistics/benefits-review-at-work-1600.jpg
+image_alt: An employee and a colleague with a lanyard reviewing printed documents together at an office table
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
