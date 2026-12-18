@@ -2050,26 +2050,6 @@
     "alt_guidance": "A window envelope, printed account statements, a calculator and a blue credit card on a desk"
   },
   {
-    "path": "/assets/images/posts/retirement-savings-by-age/coin-and-cash-jars-growth-chart-1600.jpg",
-    "title": "Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart",
-    "use": "Featured image for retirement-savings-by-age",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-12 (AI-generated editorial image)",
-    "alt_guidance": "Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart"
-  },
-  {
-    "path": "/assets/images/posts/retirement-savings-by-age/coin-and-cash-jars-growth-chart-800.jpg",
-    "title": "Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart",
-    "use": "Featured image for retirement-savings-by-age",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-12 (AI-generated editorial image)",
-    "alt_guidance": "Glass jars of coins and folded cash in front of a laptop showing a growing bar chart and a donut chart"
-  },
-  {
     "path": "/assets/images/posts/net-worth-by-age-statistics/calculator-notebook-coins-desk-1600.jpg",
     "title": "A calculator, an open notebook with a pen, a few coins and a coffee mug on a wooden desk by a window",
     "use": "Featured image for net-worth-by-age-statistics",
@@ -2108,26 +2088,6 @@
     "rights_status": "approved",
     "rights_source": "FinLoom Files, supplied by the site owner 2026-11-12 (AI-generated editorial image)",
     "alt_guidance": "A glass jar of coins beside a blue folder with a gold padlock, a calendar, a calculator and a notebook on a desk"
-  },
-  {
-    "path": "/assets/images/posts/401k-match-statistics/coin-jar-folder-calendar-1600.jpg",
-    "title": "A glass jar of coins in front of a blue folder with a padlock, beside a calendar, calculator and notebook on a desk",
-    "use": "Featured image for 401k-match-statistics",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-12 (AI-generated editorial image)",
-    "alt_guidance": "A glass jar of coins in front of a blue folder with a padlock, beside a calendar, calculator and notebook on a desk"
-  },
-  {
-    "path": "/assets/images/posts/401k-match-statistics/coin-jar-folder-calendar-800.jpg",
-    "title": "A glass jar of coins in front of a blue folder with a padlock, beside a calendar, calculator and notebook on a desk",
-    "use": "Featured image for 401k-match-statistics",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "FinLoom Files, supplied by the site owner 2026-11-12 (AI-generated editorial image)",
-    "alt_guidance": "A glass jar of coins in front of a blue folder with a padlock, beside a calendar, calculator and notebook on a desk"
   },
   {
     "path": "/assets/images/posts/money-market-vs-cd/coin-jar-sealed-certificate-calendar-1600.jpg",
@@ -3688,5 +3648,45 @@
     "rights_status": "approved",
     "rights_source": "Official product image supplied by the site owner 2026-12-17 for editorial use; captioned as an official image, not a FinLoom capture",
     "alt_guidance": "Betterment sample dashboard on desktop and phone, branded for a sample advisory firm, showing net worth, cash reserve, checking and investing accounts"
+  },
+  {
+    "path": "/assets/images/posts/retirement-savings-by-age/three-generations-reviewing-savings-1600.jpg",
+    "title": "Three adults of different generations at a kitchen table reviewing charts on a tablet, with papers, a calculator and envelopes",
+    "use": "Featured image for retirement-savings-by-age",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Featured image supplied by the site owner 2026-12-18 for this post",
+    "alt_guidance": "Three adults of different generations at a kitchen table reviewing charts on a tablet, with papers, a calculator and envelopes"
+  },
+  {
+    "path": "/assets/images/posts/retirement-savings-by-age/three-generations-reviewing-savings-800.jpg",
+    "title": "Three adults of different generations at a kitchen table reviewing charts on a tablet, with papers, a calculator and envelopes",
+    "use": "Featured image for retirement-savings-by-age",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Featured image supplied by the site owner 2026-12-18 for this post",
+    "alt_guidance": "Three adults of different generations at a kitchen table reviewing charts on a tablet, with papers, a calculator and envelopes"
+  },
+  {
+    "path": "/assets/images/posts/401k-match-statistics/benefits-review-at-work-1600.jpg",
+    "title": "An employee and a colleague with a lanyard reviewing printed documents together at an office table",
+    "use": "Featured image for 401k-match-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Featured image supplied by the site owner 2026-12-18 for this post",
+    "alt_guidance": "An employee and a colleague with a lanyard reviewing printed documents together at an office table"
+  },
+  {
+    "path": "/assets/images/posts/401k-match-statistics/benefits-review-at-work-800.jpg",
+    "title": "An employee and a colleague with a lanyard reviewing printed documents together at an office table",
+    "use": "Featured image for 401k-match-statistics",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Featured image supplied by the site owner 2026-12-18 for this post",
+    "alt_guidance": "An employee and a colleague with a lanyard reviewing printed documents together at an office table"
   }
 ]
