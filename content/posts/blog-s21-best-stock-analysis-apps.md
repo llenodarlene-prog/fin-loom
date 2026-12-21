@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-16
-modified: 2026-10-18
+modified: 2026-12-21
 ---
 
 # Choosing an App for Stock Analysis: Research Tools for Different Workflows
@@ -219,7 +219,47 @@ Apps may calculate ratios using different periods, such as trailing twelve month
 
 ### Checking Against the Filing
 
-For any number that drives a decision, the company's own filing is the final source. Using an app to find the figure and the filing to confirm it is a simple habit that avoids acting on a data quirk. It takes only a minute per figure.
+For any number that drives a decision, the company's own filing is the final source. Using an app to find the figure and the filing to confirm it is a simple habit that avoids acting on a data quirk. The next section walks through one figure from an app screen back to the filing, step by step.
+
+## Tracing an App Figure to Its Original Filing
+
+When two stock apps show different revenue for the same company, check the period first. One screen may show the last fiscal year while another shows the latest four quarters. Match the dates, currency and units before comparing either figure with the income statement in the company's own filing. The worked example below follows Microsoft's revenue from a Yahoo Finance screen back to its SEC reports.
+
+### Two Revenue Figures on One Screen
+
+On December 21, 2026, the free web version of Yahoo Finance, viewed without signing in, showed Microsoft (MSFT) Total Revenue of 346,445,000 in a column labeled TTM and 331,839,000 in a column labeled 6/30/2026. A reader who sees the first number in one app and the second in another could easily assume one of them is wrong.
+
+![Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026](/assets/images/screenshots/yahoo-msft-income-statement-2026-12-1600.jpg "Screenshot: Yahoo Finance, Microsoft income statement, web version, captured December 21, 2026.")
+
+### Finding the Annual Figure in the 10-K
+
+Microsoft's fiscal year ends on June 30. Its annual report on Form 10-K for fiscal 2026, filed with the SEC on July 29, 2026 under accession number 0001193125-26-323660, reports revenue of $331,839 million in the income statements for the 12 months ended June 30, 2026. That matches the 6/30/2026 column on Yahoo once the units are lined up.
+
+### Rebuilding the Trailing Figure From the 10-Q
+
+Trailing twelve months, often shown as TTM, means the four most recent reported quarters. Microsoft's Form 10-Q for the quarter ended September 30, 2026, filed October 28, 2026 under accession number 0001193125-26-436133, shows revenue of $92,279 million for the quarter and $77,673 million for the same quarter a year earlier. Take the fiscal 2026 total, subtract the year-earlier quarter and add the new one: $331,839 million minus $77,673 million plus $92,279 million equals $346,445 million, the same total as the TTM column.
+
+### Lining Up the Units
+
+Yahoo labels its table "All numbers in thousands," so 346,445,000 means about $346.4 billion. The 10-K income statement is presented in millions, so the same annual revenue appears as 331,839. Before calling two figures different, check the period, the currency and the units printed near each table heading.
+
+| Source | Period | Figure as shown | Units | In U.S. dollars |
+|---|---|---:|---|---:|
+| Yahoo Finance, TTM column (Dec. 21, 2026) | Four quarters to Sept. 30, 2026 | 346,445,000 | Thousands | $346.4 billion |
+| Yahoo Finance, 6/30/2026 column (Dec. 21, 2026) | Fiscal year to June 30, 2026 | 331,839,000 | Thousands | $331.8 billion |
+| Form 10-K, filed July 29, 2026 | Fiscal year to June 30, 2026 | 331,839 | Millions | $331.8 billion |
+| Form 10-Q, filed Oct. 28, 2026 | Quarter to Sept. 30, 2026 | 92,279 | Millions | $92.3 billion |
+| Form 10-Q, filed Oct. 28, 2026 | Quarter to Sept. 30, 2025 | 77,673 | Millions | $77.7 billion |
+
+Every figure in the table comes from the filing or the screen named in its row, and the billions column is rounded. The calculation in the previous step uses only the three filing rows, so anyone can repeat it from the SEC documents alone.
+
+### When Trailing and Annual Figures Agree
+
+The two columns are not always different. Apple's fiscal year ended on September 26, 2026, and its Form 10-K, filed November 3, 2026, reports revenue of $478,834 million. Until Apple files its next quarterly report, its latest four quarters and its fiscal year cover the same months, so an app's TTM and annual revenue for Apple should match.
+
+### When the Check Does Not Reconcile
+
+If an app's figure matches neither the 10-K nor the rebuilt trailing total, look for three explanations before deciding the app is wrong. The company may have filed an amended report, listed on EDGAR as a 10-K/A or 10-Q/A. A later filing may have restated or recast earlier periods. Or the app may not have refreshed since the latest filing. If none of these explains the gap, rely on the filing and note the difference.
 
 ## A Two-App Setup That Covers Most Needs
 
@@ -261,6 +301,38 @@ Stock Analysis Pro costs $79 per year, about $6.58 per month, or $9.99 on monthl
 
 Not necessarily. A second app helps only when it solves a different problem, such as pairing fundamental research with technical charting, rather than repeating the same market data twice.
 
+### Why Can Two Apps Show Different Revenue for the Same Company?
+
+One app may show the latest fiscal year while another shows the trailing twelve months. For Microsoft in December 2026, those were $331.8 billion and $346.4 billion.
+
+### How Do I Tell Whether a Figure Is in Thousands or Millions?
+
+Look for a units label near the table heading. Yahoo Finance's income statement says all numbers are in thousands, while Microsoft's 10-K income statement is in millions.
+
+### Where Do I Find the Filing Behind an App's Annual Figure?
+
+Search the company on SEC EDGAR, open its latest Form 10-K and go to the income statement. Match the fiscal year end date before comparing any figure.
+
+### How Can I Check a Trailing Figure When an App Has No Source Link?
+
+Rebuild it from filings. Take the latest fiscal-year total from the 10-K, subtract the same quarters from a year earlier, and add the latest quarters from later 10-Qs.
+
+### Why Do an App's Trailing and Annual Figures Sometimes Match?
+
+They match when the latest filing is the annual report. Until the next quarterly report arrives, the last four quarters and the fiscal year cover the same months.
+
+### How Do I Find an Amended Filing When an App Shows an Old Figure?
+
+On the company's EDGAR filing list, look for forms ending in /A, such as 10-K/A or 10-Q/A. Later filings may also restate earlier periods.
+
+### Can I Download Yahoo Finance Statements With Their Periods?
+
+When we checked on December 21, 2026, the Download button on Yahoo Finance's income statement showed a lock icon, which signals a paid feature for that option.
+
+### When Is a Desktop Site More Practical Than a Phone App?
+
+A desktop screen suits multi-year comparisons, where several columns and a filing need to be open side by side. Phones suit quick checks of one figure.
+
 ## Resources
 
 - [Stock Analysis Pro](https://stockanalysis.com/pro/)
@@ -269,3 +341,7 @@ Not necessarily. A second app helps only when it solves a different problem, suc
 - [TradingView Pricing](https://www.tradingview.com/pricing/)
 - [Yahoo Finance Plans](https://finance.yahoo.com/about/plans/select-plan/)
 - [Simply Wall St Plans](https://simplywall.st/plans)
+- [Microsoft Form 10-K for Fiscal 2026, Income Statements (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm)
+- [Microsoft Form 10-Q for the Quarter Ended September 30, 2026, Income Statements (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm)
+- [Yahoo Finance Microsoft Income Statement](https://finance.yahoo.com/quote/MSFT/financials/)
+- [SEC EDGAR Full-Text and Company Search](https://www.sec.gov/edgar/search/)

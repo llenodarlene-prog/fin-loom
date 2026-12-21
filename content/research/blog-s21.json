@@ -163,6 +163,76 @@
       "limitations": "Vendor-reported user and coverage counts",
       "verified": true,
       "verification_note": "7M investors, 120K+ stocks, 90+ markets confirmed."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "title": "Microsoft Form 10-K for fiscal 2026, Income Statements",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "source_type": "Primary company filing",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Revenue for the 12 months ended June 30, 2026",
+      "method": "XBRL financial report page of the filed 10-K; cross-checked with data.sec.gov companyconcept API",
+      "limitations": "Presented in millions; figures may be restated in later filings",
+      "verified": true,
+      "verification_note": "Accession 0001193125-26-323660, filed 2026-07-29. Revenue $331,839 million (FY2026), $281,724 million (FY2025); header reads $ in Millions."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "title": "Microsoft Form 10-Q for the quarter ended September 30, 2026, Income Statements",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "source_type": "Primary company filing",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Quarterly revenue, three months ended Sept. 30, 2026 and 2025",
+      "method": "XBRL financial report page of the filed 10-Q; cross-checked with data.sec.gov companyconcept API",
+      "limitations": "Presented in millions; unaudited quarterly figures",
+      "verified": true,
+      "verification_note": "Accession 0001193125-26-436133, filed 2026-10-28. Revenue $92,279 million (Q1 FY2027) and $77,673 million (Q1 FY2026)."
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/financials/",
+      "title": "Yahoo Finance Microsoft income statement",
+      "publisher": "Yahoo Finance",
+      "source_type": "Data platform page (observed)",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Total Revenue TTM and annual columns",
+      "method": "Observed in Chromium, web version, not signed in, 2026-12-21 02:08 UTC; screenshot registered",
+      "limitations": "Third-party data; values and layout can change; observation is one dated view",
+      "verified": true,
+      "verification_note": "TTM 346,445,000; 6/30/2026 331,839,000; label All numbers in thousands; Download button displayed a lock icon."
+    },
+    {
+      "url": "https://www.sec.gov/edgar/search/",
+      "title": "SEC EDGAR full-text and company search",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "Official search tool",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Route to company filings and form types such as 10-K/A",
+      "method": "Tool page checked for availability",
+      "limitations": "Navigation guidance only",
+      "verified": true,
+      "verification_note": "Company filing lists show form types, including amended forms ending in /A."
+    },
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+      "title": "Apple revenue facts (XBRL companyconcept API)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "Primary structured filing data",
+      "year": "2026",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Apple revenue by period",
+      "method": "SEC XBRL API retrieval",
+      "limitations": "Structured data; confirm against filing for presentation",
+      "verified": true,
+      "verification_note": "FY ended 2026-09-26 revenue $478,834,000,000; 10-K accession 0000320193-26-000026 filed 2026-11-03; latest 10-Q in data is for the period ended 2026-06-27."
     }
   ],
   "statistics": [
@@ -467,6 +537,36 @@
       "statement": "TradingView Essential costs $12.95 per month on annual billing.",
       "source_url": "https://www.tradingview.com/pricing/",
       "verified": true
+    },
+    {
+      "statement": "Yahoo Finance showed Microsoft TTM Total Revenue of 346,445,000 and 6/30/2026 revenue of 331,839,000 on Dec 21, 2026, in thousands.",
+      "source_url": "https://finance.yahoo.com/quote/MSFT/financials/",
+      "verified": true
+    },
+    {
+      "statement": "Microsoft 10-K (accession 0001193125-26-323660, filed July 29, 2026) reports FY2026 revenue of $331,839 million, in millions.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "verified": true
+    },
+    {
+      "statement": "Microsoft 10-Q (accession 0001193125-26-436133, filed Oct 28, 2026) reports quarterly revenue of $92,279 million and $77,673 million a year earlier.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "verified": true
+    },
+    {
+      "statement": "331,839 - 77,673 + 92,279 = 346,445 (millions), matching the Yahoo TTM column.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "verified": true
+    },
+    {
+      "statement": "Apple's fiscal year ended Sept 26, 2026 with revenue of $478,834 million; 10-K filed Nov 3, 2026.",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+      "verified": true
+    },
+    {
+      "statement": "The Yahoo Finance income statement Download button showed a lock icon on Dec 21, 2026.",
+      "source_url": "https://finance.yahoo.com/quote/MSFT/financials/",
+      "verified": true
     }
   ],
   "fact_check": {
@@ -481,10 +581,17 @@
     "reviewed_at": "2026-10-15",
     "note": "Signed off by the site owner in the build session of 2026-10-15 (\"sign off as me\") after reviewing docs/qa/2026-10-15-scheduled-posts.md."
   },
-  "verification_log": {
-    "checked_on": "2026-10-15",
-    "summary": "Rewritten from the owner draft to house standards on 2026-10-15. Every figure checked against the primary source listed in sources (vendor pages, SEC filings, CFA Institute, FINRA). Ubersuggest US data retrieved 2026-10-15 (some supporting queries 2026-10-12). Five competitor pages read; blocked pages replaced by the next ranking page.",
-    "pending": "None.",
-    "interlinking": "2026-10-18: body links rebuilt to the hub-and-spoke SOP (spoke to pillar, pillar to every spoke, sibling links). Linking sentences describe the linked post only and add no new factual claims."
-  }
+  "verification_log": [
+    {
+      "checked_on": "2026-10-15",
+      "summary": "Rewritten from the owner draft to house standards on 2026-10-15. Every figure checked against the primary source listed in sources (vendor pages, SEC filings, CFA Institute, FINRA). Ubersuggest US data retrieved 2026-10-15 (some supporting queries 2026-10-12). Five competitor pages read; blocked pages replaced by the next ranking page.",
+      "pending": "None.",
+      "interlinking": "2026-10-18: body links rebuilt to the hub-and-spoke SOP (spoke to pillar, pillar to every spoke, sibling links). Linking sentences describe the linked post only and add no new factual claims."
+    },
+    {
+      "checked_on": "2026-12-21",
+      "summary": "AI visibility brief, first edit: added the section Tracing an App Figure to Its Original Filing (Microsoft revenue traced from Yahoo Finance web to the FY2026 10-K and Q1 FY2027 10-Q; Apple counter-example) and eight FAQs (13 total). Every figure checked against SEC XBRL R pages and the data.sec.gov API; arithmetic recomputed. Yahoo observation captured 2026-12-21 02:08 UTC. Ubersuggest SERP for best stock analysis apps (US, 2026-12-21): AI Overview, People Also Ask, teamblind.com, two saashub.com lists, an unrelated Play Store page; none walks a figure back to a filing. Stock Analysis web was behind a bot check and was not accessed; no Stock Analysis claims added. Phone-app captures and EDGAR screenshots requested from the owner.",
+      "pending": "Owner-supplied captures: phone app screens (Yahoo Finance, Stock Analysis) for MSFT revenue and SEC EDGAR income statement screens."
+    }
+  ]
 }
