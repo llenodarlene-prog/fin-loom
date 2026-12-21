@@ -6,7 +6,7 @@
     "Straight answers on banking through apps, payment app balances, robo-advisers and buy now, pay later loans. They draw on FDIC, CFPB and FINRA guidance.",
     "Read the short answer under each question. Open it for the rules, the risks, and what to check before you sign up."
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search fintech questions",
   "tools_heading": "Related Tools and Reading",
@@ -63,6 +63,62 @@
             "The FDIC advises identifying the specific FDIC-insured bank or banks where an app says it will deposit your funds, then confirming that bank is insured.",
             "The app's disclosures or terms of service usually name the partner bank. If they do not, ask the company before keeping a large balance there."
           ]
+        },
+        {
+          "id": "prepaid-vs-debit",
+          "q": "How is a prepaid card different from a debit card?",
+          "a": [
+            "The CFPB explains that a prepaid card is not linked to a bank or credit union account. You load money onto the card first, while a debit card spends money already in your account.",
+            "Both let you spend money you have, not borrow it. A credit card is different: it is a loan you repay by the due date."
+          ]
+        },
+        {
+          "id": "prepaid-overdraft",
+          "q": "Can a prepaid card let me spend more than I loaded?",
+          "a": [
+            "Usually not. The CFPB says a purchase above your balance is generally denied, but some prepaid cards, like some bank accounts, allow overdrafts.",
+            "If yours does, you must repay the shortfall and you may pay an overdraft fee for each transaction that overdraws the card. Check the cardholder agreement before relying on it."
+          ]
+        },
+        {
+          "id": "prepaid-declined",
+          "q": "Can I be declined for a prepaid card?",
+          "a": [
+            "In most cases, no. The CFPB says anyone can generally buy and use a prepaid card, though some providers ask you to register it with personal details to verify your identity.",
+            "If the provider cannot verify you, you may not be able to register the card. It will then either let you spend the remaining balance or mail you a check for it."
+          ]
+        },
+        {
+          "id": "prepaid-monthly-fee",
+          "q": "How do I avoid a monthly fee on a prepaid card?",
+          "a": [
+            "The CFPB says providers must tell you whether the monthly fee can be waived. Some waive it if you use direct deposit, make enough purchases or load a set amount each month.",
+            "Cards with no monthly fee may charge per transaction instead, and those fees can add up. Compare the fee schedule with how you plan to use the card."
+          ]
+        },
+        {
+          "id": "close-account",
+          "q": "Can I close my bank account whenever I want?",
+          "a": [
+            "Most of the time, yes. The CFPB notes that a bank or credit union may require you to settle the balance first if the account is overdrawn.",
+            "Before closing, make sure no checks, fees or automatic payments are still pending. Some institutions charge a fee if you close an account shortly after opening it."
+          ]
+        },
+        {
+          "id": "auto-payments",
+          "q": "How do automatic payments from a bank account work?",
+          "a": [
+            "You give a company your checking account or debit card details and authorize it to withdraw money on a recurring schedule, according to the CFPB.",
+            "Payments can be a fixed amount or vary within a range you approve. The company must notify you at least 10 days before a payment that differs from the authorized amount or range."
+          ]
+        },
+        {
+          "id": "auto-vs-billpay",
+          "q": "What is the difference between automatic payments and bill pay?",
+          "a": [
+            "With automatic payments, you allow the company to take money from your account. With recurring bill pay, you tell your own bank or credit union to send the payment.",
+            "The CFPB suggests checking that a company is legitimate before letting it pull money from your account. Bill pay keeps the sending under your bank's control."
+          ]
         }
       ]
     },
@@ -102,6 +158,70 @@
           "a": [
             "A payment app is a consumer service run by a company, usually linked to your bank or card. A wire is a bank-to-bank transfer, often over the Federal Reserve's Fedwire service.",
             "Wires are generally final once processed. The guides to [what a wire transfer is](/payments/what-is-a-wire-transfer/) and [ACH vs wire transfers](/payments/ach-vs-wire-transfer/) explain the differences."
+          ]
+        },
+        {
+          "id": "app-outage",
+          "q": "What should I do if my payment app has an outage?",
+          "a": [
+            "The CFPB suggests contacting the company first through its website, chat or customer service phone line, then trying other ways to reach your account.",
+            "Check whether incoming and outgoing payments are still going through, and set up another way to send or receive money you need. Watch for fees or fraud afterward."
+          ]
+        },
+        {
+          "id": "outage-data",
+          "q": "Does a payment app outage mean my data is at risk?",
+          "a": [
+            "Not necessarily. The CFPB notes that a service outage does not by itself mean your personal data is exposed.",
+            "Outages do attract scammers. Thieves may send emails, texts or social media messages that look like they come from the app, so contact the company only through its official channels."
+          ]
+        },
+        {
+          "id": "scam-payment-methods",
+          "q": "Why do scammers ask to be paid through payment apps?",
+          "a": [
+            "The CFPB says scammers favor payment methods that are hard to trace or recover, such as wire transfers, gift cards, mobile payment apps and cryptocurrency.",
+            "Treat a request to pay a stranger through an app with caution. A real government agency or bank will not pressure you to move money this way."
+          ]
+        },
+        {
+          "id": "scam-warning-signs",
+          "q": "What are the warning signs of a payment scam?",
+          "a": [
+            "Common signs, according to the CFPB, include someone asking for money or personal information, pressure to act quickly, and a person pretending to be someone you trust.",
+            "Scammers may ask you to pay upfront for a prize or to use gift cards, payment apps or cryptocurrency. Slow down and verify the request through a number you already know."
+          ]
+        },
+        {
+          "id": "unauthorized-transfer",
+          "q": "How do I get money back after an unauthorized transfer from my bank account?",
+          "a": [
+            "Report it to your bank or credit union quickly. The CFPB says it generally has ten business days to investigate and must correct an error within one business day of finding it.",
+            "Electronic transfers such as debit card purchases, ATM withdrawals and automatic payments carry extra federal protections. Your bank then has three business days to report its findings."
+          ]
+        },
+        {
+          "id": "lost-debit-card",
+          "q": "How quickly should I report a lost or stolen debit card?",
+          "a": [
+            "Within two business days. The CFPB says that keeps your liability at the lesser of $50 or the unauthorized amount; after that, you could be responsible for up to $500.",
+            "Also review your statements. If you wait more than 60 days after a statement shows an unauthorized withdrawal, you could owe the full amount of later unauthorized transfers."
+          ]
+        },
+        {
+          "id": "remittance-error",
+          "q": "What if an international money transfer goes wrong?",
+          "a": [
+            "Contact the provider right away. The CFPB says you have 180 days from the date the money was due to be available to report an error.",
+            "The provider must investigate within 90 days of your notice and report its findings within three business days. Some banks and credit unions are exempt from these federal error rules."
+          ]
+        },
+        {
+          "id": "avoid-app-scams",
+          "q": "How can I avoid scams when using a payment app?",
+          "a": [
+            "Guard your personal information. The CFPB advises never sharing account numbers, passwords or Social Security numbers, and not clicking links or scanning QR codes from messages you do not recognize.",
+            "Those links can be faked to look like they come from a trusted source. If a message asks you to act, contact the company through its official app or website instead."
           ]
         }
       ]
@@ -150,6 +270,70 @@
           "a": [
             "FINRA describes a DAO as a collectively owned organization that runs on a blockchain, with governance and decisions automated and enforced by software.",
             "Token holders often vote on proposals, but voting power can be concentrated. The guide to [DAO governance and DeFi](/fintech/dao-governance/) explains what token voting controls."
+          ]
+        },
+        {
+          "id": "robo-fees",
+          "q": "How do robo-advisers charge fees?",
+          "a": [
+            "Investment advisory fees, including those of robo-advisers, are usually a percentage of the assets in your account and are typically charged periodically, such as quarterly, according to FINRA.",
+            "FINRA says robo-advisers typically cost less than full-service advisers. The exact fees depend on the agreement you sign when you open the account."
+          ]
+        },
+        {
+          "id": "robo-compare",
+          "q": "How can I compare robo-advisers before signing up?",
+          "a": [
+            "Ask for each firm's Form CRS. FINRA notes that brokerage firms and SEC-registered investment advisers must give prospective clients this customer relationship summary.",
+            "It helps you compare services and costs. Also confirm the account offers the investments you want and the level of support you expect."
+          ]
+        },
+        {
+          "id": "robo-background",
+          "q": "How do I check a robo-adviser firm's background?",
+          "a": [
+            "FINRA suggests using its BrokerCheck tool to research the background and experience of firms and professionals before opening an account.",
+            "Be alert to fraudsters who impersonate real registered firms. Reach the firm through contact details you have confirmed yourself."
+          ]
+        },
+        {
+          "id": "robo-hybrid",
+          "q": "What is a hybrid robo-adviser?",
+          "a": [
+            "FINRA describes hybrid options that combine automated investment management with access to a human adviser for questions or more complex needs.",
+            "A hybrid service can suit investors who want low-cost automation most of the time but expect to need personal advice occasionally."
+          ]
+        },
+        {
+          "id": "bnpl-eligibility",
+          "q": "Who can get a buy now, pay later loan?",
+          "a": [
+            "The CFPB says applicants generally must be at least 18, have a mobile phone number and have a debit card, credit card or bank account to make payments.",
+            "Applications ask for details such as your name, email, phone number and date of birth. Most BNPL loans do not require a hard credit inquiry."
+          ]
+        },
+        {
+          "id": "bnpl-missed",
+          "q": "What happens if I miss a buy now, pay later payment?",
+          "a": [
+            "The CFPB says most BNPL companies charge late fees, and missed payments may lead the lender to freeze your account against new purchases.",
+            "If you do not repay, the debt could go to a debt collector and be reported to a credit reporting company, which could hurt your credit scores."
+          ]
+        },
+        {
+          "id": "bnpl-credit",
+          "q": "Will a buy now, pay later loan affect my credit scores?",
+          "a": [
+            "Usually not while you pay on time. The CFPB says most pay-in-four BNPL products do not report payment history to the major credit reporting companies.",
+            "That means on-time payments do not build credit either. An unpaid loan sent to a debt collector can be reported and can lower your scores."
+          ]
+        },
+        {
+          "id": "bnpl-overdraft",
+          "q": "Can buy now, pay later autopay cause bank fees?",
+          "a": [
+            "Yes. The CFPB warns that if automatic repayment from your debit card or bank account hits an account without enough money, your bank may charge an overdraft or insufficient funds fee.",
+            "You may also be blocked from new BNPL purchases until you catch up. Check that each payment date lines up with when your pay arrives."
           ]
         }
       ]
@@ -201,6 +385,58 @@
     [
       "FINRA: Crypto Assets Key Terms",
       "https://www.finra.org/investors/investing/investment-products/crypto-assets/key-terms"
+    ],
+    [
+      "CFPB: How are prepaid cards, debit cards, and credit cards different?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-are-prepaid-cards-debit-cards-and-credit-cards-different-en-433/"
+    ],
+    [
+      "CFPB: Can I be declined for a prepaid card?",
+      "https://www.consumerfinance.gov/ask-cfpb/can-i-be-declined-for-a-prepaid-card-en-437/"
+    ],
+    [
+      "CFPB: How do I avoid a monthly fee on my prepaid card?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-i-avoid-a-monthly-fee-on-my-prepaid-card-en-471/"
+    ],
+    [
+      "CFPB: Can I close my account whenever I want?",
+      "https://www.consumerfinance.gov/ask-cfpb/can-i-close-my-account-whenever-i-want-en-957/"
+    ],
+    [
+      "CFPB: How do automatic payments from a bank account work?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-automatic-payments-from-a-bank-account-work-en-2021/"
+    ],
+    [
+      "CFPB: What happens if my payment app has an outage?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-happens-if-my-payment-app-has-an-outage-and-i-cant-access-my-account-en-2145/"
+    ],
+    [
+      "CFPB: What are some common types of fraud and scams?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-are-some-common-types-of-fraud-and-scams-en-2092/"
+    ],
+    [
+      "CFPB: What are some classic warning signs of possible fraud and scams?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-are-some-classic-warning-signs-of-possible-fraud-and-scams-en-2094/"
+    ],
+    [
+      "CFPB: How do I get my money back after an unauthorized transaction?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+    ],
+    [
+      "CFPB: How do I notify the remittance transfer provider about a mistake?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-i-notify-the-remittance-transfer-provider-about-a-mistake-with-my-money-transfer-en-1753/"
+    ],
+    [
+      "CFPB: What happens if I can't pay back a BNPL loan?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-happens-if-i-cant-pay-back-a-buy-now-pay-later-bnpl-loan-en-2116/"
+    ],
+    [
+      "CFPB: Will a BNPL loan impact my credit scores?",
+      "https://www.consumerfinance.gov/ask-cfpb/will-a-buy-now-pay-later-bnpl-loan-impact-my-credit-scores-en-2117/"
+    ],
+    [
+      "CFPB: Do BNPL loans have fees?",
+      "https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/"
     ]
   ]
 }
