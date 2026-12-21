@@ -144,12 +144,13 @@ export function analyzeExternalLinks(body) {
   };
 }
 
-export function auditCitations(body, sources = [], claims = [], { minContextual = 2, maxContextual = 3 } = {}) {
+export function auditCitations(body, sources = [], claims = [], { minContextual = 2, maxContextual = Infinity } = {}) {
   const { contextual, all, bare } = analyzeExternalLinks(body);
   const verified = new Set(sources.filter(source => source.verified === true).map(source => normalizeHttpUrl(source.url)).filter(Boolean));
   const contextualSet = new Set(contextual);
   const failures = [];
-  if (contextual.length < minContextual || contextual.length > maxContextual) failures.push(`needs ${minContextual}-${maxContextual} distinct contextual external source links before Resources; found ${contextual.length}`);
+  // Owner rule of 2026-12-21: at least two contextual sources and no upper limit, so a listicle can link every item it lists.
+  if (contextual.length < minContextual || contextual.length > maxContextual) failures.push(`needs ${Number.isFinite(maxContextual) ? `${minContextual}-${maxContextual}` : `at least ${minContextual}`} distinct contextual external source links before Resources; found ${contextual.length}`);
   for (const url of bare) failures.push(`bare external URL must use a descriptive Markdown link (${url})`);
   for (const url of all) if (!verified.has(url)) failures.push(`external link is absent from verified research sources (${url})`);
   for (const claim of claims) {

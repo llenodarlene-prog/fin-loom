@@ -1,3 +1,4 @@
+import { faqAccordion } from './lib/faq-accordion.mjs';
 import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -134,6 +135,7 @@ const authorPeople = Object.fromEntries(verifiedAuthors.map(a => [a.name, {
 }]));
 const reviewer = verifiedAuthors.find(a => a.reviewer)?.name;
 const sourceRoutes = new Map();
+const faqAccordionSlugs = new Set(((await readOptionalJson('data/faq-accordion.json'))?.batches || []).flatMap(batch => batch.slugs || []));
 // Production omits drafts and approved posts whose publication date has not arrived; their routes are
 // remembered so links to them can be unlinked below. Staging shows both so they can be reviewed.
 const excludedDraftRoutes = new Set();
@@ -215,6 +217,8 @@ for (const page of parsed) {
     // The featured image follows the byline, or the H1 when a post has no byline.
     if (featured) renderedBody = renderedBody.replace(renderedBody.includes('<p class="byline">') ? /<p class="byline">[\s\S]*?<\/span><\/p>/ : /<\/h1>/, match => `${match}${figure({ alt: metadata.image_alt || featured.alt, src: featured.path, caption: '' }, { eager: true, className: 'post-featured' })}`);
   }
+  // Owner decision of 2026-12-21: post FAQs become accessible accordions in batches listed in data/faq-accordion.json.
+  if (article && faqAccordionSlugs.has(metadata.slug)) renderedBody = faqAccordion(renderedBody);
   if (!designed && !article && metadata.slug === '/') renderedBody += contentCards(publishedPosts.slice(0, 12), 'Latest Research');
   else if (!designed && !article && metadata.schema === 'CollectionPage') renderedBody += contentCards(publishedPosts.filter(post => post.slug.startsWith(metadata.slug)), 'Published Coverage');
   // A link to an unpublished draft becomes plain text in production; it turns back into a link once that item publishes.

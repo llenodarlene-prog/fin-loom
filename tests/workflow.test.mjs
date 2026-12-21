@@ -91,7 +91,7 @@ test('research scaffold includes the complete research-first evidence model', ()
   for (const field of ['outline', 'evidence_map', 'visuals', 'internal_links', 'external_link_opportunities', 'excluded_claims', 'drafting_cautions']) assert.ok(Array.isArray(research.plan[field]));
 });
 
-test('Resources links cannot substitute for two or three contextual verified citations', () => {
+test('Resources links cannot substitute for at least two contextual verified citations', () => {
   const body = '# Title\n\nIntro.\n\n## Resources\n\n- [One](https://one.example/)\n- [Two](https://two.example/)\n- [Three](https://three.example/)';
   const sources = ['one', 'two', 'three'].map(name => ({ url: `https://${name}.example/`, verified: true }));
   assert.ok(auditCitations(body, sources, []).some(message => message.includes('found 0')));
@@ -102,7 +102,9 @@ test('Resources links cannot substitute for two or three contextual verified cit
   assert.ok(auditCitations(bare, sources, []).some(message => message.includes('bare external URL')));
   const tooMany = '# Title\n\n[A](https://a.example/) [B](https://b.example/) [C](https://c.example/) [D](https://d.example/)\n\n## Resources';
   const fourSources = ['a', 'b', 'c', 'd'].map(name => ({ url: `https://${name}.example/`, verified: true }));
-  assert.ok(auditCitations(tooMany, fourSources, []).some(message => message.includes('found 4')));
+  // Owner rule of 2026-12-21: no upper limit on contextual sources (a listicle links every listed item).
+  assert.deepEqual(auditCitations(tooMany, fourSources, []), []);
+  assert.ok(auditCitations(tooMany, fourSources, [], { maxContextual: 3 }).some(message => message.includes('found 4')));
 });
 
 test('research validation rejects malformed evidence relationships and duplicate competitors', () => {
