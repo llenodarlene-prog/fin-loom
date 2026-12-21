@@ -754,16 +754,3 @@ html:not(.js) .ill-pie-arc{stroke-dashoffset:0}
 .faq-sources li{margin-bottom:.4rem;break-inside:avoid}
 [data-faq-hub] [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){.faq-chevron,.faq-item{transition:none}}
-
-/* Post FAQ accordion (native details/summary; answers remain in the HTML). */
-.faq-accordion { margin: 1rem 0 2rem; border-top: 1px solid rgba(43, 31, 91, 0.15); }
-.faq-item { border-bottom: 1px solid rgba(43, 31, 91, 0.15); }
-.faq-item > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 44px; padding: 0.75rem 0; cursor: pointer; list-style: none; }
-.faq-item > summary::-webkit-details-marker { display: none; }
-.faq-item > summary::after { content: "+"; flex: none; font-size: 1.4rem; line-height: 1; color: var(--accent, #5A46D6); }
-.faq-item[open] > summary::after { content: "\2212"; }
-.faq-item > summary:focus-visible { outline: 3px solid var(--accent, #5A46D6); outline-offset: 3px; border-radius: 4px; }
-.faq-item > summary .faq-question { margin: 0; font-size: 1.1rem; }
-.faq-answer { padding: 0 0 1rem; }
-.faq-answer > :last-child { margin-bottom: 0; }
-@media print { .faq-item > summary::after { content: none; } }
