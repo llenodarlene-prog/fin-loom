@@ -1,0 +1,6 @@
+{
+  "note": "Posts whose FAQ renders as an accessible details/summary accordion. Owner decision 2026-12-21: roll out in batches. Add slugs here batch by batch; answers stay in the initial HTML and FAQPage JSON-LD is unchanged.",
+  "batches": [
+    { "batch": 1, "date": "2026-12-21", "slugs": ["/markets-stocks/best-stock-analysis-apps/"] }
+  ]
+}

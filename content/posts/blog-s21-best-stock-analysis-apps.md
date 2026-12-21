@@ -84,7 +84,7 @@ Koyfin combines equities, financial statements, estimates, charts, macro data, d
 
 ![Koyfin homepage dashboard preview with U.S. equity markets, market news, currencies, a normalized performance chart and the Koyfin AI assistant panel](/assets/images/screenshots/koyfin-screenshot-1600.jpg "Screenshot: Koyfin homepage, captured December 17, 2026.")
 
-Its free plan includes 2 years of financial data and 1 year of estimates, which is enough to test the workflow. Plus costs $39 per month on annual billing and raises that to 10 years of financials and estimates with unlimited screens and watchlists.
+Its free plan includes 2 years of financial data and 1 year of estimates, which is enough to test the workflow. According to [Koyfin's pricing page](https://www.koyfin.com/pricing/), Plus costs $39 per month on annual billing and raises that to 10 years of financials and estimates with unlimited screens and watchlists.
 
 ### Who Gets the Most From Koyfin
 
@@ -116,7 +116,7 @@ Yahoo Finance remains one of the easiest apps for monitoring markets, following 
 
 ![Yahoo Finance Screeners page showing popular preset screens such as Most Active Stocks and Undervalued Growth Stocks](/assets/images/screenshots/yahoo-screenshot-1600.jpg "Screenshot: Yahoo Finance, captured November 1, 2026.")
 
-Paid plans are priced by the year. Bronze costs $95.40 per year, which works out to $7.95 per month, and Silver and Gold add more data and tools.
+Paid plans are priced by the year. On the [Yahoo Finance plans page](https://finance.yahoo.com/about/plans/select-plan/), Bronze costs $95.40 per year, which works out to $7.95 per month, and Silver and Gold add more data and tools.
 
 ### Why Many Investors Start Here
 
@@ -227,17 +227,17 @@ When two stock apps show different revenue for the same company, check the perio
 
 ### Two Revenue Figures on One Screen
 
-On December 21, 2026, the free web version of Yahoo Finance, viewed without signing in, showed Microsoft (MSFT) Total Revenue of 346,445,000 in a column labeled TTM and 331,839,000 in a column labeled 6/30/2026. A reader who sees the first number in one app and the second in another could easily assume one of them is wrong.
+On December 21, 2026, the free web version of [Yahoo Finance's Microsoft income statement](https://finance.yahoo.com/quote/MSFT/financials/), viewed without signing in, showed Microsoft (MSFT) Total Revenue of 346,445,000 in a column labeled TTM and 331,839,000 in a column labeled 6/30/2026. A reader who sees the first number in one app and the second in another could easily assume one of them is wrong.
 
 ![Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026](/assets/images/screenshots/yahoo-msft-income-statement-2026-12-1600.jpg "Screenshot: Yahoo Finance, Microsoft income statement, web version, captured December 21, 2026.")
 
 ### Finding the Annual Figure in the 10-K
 
-Microsoft's fiscal year ends on June 30. Its annual report on Form 10-K for fiscal 2026, filed with the SEC on July 29, 2026 under accession number 0001193125-26-323660, reports revenue of $331,839 million in the income statements for the 12 months ended June 30, 2026. That matches the 6/30/2026 column on Yahoo once the units are lined up.
+Microsoft's fiscal year ends on June 30. Its [annual report on Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm), filed with the SEC on July 29, 2026 under accession number 0001193125-26-323660, reports revenue of $331,839 million in the income statements for the 12 months ended June 30, 2026. That matches the 6/30/2026 column on Yahoo once the units are lined up.
 
 ### Rebuilding the Trailing Figure From the 10-Q
 
-Trailing twelve months, often shown as TTM, means the four most recent reported quarters. Microsoft's Form 10-Q for the quarter ended September 30, 2026, filed October 28, 2026 under accession number 0001193125-26-436133, shows revenue of $92,279 million for the quarter and $77,673 million for the same quarter a year earlier. Take the fiscal 2026 total, subtract the year-earlier quarter and add the new one: $331,839 million minus $77,673 million plus $92,279 million equals $346,445 million, the same total as the TTM column.
+Trailing twelve months, often shown as TTM, means the four most recent reported quarters. Microsoft's [Form 10-Q for the quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm), filed October 28, 2026 under accession number 0001193125-26-436133, shows revenue of $92,279 million for the quarter and $77,673 million for the same quarter a year earlier. Take the fiscal 2026 total, subtract the year-earlier quarter and add the new one: $331,839 million minus $77,673 million plus $92,279 million equals $346,445 million, the same total as the TTM column.
 
 ### Lining Up the Units
 
@@ -255,7 +255,7 @@ Every figure in the table comes from the filing or the screen named in its row, 
 
 ### When Trailing and Annual Figures Agree
 
-The two columns are not always different. Apple's fiscal year ended on September 26, 2026, and its Form 10-K, filed November 3, 2026, reports revenue of $478,834 million. Until Apple files its next quarterly report, its latest four quarters and its fiscal year cover the same months, so an app's TTM and annual revenue for Apple should match.
+The two columns are not always different. Apple's fiscal year ended on September 26, 2026, and its Form 10-K, filed November 3, 2026, reports revenue of $478,834 million, according to the [SEC's structured filing data for Apple](https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json). Until Apple files its next quarterly report, its latest four quarters and its fiscal year cover the same months, so an app's TTM and annual revenue for Apple should match.
 
 ### When the Check Does Not Reconcile
 
@@ -311,7 +311,7 @@ Look for a units label near the table heading. Yahoo Finance's income statement 
 
 ### Where Do I Find the Filing Behind an App's Annual Figure?
 
-Search the company on SEC EDGAR, open its latest Form 10-K and go to the income statement. Match the fiscal year end date before comparing any figure.
+Search the company on [SEC EDGAR](https://www.sec.gov/edgar/search/), open its latest Form 10-K and go to the income statement. Match the fiscal year end date before comparing any figure.
 
 ### How Can I Check a Trailing Figure When an App Has No Source Link?
 
