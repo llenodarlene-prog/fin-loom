@@ -98,7 +98,7 @@ Plan limits are another point to check. Some data, such as longer histories or e
 
 ## 3. Yahoo Finance: Market Context
 
-Yahoo Finance combines quotes, company profiles, news and selected financial data. For many people, it is the easiest place to follow a company's share price and headlines. Its screener page offers preset screens such as Most Active Stocks and Undervalued Growth Stocks.
+[Yahoo Finance](https://finance.yahoo.com/about/plans/select-plan/) combines quotes, company profiles, news and selected financial data. For many people, it is the easiest place to follow a company's share price and headlines. Its screener page offers preset screens such as Most Active Stocks and Undervalued Growth Stocks.
 
 ![Yahoo Finance Screeners page showing popular preset screens such as Most Active Stocks and Undervalued Growth Stocks](/assets/images/screenshots/yahoo-screenshot-1600.jpg "Screenshot: Yahoo Finance, captured November 1, 2026.")
 
@@ -118,7 +118,7 @@ Data definitions also vary. A valuation ratio shown on one site can differ from 
 
 ## 4. Finviz: Screening Before Deeper Research
 
-Finviz is widely used for stock screening and market visualization. Its screener lets users filter U.S. stocks by descriptive, fundamental and technical criteria, then view the results in a table. That helps shrink a large market to a short list.
+[Finviz](https://finviz.com/elite) is widely used for stock screening and market visualization. Its screener lets users filter U.S. stocks by descriptive, fundamental and technical criteria, then view the results in a table. That helps shrink a large market to a short list.
 
 ![Finviz stock screener with descriptive filters for exchange, sector, market cap and dividend yield above a table of US stocks](/assets/images/screenshots/finviz-screenshot-1600.jpg "Screenshot: Finviz, captured November 3, 2026.")
 
@@ -138,7 +138,7 @@ Screening is the start of research, not the end of it. Treating a screener resul
 
 ## 5. TradingView: Charts and Price Context
 
-TradingView is built around interactive charts, indicators, screeners, alerts and multi-market monitoring. It is commonly used for technical analysis, which studies price and volume patterns. Its free Basic plan covers entry-level use.
+[TradingView](https://www.tradingview.com/pricing/) is built around interactive charts, indicators, screeners, alerts and multi-market monitoring. It is commonly used for technical analysis, which studies price and volume patterns. Its free Basic plan covers entry-level use.
 
 ![TradingView stock screener listing US stocks by market cap with price, change, P/E, dividend yield, sector and analyst rating columns](/assets/images/screenshots/tradingview-screenshot-1600.jpg "Screenshot: TradingView, captured November 1, 2026.")
 
@@ -158,7 +158,7 @@ Community content on charting platforms comes from many users with different ski
 
 ## 6. Morningstar Direct: Professional Research
 
-Morningstar offers company and fund research, and Morningstar Direct is its professional research and analytics platform. The free trial page invites users to test drive the research and analytics tools and offers two weeks of access, a one-on-one walkthrough and personal specialist support.
+Morningstar offers company and fund research, and [Morningstar Direct](https://www.morningstar.com/products/direct) is its professional research and analytics platform. The free trial page invites users to test drive the research and analytics tools and offers two weeks of access, a one-on-one walkthrough and personal specialist support.
 
 ![Morningstar Direct free trial request page with a sign-up form beside sample quantitative valuation and risk model charts](/assets/images/screenshots/morningstar-screenshot-1600.jpg "Screenshot: Morningstar Direct free trial page, supplied November 23, 2026.")
 
