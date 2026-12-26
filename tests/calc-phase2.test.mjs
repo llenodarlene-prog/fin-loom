@@ -28,6 +28,14 @@ test('expense ratio: zero fees match the annuity formula and higher fees cost mo
   const r = e.compare({ start: 10000, monthly: 300, years: 30, rate: 7, feeA: 0.03, feeB: 0.75 });
   assert.ok(r.gap > 0 && r.b.fees > r.a.fees);
   assert.ok(r.gap > r.feeGap, 'the balance gap includes lost growth on fees');
+  // Platform and advisory fees add to the expense ratio and are split by type in proportion.
+  const combo = e.grow({ start: 1000, monthly: 0, years: 1, rate: 7 }, 0.5, 0.25, 0.25);
+  near(combo.balance, e.grow({ start: 1000, monthly: 0, years: 1, rate: 7 }, 1).balance);
+  near(combo.fundFees, combo.fees / 2); near(combo.platformFees, combo.fees / 4); near(combo.advisoryFees, combo.fees / 4);
+  const adv = e.compare({ start: 10000, monthly: 300, years: 30, rate: 7, feeA: 0.03, feeB: 0.03, advB: 1 });
+  assert.ok(adv.gap > 0 && adv.b.advisoryFees > 0 && adv.a.advisoryFees === 0);
+  near(e.compare({ start: 10000, monthly: 300, years: 30, rate: 7, feeA: 0.03, feeB: 0.75 }).gap, r.gap);
+  assert.equal(e.grow({ start: 0, monthly: 0, years: 1, rate: 5 }, 0, 0, 0).fundFees, 0);
 });
 
 test('401(k) match: formula, unclaimed match and 2026 limit', () => {
