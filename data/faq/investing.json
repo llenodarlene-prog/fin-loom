@@ -6,7 +6,7 @@
     "Plain answers on index funds, dividends, and retirement accounts, checked against IRS, FINRA, and fund company sources.",
     "Each answer gives you the short version first. Where a number helps, you'll see one, along with where it came from."
   ],
-  "updated": "2026-11-01",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search investing questions",
   "popular": [
@@ -134,6 +134,38 @@
             "NAV means net asset value. It's the value of one fund share, based on what the fund owns minus what it owes.",
             "FINRA explains that mutual funds calculate NAV once a day, when markets close. Orders placed during the day get that end-of-day price."
           ]
+        },
+        {
+          "id": "fund-fees-paid",
+          "q": "How do I pay a fund's fees?",
+          "a": [
+            "Indirectly. Investor.gov explains that funds deduct their fees and expenses from the net asset value, so the cost comes out of the fund rather than as a separate bill.",
+            "Fees vary from fund to fund, and even small differences can mean large differences in returns over time."
+          ]
+        },
+        {
+          "id": "compare-fund-costs",
+          "q": "How can I compare the costs of two funds?",
+          "a": [
+            "Investor.gov points to FINRA's Fund Analyzer, a free tool that shows how the costs of different mutual funds add up over time.",
+            "Compare the expense ratio and any sales loads or redemption fees in each fund's prospectus as well."
+          ]
+        },
+        {
+          "id": "index-fund-taxes",
+          "q": "Why can index funds be more tax efficient?",
+          "a": [
+            "Investor.gov says passive management usually means less trading, which tends to mean fewer transaction costs, lower realized capital gains and lower fees than actively managed funds.",
+            "Taxes still apply to dividends and to gains when you sell shares in a taxable account."
+          ]
+        },
+        {
+          "id": "sell-fund-shares",
+          "q": "When can I sell mutual fund shares?",
+          "a": [
+            "On any business day. Investor.gov says mutual fund investors can sell shares back to the fund at the next calculated net asset value, minus any redemption fees.",
+            "That differs from an ETF, which trades on an exchange throughout the day at market prices."
+          ]
         }
       ]
     },
@@ -214,6 +246,30 @@
             "You get less income from every share you own. The stock price often reacts too, since a cut can signal trouble.",
             "If you reinvest dividends, a cut also slows how fast your share count grows. That's why dividend growth is never guaranteed."
           ]
+        },
+        {
+          "id": "form-1099-div",
+          "q": "What tax form reports my dividends?",
+          "a": [
+            "Form 1099-DIV. The IRS says you should receive one from each payer that pays you at least $10 in distributions.",
+            "You must still report all taxable dividends even without the form. Taxable ordinary dividends over $1,500 also go on Schedule B."
+          ]
+        },
+        {
+          "id": "return-of-capital",
+          "q": "Is every distribution from a stock a dividend?",
+          "a": [
+            "No. The IRS says a return of capital is not a dividend. It gives back part of your investment and reduces your cost basis in the stock.",
+            "Once your basis reaches zero, further nondividend distributions are taxable as capital gains."
+          ]
+        },
+        {
+          "id": "capital-gain-distributions",
+          "q": "What are capital gain distributions?",
+          "a": [
+            "Mutual funds and REITs may pay capital gain distributions in addition to dividends. The IRS says these are always reported as long-term capital gains.",
+            "They appear on Form 1099-DIV. You owe tax on them in a taxable account even if you reinvest them."
+          ]
         }
       ]
     },
@@ -285,6 +341,46 @@
           "a": [
             "It depends on your balance, withdrawals, and returns. Here's one example. Start with $500,000 and draw $2,500 a month, rising 3% a year, while earning 5%.",
             "Under those assumptions, the money could last about 20 years and 5 months. That's a Fin Loom calculation, and real returns won't be that smooth. Test your own numbers in the [investment withdrawal calculator](/investing/investment-withdrawal-calculator/)."
+          ]
+        },
+        {
+          "id": "401k-limit-2026",
+          "q": "How much can I contribute to a 401(k) in 2026?",
+          "a": [
+            "The IRS limit on employee elective deferrals to a 401(k) is $24,500 for 2026, subject to cost-of-living adjustments.",
+            "Combined employee and employer contributions are capped at $72,000 for 2026, not counting catch-up contributions."
+          ]
+        },
+        {
+          "id": "401k-catch-up-2026",
+          "q": "What are the 401(k) catch-up limits for 2026?",
+          "a": [
+            "If your plan allows it, workers age 50 or older can add $8,000 in 2026, according to the IRS.",
+            "A higher catch-up limit of $11,250 applies in 2026 for employees aged 60, 61, 62 or 63 under a SECURE 2.0 change. Ask your plan administrator what your plan permits."
+          ]
+        },
+        {
+          "id": "ira-limit-2026",
+          "q": "How much can I contribute to an IRA in 2026?",
+          "a": [
+            "The IRS says total contributions to all your traditional and Roth IRAs for 2026 cannot exceed $7,500, or $8,600 if you are 50 or older.",
+            "You also cannot contribute more than your taxable compensation for the year, though a spouse with income can let a non-earning spouse contribute."
+          ]
+        },
+        {
+          "id": "early-withdrawal-tax",
+          "q": "What is the 10% early withdrawal tax?",
+          "a": [
+            "The IRS says withdrawals from an IRA or retirement plan before age 59 1/2 generally owe an additional 10% tax on top of regular income tax, unless an exception applies.",
+            "Exceptions are reported on Form 5329 if they are not shown on your Form 1099-R."
+          ]
+        },
+        {
+          "id": "birth-adoption-exception",
+          "q": "Can I withdraw retirement money for a new child without the 10% tax?",
+          "a": [
+            "Yes, within limits. The IRS lists qualified birth or adoption expenses as an exception, for distributions up to $5,000 per child.",
+            "Regular income tax still applies to pretax money. Check the IRS exception list for the conditions."
           ]
         }
       ]
@@ -370,6 +466,22 @@
     [
       "FRED: S&P 500 (SP500)",
       "https://fred.stlouisfed.org/series/SP500"
+    ],
+    [
+      "Investor.gov: Mutual Funds",
+      "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds"
+    ],
+    [
+      "IRS: Topic No. 404, Dividends",
+      "https://www.irs.gov/taxtopics/tc404"
+    ],
+    [
+      "IRS: 401(k) and profit-sharing plan contribution limits",
+      "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits"
+    ],
+    [
+      "IRS: IRA contribution limits",
+      "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
     ]
   ]
 }

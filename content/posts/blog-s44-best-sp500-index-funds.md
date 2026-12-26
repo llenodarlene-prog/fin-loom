@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-11-08
+modified: 2026-12-26
 ---
 
 # Best S&P 500 Index Funds for 2026: Four Low-Cost Choices Compared
@@ -68,6 +68,8 @@ We noted minimum investments and how easily each fund can be bought and moved be
 
 [Fidelity's FXAIX fact sheet](https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F770893.PDF), dated September 30, 2026, lists a 0.015% expense ratio and a $0 minimum initial investment. The fund launched on February 17, 1988 and held 508 positions on that date.
 
+![Yahoo Finance quote page for the Fidelity 500 Index Fund (FXAIX) showing its price and three-month chart](/assets/images/screenshots/yahoo-fxaix-quote-2026-12-1600.jpg "Screenshot: Yahoo Finance, Fidelity 500 Index Fund (FXAIX) quote page, captured December 26, 2026.")
+
 The zero minimum makes FXAIX useful for investors who buy a dollar amount every payday instead of deciding how many shares to buy. Mutual funds trade at a single end-of-day price, which can make the process less distracting than watching ETF quotes move during the day.
 
 That convenience has a boundary. The natural home for FXAIX is an account with easy access to Fidelity mutual funds. Someone who plans to change brokers later should check whether the fund can transfer in kind or would need to be sold. The S&P 500 exposure itself is the same as in the other three funds.
@@ -78,6 +80,8 @@ FXAIX's fact sheet also reports a three-year tracking error of 0.01, a measure o
 
 VOO tracks the S&P 500. Vanguard's fund data lists a 0.03% expense ratio as of April 28, 2026, and an inception date of September 7, 2010. Vanguard describes VOO as an exchange-traded share class of its 500 Index Fund.
 
+![Vanguard profile page for the Vanguard S&P 500 ETF (VOO) showing a 0.03% expense ratio](/assets/images/screenshots/vanguard-voo-profile-2026-12-1600.jpg "Screenshot: Vanguard, VOO fund profile page, captured December 26, 2026.")
+
 Because VOO trades on an exchange throughout the day, the price you pay can differ slightly from the fund's net asset value. For investors who already use a brokerage account, its plain benchmark objective makes it an uncomplicated core U.S. stock holding.
 
 Being an ETF is not automatically better than being a mutual fund. Some brokers let you buy fractional ETF shares on a schedule, but those features vary by account. If your plan is monthly and long-term, a broker that carries out the plan reliably can count for more than the ticker you pick.
@@ -86,6 +90,8 @@ Being an ETF is not automatically better than being a mutual fund. Some brokers 
 
 [BlackRock's IVV page](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) lists a 0.03% expense ratio and net assets of about $850 billion as of November 5, 2026. The fund launched on May 15, 2000 and tracks the S&P 500 Index.
 
+![iShares page for the iShares Core S&P 500 ETF (IVV) showing key facts and a 0.03% expense ratio](/assets/images/screenshots/ishares-ivv-profile-2026-12-1600.jpg "Screenshot: iShares, IVV product page, captured December 26, 2026.")
+
 For an ordinary buy-and-hold investor, that cost makes IVV economically close to VOO. The better question is not whether IVV will beat VOO next quarter, but whether your broker supports the trade sizes, automatic investments and account types you need.
 
 Both funds hold the same large U.S. companies and both fall when U.S. stocks fall. The choice between them mostly comes down to which one your broker makes easier to buy on a schedule, and which one you already hold in other accounts.
@@ -93,6 +99,8 @@ Both funds hold the same large U.S. companies and both fall when U.S. stocks fal
 ## SPDR Portfolio S&P 500 ETF (SPYM): The Lowest ETF Fee in This Shortlist
 
 State Street's SPDR Portfolio S&P 500 ETF trades under the ticker SPYM and lists a 0.02% gross expense ratio. Its fund page showed a net asset value of $86.28 as of November 5, 2026, and an inception date of November 8, 2005.
+
+![State Street page for the SPDR Portfolio S&P 500 ETF (SPYM) showing NAV and total fund assets](/assets/images/screenshots/ssga-spym-profile-2026-12-1600.jpg "Screenshot: State Street Investment Management, SPYM product page, captured December 26, 2026.")
 
 SPYM is easy to confuse with SPY, State Street's original S&P 500 ETF. [State Street's comparison of SPY and SPYM](https://www.ssga.com/us/en/intermediary/insights/comparing-spy-and-spym-two-state-street-etfs-for-s-p-500-exposure) uses a 0.0945% expense ratio for SPY and 0.02% for SPYM in its cost examples. Both target the same index, but State Street positions SPY for frequent trading and SPYM for low-cost long-term ownership.
 

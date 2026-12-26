@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-11-08
+modified: 2026-12-26
 ---
 
 # Best ETFs for Roth IRA Accounts in 2026: Six Funds for Different Portfolio Roles
@@ -56,6 +56,8 @@ Vanguard's data lists the expense ratios for VTI, VOO and BND as of April 28, 20
 
 VTI, now named Vanguard Morningstar Total Stock Market ETF, tracks the Morningstar US Total Market Index. [Vanguard's VTI fact sheet](https://fund-docs.vanguard.com/F0970.pdf) for September 30, 2026 shows 3,519 stocks in the fund, which reaches well beyond the large companies in the S&P 500.
 
+![Vanguard profile page for the Vanguard Morningstar Total Stock Market ETF (VTI) showing a 0.03% expense ratio](/assets/images/screenshots/vanguard-vti-profile-2026-12-1600.jpg "Screenshot: Vanguard, VTI fund profile page, captured December 26, 2026.")
+
 Its 0.03% expense ratio keeps ongoing costs low, and its breadth gives exposure to companies at many stages of growth. That makes it a common core holding for someone who wants the whole U.S. market in one fund.
 
 VTI is still U.S. stock risk. It can fall sharply in a broad selloff, and a portfolio made only of VTI has no international stocks and no bonds. It works as a building block when you plan to add other funds on purpose, not as a promise of safety.
@@ -63,6 +65,8 @@ VTI is still U.S. stock risk. It can fall sharply in a broad selloff, and a port
 ## VOO: A Focused U.S. Large-Company Core
 
 VOO tracks the S&P 500 and lists a 0.03% expense ratio. It is a familiar way to own large U.S. companies and suits someone who wants to measure the U.S. stock part of a portfolio against the S&P 500. Almost every broker supports it.
+
+![Vanguard profile page for the Vanguard S&P 500 ETF (VOO) showing a 0.03% expense ratio](/assets/images/screenshots/vanguard-voo-profile-2026-12-1600.jpg "Screenshot: Vanguard, VOO fund profile page, captured December 26, 2026.")
 
 VOO and VTI overlap heavily, because every S&P 500 company is also held inside VTI. Buying both mainly shifts more weight onto large U.S. stocks. If you already hold VTI, a second broad U.S. fund adds little.
 
@@ -72,6 +76,8 @@ FinLoom's guide to the [best S&P 500 index fund](/investing/best-sp500-index-fun
 
 VXUS tracks the FTSE Global All Cap ex US Index and lists a 0.05% expense ratio. Its fact sheet showed 8,901 stocks on September 30, 2026, with Japan as the largest country at 16.1% of the stock portfolio. The fund covers developed and emerging markets.
 
+![Vanguard profile page for the Vanguard Total International Stock ETF (VXUS) showing a 0.05% expense ratio](/assets/images/screenshots/vanguard-vxus-profile-2026-12-1600.jpg "Screenshot: Vanguard, VXUS fund profile page, captured December 26, 2026.")
+
 In a portfolio built on VTI or VOO, VXUS adds geographic diversification without picking individual countries or companies. International stocks bring currency, political and market risks, and their returns can differ from U.S. stocks for many years.
 
 That difference is the point of the fund. International diversification exists so that your whole stock portfolio does not depend on the results of one country. Whether that suits you depends on how much you want to rely on U.S. markets alone. If you hold VTI and VXUS together, you control the split between U.S. and foreign stocks yourself, and you can rebalance back to it once a year or whenever the weights drift far from your target.
@@ -79,6 +85,8 @@ That difference is the point of the fund. International diversification exists s
 ## VT: A Global Stock Fund That Cuts Maintenance
 
 VT combines U.S. and international stocks in one fund and lists a 0.06% expense ratio. It tracks the FTSE Global All Cap Index, held 10,185 stocks on September 30, 2026, and had $101,182 million in total net assets.
+
+![Vanguard profile page for the Vanguard Total World Stock ETF (VT) showing a 0.06% expense ratio](/assets/images/screenshots/vanguard-vt-profile-2026-12-1600.jpg "Screenshot: Vanguard, VT fund profile page, captured December 26, 2026.")
 
 On that date, U.S. stocks made up 62.4% of VT's stock portfolio, followed by Japan at 6.0% and the United Kingdom at 3.1%. Those weights shift as markets move, because VT follows each country's share of global market value.
 
@@ -88,6 +96,8 @@ Investors who do not want to rebalance between U.S. and foreign stocks may prefe
 
 BND holds U.S. investment-grade bonds and lists a 0.03% expense ratio. Its fact sheet showed 11,434 bonds on September 30, 2026, with an average duration of 5.7 years and an average effective maturity of 8.3 years. It pays dividends monthly.
 
+![Vanguard profile page for the Vanguard Total Bond Market ETF (BND) showing a 0.03% expense ratio](/assets/images/screenshots/vanguard-bnd-profile-2026-12-1600.jpg "Screenshot: Vanguard, BND fund profile page, captured December 26, 2026.")
+
 In a Roth IRA, BND can form part of a lower-volatility mix for someone who wants to soften the swings of a stock-heavy portfolio. It spreads money across many issuers and maturities rather than a single Treasury bond.
 
 Bond funds can lose value when interest rates rise. A duration of 5.7 years means the fund's price would be expected to fall roughly 5.7% for a one-percentage-point rise in rates, all else equal. That is an approximation, not a forecast. Credit risk also remains, even with investment-grade holdings.
@@ -95,6 +105,8 @@ Bond funds can lose value when interest rates rise. A duration of 5.7 years mean
 ## BNDX: International Bond Diversification
 
 BNDX holds bonds issued outside the United States and lists a 0.07% expense ratio. Its benchmark is a hedged index, which means the fund aims to reduce the effect of currency swings on returns. The fact sheet showed 6,837 bonds and an average duration of 6.4 years on September 30, 2026.
+
+![Vanguard profile page for the Vanguard Total International Bond ETF (BNDX) showing a 0.07% expense ratio](/assets/images/screenshots/vanguard-bndx-profile-2026-12-1600.jpg "Screenshot: Vanguard, BNDX fund profile page, captured December 26, 2026.")
 
 BNDX is most relevant after the basic split between stocks and bonds is settled, for someone who wants the bond portion itself to be globally diversified. For a small Roth IRA, it may add complexity without changing much.
 

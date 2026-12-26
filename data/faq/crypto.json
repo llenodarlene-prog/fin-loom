@@ -6,7 +6,7 @@
     "Straight answers on wallets, keys, custody, exchange risks, stablecoins and how blockchain transactions work. They draw on FINRA and FDIC guidance.",
     "Read the short answer under each question. Open it for the detail, the risks, and what protections do and do not apply."
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search crypto questions",
   "tools_heading": "Related Reading",
@@ -71,6 +71,54 @@
             "Self-custody means you hold the keys and carry the full risk of losing them. A custodian, such as an exchange, holds keys for you, which shifts the risk to that company's security and solvency.",
             "Neither choice removes risk. The guide to [crypto custody](/crypto/crypto-custody/) compares self-custody, exchanges and institutional custodians."
           ]
+        },
+        {
+          "id": "wallet-holds-keys",
+          "q": "Does a crypto wallet hold my coins?",
+          "a": [
+            "No. Investor.gov says crypto wallets do not store crypto assets themselves. They store the private keys, or passcodes, that give access to your crypto assets.",
+            "That is why losing the keys can mean losing access to the assets."
+          ]
+        },
+        {
+          "id": "custody-meaning",
+          "q": "What does crypto custody mean?",
+          "a": [
+            "Investor.gov says custody refers to how and where you store and access your crypto assets, generally through a device or computer program called a crypto wallet.",
+            "The SEC's investor bulletin on crypto custody basics covers the tradeoffs of holding assets yourself or through a third party."
+          ]
+        },
+        {
+          "id": "wallet-transfer-tax",
+          "q": "Is moving crypto between my own wallets taxable?",
+          "a": [
+            "Generally not. The IRS says moving digital assets between wallets or accounts you own generally is not taxable.",
+            "The exception is the fee. Paying a transfer fee with digital assets may result in a gain or loss."
+          ]
+        },
+        {
+          "id": "transfer-fee-tax",
+          "q": "Why can paying a network fee with crypto create a tax item?",
+          "a": [
+            "The IRS lists using a digital asset to pay transaction or broker fees as a disposition. A disposition can produce a gain or loss.",
+            "The gain or loss is generally the amount realized minus your adjusted basis in the units used."
+          ]
+        },
+        {
+          "id": "wallet-records",
+          "q": "What records should I keep for my crypto wallets?",
+          "a": [
+            "The IRS lists the asset, number of units, dates and times, fair market value in dollars, basis, fees including gas fees, and wallet, address, transaction hash and confirmation details.",
+            "Keep records sufficient to support every amount you report on your tax return."
+          ]
+        },
+        {
+          "id": "transfer-basis-records",
+          "q": "What should I record when I move crypto between my own accounts?",
+          "a": [
+            "The IRS says to keep records linking the transferred units to their original basis, acquisition date and holding period.",
+            "Without those links it can be hard to show your gain or loss correctly when you later sell."
+          ]
         }
       ]
     },
@@ -118,6 +166,62 @@
           "a": [
             "Usually not. FINRA warns that once crypto is sent to a scammer, it is generally gone for good, and recovery of stolen crypto is rare.",
             "FINRA describes scams in which fraudsters pose as tech support or lure people to fake service providers. Never share keys or seed phrases with anyone who contacts you."
+          ]
+        },
+        {
+          "id": "form-1099-da",
+          "q": "What is Form 1099-DA?",
+          "a": [
+            "It is the IRS information return brokers use to report digital asset transactions. The IRS says a sale, exchange or other disposition may be reported on Form 1099-DA.",
+            "You may have income, gain or loss to report even if you do not receive a tax form."
+          ]
+        },
+        {
+          "id": "incorrect-1099",
+          "q": "What if my crypto tax form is missing or wrong?",
+          "a": [
+            "The IRS says to compare any information return with your own records. If a form is incorrect, contact the issuer and ask for a correction.",
+            "File on time using the correct amounts from your records. If a corrected form arrives later, check whether you need to amend."
+          ]
+        },
+        {
+          "id": "ways-to-invest-crypto",
+          "q": "What are the ways to invest in crypto-related products?",
+          "a": [
+            "Investor.gov lists buying crypto assets, buying shares of public companies in a crypto-related industry, and buying shares of funds or exchange-traded products with crypto exposure.",
+            "Each route carries different risks, fees and protections, so read the disclosures for the specific product."
+          ]
+        },
+        {
+          "id": "crypto-etp",
+          "q": "What is a crypto exchange-traded product?",
+          "a": [
+            "Investor.gov says many investors gain crypto exposure through exchange-traded products, including ETFs, that can track assets such as bitcoin and ether.",
+            "The SEC has an investor bulletin on ETPs providing exposure to bitcoin and ether that explains how they work."
+          ]
+        },
+        {
+          "id": "relationship-scam",
+          "q": "What is a relationship investment scam?",
+          "a": [
+            "Investor.gov says fraudsters hide their identities, reach out online or by text, gain your trust over time, then defraud you through fake investments. Many of these scams involve crypto.",
+            "Be wary when a new online contact steers the conversation toward an investment opportunity."
+          ]
+        },
+        {
+          "id": "sec-impersonators",
+          "q": "Do scammers pretend to be the SEC?",
+          "a": [
+            "Yes. Investor.gov warns that fraudsters may impersonate the SEC or well-known financial experts on social media, in text messages or in group chats to promote crypto scams.",
+            "The SEC does not endorse investments. You can report suspected fraud through SEC.gov."
+          ]
+        },
+        {
+          "id": "form-d-not-approval",
+          "q": "Does an SEC Form D filing mean an offering is approved?",
+          "a": [
+            "No. Investor.gov says a Form D is not evidence of SEC approval or registration, and fraudsters may misuse Form D filings to look legitimate.",
+            "If a person or firm falsely claims SEC registration, do not trade with them, send money or share personal information."
           ]
         }
       ]
@@ -167,6 +271,62 @@
             "An airdrop is a distribution of free tokens to wallet addresses, often to promote a project. Some are legitimate; others are used to trick people into connecting wallets to malicious sites.",
             "The guide to [crypto airdrop risk](/crypto/crypto-airdrop-risk/) explains how to evaluate a token before claiming it."
           ]
+        },
+        {
+          "id": "what-crypto-asset",
+          "q": "What is a crypto asset?",
+          "a": [
+            "Investor.gov defines it as an asset generated, issued or transferred using a blockchain or similar distributed ledger, including tokens, digital assets, virtual currencies and coins.",
+            "Different crypto assets can be designed very differently, so they can carry different benefits and risks."
+          ]
+        },
+        {
+          "id": "tokenized-securities",
+          "q": "What are tokenized securities?",
+          "a": [
+            "Investor.gov says tokenized securities, also called digital securities, are financial instruments such as stocks, bonds or fund interests formatted as or represented by a crypto asset on a blockchain.",
+            "The underlying instrument is still a security even though it is recorded on a distributed ledger."
+          ]
+        },
+        {
+          "id": "crypto-tax-property",
+          "q": "How does the IRS treat crypto for taxes?",
+          "a": [
+            "The IRS says digital assets, including cryptocurrencies, stablecoins and NFTs, generally are treated as property for federal income tax purposes.",
+            "Receiving them may create taxable income, and selling, exchanging or otherwise disposing of them may create a gain or loss."
+          ]
+        },
+        {
+          "id": "buy-hold-tax",
+          "q": "Is buying and holding crypto taxable?",
+          "a": [
+            "The IRS says buying and continuing to hold digital assets generally is not taxable by itself.",
+            "A tax event usually comes when you sell, exchange, spend or otherwise dispose of the asset."
+          ]
+        },
+        {
+          "id": "tax-return-question",
+          "q": "Do I have to answer the digital asset question on my tax return?",
+          "a": [
+            "Yes. The IRS says several federal returns ask whether you received, sold, exchanged or otherwise disposed of a digital asset, and you must answer Yes or No.",
+            "The IRS says you can generally answer No if your only activity was holding digital assets in a wallet or account."
+          ]
+        },
+        {
+          "id": "staking-income",
+          "q": "Is staking or mining income taxable?",
+          "a": [
+            "Generally, yes. The IRS says digital assets received as rewards, including from mining and staking, are reported at fair market value in dollars when you receive them or gain control over them.",
+            "That value generally becomes your basis for figuring gain or loss when you later dispose of the asset."
+          ]
+        },
+        {
+          "id": "crypto-holding-period",
+          "q": "When is a crypto gain short-term or long-term?",
+          "a": [
+            "The IRS says a capital gain or loss is generally short-term if you held the digital asset for one year or less, and long-term if you held it more than one year.",
+            "The holding period generally starts the day after you acquire the asset."
+          ]
         }
       ]
     }
@@ -209,6 +369,14 @@
     [
       "FDIC: What the Public Needs to Know About FDIC Deposit Insurance and Crypto Companies",
       "https://www.fdic.gov/news/fact-sheets/crypto-fact-sheet-7-28-22.html"
+    ],
+    [
+      "Investor.gov: Crypto Assets",
+      "https://www.investor.gov/additional-resources/spotlight/crypto-assets"
+    ],
+    [
+      "IRS: Digital assets",
+      "https://www.irs.gov/filing/digital-assets"
     ]
   ]
 }
