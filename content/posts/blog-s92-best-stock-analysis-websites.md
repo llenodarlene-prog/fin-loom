@@ -10,7 +10,7 @@ tracker_id: Blog:S92
 primary_keyword: best stock analysis websites
 secondary_keywords: stock research websites; free stock analysis sites; sec edgar company search; stock screener websites
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/yahoo-finance-stock-research/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/best-stock-analysis-apps/
 research_record: content/research/blog-s92.json
 image: /assets/images/posts/best-stock-analysis-websites/stock-research-monitors-1600.jpg
 image_alt: Several trading monitors on a desk showing stock charts and financial data
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-29
-modified: 2026-11-29
+modified: 2026-12-26
 ---
 
 # Best Stock Analysis Websites for Fundamental Research: Free and Paid Options
@@ -102,7 +102,7 @@ Yahoo Finance combines quotes, company profiles, news and selected financial dat
 
 ![Yahoo Finance Screeners page showing popular preset screens such as Most Active Stocks and Undervalued Growth Stocks](/assets/images/screenshots/yahoo-screenshot-1600.jpg "Screenshot: Yahoo Finance, captured November 1, 2026.")
 
-Its screener states that it covers 50 regions. The [Yahoo Finance stock research](/markets-stocks/yahoo-finance-stock-research/) guide covers what the free and paid plans include and how to use the site for a first look at a company.
+Its screener states that it covers 50 regions. Yahoo's free pages are enough for a first look at a company, while paid plans add deeper data and fewer ads.
 
 ### Best Fit
 
@@ -223,6 +223,18 @@ Verification still cannot be skipped. A decision built on a wrong number is wors
 A dated log of what you checked, where and when adds discipline. It shows which figures came from filings and which came from summary sites. It also makes it easy to update your view when a new quarterly report arrives, since you know exactly which numbers to refresh.
 
 Logs help with honesty too. Writing down why a company looked interesting, before seeing how its stock performs, makes it harder to rewrite the reasoning later. Over time, a log shows which research habits led to good decisions.
+
+## Website Research Versus Mobile App Workflows
+
+Most of the sites above also have phone apps, but the two formats suit different jobs. The website is where a full research session happens. The app is where you follow up during the day.
+
+### What a Website Does Better
+
+A desktop browser shows several years of statements, a peer table and a filing side by side. That layout makes it practical to check a reported figure against the 10-K or 10-Q it came from, export data and build a comparison worksheet. Screens with many filters, such as Finviz or Koyfin, are also easier to set up with a full keyboard and a wide screen.
+
+### What an App Does Better
+
+An app is stronger for alerts, watchlists, price checks and news between research sessions. The comparison of the [best stock analysis apps](/markets-stocks/best-stock-analysis-apps/) covers which apps keep a watchlist and alerts in step with the website, and walks through tracing one app figure back to the company's filing. A practical split is to do the reading and verification on the website, then let the app tell you when something changes.
 
 ## The Bottom Line
 

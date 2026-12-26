@@ -10,7 +10,7 @@ tracker_id: Blog:S21
 primary_keyword: app for stock analysis
 secondary_keywords: best stock analysis apps; stock research app; stock analysis app; investing research apps
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/technical-analysis-for-stocks/; /markets-stocks/yahoo-finance-stock-research/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-stock-analysis-websites/; /markets-stocks/yahoo-finance-stock-research/
 research_record: content/research/blog-s21.json
 image: /assets/images/posts/best-stock-analysis-apps/phone-tablet-laptop-charts-1600.jpg
 image_alt: A phone, tablet, and laptop showing stock charts and market data on a marble desk with a city view
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-16
-modified: 2026-12-21
+modified: 2026-12-26
 ---
 
 # Choosing an App for Stock Analysis: Research Tools for Different Workflows
@@ -100,7 +100,7 @@ TradingView is built around interactive charts, indicators, screeners, alerts, a
 
 ![TradingView stock screener listing US stocks by market cap with price, change, P/E, dividend yield, sector and analyst rating columns](/assets/images/screenshots/tradingview-screenshot-1600.jpg "Screenshot: TradingView, captured November 1, 2026.")
 
-The app works particularly well for investors who move quickly between a screening condition and the underlying chart. The indicators those charts carry are explained in [technical analysis for stocks](/markets-stocks/technical-analysis-for-stocks/). According to [TradingView's pricing page](https://www.tradingview.com/pricing/), Essential costs $12.95 per month on annual billing, with higher tiers adding chart layouts, indicators, and alerts.
+The app works particularly well for investors who move quickly between a screening condition and the underlying chart. According to [TradingView's pricing page](https://www.tradingview.com/pricing/), Essential costs $12.95 per month on annual billing, with higher tiers adding chart layouts, indicators, and alerts.
 
 ### Why Chart-First Investors Choose It
 
@@ -153,6 +153,20 @@ The table compares each app by its main strength rather than by the length of it
 | TradingView | Technical analysis | Yes | Global | Charts, alerts, indicators |
 | Yahoo Finance | General research | Yes | 50 regions | News, quotes, portfolios |
 | Simply Wall St | Visual fundamentals | Yes | 120,000+ stocks in 90+ markets | Visual company reports |
+
+## Fundamental, Technical and Monitoring Roles
+
+The three kinds of research ask different questions. Fundamental research reads revenue, margins, cash flow and valuation. Technical analysis studies price, volume and indicators on a chart. Portfolio monitoring tracks holdings, watchlists, news and alerts between sessions. The table below is Fin Loom's editorial classification, based on the features described in this review, of where each app's main strength sits.
+
+| App | Fundamental Research | Technical Analysis | Portfolio Monitoring |
+|---|---|---|---|
+| Stock Analysis | Primary: long statement history | Supporting: price charts | Supporting: watchlists |
+| Koyfin | Primary: estimates and dashboards | Supporting: charts in dashboards | Supporting: saved dashboards |
+| TradingView | Supporting: fundamentals panel | Primary: charts and indicators | Primary: alerts |
+| Yahoo Finance | Supporting: summary statements | Supporting: basic charts | Primary: portfolios and news |
+| Simply Wall St | Primary: visual company reports | Not a focus | Not assessed in this review |
+
+Use the column that matches the question you ask most often. An investor who mainly checks filings and valuation needs a different app from one who mainly watches price levels.
 
 ## Price Counts Less Than Repeated Use
 
@@ -207,7 +221,7 @@ Phones suit quick checks: prices, news, alerts, and watchlist moves. TradingView
 
 ### What Needs a Larger Screen
 
-Reading several years of financial statements, comparing peers, or building a dashboard is easier on a desktop. Stock Analysis and Koyfin show their full depth on a larger screen, so investors who rely on them for research often keep the phone for monitoring only.
+Reading several years of financial statements, comparing peers, or building a dashboard is easier on a desktop. Stock Analysis and Koyfin show their full depth on a larger screen, so investors who rely on them for research often keep the phone for monitoring only. For research done mainly in a browser, the guide to the [best stock analysis websites](/markets-stocks/best-stock-analysis-websites/) compares SEC EDGAR, screeners and summary sites by research step.
 
 ## Where the Data Comes From
 
@@ -261,6 +275,18 @@ The two columns are not always different. Apple's fiscal year ended on September
 
 If an app's figure matches neither the 10-K nor the rebuilt trailing total, look for three explanations before deciding the app is wrong. The company may have filed an amended report, listed on EDGAR as a 10-K/A or 10-Q/A. A later filing may have restated or recast earlier periods. Or the app may not have refreshed since the latest filing. If none of these explains the gap, rely on the filing and note the difference.
 
+
+### How to Repeat This Comparison
+
+The same check works for any public company and any app. Follow the steps in order and keep a dated note of each.
+
+1. Pick one company and open it in every app on the same day, signed out or on the same plan tier.
+2. Record each app's figure, the column or period label, the units shown and the capture date.
+3. Find the matching annual figure in the company's latest 10-K on SEC EDGAR, and the latest quarter in its 10-Q.
+4. Rebuild any trailing twelve-month figure: annual result, minus the prior-year quarter, plus the latest quarter.
+5. Note any gap that remains after periods and units match, and check whether the app uses adjusted or restated data.
+
+Repeating the test on the same company later shows whether an app updates promptly after a new filing.
 ## A Two-App Setup That Covers Most Needs
 
 Many investors settle on a pair of apps rather than a single tool. The pairing works when each app covers a different part of research.
