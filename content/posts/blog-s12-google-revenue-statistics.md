@@ -10,7 +10,7 @@ tracker_id: Blog:S12
 primary_keyword: Google revenue statistics
 secondary_keywords: 
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/stock-analysis-fundamentals/
+approved_internal_links: /markets-stocks/10-k-vs-10-q/; /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/stock-analysis-fundamentals/
 research_record: content/research/blog-s12.json
 image: /assets/images/posts/google-revenue-statistics/printed-research-reports-1600.jpg
 image_alt: Printed research reports, a notebook, and a tablet with charts laid out on a marble desk
@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Operating leverage is a technical financial term and is used in that sense only.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-26
 ---
 
 # Google Revenue Statistics 2026: Search, YouTube, Cloud, and the Business Mix
@@ -44,7 +44,7 @@ That means Google revenue statistics say the most when they show how the mix is 
 
 ## Google Revenue Statistics at a Glance
 
-The table gathers the headline Google revenue statistics from Alphabet's [fourth-quarter 2025 earnings call](https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx). Later quarters are posted on its [investor relations earnings page](https://abc.xyz/investor/earnings/).
+The table gathers the headline Google revenue statistics from Alphabet's [fourth-quarter 2025 earnings call](https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx). Later quarters are posted on its [investor relations earnings page](https://abc.xyz/investor/earnings/). An earnings call is not an SEC filing, and the guide to [10-K vs 10-Q](/markets-stocks/10-k-vs-10-q/) explains how the formal annual and quarterly reports differ.
 
 | Metric | Latest Verified Figure | Period |
 |---|---:|---|

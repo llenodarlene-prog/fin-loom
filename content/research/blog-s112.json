@@ -1,0 +1,588 @@
+{
+  "tracker_id": "Blog:S112",
+  "status": "verified",
+  "research_question": "What is the difference between a 10-K and a 10-Q, when is each due, and how should a reader use them together?",
+  "research_brief": {
+    "purpose": "Explain the two SEC periodic reports with primary-source rules and a real filing pair.",
+    "audience": "U.S. retail investors starting to read company filings.",
+    "publication_year": "2026",
+    "data_period": "Microsoft fiscal year ended June 30, 2026 and quarter ended Sept. 30, 2026; SEC form instructions as published.",
+    "scope_limitations": "U.S. domestic registrants only; foreign private issuers file other forms; smaller reporting company scaled rules not covered in depth."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "10-k vs 10-q",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-26",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-26",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "10-k vs 10-q",
+        "type": "short-tail",
+        "volume": 1300,
+        "difficulty": 14,
+        "cpc": 16.67,
+        "intent": "Informational",
+        "ranking_url": "https://www.secfilingdata.com/?p=3336",
+        "retrieved_at": "2026-12-26",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-26 because the Ubersuggest SERP returned no organic rows"
+      },
+      {
+        "keyword": "difference between 10-k and 10-q",
+        "type": "long-tail",
+        "volume": 20,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.briefs.co/difference-between-10k-and-10q-what-every-investor-needs-to-know/",
+        "retrieved_at": "2026-12-26",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-26 because the Ubersuggest SERP returned no organic rows"
+      },
+      {
+        "keyword": "sec filings database",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 57,
+        "cpc": 78.53,
+        "intent": "Commercial investigation",
+        "ranking_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+        "retrieved_at": "2026-12-26",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-26 because the Ubersuggest SERP returned no organic rows"
+      },
+      {
+        "keyword": "10-q filing deadline",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 7.705,
+        "intent": "Informational",
+        "ranking_url": "https://www.wallstreetprep.com/knowledge/10-q-filing/",
+        "retrieved_at": "2026-12-26",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-26 because the Ubersuggest SERP returned no organic rows"
+      },
+      {
+        "keyword": "is a 10-q audited",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.secfilingdata.com/?p=3336",
+        "retrieved_at": "2026-12-26",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-26 because the Ubersuggest SERP returned no organic rows"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "SEC Investor Bulletin: How to Read a 10-K",
+      "url": "https://www.sec.gov/files/reada10k.pdf",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Investor bulletin",
+      "scope": "10-K structure, items, audit opinions, certifications",
+      "year": "2011",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "Bulletin dated 2011 (PDF metadata); used only for items still in the form (1, 1A, 7, 8), audit opinions, certifications and non-GAAP guidance"
+    },
+    {
+      "title": "SEC Form 10-K and general instructions",
+      "url": "https://www.sec.gov/files/form10-k.pdf",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Form instructions",
+      "scope": "10-K filing deadlines by filer category",
+      "year": "2025",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "General guidance; rule text governs; form revision SEC 1673/1296 (02-25), PDF modified 2026"
+    },
+    {
+      "title": "SEC Form 10-Q and general instructions",
+      "url": "https://www.sec.gov/files/form10-q.pdf",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Form instructions",
+      "scope": "10-Q deadlines, parts and items, fourth-quarter rule",
+      "year": "2025",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "General guidance; rule text governs; form revision SEC 1673/1296 (02-25), PDF modified 2026"
+    },
+    {
+      "title": "SEC Exchange Act reporting and registration",
+      "url": "https://www.sec.gov/resources-small-businesses/going-public/exchange-act-reporting-registration",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Regulator guidance",
+      "scope": "Periodic and current reporting duties",
+      "year": "2024",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "General guidance; rule text governs"
+    },
+    {
+      "title": "Investor.gov: Form 10-K",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k",
+      "publisher": "investor.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Glossary definition",
+      "scope": "10-K definition and EDGAR search tip",
+      "year": "2026",
+      "method": "Read on 2026-12-21 and 2026-12-26 (Investor.gov definitions also used for the FAQ pages)",
+      "limitations": "General guidance; rule text governs"
+    },
+    {
+      "title": "Investor.gov: Form 10-Q",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q",
+      "publisher": "investor.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Glossary definition",
+      "scope": "10-Q definition, unaudited, first three quarters",
+      "year": "2026",
+      "method": "Read on 2026-12-21 and 2026-12-26 (Investor.gov definitions also used for the FAQ pages)",
+      "limitations": "General guidance; rule text governs"
+    },
+    {
+      "title": "Investor.gov: Form 8-K",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-8-k",
+      "publisher": "investor.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Glossary definition",
+      "scope": "8-K current reports and timing",
+      "year": "2026",
+      "method": "Read on 2026-12-21 and 2026-12-26 (Investor.gov definitions also used for the FAQ pages)",
+      "limitations": "General guidance; rule text governs"
+    },
+    {
+      "title": "Microsoft fiscal 2026 Form 10-K income statement",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Annual report",
+      "scope": "Microsoft income statement FY2026 and cover data",
+      "year": "2026",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "Company-reported, unaudited for the 10-Q"
+    },
+    {
+      "title": "Microsoft Form 10-Q income statement, quarter ended Sept. 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Quarterly report",
+      "scope": "Microsoft income statement Q1 FY2027 and cover data",
+      "year": "2026",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "Company-reported, unaudited for the 10-Q"
+    },
+    {
+      "title": "SEC EDGAR company search",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+      "publisher": "sec.gov",
+      "type": "Primary regulator or filing",
+      "published_at": "not stated",
+      "accessed_at": "2026-12-26",
+      "verified": true,
+      "source_type": "Search tool",
+      "scope": "EDGAR filing search",
+      "year": "2026",
+      "method": "Downloaded with a declared user agent and read in full on 2026-12-26",
+      "limitations": "General guidance; rule text governs"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Microsoft revenue $331,839M, net income $133,749M, diluted EPS $17.95, fiscal year ended June 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Microsoft Corporation",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD millions",
+      "method": "Read from the primary source",
+      "limitations": "Company-reported; periods differ between annual and quarterly figures.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Microsoft revenue $92,279M vs $77,673M, net income $36,629M vs $27,747M, diluted EPS $4.92 vs $3.72, quarters ended Sept. 30, 2026 and 2025",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Microsoft Corporation",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD millions",
+      "method": "Read from the primary source",
+      "limitations": "Company-reported; periods differ between annual and quarterly figures.",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "10-K due 60/75/90 days after fiscal year end by filer category",
+      "source_url": "https://www.sec.gov/files/form10-k.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "SEC registrants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "days",
+      "method": "Read from the primary source",
+      "limitations": "Rule text; filer categories defined in Rule 12b-2.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "10-Q due 40 days (large accelerated and accelerated) or 45 days (others) after quarter end",
+      "source_url": "https://www.sec.gov/files/form10-q.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "SEC registrants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "days",
+      "method": "Read from the primary source",
+      "limitations": "Rule text; filer categories defined in Rule 12b-2.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Form 10-Q Filing",
+      "url": "https://www.wallstreetprep.com/knowledge/10-q-filing/",
+      "publisher": "Wall Street Prep",
+      "format": "Explainer",
+      "updated_at": "2024-03-14",
+      "headings": [
+        "Definitions",
+        "Deadlines",
+        "Audit status"
+      ],
+      "coverage": [
+        "10-k vs 10-q"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-26"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "10-Q purpose and contents; condensed versus 10-K.",
+      "gaps": "No worked filing example; dated March 2024."
+    },
+    {
+      "title": "10-Q vs 10-K: What are the Differences?",
+      "url": "https://www.secfilingdata.com/?p=3336",
+      "publisher": "SEC Filing Data",
+      "format": "Explainer",
+      "updated_at": "2025-06-03",
+      "headings": [
+        "Definitions",
+        "Deadlines",
+        "Audit status"
+      ],
+      "coverage": [
+        "10-k vs 10-q"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "Deadline table"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-26"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Deadline table by filer size; audited versus unaudited.",
+      "gaps": "No source citations for deadlines; no worked example."
+    },
+    {
+      "title": "10-Q vs 10-K: What Each SEC Report Is and How They Differ",
+      "url": "https://www.briefs.co/difference-between-10k-and-10q-what-every-investor-needs-to-know/",
+      "publisher": "Briefs Finance",
+      "format": "Explainer",
+      "updated_at": "2026-10-19",
+      "headings": [
+        "Definitions",
+        "Deadlines",
+        "Audit status"
+      ],
+      "coverage": [
+        "10-k vs 10-q"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-26"
+      ],
+      "trust_signals": [
+        "Named author"
+      ],
+      "covered_well": "Clear summary and where to find filings.",
+      "gaps": "No figures traced from a real filing pair."
+    },
+    {
+      "title": "10K vs 10Q",
+      "url": "https://wallstreetmojo.com/10k-vs-10q",
+      "publisher": "WallStreetMojo",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Deadlines",
+        "Audit status"
+      ],
+      "coverage": [
+        "10-k vs 10-q"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Blocked"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Not reviewed: page returned 403 to Fin Loom on 2026-12-26.",
+      "gaps": "Not reviewed."
+    },
+    {
+      "title": "Investor Bulletin: How to Read a 10-K",
+      "url": "https://www.sec.gov/files/reada10k.pdf",
+      "publisher": "SEC",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Deadlines",
+        "Audit status"
+      ],
+      "coverage": [
+        "10-k vs 10-q"
+      ],
+      "sources": [
+        "SEC"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-26"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Authoritative 10-K item guide.",
+      "gaps": "Does not compare 10-K with 10-Q or show deadlines."
+    }
+  ],
+  "content_gaps": [
+    "Deadline tables without citations to the SEC form instructions",
+    "No worked example tracing one company across both reports",
+    "No explanation of comparing a quarter with the year-earlier quarter"
+  ],
+  "value_add": [
+    "Microsoft 10-K and 10-Q compared line by line with filing dates against deadlines",
+    "Trailing twelve-month calculation from the two filings",
+    "Question-by-question guide to which report to read"
+  ],
+  "plan": {
+    "reader_title": "10-K vs 10-Q: What Each SEC Report Shows and When It Is Due",
+    "seo_title": "10-K vs 10-Q: Differences, Deadlines and How to Read Them",
+    "meta_description": "10-K vs 10-Q explained with SEC rules and Microsoft's 2026 filings: what each report contains, audit status, filing deadlines and how to use them together.",
+    "slug": "/markets-stocks/10-k-vs-10-q/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "10-k and 10-q difference",
+      "form 10-q filing deadline",
+      "form 10-k filing deadline",
+      "is a 10-q audited"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Is a 10-K?",
+      "What Is a 10-Q?",
+      "10-K vs 10-Q at a Glance",
+      "Filing Deadlines in Practice",
+      "What the Numbers Look Like Side by Side",
+      "How to Use the 10-K and 10-Q Together",
+      "Where to Find Both Reports for Free",
+      "The 10-K and the Annual Report to Shareholders",
+      "Which Report Answers Which Question",
+      "Common Mistakes When Reading These Filings",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Definitions: Investor.gov",
+      "Deadlines and 10-Q parts: SEC form instructions",
+      "10-K items and audit: SEC investor bulletin",
+      "Worked example: Microsoft R1/R2 pages"
+    ],
+    "visuals": [
+      "Featured image: composite of the two SEC EDGAR income statements",
+      "Two SEC EDGAR income statement screenshots"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/best-stock-analysis-apps/",
+      "/markets-stocks/how-to-calculate-earnings-per-share/"
+    ],
+    "external_link_opportunities": [
+      "https://www.sec.gov/files/reada10k.pdf",
+      "https://www.sec.gov/files/form10-k.pdf",
+      "https://www.sec.gov/files/form10-q.pdf",
+      "https://www.sec.gov/resources-small-businesses/going-public/exchange-act-reporting-registration",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-8-k",
+      "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "https://www.sec.gov/edgar/searchedgar/companysearch"
+    ],
+    "excluded_claims": [
+      "Public float dollar thresholds for filer categories (not taken from a primary source in this review)",
+      "Auditor quarterly review procedures (not sourced)",
+      "Claims that companies furnish earnings releases on 8-K (not sourced)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "10-K includes audited financial statements",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k",
+      "verified": true
+    },
+    {
+      "statement": "10-Q includes unaudited statements and is filed for the first three fiscal quarters",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q",
+      "verified": true
+    },
+    {
+      "statement": "10-K filing deadlines 60/75/90 days",
+      "source_url": "https://www.sec.gov/files/form10-k.pdf",
+      "verified": true
+    },
+    {
+      "statement": "10-Q filing deadlines 40/45 days; no 10-Q for the fourth quarter; risk factor item asks only for material changes",
+      "source_url": "https://www.sec.gov/files/form10-q.pdf",
+      "verified": true
+    },
+    {
+      "statement": "SEC does not write or vouch for the 10-K; CEO and CFO certify; items 1, 1A, 7, 8; audit opinions; non-GAAP reconciliation",
+      "source_url": "https://www.sec.gov/files/reada10k.pdf",
+      "verified": true
+    },
+    {
+      "statement": "8-K generally within four business days",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-8-k",
+      "verified": true
+    },
+    {
+      "statement": "Microsoft 10-K: FY ended June 30, 2026, large accelerated filer, filed July 29, 2026, accession 0001193125-26-323660; revenue 331,839; operating income 155,237; net income 133,749; diluted EPS 17.95",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm",
+      "verified": true
+    },
+    {
+      "statement": "Microsoft 10-Q: quarter ended Sept. 30, 2026 (Q1 FY2027), large accelerated filer, filed Oct. 28, 2026, accession 0001193125-26-436133; revenue 92,279 vs 77,673; operating income 45,915 vs 37,961; net income 36,629 vs 27,747; diluted EPS 4.92 vs 3.72",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm",
+      "verified": true
+    },
+    {
+      "statement": "EDGAR company search filters filings by form type",
+      "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+      "verified": true
+    },
+    {
+      "statement": "8-K trigger examples: material agreements, acquisitions or dispositions, change in certifying accountant, change in control, director and officer changes; often within four business days",
+      "source_url": "https://www.sec.gov/resources-small-businesses/going-public/exchange-act-reporting-registration",
+      "verified": true
+    },
+    {
+      "statement": "Annual report to shareholders overlaps with but differs from the 10-K; many companies send the 10-K as that report",
+      "source_url": "https://www.sec.gov/files/reada10k.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-26",
+    "note": "All figures re-read from SEC EDGAR R1/R2 pages and SEC form instruction PDFs on 2026-12-26. Microsoft filing dates from EDGAR (recorded in blog-s21 research, 2026-12-21). Deadline arithmetic: June 30 + 60 days = Aug 29; Sept 30 + 40 days = Nov 9.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-26",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-26",
+    "summary": "All figures re-read from SEC EDGAR R1/R2 pages and SEC form instruction PDFs on 2026-12-26. Microsoft filing dates from EDGAR (recorded in blog-s21 research, 2026-12-21). Deadline arithmetic: June 30 + 60 days = Aug 29; Sept 30 + 40 days = Nov 9.",
+    "pending": "Owner sign-off."
+  }
+}

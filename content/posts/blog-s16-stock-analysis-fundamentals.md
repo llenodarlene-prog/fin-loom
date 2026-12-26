@@ -10,7 +10,7 @@ tracker_id: Blog:S16
 primary_keyword: stock analysis fundamentals
 secondary_keywords: fundamental stock analysis; how to analyze stocks; stock fundamentals; financial statement analysis; stock valuation fundamentals
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/amazon-statistics/; /markets-stocks/apple-statistics/; /markets-stocks/bear-vs-bull-market/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/best-stock-analysis-apps/; /markets-stocks/best-stock-analysis-websites/; /markets-stocks/best-stock-screeners-compared/; /markets-stocks/companies-with-biggest-market-caps/; /markets-stocks/equity-research-reports/; /markets-stocks/financial-ratio-analyzer/; /markets-stocks/forrester-research-stock/; /markets-stocks/google-revenue-statistics/; /markets-stocks/highest-yield-dividend-stocks/; /markets-stocks/how-to-calculate-earnings-per-share/; /markets-stocks/magnificent-seven-2026-selloff-statistics/; /markets-stocks/market-breadth-statistics-2026/; /markets-stocks/morningstar-stock-screener/; /markets-stocks/sector-rotation-october-2026-statistics/; /markets-stocks/semiconductor-stocks-october-2026-statistics/; /markets-stocks/stock-market-crash-2026-statistics/; /markets-stocks/stock-market-crash-history-statistics/; /markets-stocks/stock-market-return-by-year/; /markets-stocks/stock-research-analyst-role/; /markets-stocks/stock-screener-metrics-guide/; /markets-stocks/technical-analysis-for-stocks/; /markets-stocks/vix-index-statistics-2026/; /markets-stocks/why-tech-stocks-fell-2026/; /markets-stocks/yahoo-finance-stock-research/; /markets-stocks/zacks-stock-screener/
+approved_internal_links: /markets-stocks/10-k-vs-10-q/; /markets-stocks/ai-capital-spending-big-tech/; /markets-stocks/amazon-statistics/; /markets-stocks/apple-statistics/; /markets-stocks/bear-vs-bull-market/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/best-stock-analysis-apps/; /markets-stocks/best-stock-analysis-websites/; /markets-stocks/best-stock-screeners-compared/; /markets-stocks/companies-with-biggest-market-caps/; /markets-stocks/equity-research-reports/; /markets-stocks/financial-ratio-analyzer/; /markets-stocks/forrester-research-stock/; /markets-stocks/google-revenue-statistics/; /markets-stocks/highest-yield-dividend-stocks/; /markets-stocks/how-to-calculate-earnings-per-share/; /markets-stocks/magnificent-seven-2026-selloff-statistics/; /markets-stocks/market-breadth-statistics-2026/; /markets-stocks/morningstar-stock-screener/; /markets-stocks/sector-rotation-october-2026-statistics/; /markets-stocks/semiconductor-stocks-october-2026-statistics/; /markets-stocks/stock-market-crash-2026-statistics/; /markets-stocks/stock-market-crash-history-statistics/; /markets-stocks/stock-market-return-by-year/; /markets-stocks/stock-research-analyst-role/; /markets-stocks/stock-screener-metrics-guide/; /markets-stocks/technical-analysis-for-stocks/; /markets-stocks/vix-index-statistics-2026/; /markets-stocks/why-tech-stocks-fell-2026/; /markets-stocks/yahoo-finance-stock-research/; /markets-stocks/zacks-stock-screener/
 research_record: content/research/blog-s16.json
 image: /assets/images/posts/stock-analysis-fundamentals/research-desk-charts-1600.jpg
 image_alt: A laptop showing bar and line charts beside a calculator, notebook, and printed financial reports on an office desk
@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Operating leverage and financial leverage are standard accounting terms with no plain substitute in a fundamentals explainer.
 author: Darlene Aberin
 published: 2026-10-12
-modified: 2026-10-18
+modified: 2026-12-26
 ---
 
 # Stock Analysis Fundamentals: How to Evaluate a Company
@@ -93,7 +93,7 @@ A rising margin can indicate pricing power, improved product mix, scale efficien
 
 ## Microsoft Fiscal 2026 Shows How Growth and Margins Work Together
 
-Microsoft's [fiscal 2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm) provides a useful real-world example because revenue and operating profit both increased materially.
+Microsoft's [fiscal 2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm) provides a useful real-world example because revenue and operating profit both increased materially. If the difference between the annual and quarterly filings is new, the guide to [10-K vs 10-Q](/markets-stocks/10-k-vs-10-q/) explains what each report contains and when it is due.
 
 Total revenue rose from **$281.7 billion in fiscal 2025 to $331.8 billion in fiscal 2026**, an 18% increase. Operating income rose from $128.5 billion to **$155.2 billion**, up 21%.
 
