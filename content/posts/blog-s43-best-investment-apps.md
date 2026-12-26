@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-09
-modified: 2026-11-09
+modified: 2026-12-26
 ---
 
 # Best Investment Apps for 2026: 6 Platforms Compared by Fees, Automation and Investor Fit
@@ -114,7 +114,7 @@ Robinhood is built to reduce friction. That helps with recurring investing but c
 **Best for:** Beginners who want self-directed investing and a robo option inside one broader financial app  
 **Robo advisory fee:** 0.25% of account value
 
-SoFi Invest suits someone who is not yet sure whether to manage a portfolio personally or have a service do it. Its self-directed accounts let users pick their own investments, while Robo Invest builds and manages an ETF portfolio based on goals and risk tolerance.
+SoFi Invest suits someone who is not yet sure whether to manage a portfolio personally or have a service do it. Its self-directed accounts let users pick their own investments, while Robo Invest builds and manages an ETF portfolio based on goals and risk tolerance. [SoFi's automated investing page](https://www.sofi.com/invest/automated/) lists the 0.25% advisory fee on account value.
 
 SoFi's automated investing page states that the 0.25% fee is based on account value. Underlying fund expenses come on top of that fee, so the advisory charge is not the full cost of the managed portfolio.
 
@@ -130,7 +130,7 @@ The tradeoff is depth. SoFi's research and trading tools are not as deep as Fide
 **Price:** Bronze $4, Silver $8 or Gold $12 per month  
 **Retirement:** Acorns Later, with first-year IRA matches on Silver and Gold
 
-Acorns solves a behavior problem: getting money invested consistently. Round-Ups can move spare change from purchases into a portfolio, while recurring deposits and managed portfolios reduce how often you need to make decisions.
+Acorns solves a behavior problem: getting money invested consistently. Round-Ups can move spare change from purchases into a portfolio, while recurring deposits and managed portfolios reduce how often you need to make decisions. [Acorns' pricing page](https://www.acorns.com/pricing/) sets out what each monthly plan includes.
 
 Acorns' pricing page lists Bronze at $4 a month, Silver at $8 and Gold at $12. Silver adds a 1% IRA match on new contributions during your first year, and Gold raises that first-year match to 3%.
 
@@ -146,7 +146,7 @@ Acorns works best when automation gets you to invest money you otherwise would n
 **Digital:** 0.25% a year for $24,000 to $1 million or with $200+ in monthly recurring deposits; otherwise $5 a month  
 **Premium:** 0.65% a year, including access to financial consultants
 
-Betterment is a clear example of a robo-advisor rather than an app-first brokerage. You set goals and a risk level, and Betterment builds and manages a diversified ETF portfolio, including rebalancing and tax tools where they apply.
+Betterment is a clear example of a robo-advisor rather than an app-first brokerage. You set goals and a risk level, and Betterment builds and manages a diversified ETF portfolio, including rebalancing and tax tools where they apply. [Betterment's fee disclosure](https://www.betterment.com/legal/fee-disclosure) states the Digital and Premium fees shown above.
 
 Betterment's fee disclosure states that Digital costs 0.25% a year for balances from $24,000 to $1 million or with at least $200 in monthly recurring deposits, and $5 a month otherwise. Premium costs 0.65% a year and includes access to its team of financial consultants.
 
@@ -162,7 +162,7 @@ Betterment is not the right fit if your main goal is trading individual stocks. 
 **Accounts:** Traditional and Roth IRAs  
 **Notable tools:** AI agents, an AI research tool called Alpha, and direct indexing
 
-Public has grown well beyond its social-investing roots. Its site lists stocks, ETFs, options, crypto, fractional corporate bonds, a Treasury ladder builder, Traditional and Roth IRAs, and direct index accounts.
+Public has grown well beyond its social-investing roots. [Its site](https://public.com/) lists stocks, ETFs, options, crypto, fractional corporate bonds, a Treasury ladder builder, Traditional and Roth IRAs, and direct index accounts.
 
 Its AI features set it apart. Public describes an agentic brokerage tool that acts on the instructions you set, plus Alpha, an experimental AI research tool that Public warns may produce inaccurate answers. The screenshot below shows example agents from Public's own marketing.
 

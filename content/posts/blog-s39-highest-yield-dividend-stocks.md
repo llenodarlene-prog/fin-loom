@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-30
-modified: 2026-10-30
+modified: 2026-12-26
 ---
 
 # Highest Yield Dividend Stocks: 6 Large-Cap Income Names and Their Risks
@@ -67,7 +67,7 @@ The spread between the top and bottom of this group is about one percentage poin
 
 ## 1. Energy Transfer: About 6.70%
 
-Energy Transfer is one of the largest U.S. midstream energy partnerships, with pipelines, storage, gathering, processing, and related infrastructure. On October 22, 2026, it announced its 20th consecutive quarterly increase, raising the distribution to $0.3425 per common unit, or $1.37 annualized. The distribution is payable November 19, 2026, to unitholders of record on November 6.
+[Energy Transfer](https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-announces-twentieth-consecutive-increase) is one of the largest U.S. midstream energy partnerships, with pipelines, storage, gathering, processing, and related infrastructure. On October 22, 2026, it announced its 20th consecutive quarterly increase, raising the distribution to $0.3425 per common unit, or $1.37 annualized. The distribution is payable November 19, 2026, to unitholders of record on November 6.
 
 At the October 23 close of $20.45, that implies a yield of about 6.70%, calculated as $1.37 divided by $20.45. The company described the new rate as more than 3% above the third quarter of 2025.
 
@@ -81,7 +81,7 @@ Energy Transfer is a master limited partnership, not a conventional corporation.
 
 ## 2. UPS: About 6.49%
 
-UPS is one of the world's largest package delivery and logistics companies. On August 5, 2026, it declared a quarterly dividend of $1.64 per share, payable September 3. That equals $6.56 a year if maintained. At the October 23 close of $101.06, the indicated yield was about 6.49%, a Fin Loom calculation of $6.56 divided by $101.06.
+[UPS](https://investors.ups.com/quarterly-earnings-and-financials/dividends) is one of the world's largest package delivery and logistics companies. On August 5, 2026, it declared a quarterly dividend of $1.64 per share, payable September 3. That equals $6.56 a year if maintained. At the October 23 close of $101.06, the indicated yield was about 6.49%, a Fin Loom calculation of $6.56 divided by $101.06.
 
 ### What Supports the Dividend
 
@@ -121,7 +121,7 @@ U.S. cigarette volumes face a long-term structural decline. The investment case 
 
 ## 5. Pfizer: About 5.73%
 
-Pfizer is a global pharmaceutical company with products across vaccines, oncology, internal medicine, and other areas. On October 6, 2026, it declared a fourth-quarter dividend of $0.43 per share, payable December 7 to holders of record on November 6. That is $1.72 annualized if maintained. At the October 23 close of $30.03, the indicated yield was about 5.73%.
+[Pfizer](https://www.biospace.com/press-releases/pfizer-declares-fourth-quarter-2026-dividend) is a global pharmaceutical company with products across vaccines, oncology, internal medicine, and other areas. On October 6, 2026, it declared a fourth-quarter dividend of $0.43 per share, payable December 7 to holders of record on November 6. That is $1.72 annualized if maintained. At the October 23 close of $30.03, the indicated yield was about 5.73%.
 
 ### Dividend Continuity
 
