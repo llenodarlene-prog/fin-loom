@@ -432,12 +432,12 @@ return [
         },
     ],
     'expense-ratio' => [
-        'name' => 'Expense Ratio Calculator', 'url' => '/investing/expense-ratio-calculator/', 'summary' => 'how two expense ratios change an investment balance and the fees paid',
-        'inputs' => ['start' => [0, 1000000000, 'starting amount $'], 'monthly' => [0, 10000000, 'monthly contribution $'], 'years' => [1, 60, 'years', 'integer' => true], 'rate' => [-20, 30, 'annual return before fees %'], 'feeA' => [0, 5, 'fund A expense ratio %'], 'feeB' => [0, 5, 'fund B expense ratio %']],
+        'name' => 'Expense Ratio Calculator', 'url' => '/investing/expense-ratio-calculator/', 'summary' => 'how two fee structures (fund expense ratio plus optional platform and advisory fees) change an investment balance and the fees paid',
+        'inputs' => ['start' => [0, 1000000000, 'starting amount $'], 'monthly' => [0, 10000000, 'monthly contribution $'], 'years' => [1, 60, 'years', 'integer' => true], 'rate' => [-20, 30, 'annual return before fees %'], 'feeA' => [0, 5, 'fund A expense ratio %'], 'feeB' => [0, 5, 'fund B expense ratio %'], 'platA' => [0, 3, 'option A platform fee % a year', 'default' => 0], 'platB' => [0, 3, 'option B platform fee % a year', 'default' => 0], 'advA' => [0, 3, 'option A advisory fee % a year', 'default' => 0], 'advB' => [0, 3, 'option B advisory fee % a year', 'default' => 0]],
         'run' => function (array $o): array {
             $grow = function ($fee) use ($o) { $g = (1 + $o['rate'] / 100) ** (1 / 12) - 1; $f = $fee / 100 / 12; $bal = $o['start']; $fees = 0.0;
                 for ($y = 1; $y <= $o['years']; $y++) for ($m = 0; $m < 12; $m++) { $bal *= 1 + $g; $x = $bal * $f; $bal -= $x; $fees += $x; $bal += $o['monthly']; } return [$bal, $fees]; };
-            [$aB, $aF] = $grow($o['feeA']); [$bB, $bF] = $grow($o['feeB']);
+            [$aB, $aF] = $grow($o['feeA'] + ($o['platA'] ?? 0) + ($o['advA'] ?? 0)); [$bB, $bF] = $grow($o['feeB'] + ($o['platB'] ?? 0) + ($o['advB'] ?? 0));
             return ['aBalance' => $aB, 'aFees' => $aF, 'bBalance' => $bB, 'bFees' => $bF, 'contributions' => $o['start'] + $o['monthly'] * 12 * $o['years'], 'gap' => $aB - $bB, 'feeGap' => $bF - $aF];
         },
     ],
