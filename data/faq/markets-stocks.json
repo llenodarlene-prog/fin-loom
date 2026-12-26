@@ -6,7 +6,7 @@
     "Straight answers on how stocks are valued, how market swings are measured, and how screening works. They draw on FINRA investor guidance, Federal Reserve History and FRED market data.",
     "Read the short answer under each question. Open it for the formula, the example, and the fine print."
   ],
-  "updated": "2026-11-13",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search markets and stocks questions",
   "tools_heading": "Related Tools and Reading",
@@ -71,6 +71,54 @@
             "U.S. public companies file a quarterly report called the 10-Q and an audited annual report called the 10-K. FINRA notes both include an income statement and a discussion of the risks the business faces.",
             "FinLoom's guide to [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) explains how to read those statements and which numbers to compare over time."
           ]
+        },
+        {
+          "id": "form-10-k",
+          "q": "What is a Form 10-K?",
+          "a": [
+            "It is the annual report that U.S. public companies file with the SEC. Investor.gov describes it as a comprehensive overview of the business and its financial condition.",
+            "It differs from the glossy annual report to shareholders, which companies send when they hold an annual meeting to elect directors."
+          ]
+        },
+        {
+          "id": "10-k-audited",
+          "q": "Are the financial statements in a 10-K audited?",
+          "a": [
+            "Yes. Investor.gov says the Form 10-K includes audited financial statements.",
+            "To find a company's 10-K filings, search the company in the SEC's EDGAR database and enter 10-K in the Filing Type box."
+          ]
+        },
+        {
+          "id": "form-10-q",
+          "q": "What is a Form 10-Q?",
+          "a": [
+            "It is a quarterly report. Investor.gov says the 10-Q includes unaudited financial statements and gives a continuing view of the company's financial position during the year.",
+            "Because the figures are unaudited, they can be revised later, so check the following annual report as well."
+          ]
+        },
+        {
+          "id": "10-q-timing",
+          "q": "How many 10-Q reports does a company file each year?",
+          "a": [
+            "Three. Investor.gov says the 10-Q must be filed for each of the first three fiscal quarters of the company's fiscal year.",
+            "Results for the fourth quarter are covered by the annual Form 10-K rather than a separate 10-Q."
+          ]
+        },
+        {
+          "id": "form-8-k",
+          "q": "What is a Form 8-K?",
+          "a": [
+            "It is a current report. Investor.gov says companies file a Form 8-K to announce major events that shareholders should know about between their quarterly and annual reports.",
+            "Many companies also use an 8-K to furnish their quarterly earnings press release before the full 10-Q is filed."
+          ]
+        },
+        {
+          "id": "8-k-deadline",
+          "q": "How quickly must a company file a Form 8-K?",
+          "a": [
+            "Investor.gov says companies generally have four business days to file a Form 8-K after an event that triggers the requirement.",
+            "The deadline might be earlier when a company furnishes the 8-K solely to satisfy Regulation FD, the SEC rule on fair disclosure."
+          ]
         }
       ]
     },
@@ -127,6 +175,54 @@
             "FINRA describes panic selling as offloading large amounts of shares out of fear, without careful analysis. Widespread selling usually pushes prices lower.",
             "Selling after a sharp fall can lock in a loss. Decisions made from a written plan, set in calmer conditions, tend to be less driven by headlines."
           ]
+        },
+        {
+          "id": "market-order",
+          "q": "What is a market order?",
+          "a": [
+            "An order to buy or sell a stock right away at the current market price. Investor.gov says it almost always executes as long as there are willing buyers and sellers.",
+            "The tradeoff is price. The last traded price is not necessarily what you get, which shows most during fast market swings."
+          ]
+        },
+        {
+          "id": "limit-order",
+          "q": "What is a limit order?",
+          "a": [
+            "An order to buy or sell at a specific price or better. Investor.gov says a buy limit executes only at the limit price or lower, and a sell limit only at the limit price or higher.",
+            "The order may not execute at all if the stock never reaches your limit."
+          ]
+        },
+        {
+          "id": "stop-order",
+          "q": "What is a stop order?",
+          "a": [
+            "Investor.gov defines a stop order, also called a stop-loss order, as an order to buy or sell once the stock reaches a set price, called the stop price. At that point it becomes a market order.",
+            "The advantage is that you do not have to watch the stock every day."
+          ]
+        },
+        {
+          "id": "stop-order-risk",
+          "q": "What are the risks of a stop order in a volatile market?",
+          "a": [
+            "Investor.gov warns that a short-term price fluctuation can trigger a stop order. The execution price can also differ from the stop price, especially in a fast-moving market.",
+            "Because the stop becomes a market order, it guarantees execution but not the price."
+          ]
+        },
+        {
+          "id": "dollar-cost-averaging",
+          "q": "What is dollar-cost averaging?",
+          "a": [
+            "Investing equal amounts at regular intervals, regardless of market ups and downs. Investor.gov says this buys more shares when prices are low and fewer when they are high.",
+            "It can help manage risk through a consistent pattern, but it does not guarantee a profit or protect against losses."
+          ]
+        },
+        {
+          "id": "margin-account",
+          "q": "What is a margin account?",
+          "a": [
+            "Investor.gov describes it as a brokerage account in which the broker-dealer lends you cash to buy securities, using the account as collateral.",
+            "Margin increases buying power but also exposes you to larger losses, especially when prices fall quickly."
+          ]
         }
       ]
     },
@@ -174,6 +270,62 @@
           "a": [
             "Market breadth measures how many stocks take part in a market move. Common measures include advancing versus declining stocks and the share of stocks above their moving averages.",
             "Strong breadth means gains are widely shared; weak breadth means a few large stocks are driving the index. The [market breadth statistics](/markets-stocks/market-breadth-statistics-2026/) show an October 2026 example."
+          ]
+        },
+        {
+          "id": "microcap-stock",
+          "q": "What is a microcap stock?",
+          "a": [
+            "Investor.gov says companies with a market capitalization below $250 million or $300 million are often called microcap stocks, sometimes referred to as penny stocks.",
+            "Many microcap companies have market capitalizations far below those amounts."
+          ]
+        },
+        {
+          "id": "nanocap-stock",
+          "q": "What is a nanocap stock?",
+          "a": [
+            "Investor.gov says the smallest public companies, with market capitalizations below $50 million, are sometimes called nanocap stocks.",
+            "Like microcaps, these sizes are informal labels rather than official categories."
+          ]
+        },
+        {
+          "id": "stock-liquidity",
+          "q": "What does liquidity mean for a stock?",
+          "a": [
+            "Investor.gov says a stock's liquidity refers to how quickly shares can be bought or sold without substantially moving the price.",
+            "Liquidity is one factor screeners can help you compare across companies of different sizes."
+          ]
+        },
+        {
+          "id": "low-liquidity-risk",
+          "q": "What is the risk of a stock with low liquidity?",
+          "a": [
+            "Investor.gov warns that low-liquidity stocks may be hard to sell and can lead to a bigger loss if you cannot sell when you want to.",
+            "Liquidity risk is the risk of not finding a market for your shares at all."
+          ]
+        },
+        {
+          "id": "stock-split",
+          "q": "What happens in a stock split?",
+          "a": [
+            "The number of shares rises without changing shareholders' equity. Investor.gov gives the example of 100 shares at $100 becoming 200 shares at $50 after a two-for-one split.",
+            "A split does not dilute existing owners, and the market capitalization stays the same at the moment of the split."
+          ]
+        },
+        {
+          "id": "split-dividends",
+          "q": "How does a stock split affect dividends per share?",
+          "a": [
+            "Investor.gov says that if the company pays a dividend, the dividend paid per share falls proportionately after a split.",
+            "Your total dividend income stays the same because you own proportionately more shares."
+          ]
+        },
+        {
+          "id": "bid-ask-spread",
+          "q": "What is the bid-ask spread?",
+          "a": [
+            "Investor.gov says the bid is the highest price a buyer will pay and the ask is the lowest price a seller will accept. The difference between them is the spread.",
+            "The bid is almost always lower than the ask."
           ]
         }
       ]
@@ -229,6 +381,54 @@
     [
       "Janus Henderson: Market moves and themes, October 2026",
       "https://www.janushenderson.com/en-us/advisor/article/market-moves-themes-that-mattered-october-2026/"
+    ],
+    [
+      "Investor.gov: Form 10-K",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k"
+    ],
+    [
+      "Investor.gov: Form 10-Q",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q"
+    ],
+    [
+      "Investor.gov: Form 8-K",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-8-k"
+    ],
+    [
+      "Investor.gov: Types of Orders",
+      "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"
+    ],
+    [
+      "Investor.gov: Market Order",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-order"
+    ],
+    [
+      "Investor.gov: Stop Order",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order"
+    ],
+    [
+      "Investor.gov: Dollar Cost Averaging",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging"
+    ],
+    [
+      "Investor.gov: Margin Account",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/margin-account"
+    ],
+    [
+      "Investor.gov: Microcap stock",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/microcap-stock"
+    ],
+    [
+      "Investor.gov: Liquidity (or Marketability)",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability"
+    ],
+    [
+      "Investor.gov: Stock Split",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-split"
+    ],
+    [
+      "Investor.gov: Bid Price",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/bid-price"
     ]
   ]
 }

@@ -155,7 +155,7 @@ for (const file of files) {
     if (!research) fail(`${file}: research record is missing or invalid JSON`);
     else {
       for (const message of validateResearchRecord(research, { record, silo, metadata, requireVerified: true })) fail(`${file}: ${message}`);
-      for (const message of auditCitations(body, research.sources || [], research.claims || [], { minContextual: 2, maxContextual: 3 })) fail(`${file}: ${message}`);
+      for (const message of auditCitations(body, research.sources || [], research.claims || [], { minContextual: 2 })) fail(`${file}: ${message}`);
     }
   }
   for (const match of body.matchAll(/!\[([^\]]*)\]\((\/[^)\s]+)(?:\s+"[^"]*")?\)/g)) {

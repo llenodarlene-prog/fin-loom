@@ -6,7 +6,7 @@
     "Short, sourced answers to the questions people ask most about credit scores, savings accounts, and inflation.",
     "Every answer starts with the direct reply. Context follows, with a real number where one helps. Links point to deeper reading."
   ],
-  "updated": "2026-10-31",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search money questions",
   "popular": [
@@ -150,6 +150,22 @@
             },
             "The full breakdown of [how credit scores work](/money-banking/what-is-a-credit-score/) covers each factor."
           ]
+        },
+        {
+          "id": "negative-info-years",
+          "q": "How long does negative information stay on my credit report?",
+          "a": [
+            "The CFPB says credit reporting companies can generally report negative payment history for up to seven years. Positive, on-time history may stay longer, even after an account is closed.",
+            "No one can remove accurate negative information for a fee. You can dispute errors yourself at no cost."
+          ]
+        },
+        {
+          "id": "free-credit-report",
+          "q": "How often can I get my credit report for free?",
+          "a": [
+            "You can review your credit report online for free once a week from each of the three nationwide credit reporting companies, Equifax, Experian and TransUnion, through annualcreditreport.com, according to the CFPB.",
+            "Checking your own report is not a credit inquiry, so it does not affect your score."
+          ]
         }
       ]
     },
@@ -279,6 +295,14 @@
             "Emergency money usually needs to be safe and quick to reach. Insured savings and money market accounts meet both needs.",
             "The tradeoff is simple. Cash you might need next month shouldn't swing in value like stocks can. The comparison of [saving vs investing](/money-banking/saving-vs-investing/) walks through how time horizon changes that choice."
           ]
+        },
+        {
+          "id": "link-savings-overdraft",
+          "q": "Can a savings account cover overdrafts in my checking account?",
+          "a": [
+            "Often, yes. The CFPB says most banks and credit unions let you link savings and checking at the same institution so money moves over automatically if checking is overdrawn.",
+            "There is usually a fee for the transfer, but the CFPB notes it is generally less than an overdraft fee. Low balance alerts can also help you avoid overdrafts."
+          ]
         }
       ]
     },
@@ -367,6 +391,22 @@
             "About $195.67 in September 2026 dollars, based on the BLS CPI-U. Prices nearly doubled over that span, an average of about 2.6% a year.",
             "Try any amount and any pair of years in our [inflation calculator](/money-banking/inflation-calculator/)."
           ]
+        },
+        {
+          "id": "fed-inflation-target",
+          "q": "What inflation rate does the Federal Reserve aim for?",
+          "a": [
+            "Two percent over the longer run. The Federal Open Market Committee measures it as the annual change in the price index for personal consumption expenditures, known as PCE.",
+            "That differs from the Consumer Price Index often quoted in the news, so the two inflation rates can differ in any given month."
+          ]
+        },
+        {
+          "id": "why-stable-inflation",
+          "q": "Why does the Fed want low and stable inflation?",
+          "a": [
+            "The Federal Reserve says that when households and businesses can expect inflation to stay low and stable, they can make sound decisions about saving, borrowing and investing.",
+            "The Fed judges 2% inflation, measured by PCE, to be most consistent with its goals of maximum employment and price stability."
+          ]
         }
       ]
     }
@@ -438,6 +478,22 @@
     [
       "FRED: CPI-U, All Items (CPIAUCNS)",
       "https://fred.stlouisfed.org/series/CPIAUCNS"
+    ],
+    [
+      "CFPB: How long does information stay on my credit report?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-long-does-information-stay-on-my-credit-report-en-323/"
+    ],
+    [
+      "CFPB: Does requesting my credit report hurt my credit score?",
+      "https://www.consumerfinance.gov/ask-cfpb/does-requesting-my-credit-report-hurt-my-credit-score-en-1229/"
+    ],
+    [
+      "CFPB: How can I avoid debit card overdrafts?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-can-i-avoid-debit-card-overdrafts-en-1053/"
+    ],
+    [
+      "Federal Reserve: Why does the Federal Reserve aim for inflation of 2 percent over the longer run?",
+      "https://www.federalreserve.gov/faqs/economy_14400.htm"
     ]
   ]
 }

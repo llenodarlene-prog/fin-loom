@@ -6,7 +6,7 @@
     "Straight answers on wire transfers, ACH payments, and sending money abroad. They draw on Federal Reserve, Nacha, and CFPB sources.",
     "Read the short answer under each question. Open it for the timing, the rules, and the fine print."
   ],
-  "updated": "2026-11-01",
+  "updated": "2026-12-21",
   "reviewer": "Darlene Aberin",
   "search_label": "Search payments questions",
   "tools_heading": "Related Reading",
@@ -96,6 +96,38 @@
           "a": [
             "The payment system itself is secure. The bigger risk is paying a scammer, since wires are so hard to undo.",
             "Fraud often starts with a fake email that changes the payment details. Confirm wire instructions by phone, using a number you already trust."
+          ]
+        },
+        {
+          "id": "wire-domestic-or-abroad",
+          "q": "Can a wire transfer go to another country?",
+          "a": [
+            "Yes. The CFPB says wire transfers can be domestic, between two U.S. accounts, or between a U.S. account and an international account.",
+            "When a consumer sends an international wire through a remittance transfer provider, federal remittance protections generally apply."
+          ]
+        },
+        {
+          "id": "wire-problem",
+          "q": "What should I do if there is a problem with my wire transfer?",
+          "a": [
+            "Contact the bank or company that sent it right away and explain the issue, the CFPB advises.",
+            "If the problem is not resolved, you can submit a complaint to the CFPB."
+          ]
+        },
+        {
+          "id": "wire-scams-why",
+          "q": "Why do scammers ask to be paid by wire transfer?",
+          "a": [
+            "The CFPB says scammers favor payment methods that are hard to trace or recover, and lists wire transfers alongside gift cards, payment apps and cryptocurrency.",
+            "Because a completed wire is so hard to undo, verify any request for a wire before you send it."
+          ]
+        },
+        {
+          "id": "wire-scam-signs",
+          "q": "What are the warning signs of a wire transfer scam?",
+          "a": [
+            "The CFPB lists pressure to act right away, a request to pay upfront to receive a prize, and someone pretending to be from the government, a bank or a person you know.",
+            "Slow down and confirm the request through a phone number or website you already trust."
           ]
         }
       ]
@@ -200,6 +232,38 @@
             "Very common. Nacha says 93% of American workers get paid through the ACH Network. So do 99% of Social Security payments.",
             "In the third quarter of 2026 alone, the network handled 9.3 billion payments worth $25.6 trillion."
           ]
+        },
+        {
+          "id": "ach-bounce",
+          "q": "Can an ACH payment bounce?",
+          "a": [
+            "Yes. The CFPB says ACH transactions can be returned for nonpayment if there is not enough money in the account.",
+            "A returned payment can bring fees from your bank and from the company you were paying."
+          ]
+        },
+        {
+          "id": "ach-limits-fees",
+          "q": "Do banks limit or charge for ACH transfers?",
+          "a": [
+            "They can. The CFPB notes that your bank or credit union might limit how much you can transfer and might charge a fee for each transaction.",
+            "Check your account terms before sending large or frequent transfers."
+          ]
+        },
+        {
+          "id": "stop-auto-debit",
+          "q": "How do I stop automatic ACH payments from my account?",
+          "a": [
+            "The CFPB says you have the right to stop a company from taking automatic payments, even if you allowed them before.",
+            "Tell the company you are revoking permission, then tell your bank or credit union, and follow up both calls in writing."
+          ]
+        },
+        {
+          "id": "check-as-ach",
+          "q": "Can a paper check be processed as an ACH payment?",
+          "a": [
+            "Yes. The CFPB says your monthly statement will often show if a check was processed as an electronic transfer, such as an ACH payment.",
+            "If the statement is unclear, call your bank or credit union and ask."
+          ]
         }
       ]
     },
@@ -263,6 +327,54 @@
           "a": [
             "Not exactly. A wire is a way of moving money between banks. A remittance is any consumer transfer abroad, however it's sent.",
             "So an international wire you send as a consumer can count as a remittance. That's when the CFPB's cancellation and error rights apply."
+          ]
+        },
+        {
+          "id": "ach-abroad",
+          "q": "Can I use ACH to send money abroad?",
+          "a": [
+            "Yes. The CFPB says the ACH network may be used to transfer funds to people or businesses in the United States or abroad.",
+            "ACH transfers that consumers send from the U.S. to recipients in other countries can count as remittance transfers under federal law."
+          ]
+        },
+        {
+          "id": "remittance-minimum",
+          "q": "Is there a minimum amount for remittance protections?",
+          "a": [
+            "Yes. Federal law defines remittance transfers as electronic transfers of more than $15 sent by U.S. consumers to people or companies abroad through a remittance transfer provider.",
+            "Transfers of $15 or less do not get these federal remittance protections."
+          ]
+        },
+        {
+          "id": "remittance-exempt",
+          "q": "Does every bank have to follow the remittance rules?",
+          "a": [
+            "No. The CFPB says a company is not a remittance transfer provider if it made 500 or fewer remittance transfers in the prior calendar year and makes 500 or fewer in the current year.",
+            "If you use one of these institutions, the federal remittance protections do not apply to your transfer."
+          ]
+        },
+        {
+          "id": "remittance-exempt-help",
+          "q": "What if my bank is exempt from the federal remittance rules?",
+          "a": [
+            "You can still contact it about a problem, since it may be able to help. The CFPB notes that other protections may apply depending on how you send money and your state's laws.",
+            "Your state attorney general or state financial regulator can explain the state protections."
+          ]
+        },
+        {
+          "id": "remittance-errors-covered",
+          "q": "What mistakes must a remittance provider fix?",
+          "a": [
+            "The CFPB says providers are generally responsible for errors such as charging an incorrect amount, computational or bookkeeping errors, delivering the wrong amount and failing to deliver funds by the promised date.",
+            "Report the error within 180 days of the date the money was due to be available."
+          ]
+        },
+        {
+          "id": "remittance-investigation",
+          "q": "How long does a provider have to investigate a transfer error?",
+          "a": [
+            "The CFPB says the provider must decide whether an error occurred within 90 days of receiving your notice.",
+            "It must then tell you its findings within three business days after finishing the investigation."
           ]
         }
       ]
@@ -330,6 +442,42 @@
     [
       "Citi: How Long Does a Wire Transfer Take?",
       "https://www.citi.com/banking/personal-banking-guide/basic-finance/how-long-does-a-wire-transfer-take"
+    ],
+    [
+      "CFPB: What is a wire transfer?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-a-wire-transfer-en-1163/"
+    ],
+    [
+      "CFPB: What are some common types of fraud and scams?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-are-some-common-types-of-fraud-and-scams-en-2092/"
+    ],
+    [
+      "CFPB: What are some classic warning signs of possible fraud and scams?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-are-some-classic-warning-signs-of-possible-fraud-and-scams-en-2094/"
+    ],
+    [
+      "CFPB: What is an ACH transaction?",
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/"
+    ],
+    [
+      "CFPB: How do I stop automatic payments from my bank account?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-i-stop-automatic-payments-from-my-bank-account-en-2023/"
+    ],
+    [
+      "CFPB: How can I tell if a check was processed as an electronic payment?",
+      "https://www.consumerfinance.gov/ask-cfpb/i-wrote-a-check-how-can-i-tell-if-it-was-processed-as-an-electronic-payment-or-as-a-check-payment-en-1019/"
+    ],
+    [
+      "CFPB: Can I use the ACH network to transfer funds abroad?",
+      "https://www.consumerfinance.gov/ask-cfpb/can-i-use-the-automated-clearing-house-ach-network-to-transfer-funds-abroad-en-1165/"
+    ],
+    [
+      "CFPB: Using a bank or credit union to send money abroad",
+      "https://www.consumerfinance.gov/ask-cfpb/if-i-want-to-use-my-bank-or-credit-union-to-send-money-to-someone-in-another-country-do-i-have-any-federal-protection-en-1733/"
+    ],
+    [
+      "CFPB: How do I notify the remittance transfer provider about a mistake?",
+      "https://www.consumerfinance.gov/ask-cfpb/how-do-i-notify-the-remittance-transfer-provider-about-a-mistake-with-my-money-transfer-en-1753/"
     ]
   ]
 }

@@ -3688,5 +3688,25 @@
     "rights_status": "approved",
     "rights_source": "Featured image supplied by the site owner 2026-12-18 for this post",
     "alt_guidance": "An employee and a colleague with a lanyard reviewing printed documents together at an office table"
+  },
+  {
+    "path": "/assets/images/screenshots/yahoo-msft-income-statement-2026-12-1600.jpg",
+    "title": "Screenshot: Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of the public Yahoo Finance page https://finance.yahoo.com/quote/MSFT/financials/, web version, not signed in, captured 2026-12-21 02:08 UTC",
+    "alt_guidance": "Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026"
+  },
+  {
+    "path": "/assets/images/screenshots/yahoo-msft-income-statement-2026-12-800.jpg",
+    "title": "Screenshot: Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Editorial screenshot of the public Yahoo Finance page https://finance.yahoo.com/quote/MSFT/financials/, web version, not signed in, captured 2026-12-21 02:08 UTC",
+    "alt_guidance": "Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026"
   }
 ]
