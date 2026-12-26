@@ -10,7 +10,7 @@ tracker_id: Blog:S92
 primary_keyword: best stock analysis websites
 secondary_keywords: stock research websites; free stock analysis sites; sec edgar company search; stock screener websites
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/yahoo-finance-stock-research/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-free-stock-screeners/; /markets-stocks/best-stock-analysis-apps/
 research_record: content/research/blog-s92.json
 image: /assets/images/posts/best-stock-analysis-websites/stock-research-monitors-1600.jpg
 image_alt: Several trading monitors on a desk showing stock charts and financial data
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-29
-modified: 2026-11-29
+modified: 2026-12-26
 ---
 
 # Best Stock Analysis Websites for Fundamental Research: Free and Paid Options
@@ -98,11 +98,11 @@ Plan limits are another point to check. Some data, such as longer histories or e
 
 ## 3. Yahoo Finance: Market Context
 
-Yahoo Finance combines quotes, company profiles, news and selected financial data. For many people, it is the easiest place to follow a company's share price and headlines. Its screener page offers preset screens such as Most Active Stocks and Undervalued Growth Stocks.
+[Yahoo Finance](https://finance.yahoo.com/about/plans/select-plan/) combines quotes, company profiles, news and selected financial data. For many people, it is the easiest place to follow a company's share price and headlines. Its screener page offers preset screens such as Most Active Stocks and Undervalued Growth Stocks.
 
 ![Yahoo Finance Screeners page showing popular preset screens such as Most Active Stocks and Undervalued Growth Stocks](/assets/images/screenshots/yahoo-screenshot-1600.jpg "Screenshot: Yahoo Finance, captured November 1, 2026.")
 
-Its screener states that it covers 50 regions. The [Yahoo Finance stock research](/markets-stocks/yahoo-finance-stock-research/) guide covers what the free and paid plans include and how to use the site for a first look at a company.
+Its screener states that it covers 50 regions. Yahoo's free pages are enough for a first look at a company, while paid plans add deeper data and fewer ads.
 
 ### Best Fit
 
@@ -118,7 +118,7 @@ Data definitions also vary. A valuation ratio shown on one site can differ from 
 
 ## 4. Finviz: Screening Before Deeper Research
 
-Finviz is widely used for stock screening and market visualization. Its screener lets users filter U.S. stocks by descriptive, fundamental and technical criteria, then view the results in a table. That helps shrink a large market to a short list.
+[Finviz](https://finviz.com/elite) is widely used for stock screening and market visualization. Its screener lets users filter U.S. stocks by descriptive, fundamental and technical criteria, then view the results in a table. That helps shrink a large market to a short list.
 
 ![Finviz stock screener with descriptive filters for exchange, sector, market cap and dividend yield above a table of US stocks](/assets/images/screenshots/finviz-screenshot-1600.jpg "Screenshot: Finviz, captured November 3, 2026.")
 
@@ -138,7 +138,7 @@ Screening is the start of research, not the end of it. Treating a screener resul
 
 ## 5. TradingView: Charts and Price Context
 
-TradingView is built around interactive charts, indicators, screeners, alerts and multi-market monitoring. It is commonly used for technical analysis, which studies price and volume patterns. Its free Basic plan covers entry-level use.
+[TradingView](https://www.tradingview.com/pricing/) is built around interactive charts, indicators, screeners, alerts and multi-market monitoring. It is commonly used for technical analysis, which studies price and volume patterns. Its free Basic plan covers entry-level use.
 
 ![TradingView stock screener listing US stocks by market cap with price, change, P/E, dividend yield, sector and analyst rating columns](/assets/images/screenshots/tradingview-screenshot-1600.jpg "Screenshot: TradingView, captured November 1, 2026.")
 
@@ -158,7 +158,7 @@ Community content on charting platforms comes from many users with different ski
 
 ## 6. Morningstar Direct: Professional Research
 
-Morningstar offers company and fund research, and Morningstar Direct is its professional research and analytics platform. The free trial page invites users to test drive the research and analytics tools and offers two weeks of access, a one-on-one walkthrough and personal specialist support.
+Morningstar offers company and fund research, and [Morningstar Direct](https://www.morningstar.com/products/direct) is its professional research and analytics platform. The free trial page invites users to test drive the research and analytics tools and offers two weeks of access, a one-on-one walkthrough and personal specialist support.
 
 ![Morningstar Direct free trial request page with a sign-up form beside sample quantitative valuation and risk model charts](/assets/images/screenshots/morningstar-screenshot-1600.jpg "Screenshot: Morningstar Direct free trial page, supplied November 23, 2026.")
 
@@ -223,6 +223,18 @@ Verification still cannot be skipped. A decision built on a wrong number is wors
 A dated log of what you checked, where and when adds discipline. It shows which figures came from filings and which came from summary sites. It also makes it easy to update your view when a new quarterly report arrives, since you know exactly which numbers to refresh.
 
 Logs help with honesty too. Writing down why a company looked interesting, before seeing how its stock performs, makes it harder to rewrite the reasoning later. Over time, a log shows which research habits led to good decisions.
+
+## Website Research Versus Mobile App Workflows
+
+Most of the sites above also have phone apps, but the two formats suit different jobs. The website is where a full research session happens. The app is where you follow up during the day.
+
+### What a Website Does Better
+
+A desktop browser shows several years of statements, a peer table and a filing side by side. That layout makes it practical to check a reported figure against the 10-K or 10-Q it came from, export data and build a comparison worksheet. Screens with many filters, such as Finviz or Koyfin, are also easier to set up with a full keyboard and a wide screen.
+
+### What an App Does Better
+
+An app is stronger for alerts, watchlists, price checks and news between research sessions. The comparison of the [best stock analysis apps](/markets-stocks/best-stock-analysis-apps/) covers which apps keep a watchlist and alerts in step with the website, and walks through tracing one app figure back to the company's filing. A practical split is to do the reading and verification on the website, then let the app tell you when something changes.
 
 ## The Bottom Line
 

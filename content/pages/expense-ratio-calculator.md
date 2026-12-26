@@ -1,16 +1,16 @@
 ---
 title: Expense Ratio Calculator
-seo_title: Expense Ratio Calculator: Compare Fund Fees Over Time
-description: Free expense ratio calculator. Compare two funds with the same return before fees and see the total fees and the difference in ending balance over time.
+seo_title: Expense Ratio Calculator: Compare Fund, Platform and Advisory Fees
+description: Free expense ratio calculator. Compare two fee structures, including fund, platform and advisory fees, and see total fees and the gap in ending balance.
 slug: /investing/expense-ratio-calculator/
 type: page
 schema: WebPage
 draft: false
 ---
 
-# Expense Ratio Calculator: What Fund Fees Cost Over Time
+# Expense Ratio Calculator: What Investment Fees Cost Over Time
 
-This expense ratio calculator compares two funds that earn the same return before fees. Enter a starting amount, monthly contributions, a time frame, an assumed return and each fund's expense ratio, and it shows the ending balance for each fund, the total fees and the gap between them.
+This expense ratio calculator compares two fee structures that earn the same return before fees. Enter a starting amount, monthly contributions, a time frame and an assumed return. Then add each option's fund expense ratio and, if you pay them, a platform fee and an advisory fee. It shows each ending balance, the total fees split by type and the gap between the two.
 
 ```calculator
 expense-ratio
@@ -18,9 +18,15 @@ expense-ratio
 
 ## How the Expense Ratio Calculator Works
 
-An expense ratio is the yearly fee a fund charges, expressed as a percentage of your balance. The calculator works month by month. The balance grows at the monthly equivalent of the annual return, then the fee, one-twelfth of the expense ratio, comes out of the balance, then the month's contribution is added.
+An expense ratio is the yearly fee a fund charges, expressed as a percentage of your balance. Platform fees, such as wrap or account fees, and advisory fees from an adviser or robo-adviser are often charged the same way, as a yearly percentage of assets. The calculator adds the three together and works month by month. The balance grows at the monthly equivalent of the annual return, then one-twelfth of the combined fee comes out of the balance, then the month's contribution is added. Total fees are split by type in proportion to each rate.
 
 With the defaults, $10,000 to start, $300 a month, 30 years and a 7% return before fees, a fund charging 0.03% ends at about $424,208 and one charging 0.75% at about $363,913. The gap is about $60,295, even though the higher-fee fund's total fees are about $30,755. These are Fin Loom calculations from the inputs shown.
+
+## A Worked Example With an Advisory Fee
+
+Keep the same defaults, $10,000 to start, $300 a month, 30 years and a 7% return before fees. Give both options a 0.03% fund expense ratio, then add a 1% yearly advisory fee to Option B only. Option A ends at about $424,208. Option B ends at about $343,173, a gap of about $81,035. Option B pays about $40,569 in total fees, of which about $39,388 is the advisory fee. These are Fin Loom calculations from the inputs shown, cross-checked with a separate spreadsheet-style calculation, and they are illustrations rather than forecasts.
+
+An adviser may provide planning, tax or behavioral help that a fee comparison cannot measure. The example only shows the cost side, so weigh it against the services each option includes.
 
 ## Why the Balance Gap Is Larger Than the Fees
 
@@ -32,7 +38,7 @@ Fund companies list the expense ratio on each fund's fact sheet and in its prosp
 
 ## What the Calculator Leaves Out
 
-Only the expense ratio is counted. Trading costs inside the fund, account fees, sales loads and taxes are not included. Both funds are assumed to earn the same return before fees, which is reasonable for funds tracking the same index but not for funds with different strategies.
+Every fee is modeled as a yearly percentage of the balance. Flat dollar account fees, tiered fee schedules that fall as balances grow, trading costs inside the fund, sales loads and taxes are not included. Both options are assumed to earn the same steady return before fees, which is reasonable for funds tracking the same index but not for different strategies. Real returns change from year to year and can be negative, so no result here predicts what an account will earn.
 
 ## More Fin Loom Calculators
 
@@ -48,6 +54,10 @@ It is the yearly fee a fund charges, shown as a percentage of your investment. A
 
 Small differences compound. In the default example, a 0.72-point fee gap leads to about $60,000 less after 30 years, because fees also remove future growth.
 
-### Does the Calculator Include Other Fund Costs?
+### Does the Calculator Include Platform and Advisory Fees?
 
-No. It counts only the expense ratio. Trading costs inside the fund, account fees, sales charges and taxes are not included in the comparison.
+Yes. Each option has optional fields for a yearly platform fee and a yearly advisory fee, both as a percentage of the balance. Leave them at 0 to compare expense ratios alone.
+
+### Does the Calculator Include Other Costs?
+
+No. Flat account fees, trading costs inside the fund, sales charges and taxes are not included in the comparison.

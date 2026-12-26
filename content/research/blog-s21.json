@@ -507,7 +507,7 @@
     ],
     "internal_links": [
       "/markets-stocks/stock-analysis-fundamentals/",
-      "/markets-stocks/technical-analysis-for-stocks/",
+      "/markets-stocks/best-stock-analysis-websites/",
       "/markets-stocks/yahoo-finance-stock-research/"
     ],
     "external_link_opportunities": [
@@ -592,6 +592,11 @@
       "checked_on": "2026-12-21",
       "summary": "AI visibility brief, first edit: added the section Tracing an App Figure to Its Original Filing (Microsoft revenue traced from Yahoo Finance web to the FY2026 10-K and Q1 FY2027 10-Q; Apple counter-example) and eight FAQs (13 total). Every figure checked against SEC XBRL R pages and the data.sec.gov API; arithmetic recomputed. Yahoo observation captured 2026-12-21 02:08 UTC. Ubersuggest SERP for best stock analysis apps (US, 2026-12-21): AI Overview, People Also Ask, teamblind.com, two saashub.com lists, an unrelated Play Store page; none walks a figure back to a filing. Stock Analysis web was behind a bot check and was not accessed; no Stock Analysis claims added. Phone-app captures and EDGAR screenshots requested from the owner.",
       "pending": "Owner-supplied captures: phone app screens (Yahoo Finance, Stock Analysis) for MSFT revenue and SEC EDGAR income statement screens."
+    },
+    {
+      "checked_on": "2026-12-26",
+      "summary": "Added a fundamental, technical and monitoring role table (editorial classification from features already described in this review), a repeatable five-step filing check, and a contextual link to the best stock analysis websites guide, replacing the technical analysis link to stay within the 3-post-link spoke cap. No new external claims.",
+      "pending": []
     }
   ]
 }

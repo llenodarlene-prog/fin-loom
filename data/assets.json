@@ -3708,5 +3708,225 @@
     "rights_status": "approved",
     "rights_source": "Editorial screenshot of the public Yahoo Finance page https://finance.yahoo.com/quote/MSFT/financials/, web version, not signed in, captured 2026-12-21 02:08 UTC",
     "alt_guidance": "Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-voo-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VOO showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VOO showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-voo-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VOO showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VOO showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vti-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VTI showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VTI showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vti-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VTI showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VTI showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vxus-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VXUS showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VXUS showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vxus-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VXUS showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VXUS showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vt-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VT showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VT showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-vt-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for VT showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for VT showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-bnd-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for BND showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for BND showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-bnd-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for BND showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for BND showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-bndx-profile-2026-12-1600.jpg",
+    "title": "Screenshot: Vanguard fund profile page for BNDX showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for BNDX showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/vanguard-bndx-profile-2026-12-800.jpg",
+    "title": "Screenshot: Vanguard fund profile page for BNDX showing the expense ratio, market price and NAV, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Vanguard fund profile page, investor.vanguard.com, captured December 26, 2026",
+    "alt_guidance": "Vanguard fund profile page for BNDX showing the expense ratio, market price and NAV, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/ishares-ivv-profile-2026-12-1600.jpg",
+    "title": "Screenshot: iShares fund page for the iShares Core S&P 500 ETF (IVV) showing key facts and the 0.03% expense ratio, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public iShares product page, ishares.com, captured December 26, 2026",
+    "alt_guidance": "iShares fund page for the iShares Core S&P 500 ETF (IVV) showing key facts and the 0.03% expense ratio, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/ishares-ivv-profile-2026-12-800.jpg",
+    "title": "Screenshot: iShares fund page for the iShares Core S&P 500 ETF (IVV) showing key facts and the 0.03% expense ratio, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public iShares product page, ishares.com, captured December 26, 2026",
+    "alt_guidance": "iShares fund page for the iShares Core S&P 500 ETF (IVV) showing key facts and the 0.03% expense ratio, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/ssga-spym-profile-2026-12-1600.jpg",
+    "title": "Screenshot: State Street fund page for the SPDR Portfolio S&P 500 ETF (SPYM) showing NAV and fund assets, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public State Street Investment Management product page, ssga.com, captured December 26, 2026; cookie notice hidden",
+    "alt_guidance": "State Street fund page for the SPDR Portfolio S&P 500 ETF (SPYM) showing NAV and fund assets, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/ssga-spym-profile-2026-12-800.jpg",
+    "title": "Screenshot: State Street fund page for the SPDR Portfolio S&P 500 ETF (SPYM) showing NAV and fund assets, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public State Street Investment Management product page, ssga.com, captured December 26, 2026; cookie notice hidden",
+    "alt_guidance": "State Street fund page for the SPDR Portfolio S&P 500 ETF (SPYM) showing NAV and fund assets, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/yahoo-fxaix-quote-2026-12-1600.jpg",
+    "title": "Screenshot: Yahoo Finance quote page for the Fidelity 500 Index Fund (FXAIX) with its three-month price chart, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Public Yahoo Finance quote page, finance.yahoo.com, captured December 26, 2026",
+    "alt_guidance": "Yahoo Finance quote page for the Fidelity 500 Index Fund (FXAIX) with its three-month price chart, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/yahoo-fxaix-quote-2026-12-800.jpg",
+    "title": "Screenshot: Yahoo Finance quote page for the Fidelity 500 Index Fund (FXAIX) with its three-month price chart, captured December 26, 2026",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Public Yahoo Finance quote page, finance.yahoo.com, captured December 26, 2026",
+    "alt_guidance": "Yahoo Finance quote page for the Fidelity 500 Index Fund (FXAIX) with its three-month price chart, captured December 26, 2026"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10k-fy2026-income-statement-1600.jpg",
+    "title": "Screenshot: Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-323660), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10k-fy2026-income-statement-800.jpg",
+    "title": "Screenshot: Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-323660), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10q-q1-fy2027-income-statement-1600.jpg",
+    "title": "Screenshot: Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-436133), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10q-q1-fy2027-income-statement-800.jpg",
+    "title": "Screenshot: Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-436133), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier"
   }
 ]

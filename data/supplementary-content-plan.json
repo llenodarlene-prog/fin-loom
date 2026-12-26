@@ -2345,7 +2345,7 @@
       "primary_silo_hub": "/markets-stocks/",
       "approved_outbound_targets": [
         "/markets-stocks/stock-analysis-fundamentals/",
-        "/markets-stocks/technical-analysis-for-stocks/",
+        "/markets-stocks/best-stock-analysis-websites/",
         "/markets-stocks/yahoo-finance-stock-research/"
       ],
       "silo_role": "Supporting",
@@ -3275,7 +3275,7 @@
       "approved_outbound_targets": [
         "/markets-stocks/best-free-stock-screeners/",
         "/markets-stocks/stock-analysis-fundamentals/",
-        "/markets-stocks/yahoo-finance-stock-research/"
+        "/markets-stocks/best-stock-analysis-apps/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
