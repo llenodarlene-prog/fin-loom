@@ -3708,5 +3708,45 @@
     "rights_status": "approved",
     "rights_source": "Editorial screenshot of the public Yahoo Finance page https://finance.yahoo.com/quote/MSFT/financials/, web version, not signed in, captured 2026-12-21 02:08 UTC",
     "alt_guidance": "Yahoo Finance income statement for Microsoft labeled all numbers in thousands, showing Total Revenue of 346,445,000 in the TTM column and 331,839,000 for 6/30/2026"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10k-fy2026-income-statement-1600.jpg",
+    "title": "Screenshot: Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-323660), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10k-fy2026-income-statement-800.jpg",
+    "title": "Screenshot: Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-323660), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-K income statement for the year ended June 30, 2026, in millions of dollars, showing revenue of 331,839"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10q-q1-fy2027-income-statement-1600.jpg",
+    "title": "Screenshot: Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier",
+    "use": "Inline source screenshot in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-436133), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier"
+  },
+  {
+    "path": "/assets/images/screenshots/sec-msft-10q-q1-fy2027-income-statement-800.jpg",
+    "title": "Screenshot: Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier",
+    "use": "Inline source screenshot in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "SEC EDGAR public filing R2.htm (accession 0001193125-26-436133), downloaded and rendered December 26, 2026; US government public record",
+    "alt_guidance": "Microsoft 10-Q income statement for the three months ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier"
   }
 ]

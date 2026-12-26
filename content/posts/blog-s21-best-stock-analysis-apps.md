@@ -249,9 +249,13 @@ On December 21, 2026, the free web version of [Yahoo Finance's Microsoft income 
 
 Microsoft's fiscal year ends on June 30. Its [annual report on Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R2.htm), filed with the SEC on July 29, 2026 under accession number 0001193125-26-323660, reports revenue of $331,839 million in the income statements for the 12 months ended June 30, 2026. That matches the 6/30/2026 column on Yahoo once the units are lined up.
 
+![SEC EDGAR income statement from Microsoft's fiscal 2026 Form 10-K, in millions of dollars, showing revenue of 331,839 for the 12 months ended June 30, 2026](/assets/images/screenshots/sec-msft-10k-fy2026-income-statement-1600.jpg "Screenshot: SEC EDGAR, Microsoft Form 10-K income statement (R2.htm), downloaded and rendered December 26, 2026.")
+
 ### Rebuilding the Trailing Figure From the 10-Q
 
 Trailing twelve months, often shown as TTM, means the four most recent reported quarters. Microsoft's [Form 10-Q for the quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R2.htm), filed October 28, 2026 under accession number 0001193125-26-436133, shows revenue of $92,279 million for the quarter and $77,673 million for the same quarter a year earlier. Take the fiscal 2026 total, subtract the year-earlier quarter and add the new one: $331,839 million minus $77,673 million plus $92,279 million equals $346,445 million, the same total as the TTM column.
+
+![SEC EDGAR income statement from Microsoft's Form 10-Q for the quarter ended September 30, 2026, in millions of dollars, showing revenue of 92,279 against 77,673 a year earlier](/assets/images/screenshots/sec-msft-10q-q1-fy2027-income-statement-1600.jpg "Screenshot: SEC EDGAR, Microsoft Form 10-Q income statement (R2.htm), downloaded and rendered December 26, 2026.")
 
 ### Lining Up the Units
 
