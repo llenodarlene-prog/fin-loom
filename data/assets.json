@@ -3948,5 +3948,25 @@
     "rights_status": "approved",
     "rights_source": "Composite of SEC EDGAR public filings R2.htm (accessions 0001193125-26-323660 and 0001193125-26-436133), downloaded and rendered by Fin Loom on 2026-12-26; US government public record",
     "alt_guidance": "Microsoft's fiscal 2026 Form 10-K income statement beside its Form 10-Q income statement for the quarter ended September 30, 2026, both from SEC EDGAR"
+  },
+  {
+    "path": "/assets/images/posts/stop-loss-vs-stop-limit/stop-and-limit-price-diagram-1600.jpg",
+    "title": "Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price",
+    "use": "Featured image for stop-loss-vs-stop-limit",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
+    "alt_guidance": "Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price"
+  },
+  {
+    "path": "/assets/images/posts/stop-loss-vs-stop-limit/stop-and-limit-price-diagram-800.jpg",
+    "title": "Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price",
+    "use": "Featured image for stop-loss-vs-stop-limit",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
+    "alt_guidance": "Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price"
   }
 ]

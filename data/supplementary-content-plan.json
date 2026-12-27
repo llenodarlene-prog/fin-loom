@@ -1998,6 +1998,24 @@
       "scheduled_publish": "2026-12-27",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S113",
+      "working_title": "Stop Loss vs Stop Limit: How Each Order Works and When It Can Fail",
+      "primary_keyword": "stop loss vs stop limit",
+      "secondary_keywords": "what is a stop limit order; stop loss vs stop limit order; trailing stop loss; stop order vs limit order",
+      "cluster": "Markets & Stocks",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/stop-loss-vs-stop-limit/",
+      "seo_title": "Stop Loss vs Stop Limit: Differences, Risks and Examples",
+      "meta_description": "Stop loss vs stop limit orders explained with SEC and FINRA guidance: how each one triggers, why fills can differ from the stop price, and a worked example.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved topic in chat on 2026-12-26 (FAQ blog proposal); researched and drafted by Claude; final AI QA and fact-check layer applied",
+      "scheduled_publish": "2026-12-28",
+      "min_words": 2500,
+      "no_word_ceiling": true
     }
   ],
   "links": [
@@ -2117,7 +2135,8 @@
       "primary_silo_hub": "/markets-stocks/",
       "approved_outbound_targets": [
         "/markets-stocks/best-stock-screeners-compared/",
-        "/markets-stocks/stock-analysis-fundamentals/"
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/stop-loss-vs-stop-limit/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -2301,7 +2320,8 @@
         "/markets-stocks/why-tech-stocks-fell-2026/",
         "/markets-stocks/yahoo-finance-stock-research/",
         "/markets-stocks/zacks-stock-screener/",
-        "/markets-stocks/10-k-vs-10-q/"
+        "/markets-stocks/10-k-vs-10-q/",
+        "/markets-stocks/stop-loss-vs-stop-limit/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -3566,6 +3586,20 @@
         "/markets-stocks/best-stock-analysis-apps/",
         "/markets-stocks/how-to-calculate-earnings-per-share/",
         "/markets-stocks/stock-analysis-fundamentals/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S113",
+      "url_slug": "/markets-stocks/stop-loss-vs-stop-limit/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/bear-vs-bull-market/",
+        "/markets-stocks/position-size-calculator/",
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/technical-analysis-for-stocks/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
