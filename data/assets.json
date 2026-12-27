@@ -3968,5 +3968,25 @@
     "rights_status": "approved",
     "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
     "alt_guidance": "Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price"
+  },
+  {
+    "path": "/assets/images/posts/market-order-vs-limit-order/bid-ask-order-diagram-1600.jpg",
+    "title": "Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price",
+    "use": "Featured image for market-order-vs-limit-order",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
+    "alt_guidance": "Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price"
+  },
+  {
+    "path": "/assets/images/posts/market-order-vs-limit-order/bid-ask-order-diagram-800.jpg",
+    "title": "Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price",
+    "use": "Featured image for market-order-vs-limit-order",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
+    "alt_guidance": "Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price"
   }
 ]
