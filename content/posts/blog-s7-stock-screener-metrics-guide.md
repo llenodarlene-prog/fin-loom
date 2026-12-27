@@ -10,7 +10,7 @@ tracker_id: Blog:S7
 primary_keyword: stock screener
 secondary_keywords: 
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/best-stock-screeners-compared/; /markets-stocks/stock-analysis-fundamentals/
+approved_internal_links: /markets-stocks/best-stock-screeners-compared/; /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stop-loss-vs-stop-limit/
 research_record: content/research/blog-s7.json
 image: /assets/images/posts/stock-screener-metrics-guide/market-monitors-desk-1600.jpg
 image_alt: A desk with four market monitors in an office overlooking a city and river
@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Leverage is used in its technical financial sense: debt relative to equity or earnings, and operating leverage.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-27
 ---
 
 # Stock Screener Explained: Which Metrics Help Narrow the Market
@@ -86,7 +86,7 @@ A small-cap screen can be appropriate for investors deliberately looking for les
 
 A stock can look attractive on fundamentals but be difficult to trade. Average daily volume provides one basic liquidity signal.
 
-Thinly traded stocks may have wider spreads, greater slippage, sharp price moves from modest orders, and difficulty exiting during stress. Volume should therefore be considered before the investor spends hours researching the company.
+Thinly traded stocks may have wider spreads, greater slippage, sharp price moves from modest orders, and difficulty exiting during stress. That exit risk also affects automatic orders, as the guide to [stop loss vs stop limit](/markets-stocks/stop-loss-vs-stop-limit/) orders explains. Volume should therefore be considered before the investor spends hours researching the company.
 
 For a small retail position, the threshold may be modest. For a larger portfolio, liquidity constraints count much earlier.
 
