@@ -10,7 +10,7 @@ tracker_id: Blog:S26
 primary_keyword: yahoo finance stock research
 secondary_keywords: yahoo stock research; yahoo finance premium; yahoo finance stock screener; is yahoo finance premium worth it
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/best-stock-analysis-apps/; /markets-stocks/stock-analysis-fundamentals/
+approved_internal_links: /markets-stocks/best-stock-analysis-apps/; /markets-stocks/market-order-vs-limit-order/; /markets-stocks/stock-analysis-fundamentals/
 research_record: content/research/blog-s26.json
 image: /assets/images/posts/yahoo-finance-stock-research/laptop-market-dashboard-globe-1600.jpg
 image_alt: A laptop showing market charts and a world map dashboard on a marble desk beside a globe, notebook, and coffee cup
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-18
-modified: 2026-10-18
+modified: 2026-12-27
 ---
 
 # Yahoo Finance Stock Research: What the Free Tools Cover and When Premium Adds Value
@@ -54,7 +54,7 @@ A saved screen turns a one-time search into a repeatable routine. An investor ca
 
 ## Company Pages Connect Price With Fundamentals and News
 
-Yahoo's quote page help article lists the main tabs on each quote page. They include Summary, Chart, Statistics, Historical Data, Profile, Financials, Analysis, Options, and Holders.
+Yahoo's quote page help article lists the main tabs on each quote page. They include Summary, Chart, Statistics, Historical Data, Profile, Financials, Analysis, Options, and Holders. A quote shows recent prices, but the price you pay when you trade can differ, as the comparison of a [market order vs limit order](/markets-stocks/market-order-vs-limit-order/) explains.
 
 That integration is the core of Yahoo Finance stock research. Analysis often moves back and forth between price and fundamentals, and Yahoo keeps both one click apart.
 
