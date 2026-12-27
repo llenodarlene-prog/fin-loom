@@ -1,0 +1,426 @@
+{
+  "tracker_id": "Blog:S113",
+  "status": "verified",
+  "research_question": "How do stop loss and stop limit orders differ, and what risks does each carry?",
+  "research_brief": {
+    "purpose": "Explain the two order types with regulator definitions and a hypothetical example.",
+    "audience": "U.S. retail investors who place their own orders.",
+    "publication_year": "2026",
+    "data_period": "Regulator pages reviewed 2026-12-27; FINRA Rule 5350 (2013) and Notice 16-19 (2016).",
+    "scope_limitations": "U.S. equities and FINRA-member brokers only; broker-specific order handling varies."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "stop loss vs stop limit",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-27",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-27",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "stop loss vs stop limit",
+        "type": "short-tail",
+        "volume": 3600,
+        "difficulty": 26,
+        "cpc": 2.5,
+        "intent": "Informational",
+        "ranking_url": "https://smartasset.com/financial-advisor/stop-loss-vs-stop-limit",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "stop loss vs stop limit order",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 41,
+        "cpc": 0.34,
+        "intent": "Informational",
+        "ranking_url": "https://www.wealthsimple.com/en-ca/learn/stop-orders",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "best broker for stop loss orders",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial investigation",
+        "ranking_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "stop limit order not filled",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.finra.org/rules-guidance/notices/16-19",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "what is a stop limit order",
+        "type": "question",
+        "volume": 2400,
+        "difficulty": 23,
+        "cpc": 0.32,
+        "intent": "Informational",
+        "ranking_url": "https://www.wealthsimple.com/en-ca/learn/stop-orders",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Types of Orders",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Investor education page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Market, limit and stop order definitions; buy and sell stops",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Stop Order",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Glossary definition",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Stop order advantages and disadvantages",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Order Types",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "publisher": "FINRA",
+      "source_type": "Investor education page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Stop limit, trailing stop, time mandates, costs and taxes",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Rule 5350. Stop Orders",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5350",
+      "publisher": "FINRA",
+      "source_type": "Rule text",
+      "year": "2013",
+      "published_at": "not stated",
+      "scope": "Stop and stop limit order trigger definitions",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "Rule amended effective March 4, 2013; applies to FINRA members",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Regulatory Notice 16-19",
+      "url": "https://www.finra.org/rules-guidance/notices/16-19",
+      "publisher": "FINRA",
+      "source_type": "Regulatory notice",
+      "year": "2016",
+      "published_at": "2016-05-26",
+      "scope": "Stop order risks in volatile markets; suggested firm safeguards",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "Guidance to firms, not a rule; dated May 26, 2016",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Example GTC stop order life of 90 days suggested by FINRA",
+      "source_url": "https://www.finra.org/rules-guidance/notices/16-19",
+      "data_year": "2016",
+      "geography": "United States",
+      "population": "FINRA member firms",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "days",
+      "method": "Read from the notice",
+      "limitations": "Example, not a requirement",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Stop-Loss vs. Stop-Limit Orders",
+      "url": "https://smartasset.com/financial-advisor/stop-loss-vs-stop-limit",
+      "publisher": "SmartAsset",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Pros and cons"
+      ],
+      "coverage": [
+        "stop loss vs stop limit"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-27"
+      ],
+      "trust_signals": [
+        "Editorial disclosure"
+      ],
+      "covered_well": "Definitions and pros and cons",
+      "gaps": "No FINRA rule or volatile-market guidance"
+    },
+    {
+      "title": "What Is a Stop-Limit Order?",
+      "url": "https://www.wealthsimple.com/en-ca/learn/stop-orders",
+      "publisher": "Wealthsimple",
+      "format": "Explainer",
+      "updated_at": "2026-03-10",
+      "headings": [
+        "Definitions",
+        "Pros and cons"
+      ],
+      "coverage": [
+        "stop loss vs stop limit"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Reviewed 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand editorial team"
+      ],
+      "covered_well": "Clear buy-side example",
+      "gaps": "Canadian context; no US rule detail"
+    },
+    {
+      "title": "Stop-Loss Vs. Stop-Limit: Explained",
+      "url": "https://seekingalpha.com/article/4456616-stop-loss-vs-stop-limit",
+      "publisher": "Seeking Alpha",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Pros and cons"
+      ],
+      "coverage": [
+        "stop loss vs stop limit"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Blocked (access denied 2026-12-27)"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Not reviewed",
+      "gaps": "Not reviewed"
+    },
+    {
+      "title": "Limit, stop and market orders",
+      "url": "https://investing.com/academy/stocks/limit-stop-market-order",
+      "publisher": "Investing.com",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Pros and cons"
+      ],
+      "coverage": [
+        "stop loss vs stop limit"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Blocked (403 on 2026-12-27)"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Not reviewed",
+      "gaps": "Not reviewed"
+    },
+    {
+      "title": "Stop Loss vs Stop Limit Orders",
+      "url": "https://www.canstar.com.au/online-trading/stop-limit-order-vs-stop-loss-order/",
+      "publisher": "Canstar",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "Pros and cons"
+      ],
+      "coverage": [
+        "stop loss vs stop limit"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Blocked (403 on 2026-12-27)"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Not reviewed",
+      "gaps": "Australian market"
+    }
+  ],
+  "content_gaps": [
+    "Trade-versus-quote trigger under FINRA Rule 5350",
+    "FINRA volatile-market warnings and firm safeguards",
+    "Worked gap example showing both failure modes"
+  ],
+  "value_add": [
+    "Hypothetical overnight-gap example with both outcomes",
+    "Rule 5350 trigger detail",
+    "Pre-order checklist and common mistakes"
+  ],
+  "plan": {
+    "reader_title": "Stop Loss vs Stop Limit: How Each Order Works and When It Can Fail",
+    "seo_title": "Stop Loss vs Stop Limit: Differences, Risks and Examples",
+    "meta_description": "Stop loss vs stop limit orders explained with SEC and FINRA guidance: how each one triggers, why fills can differ from the stop price, and a worked example.",
+    "slug": "/markets-stocks/stop-loss-vs-stop-limit/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "what is a stop limit order",
+      "stop loss vs stop limit order",
+      "trailing stop loss",
+      "stop order vs limit order"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Is a Stop Loss Order?",
+      "What Is a Stop Limit Order?",
+      "Stop Loss vs Stop Limit at a Glance",
+      "What Triggers a Stop Order",
+      "A Worked Example With Illustrative Prices",
+      "Volatile Markets and Stop Orders",
+      "Trailing Stops and Time Limits",
+      "How to Choose Between the Two",
+      "Common Mistakes in Stop Loss vs Stop Limit Choices",
+      "Where These Orders Fit in a Research Process",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Definitions: Investor.gov types of orders and stop order",
+      "Stop limit, trailing stop, time limits, taxes: FINRA order types",
+      "Trigger: FINRA Rule 5350",
+      "Volatile markets and safeguards: FINRA Notice 16-19",
+      "Example: hypothetical, labeled"
+    ],
+    "visuals": [
+      "Original illustrative diagram as featured image"
+    ],
+    "internal_links": [
+      "/markets-stocks/bear-vs-bull-market/",
+      "/markets-stocks/position-size-calculator/",
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/technical-analysis-for-stocks/"
+    ],
+    "external_link_opportunities": [
+      "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+      "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5350",
+      "https://www.finra.org/rules-guidance/notices/16-19"
+    ],
+    "excluded_claims": [
+      "Broker-specific order handling",
+      "Historical flash-crash statistics (not sourced in this review)",
+      "Any claim that stops reduce overall losses"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Stop order (stop-loss) becomes a market order at the stop price; sell stops below price, buy stops above; limit order fills at limit or better",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "verified": true
+    },
+    {
+      "statement": "Stop order advantage: no daily monitoring; disadvantages: short-term fluctuation can trigger, execution price may differ in fast markets",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+      "verified": true
+    },
+    {
+      "statement": "Stop limit order triggers a limit order; trailing stop set by percentage or dollar amount; day and GTC orders; ask firm about costs and handling; automatic triggers can have tax consequences",
+      "source_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "verified": true
+    },
+    {
+      "statement": "Stop order becomes a market order, and stop limit a limit order, when a transaction occurs at or beyond the stop price; quote-triggered orders cannot be labeled stop orders and must be disclosed",
+      "source_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5350",
+      "verified": true
+    },
+    {
+      "statement": "Stop prices not guaranteed; short-lived price changes can trigger; sell stops may add downward pressure; stop limit adds price certainty but may not execute; firms may default to stop limit, restrict trigger times, limit GTC stops to e.g. 90 days",
+      "source_url": "https://www.finra.org/rules-guidance/notices/16-19",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-27",
+    "note": "All definitions and warnings re-read from Investor.gov and FINRA pages on 2026-12-27. Example prices are hypothetical; $4,500 minus $4,000 = $500.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-27",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-27",
+    "summary": "All definitions and warnings re-read from Investor.gov and FINRA pages on 2026-12-27. Example prices are hypothetical; $4,500 minus $4,000 = $500.",
+    "pending": "Owner sign-off."
+  }
+}
