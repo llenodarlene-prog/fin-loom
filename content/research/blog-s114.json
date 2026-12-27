@@ -1,0 +1,447 @@
+{
+  "tracker_id": "Blog:S114",
+  "status": "verified",
+  "research_question": "How do market and limit orders differ, and when does each carry more risk?",
+  "research_brief": {
+    "purpose": "Explain the two basic order types with regulator definitions and a hypothetical bid-ask example.",
+    "audience": "U.S. retail investors placing their own trades.",
+    "publication_year": "2026",
+    "data_period": "Regulator pages reviewed 2026-12-27.",
+    "scope_limitations": "U.S. equities; broker handling and fees vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "market order vs limit order",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-27",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-27",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "market order vs limit order",
+        "type": "short-tail",
+        "volume": 4400,
+        "difficulty": 57,
+        "cpc": 1.49,
+        "intent": "Informational",
+        "ranking_url": "https://www.nerdwallet.com/article/investing/market-order-vs-limit-order",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "market order vs limit order which is better",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 6,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://bankrate.com/investing/limit-order-vs-market-order",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "best broker for stop loss orders",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial investigation",
+        "ranking_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "limit order not filled",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      },
+      {
+        "keyword": "what is a limit order",
+        "type": "question",
+        "volume": 5400,
+        "difficulty": 35,
+        "cpc": 3.14,
+        "intent": "Informational",
+        "ranking_url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+        "retrieved_at": "2026-12-27",
+        "tool": "Ubersuggest (volume, difficulty, CPC); ranking URL from a web search on 2026-12-27"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Types of Orders",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Investor education page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Market and limit order definitions, $10 limit example",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Market Order",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-order",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Glossary definition",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Market order advantages and disadvantages",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Bid Price",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bid-price",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Glossary definition",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Bid, ask and spread",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Liquidity (or Marketability)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Glossary definition",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Stock liquidity and low-liquidity risk",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Executing an Order",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Investor education page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Order routing, PFOF, internalization, best execution, no set execution time",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    },
+    {
+      "title": "Order Types",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "publisher": "FINRA",
+      "source_type": "Investor education page",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Default market order, 9:30-4 ET, after-hours risk, limit order non-execution, execution costs, priority, time mandates",
+      "method": "Read in full on 2026-12-27",
+      "limitations": "General investor education",
+      "accessed_at": "2026-12-27",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Regular trading hours 9:30 a.m. to 4 p.m. Eastern Time",
+      "source_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "U.S. equity markets",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "time",
+      "method": "Read from FINRA page",
+      "limitations": "General guidance",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Market Order vs. Limit Order: When to Use Which",
+      "url": "https://www.nerdwallet.com/article/investing/market-order-vs-limit-order",
+      "publisher": "NerdWallet",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "When to use each"
+      ],
+      "coverage": [
+        "market order vs limit order"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Mapped from search result summary 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Definitions and speed versus price tradeoff",
+      "gaps": "No order routing or best-execution detail; no after-hours guidance from FINRA"
+    },
+    {
+      "title": "Limit order vs market order",
+      "url": "https://bankrate.com/investing/limit-order-vs-market-order",
+      "publisher": "Bankrate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "When to use each"
+      ],
+      "coverage": [
+        "market order vs limit order"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Mapped from search result summary 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Definitions and speed versus price tradeoff",
+      "gaps": "No order routing or best-execution detail; no after-hours guidance from FINRA"
+    },
+    {
+      "title": "Limit order vs market order",
+      "url": "https://www.wealthsimple.com/en-ca/learn/limit-order-vs-market-order",
+      "publisher": "Wealthsimple",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "When to use each"
+      ],
+      "coverage": [
+        "market order vs limit order"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Mapped from search result summary 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Definitions and speed versus price tradeoff",
+      "gaps": "No order routing or best-execution detail; no after-hours guidance from FINRA"
+    },
+    {
+      "title": "Market order vs limit order",
+      "url": "https://www.ig.com/uk/learn/trading/market-order-vs-limit-order--what-are-they-and-what-are-their-di-230508",
+      "publisher": "IG",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "When to use each"
+      ],
+      "coverage": [
+        "market order vs limit order"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Mapped from search result summary 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Definitions and speed versus price tradeoff",
+      "gaps": "No order routing or best-execution detail; no after-hours guidance from FINRA"
+    },
+    {
+      "title": "Market order vs limit order: which should investors use",
+      "url": "https://www.questrade.com/learning/options-active-trading/market-order-vs-limit-order-which-should-investors-use",
+      "publisher": "Questrade",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Definitions",
+        "When to use each"
+      ],
+      "coverage": [
+        "market order vs limit order"
+      ],
+      "sources": [
+        "Not cited inline"
+      ],
+      "data_assets": [
+        "None"
+      ],
+      "link_patterns": [
+        "Mapped from search result summary 2026-12-27"
+      ],
+      "trust_signals": [
+        "Brand only"
+      ],
+      "covered_well": "Definitions and speed versus price tradeoff",
+      "gaps": "No order routing or best-execution detail; no after-hours guidance from FINRA"
+    }
+  ],
+  "content_gaps": [
+    "How brokers route orders and the best-execution duty",
+    "After-hours risk from FINRA",
+    "Spread cost shown in dollars"
+  ],
+  "value_add": [
+    "Hypothetical bid-ask example in dollars",
+    "Routing and best-execution section",
+    "Regular-investor scenarios"
+  ],
+  "plan": {
+    "reader_title": "Market Order vs Limit Order: Speed, Price and What Can Go Wrong",
+    "seo_title": "Market Order vs Limit Order: Differences and When to Use",
+    "meta_description": "Market order vs limit order explained with SEC and FINRA guidance: how each fills, why prices can differ from the quote, and an illustrative bid-ask example.",
+    "slug": "/markets-stocks/market-order-vs-limit-order/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "what is a limit order",
+      "what is a market order",
+      "limit order not filled",
+      "bid ask spread"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Is a Market Order?",
+      "What Is a Limit Order?",
+      "Market Order vs Limit Order at a Glance",
+      "The Bid-Ask Spread and Why It Counts",
+      "A Worked Example With Illustrative Prices",
+      "How Brokers Execute Your Order",
+      "Orders Outside Regular Trading Hours",
+      "Common Mistakes With Market and Limit Orders",
+      "How to Choose Between the Two",
+      "Market Order vs Limit Order for Regular Investing",
+      "Where Order Types Fit in a Research Process",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Definitions: Investor.gov types of orders, market order",
+      "Spread: Investor.gov bid price",
+      "Liquidity: Investor.gov",
+      "Routing: Investor.gov executing an order",
+      "Defaults, hours, priority, time mandates: FINRA order types",
+      "Example: hypothetical, labeled"
+    ],
+    "visuals": [
+      "Original illustrative bid-ask diagram as featured image"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/stop-loss-vs-stop-limit/",
+      "/markets-stocks/stock-screener-metrics-guide/",
+      "/markets-stocks/stock-profit-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-order",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/bid-price",
+      "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability",
+      "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order",
+      "https://www.finra.org/investors/investing/investment-products/stocks/order-types"
+    ],
+    "excluded_claims": [
+      "Payment for order flow economics beyond Investor.gov description",
+      "Broker-specific defaults for recurring purchases",
+      "Any claim about average spreads"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Market order executes immediately, guarantees execution not price, near bid/ask; last trade not necessarily fill price; limit order fills at limit or better",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+      "verified": true
+    },
+    {
+      "statement": "Market order almost always executed with willing buyers and sellers; price may differ from expected",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-order",
+      "verified": true
+    },
+    {
+      "statement": "Bid highest buyer price, ask lowest seller price, difference is the spread",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bid-price",
+      "verified": true
+    },
+    {
+      "statement": "Liquidity: speed of trading without moving price; low-liquidity stocks may be hard to sell",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability",
+      "verified": true
+    },
+    {
+      "statement": "Broker routes to exchanges, market makers, ECNs or internalizes; payment for order flow; best execution duty; price improvement not guaranteed; no set execution time",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order",
+      "verified": true
+    },
+    {
+      "statement": "Brokers default to market orders; regular hours 9:30-4 ET; after-hours news risk; limit may not execute; may cost more; market orders highest priority; day and GTC orders; ask firm about order types and costs",
+      "source_url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-27",
+    "note": "All definitions re-read from Investor.gov and FINRA on 2026-12-27. Example prices hypothetical: 100 x $25.05 = $2,505; 100 x $25.00 = $2,500; 100 x $26 = $2,600.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-27",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-27",
+    "summary": "All definitions re-read from Investor.gov and FINRA on 2026-12-27. Example prices hypothetical: 100 x $25.05 = $2,505; 100 x $25.00 = $2,500; 100 x $26 = $2,600.",
+    "pending": "Owner sign-off."
+  }
+}
