@@ -59,3 +59,15 @@ BLS did not collect or publish an October 2025 CPI because of the 2025 lapse in 
 ### Is the Result the Price of a Specific Item?
 
 No. It shows equivalent overall buying power. Individual prices, such as rent, gasoline, or tuition, can change much faster or slower than the index.
+
+### How Much Is $100 From 2015 Worth Today?
+
+Using annual-average CPI-U, $100 in 2015 had the buying power of about $135.83 in 2025 (index 237.017 to 321.943). Choose any month or year in the calculator for other comparisons.
+
+### What Was Average Inflation Over the Last 10 Years?
+
+From the 2015 to the 2025 annual average, the CPI-U rose 35.8%, about 3.1% a year compounded. The [inflation rate by year](/money-banking/inflation-rate-by-year/) page lists each year.
+
+### Can I Compare Two Specific Months?
+
+Yes. Pick a start month and an end month, and the calculator uses those monthly CPI-U index values instead of annual averages, which helps for recent prices.

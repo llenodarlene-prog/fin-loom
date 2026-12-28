@@ -56,3 +56,15 @@ The investment rate divides interest by the lower price you pay and uses a 365-d
 ### What Is the Minimum Treasury Bill Purchase?
 
 TreasuryDirect lists a $100 minimum, and bills are sold in $100 increments. You receive the full face value when the bill matures.
+
+### What Is the Price of a T-Bill?
+
+Price = face value x (1 - discount rate x days / 360). A $1,000 bill with 182 days to maturity at a 4% discount rate costs about $979.78, a Fin Loom calculation.
+
+### How Much Do T-Bills Pay?
+
+You earn the gap between the price and face value. In the example above, $20.22 on $979.78 works out to an investment rate of about 4.14% a year.
+
+### Is the Investment Rate the Same as APY?
+
+Not exactly. The investment rate is a bond-equivalent yield on a 365-day basis, which is why it runs higher than the discount rate. Compare it with other yields with that in mind.

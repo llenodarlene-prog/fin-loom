@@ -53,3 +53,15 @@ The IRS set the 2026 employee contribution limit at $24,500. Employees aged 50 a
 ### Do Employer Matches Count Toward My Limit?
 
 No. Employer matches do not count toward your $24,500 employee limit, but they do count toward the overall limit on total contributions, which is $72,000 in 2026.
+
+### Is There a Limit on How Much My Employer Can Match?
+
+Your plan sets the match formula, but the [IRS caps](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) combined employee and employer contributions at $72,000 for 2026, not counting catch-up contributions.
+
+### Does the Employer Match Reduce My $24,500 Limit?
+
+No. The [IRS elective deferral limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) of $24,500 for 2026 applies to your own contributions. Employer matching counts only toward the separate combined limit.
+
+### Do Catch-Up Contributions Get Matched?
+
+It depends on the plan. Some plans match catch-up contributions and others do not, so check your summary plan description or ask the plan administrator.
