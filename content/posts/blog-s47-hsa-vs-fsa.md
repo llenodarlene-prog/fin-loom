@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-12
-modified: 2026-11-12
+modified: 2026-12-28
 ---
 
 # HSA vs FSA in 2026: Ownership, Eligibility, Rollover, and Tax Rules
@@ -197,6 +197,10 @@ No. HSA money stays with you. New contributions still require eligibility, and f
 ### Is HSA vs FSA a Choice I Make Every Year?
 
 Usually yes. FSA elections are made each plan year during enrollment, and HSA eligibility depends on your health plan each month, so review both options every open enrollment period.
+
+### Does an FSA or HSA Roll Over?
+
+HSA money stays yours and rolls over every year. An FSA may let up to $680 of unused 2026 money carry over, or offer a grace period, but not both.
 
 ## Resources
 

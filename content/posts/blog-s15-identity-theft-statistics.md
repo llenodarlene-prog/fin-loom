@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-12-14
+modified: 2026-12-28
 ---
 
 # Identity Theft Statistics and Fraud Losses: What FTC Consumer Sentinel Data Shows
@@ -391,6 +391,10 @@ The FTC says Consumer Sentinel took in nearly 1.4 million identity theft reports
 ### What Should I Do If My Identity Is Stolen?
 
 Contact the affected institutions, secure your accounts, review your credit reports, and consider a credit freeze. Then use IdentityTheft.gov to build a step-by-step recovery plan.
+
+### How Many Identity Theft Reports Are There Each Year?
+
+The FTC says Consumer Sentinel received nearly 1.4 million identity theft reports in 2025, out of more than 6.2 million total reports. Reports are not the same as all cases.
 
 ## Resources
 

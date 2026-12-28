@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-22
-modified: 2026-11-22
+modified: 2026-12-28
 ---
 
 # Average Credit Card Debt in America: Balances and Financial Strain in 2026
@@ -235,6 +235,10 @@ In the Fed's 2025 survey, 45% of card owners said they carried a balance at leas
 ### What Is the Average Credit Card Interest Rate?
 
 Federal Reserve data on FRED show 22.36% in August 2026 for commercial bank accounts assessed interest. The average across all accounts was 21.19%.
+
+### What Percentage of Americans Carry Credit Card Debt?
+
+The Fed's survey found 82% of adults had a credit card in 2025, and 45% of card owners carried a balance at least once in the prior 12 months.
 
 ## Resources
 

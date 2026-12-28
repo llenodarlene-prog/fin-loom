@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-25
-modified: 2026-11-25
+modified: 2026-12-28
 ---
 
 # Wash Sale Rule Explained: The 30-Day Window, Cost Basis, and IRA Traps
@@ -218,6 +218,10 @@ Yes. IRS Publication 550 says that if you sell stock at a loss and your spouse b
 ### Will My Broker Catch Every Wash Sale?
 
 No. Form 1099-B shows wash sales only for covered securities with the same CUSIP bought in the same account. You still cannot deduct an unreported wash sale loss.
+
+### What Is the IRS 30-Day Wash Sale Rule?
+
+Buying the same or a substantially identical security within 30 days before or after a loss sale disallows the loss for now. It is added to the new shares' basis.
 
 ## Resources
 

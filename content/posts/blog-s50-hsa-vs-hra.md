@@ -21,7 +21,7 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2026-11-13
 publish_time: 15:00
-modified: 2026-11-13
+modified: 2026-12-28
 ---
 
 # HSA vs HRA in 2026: Who Owns the Money and Which Benefits Can You Combine?
@@ -206,6 +206,10 @@ No. An HRA is an employer-funded reimbursement allowance, not an account you own
 ### Is the 2026 HRA Limit $2,200?
 
 Only for excepted benefit HRAs, for plan years beginning in 2026. Most other HRAs have no general federal limit on employer contributions, so that figure does not apply.
+
+### Can You Have an HRA and an HSA at the Same Time?
+
+Only with certain HRA designs. A limited-purpose HRA or a post-deductible HRA can work alongside an HSA, while a general-purpose HRA usually blocks HSA contributions.
 
 ## Resources
 

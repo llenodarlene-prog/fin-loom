@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-01
-modified: 2026-12-01
+modified: 2026-12-28
 ---
 
 # QQQ vs QQQM: Fees, Trading and the Cost of Holding Nasdaq-100 ETFs
@@ -186,6 +186,10 @@ No. A lower fee removes one small drag on returns, but both funds can fall in va
 ### Can I Hold Both QQQ and QQQM?
 
 You can, but it adds no diversification because both track the same index. Some investors hold both for practical reasons, such as using different accounts.
+
+### What Is the Expense Ratio of QQQ?
+
+Invesco lists a 0.18% total expense ratio for QQQ and 0.15% for QQQM. On a $10,000 balance, that is about $18 a year versus $15, before market changes.
 
 ## Resources
 

@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-23
-modified: 2026-11-23
+modified: 2026-12-28
 ---
 
 # Net Worth by Age: Median and Average Wealth in America in 2025
@@ -252,6 +252,10 @@ Yes. Net worth counts the home's value minus the mortgage, along with financial 
 ### How Often Is the Survey of Consumer Finances Updated?
 
 The Federal Reserve runs the survey every three years. The 2025 results were released October 9, 2026, following the 2022 survey.
+
+### What Is the Median Net Worth of Americans?
+
+The Federal Reserve's 2025 Survey of Consumer Finances puts median family net worth at $215,900, up about 2% from $211,100 in 2022. The mean was $1,241,500.
 
 ## Resources
 
