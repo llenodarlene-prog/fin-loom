@@ -225,7 +225,10 @@ for (const page of parsed) {
   if (excludedDraftRoutes.size) renderedBody = renderedBody.replace(/<a href="(\/[^"#?]*)(?:[#?][^"]*)?"[^>]*>([\s\S]*?)<\/a>/g, (link, href, text) => excludedDraftRoutes.has(href) ? `<span class="pending-link">${text}</span>` : link);
   const title = metadata.seo_title || metadata.title;
   // An approved SEO title that already names the brand is used as written, without a repeated suffix.
-  const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+  // Add the brand suffix only when the full title still fits in 60 characters, so search
+  // results do not truncate the descriptive part (Ubersuggest audit, 2026-12-28).
+  const branded = `${title} | ${site.name}`;
+  const fullTitle = title.includes(site.name) || branded.length > 60 ? title : branded;
   const html = replace(base, {
     LANG: site.locale || 'en-US', TITLE: escapeHtml(fullTitle), DESCRIPTION: escapeHtml(metadata.description), ROBOTS: metadata.noindex === true ? 'noindex,nofollow' : robots,
     CANONICAL: url, ICON_LINKS: iconLinks, STYLE_VERSION: styleVersion, SCRIPT_VERSION: scriptVersion, OG_TYPE: article ? 'article' : 'website', SCHEMA: JSON.stringify(schema).replaceAll('<', '\\u003c'), FONT_LINKS: fontLinks,

@@ -61,3 +61,15 @@ No. Enter only principal and interest. Escrow amounts for property taxes and ins
 ### Is a One-Time Payment Worth Modeling?
 
 It can be. A lump sum, such as a bonus, lowers the balance immediately. The calculator lets you choose the month it is applied to see its effect.
+
+### Will My Lender Charge a Fee for Paying Extra?
+
+Usually not for small extra payments. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/) prepayment penalties normally apply to paying off the whole loan early, not to extra principal paid in small amounts, but it suggests checking with your lender.
+
+### Can Paying Down the Loan Remove PMI Sooner?
+
+Yes. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/) you can ask to cancel PMI ahead of schedule if extra payments bring the balance to 80% of the home's original value, which lowers your monthly cost.
+
+### Do Extra Payments Lower My Escrow Payment?
+
+No. Extra principal reduces the loan balance, but the [CFPB notes](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) that escrow covers property taxes and insurance, which change with those bills rather than with your loan balance.

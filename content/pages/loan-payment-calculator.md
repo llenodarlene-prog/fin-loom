@@ -46,3 +46,15 @@ No. A longer term lowers each payment but usually raises total interest, because
 ### Does This Include Fees or Insurance?
 
 No. The payment covers principal and interest only. Fees, insurance and taxes are not included, and fees can make the APR higher than the interest rate.
+
+### Why Is the APR Higher Than My Interest Rate?
+
+The [CFPB explains](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/) that an APR adds points, fees and other charges to the interest rate, so it is a broader measure of borrowing cost. This calculator uses the interest rate.
+
+### What Costs Besides the Payment Should I Compare?
+
+For a car loan, the [CFPB lists](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) the interest rate and APR, taxes and fees, optional add-ons, insurance and maintenance as factors in the overall cost of borrowing.
+
+### Can I Pay a Loan Off Early?
+
+Often, but some loans charge a fee. For mortgages, the [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/) a prepayment penalty usually applies only to paying off the whole balance within a few years.

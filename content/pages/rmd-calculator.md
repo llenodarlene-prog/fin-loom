@@ -52,3 +52,15 @@ The IRS says you generally must start taking withdrawals from IRAs and retiremen
 ### What Is the Distribution Period at Age 75?
 
 The IRS Uniform Lifetime Table lists 24.6 for age 75. A $400,000 balance would give an RMD of about $16,260 that year.
+
+### When Is My First RMD Due?
+
+The [IRS says](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) your first RMD from an IRA is due by April 1 of the year after you turn 73. Later RMDs are due by December 31 each year.
+
+### Can I Delay RMDs While Still Working?
+
+For a 401(k) or similar plan, the [IRS allows](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) RMDs to start by April 1 after the later of turning 73 or retiring, if the plan permits. IRA owners cannot delay this way.
+
+### Are RMDs Taxable?
+
+Generally yes. The [IRS says](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) withdrawals are included in taxable income, except any part taxed before or received tax-free, such as qualified Roth distributions.

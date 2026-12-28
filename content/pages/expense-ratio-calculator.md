@@ -1,6 +1,6 @@
 ---
 title: Expense Ratio Calculator
-seo_title: Expense Ratio Calculator: Compare Fund, Platform and Advisory Fees
+seo_title: Expense Ratio Calculator: Fund, Platform and Advisory Fees
 description: Free expense ratio calculator. Compare two fee structures, including fund, platform and advisory fees, and see total fees and the gap in ending balance.
 slug: /investing/expense-ratio-calculator/
 type: page

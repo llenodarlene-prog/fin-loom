@@ -1,6 +1,6 @@
 ---
 title: Business Valuation Calculator
-seo_title: Business Valuation Calculator: Multiple and Capitalized Earnings
+seo_title: Business Valuation Calculator: Multiples and Earnings
 description: Free business valuation calculator. Estimate what a business is worth using an earnings multiple and capitalized earnings, then adjust for cash and debt.
 slug: /fintech/business-valuation-calculator/
 type: page

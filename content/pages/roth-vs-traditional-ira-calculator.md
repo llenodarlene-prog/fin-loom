@@ -53,3 +53,15 @@ The IRS set it at $7,500 for 2026, plus a $1,100 catch-up for people aged 50 and
 ### Why Does the Roth Invest Less Each Year?
 
 The comparison starts from the same pre-tax earnings. A Roth contribution is made after tax, so less of each pre-tax dollar goes into the account than with a traditional IRA.
+
+### Is There an Extra IRA Contribution for People 50 and Older?
+
+Yes. The [IRS limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) for 2026 is $7,500, or $8,600 if you are 50 or older, across all your traditional and Roth IRAs combined.
+
+### Do Roth IRAs Have Required Minimum Distributions?
+
+Not for the original owner. The [IRS RMD rules](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) cover traditional IRAs and workplace plans, and qualified Roth distributions are received tax-free.
+
+### What If I Withdraw IRA Money Before 59 1/2?
+
+The [IRS says](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions) early withdrawals generally owe an additional 10% tax unless an exception applies, such as up to $5,000 per child for a qualified birth or adoption.

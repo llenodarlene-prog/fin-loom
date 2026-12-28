@@ -57,3 +57,15 @@ It generally applies to distributions taken before age 59½, unless an exception
 ### Why Was 20% Withheld From My Withdrawal?
 
 Plans generally must withhold 20% of a taxable eligible rollover distribution paid to you. It is a prepayment toward your tax, not the final amount owed.
+
+### Which Exceptions Avoid the 10% Additional Tax?
+
+The [IRS lists](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions) several, including qualified birth or adoption expenses up to $5,000 per child. Exceptions not shown on Form 1099-R are claimed on Form 5329.
+
+### Can I Borrow Instead of Withdrawing?
+
+Some plans allow loans. The [IRS sets](https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans) the maximum at the greater of $10,000 or 50% of your vested balance, capped at $50,000, repaid within 5 years.
+
+### Do Withdrawals Have to Start at a Certain Age?
+
+Yes, eventually. The [IRS generally requires](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds) minimum distributions starting at age 73, with the first due by April 1 of the following year.

@@ -46,3 +46,15 @@ Only if you choose a longer term. Keeping the same number of payments shows the 
 ### Are There Fees to Refinance a Car?
 
 There can be lender and title transfer fees, depending on the lender and state. Enter any fees you plan to roll into the new loan to include them.
+
+### What Should I Compare Besides the New Rate?
+
+Compare the APR, fees and any add-ons. The [CFPB lists](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) interest rate and APR, taxes and fees and optional add-ons as factors in the overall cost of an auto loan.
+
+### Can a Better Credit Score Help Me Refinance?
+
+It can. The [CFPB's guide](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) notes that your credit affects the rate you are offered, so an improved score since your original loan may qualify you for a lower rate.
+
+### Does Refinancing Remove the Need for Insurance?
+
+No. Lenders still require coverage, and the [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) counts insurance and maintenance among the ongoing costs of owning a car beyond the loan payment.

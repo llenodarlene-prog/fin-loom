@@ -1,6 +1,6 @@
 ---
 title: Social Security Benefits Tax Calculator
-seo_title: Social Security Benefits Tax Calculator: How Much Is Taxable?
+seo_title: Social Security Benefits Tax Calculator
 description: Free calculator to estimate how much of your Social Security benefits are taxable, using the IRS Publication 915 base amounts and 50% and 85% thresholds.
 slug: /money-banking/social-security-benefits-tax-calculator/
 type: page
@@ -46,3 +46,15 @@ $25,000 for single filers, heads of household and qualifying surviving spouses, 
 ### Can All of My Benefits Be Taxed?
 
 No. Under the IRS rules, no more than 85% of benefits are taxable, even at high incomes. The rest is not included in taxable income.
+
+### What Income Counts Toward the Base Amount?
+
+The [IRS says](https://www.irs.gov/taxtopics/tc423) your benefits are not taxable unless your modified adjusted gross income plus one half of your benefits exceeds the base amount for your filing status.
+
+### What Form Shows My Benefits?
+
+The [IRS says](https://www.irs.gov/taxtopics/tc423) you should receive Form SSA-1099 by early February for benefits paid in the prior year. It shows the total benefits paid and any repaid.
+
+### Do I Have to File If Social Security Is My Only Income?
+
+Maybe not. The [IRS notes](https://www.irs.gov/taxtopics/tc423) that if Social Security was your only income, your benefits may not be taxable and you may not need to file a return.

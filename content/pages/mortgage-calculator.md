@@ -46,3 +46,15 @@ It can. Many lenders collect property tax and insurance monthly in an escrow acc
 ### When Is PMI Required?
 
 PMI may be required on conventional loans with less than 20% down. Enter your lender's PMI rate, which the calculator applies until the down payment reaches 20%.
+
+### When Can PMI Be Removed?
+
+For many conventional loans you can ask to cancel PMI when the balance is scheduled to reach 80% of the home's original value, according to the [CFPB](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/). Servicers generally must end it automatically at 78% if you are current on payments.
+
+### Why Can My Monthly Payment Change on a Fixed-Rate Loan?
+
+Principal and interest stay fixed, but the [CFPB explains](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) that property taxes and insurance premiums can change each year, so an escrow payment, and with it the total monthly payment, can rise or fall.
+
+### Is the Interest Rate the Same as the APR?
+
+No. The [CFPB notes](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/) that the APR adds points, broker fees and other charges to the interest rate, so it is usually higher. This calculator uses the interest rate to work out the payment.

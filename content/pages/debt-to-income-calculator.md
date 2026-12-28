@@ -52,3 +52,15 @@ Gross. The CFPB describes gross monthly income as what you earn before taxes and
 ### Do Living Expenses Count Toward DTI?
 
 No. DTI counts debt payments such as mortgages, loans and card minimums. Groceries, utilities and similar living costs are not included.
+
+### What Is a Good Debt-to-Income Ratio?
+
+There is no single cutoff. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/) different loan products and lenders set different DTI limits, so ask each lender what it uses for the loan you want.
+
+### What Counts as Gross Monthly Income?
+
+According to the [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/), gross monthly income is generally what you earn before taxes and other deductions are taken out. Using take-home pay instead would overstate your ratio.
+
+### Can You Show a DTI Example?
+
+The [CFPB's example](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/): a $1,500 mortgage, a $100 auto loan and $400 of other debt total $2,000 a month. On $6,000 of gross monthly income, the DTI is 33%.

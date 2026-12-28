@@ -46,3 +46,15 @@ It can be, if the tax is financed with the vehicle. Enter your rate to include i
 ### Does a Bigger Down Payment Lower Interest?
 
 Yes. A larger down payment reduces the amount financed, which lowers both the monthly payment and the total interest paid over the loan.
+
+### What Can Lower the Total Cost of a Car Loan?
+
+The [CFPB lists](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) a larger down payment, a less expensive vehicle and fewer add-ons as ways to reduce monthly and overall loan costs.
+
+### What Costs Does a Car Payment Leave Out?
+
+Insurance and maintenance. The [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) counts them, along with taxes, fees and add-ons, among the costs to budget for beyond the loan payment itself.
+
+### Does My Credit Score Affect the Interest Rate?
+
+Yes. The [CFPB's auto loan guide](https://www.consumerfinance.gov/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-755/) asks how your credit will affect your rate as one of the first questions to answer, because the rate drives both the payment and the total interest.
