@@ -349,8 +349,8 @@
   "value_add": "Every annual rate recomputed from BLS data on FRED, the 2026 monthly 12-month path, the missing October 2025 note, worked method example, and purchasing-power illustrations.",
   "plan": {
     "reader_title": "U.S. Inflation Rate Year by Year: CPI Data From 2000 to 2026",
-    "seo_title": "Inflation Rate Year by Year: U.S. CPI History to 2026",
-    "meta_description": "The U.S. inflation rate year by year from 2000 to 2025, plus the September 2026 CPI reading, with BLS data and annual-average vs 12-month explained.",
+    "seo_title": "Inflation Rate Year by Year: Last 10 Years of U.S. CPI",
+    "meta_description": "Inflation rate year by year from BLS CPI data: 2.6% in 2025, a 35.8% price rise over the last 10 years (2015 to 2025), and the latest 2026 reading.",
     "slug": "/money-banking/inflation-rate-by-year/",
     "search_intent": "Informational",
     "secondary_keywords": [
@@ -361,10 +361,12 @@
     "outline": [
       "Key Takeaways",
       "U.S. Inflation Rate by Year, 2000 to 2025",
+      "Inflation Over the Last 10 Years",
       "What Is the Inflation Rate in 2026?",
       "Annual-Average Inflation vs 12-Month Inflation",
       "How BLS Calculates Annual-Average Inflation",
       "The 2021 and 2022 Inflation Surge",
+      "Inflation by Period Since 2000",
       "Deflation and Near-Zero Years",
       "Why Energy Can Move Headline Inflation So Quickly",
       "Which Inflation Measure Is Being Used?",
@@ -434,9 +436,16 @@
     "note": "Editorial QA SOP applied: direct answer in intro, title promise met with table, added value via 2026 monthly path and method, link test passed. Status PASS approved by the owner on 2026-10-26.",
     "notes": "Signed off by the site owner (Darlene Aberin) on 2026-10-26 after the AI QA layer, approving the QA changes and the keyword switches for S34 and S35."
   },
-  "verification_log": {
-    "checked_on": "2026-10-26",
-    "summary": "FRED CSV retrieved 2026-10-26; BLS pages block automated fetch (403), figures confirmed via release excerpts and FRED series; Ubersuggest US data and SERP retrieved 2026-10-26; five competitor pages read.",
-    "pending": "Owner sign-off."
-  }
+  "verification_log": [
+    {
+      "checked_on": "2026-10-26",
+      "summary": "FRED CSV retrieved 2026-10-26; BLS pages block automated fetch (403), figures confirmed via release excerpts and FRED series; Ubersuggest US data and SERP retrieved 2026-10-26; five competitor pages read.",
+      "pending": "Owner sign-off."
+    },
+    {
+      "checked_on": "2026-12-28",
+      "summary": "Search Console showed 5,543 impressions at position 7 with no clicks for \"consumer price index last 10 years\". Added a last-10-years section and takeaway; 35.8% and 3.1% computed from embedded BLS CPI-U annual averages (2015: 237.017, 2025: 321.943, 11 months). SEO title and description updated.",
+      "pending": []
+    }
+  ]
 }
