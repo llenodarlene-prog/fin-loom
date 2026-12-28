@@ -4048,5 +4048,45 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
     "alt_guidance": "Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side"
+  },
+  {
+    "path": "/assets/images/charts/bitcoin-weight-vs-risk-share-1600.jpg",
+    "title": "Bar chart comparing bitcoin capital weights of 1%, 2% and 4% with BlackRock estimated shares of portfolio risk of about 2%, 5% and 14% in a 60/40 portfolio",
+    "use": "Inline chart",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Original chart drawn by Fin Loom on 2026-12-28 from sourced figures cited in the post",
+    "alt_guidance": "Bar chart comparing bitcoin capital weights of 1%, 2% and 4% with BlackRock estimated shares of portfolio risk of about 2%, 5% and 14% in a 60/40 portfolio"
+  },
+  {
+    "path": "/assets/images/charts/bitcoin-weight-vs-risk-share-800.jpg",
+    "title": "Bar chart comparing bitcoin capital weights of 1%, 2% and 4% with BlackRock estimated shares of portfolio risk of about 2%, 5% and 14% in a 60/40 portfolio",
+    "use": "Inline chart",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Original chart drawn by Fin Loom on 2026-12-28 from sourced figures cited in the post",
+    "alt_guidance": "Bar chart comparing bitcoin capital weights of 1%, 2% and 4% with BlackRock estimated shares of portfolio risk of about 2%, 5% and 14% in a 60/40 portfolio"
+  },
+  {
+    "path": "/assets/images/charts/uniswap-governance-thresholds-1600.jpg",
+    "title": "Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass",
+    "use": "Inline chart",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Original chart drawn by Fin Loom on 2026-12-28 from sourced figures cited in the post",
+    "alt_guidance": "Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass"
+  },
+  {
+    "path": "/assets/images/charts/uniswap-governance-thresholds-800.jpg",
+    "title": "Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass",
+    "use": "Inline chart",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Original chart drawn by Fin Loom on 2026-12-28 from sourced figures cited in the post",
+    "alt_guidance": "Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass"
   }
 ]
