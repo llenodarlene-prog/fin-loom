@@ -1,0 +1,405 @@
+{
+  "tracker_id": "Blog:S115",
+  "status": "verified",
+  "research_question": "What are the 2027 federal tax brackets and standard deductions, and how do they change taxable income and tax for typical households?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against IRS Rev. Proc. 2026-35.",
+    "audience": "U.S. taxpayers planning for tax year 2027.",
+    "publication_year": "2026",
+    "data_period": "Tax year 2027 (returns filed in 2028).",
+    "scope_limitations": "Federal ordinary income tax only; excludes payroll, state and capital gains rates except where noted."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 tax brackets",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 tax brackets",
+        "type": "short-tail",
+        "volume": 5400,
+        "difficulty": 16,
+        "cpc": 3.13,
+        "intent": "Informational",
+        "ranking_url": "https://money.com/irs-tax-brackets-standard-deduction-2027/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "tax brackets 2027 married filing jointly",
+        "type": "long-tail",
+        "volume": 110,
+        "difficulty": 6,
+        "cpc": 0.23,
+        "intent": "Informational",
+        "ranking_url": "https://www.foxla.com/news/irs-2027-tax-brackets-standard-deduction",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 tax brackets",
+        "type": "commercial",
+        "volume": 5400,
+        "difficulty": 16,
+        "cpc": 3.13,
+        "intent": "Informational",
+        "ranking_url": "https://www.nerdwallet.com/taxes/news/tax-changes-2027",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 standard deduction",
+        "type": "problem",
+        "volume": 880,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.cpapracticeadvisor.com/2026/11/05/irs-adjusts-tax-brackets-standard-deduction-for-tax-year-2027/193358/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 standard deduction",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 39,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Revenue Procedure 2026-35",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "publisher": "IRS",
+      "source_type": "Revenue procedure",
+      "year": "2026",
+      "published_at": "2026-11-05",
+      "scope": "2027 rate tables for all filing statuses, standard deduction, aged or blind amounts",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 amounts; later legislation or IRS guidance could change them",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "publisher": "IRS",
+      "source_type": "News release",
+      "year": "2026",
+      "published_at": "2026-11-05",
+      "scope": "Headline 2027 amounts, child tax credit, personal exemptions",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 amounts; later legislation or IRS guidance could change them",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2026-48",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Publication of Rev. Proc. 2026-35",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 amounts; later legislation or IRS guidance could change them",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 single brackets: 10% to $12,800; 37% over $661,375; MFJ 37% over $793,650; HoH 37% over $661,350; MFS 37% over $396,825",
+      "source_url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Federal individual income taxpayers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS revenue procedure",
+      "limitations": "Applies to tax year 2027 returns filed in 2028",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "2027 standard deduction $16,600 single, $33,200 MFJ, $24,925 HoH; aged or blind $1,700 or $2,100",
+      "source_url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Federal individual income taxpayers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS revenue procedure",
+      "limitations": "Applies to tax year 2027 returns filed in 2028",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Tax changes 2027",
+      "url": "https://www.nerdwallet.com/taxes/news/tax-changes-2027",
+      "publisher": "NerdWallet",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Brackets",
+        "Standard deduction"
+      ],
+      "coverage": [
+        "2027 tax brackets"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Bracket table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Broad 2027 changes list",
+      "gaps": "No worked household examples"
+    },
+    {
+      "title": "Here Are the New Federal Income Tax Brackets for 2027",
+      "url": "https://money.com/irs-tax-brackets-standard-deduction-2027/",
+      "publisher": "Money",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Brackets",
+        "Standard deduction"
+      ],
+      "coverage": [
+        "2027 tax brackets"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Bracket table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Bracket tables",
+      "gaps": "No head-of-household example or raise math"
+    },
+    {
+      "title": "2027 tax brackets and standard deduction: Full IRS rates",
+      "url": "https://www.foxla.com/news/irs-2027-tax-brackets-standard-deduction",
+      "publisher": "Fox LA",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Brackets",
+        "Standard deduction"
+      ],
+      "coverage": [
+        "2027 tax brackets"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Bracket table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Full rate tables",
+      "gaps": "News format, no explanation of marginal vs effective"
+    },
+    {
+      "title": "IRS Adjusts Tax Brackets, Standard Deduction for Tax Year 2027",
+      "url": "https://www.cpapracticeadvisor.com/2026/11/05/irs-adjusts-tax-brackets-standard-deduction-for-tax-year-2027/193358/",
+      "publisher": "CPA Practice Advisor",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Brackets",
+        "Standard deduction"
+      ],
+      "coverage": [
+        "2027 tax brackets"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Bracket table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Professional summary",
+      "gaps": "Not written for households"
+    },
+    {
+      "title": "2027 tax brackets IRS inflation adjustments",
+      "url": "https://www.cbsnews.com/news/2027-tax-brackets-irs-inflation-adjustments/",
+      "publisher": "CBS News",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Brackets",
+        "Standard deduction"
+      ],
+      "coverage": [
+        "2027 tax brackets"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Bracket table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "News summary",
+      "gaps": "Limited tables"
+    }
+  ],
+  "content_gaps": [
+    "Head-of-household and married-separate tables with examples",
+    "Raise-across-bracket calculation",
+    "Filing in 2027 vs tax year 2027 confusion"
+  ],
+  "value_add": [
+    "Four worked examples (single, joint, HoH, raise) with Fin Loom calculations",
+    "Aged or blind deduction amounts",
+    "Four-step method"
+  ],
+  "plan": {
+    "reader_title": "2027 Tax Brackets and Standard Deduction: What Changes for Your Paycheck",
+    "seo_title": "2027 Tax Brackets and Standard Deduction by Filing Status",
+    "meta_description": "2027 tax brackets from IRS Rev. Proc. 2026-35: all seven rates by filing status, the $16,600 and $33,200 standard deductions, and worked paycheck examples.",
+    "slug": "/money-banking/federal-tax-brackets/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 standard deduction",
+      "2027 federal income tax brackets",
+      "tax brackets 2027 married filing jointly",
+      "2027 head of household brackets"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The 2027 Tax Brackets by Filing Status",
+      "How the 2027 Standard Deduction Changes the Calculation",
+      "Worked Example 1: A $75,000 Single Salary",
+      "Worked Example 2: A Married Couple With $150,000",
+      "Worked Example 3: A Head of Household With $60,000",
+      "Worked Example 4: What a Raise Across a Bracket Line Costs",
+      "How to Use the 2027 Tax Brackets in Four Steps",
+      "Marginal Rate Versus Effective Rate",
+      "Why Your Paycheck May Not Match the Tax Table",
+      "What Changed From 2026",
+      "Income That Uses Different Rules",
+      "How Taxes Fit a Saving and Investing Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rate tables: Rev. Proc. 2026-35 Tables 1-4",
+      "Standard and additional deduction: Rev. Proc. 2026-35 section 3.15",
+      "Headline amounts and credits: IR-2026-133"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/inflation-rate-by-year/",
+      "/investing/short-term-vs-long-term-capital-gains/",
+      "/money-banking/take-home-pay-calculator/",
+      "/investing/capital-gains-tax-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "https://www.irs.gov/irb/2026-48_irb"
+    ],
+    "excluded_claims": [
+      "Projected brackets from third parties (superseded)",
+      "State tax figures",
+      "Chained CPI percentage (third-party report)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 rates 10-37% and thresholds by filing status",
+      "source_url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "verified": true
+    },
+    {
+      "statement": "2027 standard deductions and aged/blind amounts",
+      "source_url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Child tax credit $2,300, $1,800 refundable; personal exemptions zero; joint deduction up $1,000",
+      "source_url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "All 2027 figures read from Rev. Proc. 2026-35 and IR-2026-133 on 2026-12-28. Examples recomputed: $7,389.50 (9.85%), $14,779 (9.85%), $3,844 (6.41%), raise $897.50.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "All 2027 figures read from Rev. Proc. 2026-35 and IR-2026-133 on 2026-12-28. Examples recomputed: $7,389.50 (9.85%), $14,779 (9.85%), $3,844 (6.41%), raise $897.50.",
+    "pending": "Owner sign-off."
+  }
+}

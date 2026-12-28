@@ -140,9 +140,12 @@ for (const file of files) {
       const answer = faqSection.slice((questions[index].index || 0) + questions[index][0].length, questions[index + 1]?.index ?? faqSection.length).trim();
       if (!question.endsWith('?')) fail(`${file}: FAQ H3 must be a question (${question})`);
       if (!answer || /^#{1,3}\s+/.test(answer)) fail(`${file}: FAQ question needs a direct answer (${question})`);
-      // Owner rule of 2026-10-05 for supplementary posts: FAQ answers are 20 to 30 words.
+      // Owner rule of 2026-10-05 for supplementary posts: FAQ answers are 20 to 30 words. Owner rule of
+      // 2026-12-28: a plan record may set faq_answer_words (for example [40, 120]) for deeper answers,
+      // used by the January 2027 posts.
       const answerWords = answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').split(/\s+/).filter(Boolean).length;
-      if (record.no_word_ceiling === true && (answerWords < 20 || answerWords > 30)) fail(`${file}: FAQ answer must be 20 to 30 words; "${question}" has ${answerWords}`);
+      const [minWords, maxWords] = Array.isArray(record.faq_answer_words) ? record.faq_answer_words : [20, 30];
+      if (record.no_word_ceiling === true && (answerWords < minWords || answerWords > maxWords)) fail(`${file}: FAQ answer must be ${minWords} to ${maxWords} words; "${question}" has ${answerWords}`);
     }
   }
   if (/\[(?:question|direct answer|context|evidence|source title|introduction|main section|substantive conclusion)[^\]]*\]/i.test(body)) fail(`${file}: drafting placeholders remain`);
