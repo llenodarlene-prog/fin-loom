@@ -52,6 +52,8 @@ The IRS publishes separate rate schedules for each filing status. The table belo
 | 35% | $264,551 to $661,375 | $529,101 to $793,650 | $264,551 to $661,350 |
 | 37% | Over $661,375 | Over $793,650 | Over $661,350 |
 
+![IRS Revenue Procedure 2026-35 page showing 2027 tax rate tables for married couples filing jointly and heads of household, with each bracket's income range and tax formula](/assets/images/screenshots/irs-rp-2026-35-tax-tables.jpg "Screenshot: IRS, Rev. Proc. 2026-35, 2027 tax rate tables, captured December 28, 2026.")
+
 **Source:** IRS Revenue Procedure 2026-35, Tables 1 to 4, and the [IRS announcement of 2027 inflation adjustments](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts). The IRS tables are written as "over" and "not over" amounts; the table rounds those into whole-dollar ranges for reading.
 
 ### Married Filing Separately
@@ -71,6 +73,8 @@ The standard deduction lowers the income that federal income tax is figured on. 
 | Single or married filing separately | $16,600 |
 | Married filing jointly | $33,200 |
 | Head of household | $24,925 |
+
+![IRS news release IR-2026-133 listing the 2027 standard deductions of $33,200 for married couples filing jointly and $16,600 for single filers, and the 2027 marginal rates](/assets/images/screenshots/irs-2027-inflation-adjustments-release.jpg "Screenshot: IRS, IR-2026-133 tax year 2027 inflation adjustments, November 5, 2026, captured December 28, 2026.")
 
 The joint amount is $1,000 higher than in 2026, according to the IRS announcement. Revenue Procedure 2026-35 also sets the additional standard deduction for taxpayers who are 65 or older, or blind, at $1,700 each for 2027, rising to $2,100 if the person is unmarried and not a surviving spouse. A single filer aged 67, for example, would start from $16,600 plus $2,100, or $18,700, before any other deduction.
 
