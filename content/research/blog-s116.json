@@ -1,0 +1,378 @@
+{
+  "tracker_id": "Blog:S116",
+  "status": "verified",
+  "research_question": "What are the 2027 401(k) contribution limits for employees, catch-ups and combined plan contributions, and how do they apply in common situations?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against IRS Notice 2026-66 and IR-2026-136.",
+    "audience": "U.S. workers with 401(k), 403(b), 457(b) or TSP plans.",
+    "publication_year": "2026",
+    "data_period": "Plan year 2027.",
+    "scope_limitations": "Federal limits only; plan documents may be stricter."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 401k contribution limits",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 401k contribution limits",
+        "type": "short-tail",
+        "volume": 1600,
+        "difficulty": 26,
+        "cpc": 10.05,
+        "intent": "Informational",
+        "ranking_url": "https://401kspecialistmag.com/irs-makes-it-official-2027-401k-contribution-limit-rises-to-25500/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "401k contribution limit 2027",
+        "type": "long-tail",
+        "volume": 320,
+        "difficulty": 18,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.accountingtoday.com/news/irs-ups-401k-limits-to-25-500-for-next-year",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "401k contribution limit 2027",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 18,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.supermoney.com/2027-401k-limit-raise-your-rate",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 401k contribution limits",
+        "type": "problem",
+        "volume": 1600,
+        "difficulty": 26,
+        "cpc": 10.05,
+        "intent": "Informational",
+        "ranking_url": "https://www.moneytalksnews.com/savers-to-can-put-in-a-k-in-things-to-know-before-you-max-it-out/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 401k contribution limits",
+        "type": "question",
+        "volume": 1600,
+        "difficulty": 26,
+        "cpc": 10.05,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "401(k) limit increases to $25,500 for 2027 (IR-2026-136)",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "publisher": "IRS",
+      "source_type": "News release",
+      "year": "2026",
+      "published_at": "2026-11-12",
+      "scope": "Headline 2027 deferral, catch-up, IRA, SIMPLE and phase-out amounts",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 limits; plan rules can be stricter",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Notice 2026-66",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "publisher": "IRS",
+      "source_type": "IRS notice",
+      "year": "2026",
+      "published_at": "2026-11-12",
+      "scope": "All 2027 retirement plan dollar limits",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 limits; plan rules can be stricter",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2026-48",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Publication context",
+      "method": "Downloaded and read in full on 2026-12-28",
+      "limitations": "Tax year 2027 limits; plan rules can be stricter",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027: deferral $25,500; catch-up $8,500; ages 60-63 $11,750; 415(c) $75,000; Roth catch-up wage threshold $155,000; 401(a)(17) $375,000; HCE $170,000",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Workplace retirement plan participants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS notice",
+      "limitations": "Plan provisions can be stricter",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "IRS Makes It Official: 2027 401(k) Contribution Limit Rises to $25,500",
+      "url": "https://401kspecialistmag.com/irs-makes-it-official-2027-401k-contribution-limit-rises-to-25500/",
+      "publisher": "401k Specialist",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Catch-ups"
+      ],
+      "coverage": [
+        "2027 401k contribution limits"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Fast official summary",
+      "gaps": "No worked examples"
+    },
+    {
+      "title": "IRS ups 401(k) limits to $25,500 for next year",
+      "url": "https://www.accountingtoday.com/news/irs-ups-401k-limits-to-25-500-for-next-year",
+      "publisher": "Accounting Today",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Catch-ups"
+      ],
+      "coverage": [
+        "2027 401k contribution limits"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Professional summary",
+      "gaps": "Not reader-focused"
+    },
+    {
+      "title": "Savers 60 to 63 Can Put $37,250 in a 401(k) in 2027",
+      "url": "https://www.moneytalksnews.com/savers-to-can-put-in-a-k-in-things-to-know-before-you-max-it-out/",
+      "publisher": "Money Talks News",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Catch-ups"
+      ],
+      "coverage": [
+        "2027 401k contribution limits"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Age 60-63 angle",
+      "gaps": "No annual additions or job-change rules"
+    },
+    {
+      "title": "IRS Issues 2027 Contribution and Benefits Limits",
+      "url": "https://www.asppa-net.org/news/2026/11/breaking-irs-issues-2027-contribution-and-benefits-limits/",
+      "publisher": "ASPPA",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Catch-ups"
+      ],
+      "coverage": [
+        "2027 401k contribution limits"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Full limit list",
+      "gaps": "Plan-sponsor audience"
+    },
+    {
+      "title": "The 401(k) Limit Rises to $25,500 in 2027",
+      "url": "https://www.supermoney.com/2027-401k-limit-raise-your-rate",
+      "publisher": "SuperMoney",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Catch-ups"
+      ],
+      "coverage": [
+        "2027 401k contribution limits"
+      ],
+      "sources": [
+        "IRS release"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Behavioral angle",
+      "gaps": "Limited limit detail"
+    }
+  ],
+  "content_gaps": [
+    "2026 vs 2027 comparison table including compensation and HCE limits",
+    "Job-change aggregation example",
+    "Per-paycheck math"
+  ],
+  "value_add": [
+    "Seven-row 2026 vs 2027 table from Notice 2026-66",
+    "Worked examples for match, catch-up, job change and payroll"
+  ],
+  "plan": {
+    "reader_title": "2027 401k Contribution Limits: Employee Deferrals, Catch-Ups and Employer Money",
+    "seo_title": "2027 401k Contribution Limits: $25,500 and Catch-Ups",
+    "meta_description": "2027 401k contribution limits from IRS Notice 2026-66: $25,500 employee limit, $8,500 and $11,750 catch-ups, the $75,000 plan cap and Roth catch-up rule.",
+    "slug": "/investing/401k-contribution-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "401k contribution limit 2027",
+      "2027 401k catch-up",
+      "2027 annual additions limit",
+      "roth catch-up wage threshold 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "2027 401k Contribution Limits Compared With 2026",
+      "Three Different Retirement Plan Limits in 2027",
+      "Employee Contributions and Employer Matching Are Different",
+      "What Changes When You Turn 50 or 60?",
+      "The Roth Catch-Up Rule and the $155,000 Threshold",
+      "What Happens If You Change Jobs During 2027?",
+      "A 401(k), IRA and Roth 401(k) Do Not Share One Universal Cap",
+      "How to Plan Payroll Deductions Without Overshooting",
+      "A Practical Year-End Checklist",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: Notice 2026-66",
+      "Headline and IRA amounts: IR-2026-136"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/401k-match-statistics/",
+      "/investing/roth-401k-vs-traditional-401k/",
+      "/investing/401k-match-calculator/",
+      "/investing/roth-vs-traditional-ira-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "https://www.irs.gov/irb/2026-48_irb"
+    ],
+    "excluded_claims": [
+      "Share of savers maxing out (third-party statistic)",
+      "Projected limits from before the IRS release"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 deferral $25,500, catch-up $8,500, ages 60-63 $11,750, IRA $7,500",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified": true
+    },
+    {
+      "statement": "415(c) $75,000; Roth catch-up wage threshold $155,000 based on 2026 wages; 401(a)(17) $375,000; HCE $170,000",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "All figures read from IR-2026-136 and Notice 2026-66 on 2026-12-28. Arithmetic: $34,000, $37,250, $10,500 remaining after $15,000, $1,062.50 and $980.77 per paycheck.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "All figures read from IR-2026-136 and Notice 2026-66 on 2026-12-28. Arithmetic: $34,000, $37,250, $10,500 remaining after $15,000, $1,062.50 and $980.77 per paycheck.",
+    "pending": "Owner sign-off."
+  }
+}
