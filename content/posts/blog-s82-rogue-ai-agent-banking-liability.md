@@ -10,7 +10,7 @@ tracker_id: Blog:S82
 primary_keyword: rogue AI agent
 secondary_keywords: AI agent banking; AI agents for financial services; AI agents payments; agentic finance
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/
+approved_internal_links: /money-banking/saving-vs-investing/; /payments/ach-vs-wire-transfer/; /fintech/ai-in-finance/
 research_record: content/research/blog-s82.json
 image: /assets/images/posts/rogue-ai-agent-banking-liability/bank-desk-agent-payment-alert-1600.jpg
 image_alt: A desk with three monitors showing a bank-to-customer check, a payment flow flagged with a red alert, and dashboards, in an office
@@ -146,7 +146,7 @@ A card dispute, an ACH return and a wire recall follow different rules and timel
 
 ### Account Takeover Overlaps
 
-A compromised agent can look like account takeover. FinLoom's [identity theft statistics](/money-banking/identity-theft-statistics/) set out how often consumers report fraud and identity theft, a useful baseline for judging agent-related risk. A stolen password used by a criminal and a password shared with a misbehaving agent can produce similar records, which is why the agent's identity needs its own proof.
+A compromised agent can look like account takeover. Fin Loom's identity theft statistics set out how often consumers report fraud, and the guide to [AI in finance](/fintech/ai-in-finance/) covers how banks already use and govern AI tools. A stolen password used by a criminal and a password shared with a misbehaving agent can produce similar records, which is why the agent's identity needs its own proof.
 
 ## Agent-Assisted and Agent-Delegated Payments Differ
 

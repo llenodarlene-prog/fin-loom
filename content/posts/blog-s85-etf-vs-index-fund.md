@@ -10,7 +10,7 @@ tracker_id: Blog:S85
 primary_keyword: etf vs index fund
 secondary_keywords: index etf vs index mutual fund; etf vs mutual fund; are etfs index funds; etf tax efficiency
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/spy-vs-voo-vs-ivv/; /investing/expense-ratio-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/spy-vs-voo-vs-ivv/; /investing/expense-ratio-calculator/; /investing/etf-statistics/
 research_record: content/research/blog-s85.json
 image: /assets/images/posts/etf-vs-index-fund/etf-index-fund-brochures-1600.jpg
 image_alt: Two fund brochures on a desk, one showing city buildings and one showing mountains
@@ -52,7 +52,7 @@ That means a reader comparing an ETF vs index fund is often comparing two index 
 
 ### Where the Labels Split
 
-The labels split in two places. Actively managed ETFs do not track an index. FINRA notes that these rely on a fund manager making decisions under a strategy, and that they might have higher expense ratios than similar index-tracking products. On the other side, many index funds are traditional mutual funds that never trade on an exchange.
+The labels split in two places. Actively managed ETFs do not track an index, and they drew about 30% of all ETF inflows in 2026, according to the [ETF statistics](/investing/etf-statistics/) compiled from ETFGI. FINRA notes that these rely on a fund manager making decisions under a strategy, and that they might have higher expense ratios than similar index-tracking products. On the other side, many index funds are traditional mutual funds that never trade on an exchange.
 
 Some products carry the ETF name without the usual structure. FINRA says some exchange-traded products, including spot crypto products, may be called ETFs or funds but might not be registered as investment companies. Those products can operate under different rules and offer different investor protections, so the name alone does not settle the question.
 
