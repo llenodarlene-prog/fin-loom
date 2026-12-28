@@ -2078,6 +2078,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S117",
+      "working_title": "2027 Social Security COLA: What the 3.6% Increase Means for Your Payment",
+      "primary_keyword": "2027 social security cola",
+      "secondary_keywords": "social security cola 2027; 2027 cola increase; 2027 social security increase; social security earnings limit 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/social-security-cola/",
+      "seo_title": "2027 Social Security COLA: 3.6% Increase and Your Payment",
+      "meta_description": "The 2027 Social Security COLA is 3.6%. See SSA's average benefit changes, the $209.40 Part B premium, net-payment examples and the 2027 earnings test limits.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-02",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2257,7 +2279,8 @@
         "/money-banking/treasury-bills-vs-cd/",
         "/money-banking/what-is-a-credit-score/",
         "/payments/can-a-wire-transfer-be-reversed/",
-        "/money-banking/federal-tax-brackets/"
+        "/money-banking/federal-tax-brackets/",
+        "/money-banking/social-security-cola/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3464,7 +3487,8 @@
       "approved_outbound_targets": [
         "/money-banking/cd-interest-calculator/",
         "/money-banking/fdic-vs-sipc/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/social-security-cola/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3715,6 +3739,22 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S117",
+      "url_slug": "/money-banking/social-security-cola/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/social-security-break-even-calculator/",
+        "/money-banking/cpi-vs-ppi-vs-pce/",
+        "/money-banking/inflation-calculator/",
+        "/money-banking/inflation-rate-by-year/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/social-security-benefits-tax-calculator/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }

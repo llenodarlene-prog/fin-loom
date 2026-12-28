@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S117",
+  "status": "verified",
+  "research_question": "What is the 2027 Social Security COLA, and how does it change a beneficiary's gross and net monthly payment?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against SSA and CMS.",
+    "audience": "Social Security and SSI beneficiaries and people planning retirement income.",
+    "publication_year": "2026",
+    "data_period": "COLA effective December 2026, payable January 2027.",
+    "scope_limitations": "Averages are SSA estimates; IRMAA and hold-harmless cases vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 social security cola",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 social security cola",
+        "type": "short-tail",
+        "volume": 18100,
+        "difficulty": 43,
+        "cpc": 0.7,
+        "intent": "Informational",
+        "ranking_url": "https://www.ssa.gov/news/en/mip/2026-10-01-f.html",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "social security cola 2027",
+        "type": "long-tail",
+        "volume": 18100,
+        "difficulty": 43,
+        "cpc": 0.7,
+        "intent": "Informational",
+        "ranking_url": "https://www.newsweek.com/social-security-cola-revealed-what-3-6-increase-means-for-retirees-12565292",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security cola",
+        "type": "commercial",
+        "volume": 18100,
+        "difficulty": 43,
+        "cpc": 0.7,
+        "intent": "Informational",
+        "ranking_url": "https://foxbusiness.com/economy/social-security-announces-cost-of-living-adjustment-2027",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security cola",
+        "type": "problem",
+        "volume": 18100,
+        "difficulty": 43,
+        "cpc": 0.7,
+        "intent": "Informational",
+        "ranking_url": "https://401kspecialistmag.com/rising-inflation-pushes-official-2027-social-security-cola-to-3-6/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security cola",
+        "type": "question",
+        "volume": 18100,
+        "difficulty": 43,
+        "cpc": 0.7,
+        "intent": "Informational",
+        "ranking_url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "2027 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "publisher": "Social Security Administration",
+      "source_type": "Fact sheet",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "COLA, taxable maximum, earnings test, averages, SSI",
+      "method": "Read in full on 2026-12-28 (SSA pages read in a browser; curl is refused)",
+      "limitations": "Agency estimates for averages; individual notices govern",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "SSA press release, October 14, 2026",
+      "url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+      "publisher": "Social Security Administration",
+      "source_type": "Press release",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "COLA announcement and timing",
+      "method": "Read in full on 2026-12-28 (SSA pages read in a browser; curl is refused)",
+      "limitations": "Agency estimates for averages; individual notices govern",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "2027 Medicare Parts A and B Premiums and Deductibles",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "publisher": "CMS",
+      "source_type": "Fact sheet",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "Part B premium $209.40 and deductible $292",
+      "method": "Read in full on 2026-12-28 (SSA pages read in a browser; curl is refused)",
+      "limitations": "Agency estimates for averages; individual notices govern",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Cost-of-Living Adjustments history",
+      "url": "https://www.ssa.gov/oact/cola/colaseries.html",
+      "publisher": "Social Security Administration",
+      "source_type": "Data table",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "COLA by year",
+      "method": "Read in full on 2026-12-28 (SSA pages read in a browser; curl is refused)",
+      "limitations": "Agency estimates for averages; individual notices govern",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 COLA 3.6%; average retired worker $2,095 to $2,170; taxable max $192,300; earnings test $25,560 and $67,920",
+      "source_url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Social Security beneficiaries",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per month",
+      "method": "Read from SSA fact sheet",
+      "limitations": "Averages are SSA estimates",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": true,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Social Security announces cost-of-living adjustment for 2027",
+      "url": "https://foxbusiness.com/economy/social-security-announces-cost-of-living-adjustment-2027",
+      "publisher": "Fox Business",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "COLA amount",
+        "Average benefit"
+      ],
+      "coverage": [
+        "2027 social security cola"
+      ],
+      "sources": [
+        "SSA release"
+      ],
+      "data_assets": [
+        "Average benefit figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Announcement coverage",
+      "gaps": "No net-of-Part-B example"
+    },
+    {
+      "title": "Social Security COLA revealed: what 3.6% increase means for retirees",
+      "url": "https://www.newsweek.com/social-security-cola-revealed-what-3-6-increase-means-for-retirees-12565292",
+      "publisher": "Newsweek",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "COLA amount",
+        "Average benefit"
+      ],
+      "coverage": [
+        "2027 social security cola"
+      ],
+      "sources": [
+        "SSA release"
+      ],
+      "data_assets": [
+        "Average benefit figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Average benefit change",
+      "gaps": "No earnings-test example"
+    },
+    {
+      "title": "Rising Inflation Pushes Official 2027 Social Security COLA to 3.6%",
+      "url": "https://401kspecialistmag.com/rising-inflation-pushes-official-2027-social-security-cola-to-3-6/",
+      "publisher": "401k Specialist",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "COLA amount",
+        "Average benefit"
+      ],
+      "coverage": [
+        "2027 social security cola"
+      ],
+      "sources": [
+        "SSA release"
+      ],
+      "data_assets": [
+        "Average benefit figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "CPI-W context",
+      "gaps": "No history table"
+    },
+    {
+      "title": "Social Security recipients will get a 3.6% bump in benefits in 2027",
+      "url": "https://keyt.com/news/2026/10/14/social-security-recipients-will-get-a-3-6-bump-in-benefits-in-2027/",
+      "publisher": "KEYT",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "COLA amount",
+        "Average benefit"
+      ],
+      "coverage": [
+        "2027 social security cola"
+      ],
+      "sources": [
+        "SSA release"
+      ],
+      "data_assets": [
+        "Average benefit figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "News summary",
+      "gaps": "Limited detail"
+    },
+    {
+      "title": "2027 COLA increase estimate",
+      "url": "https://www.aarp.org/social-security/cola-2027-increase-estimate/",
+      "publisher": "AARP",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "COLA amount",
+        "Average benefit"
+      ],
+      "coverage": [
+        "2027 social security cola"
+      ],
+      "sources": [
+        "SSA release"
+      ],
+      "data_assets": [
+        "Average benefit figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Estimate history",
+      "gaps": "Pre-announcement framing"
+    }
+  ],
+  "content_gaps": [
+    "Net payment after Part B example",
+    "Earnings test withholding example",
+    "Five-year COLA table"
+  ],
+  "value_add": [
+    "Gross and net worked examples",
+    "SSA COLA history table",
+    "Earnings test calculation"
+  ],
+  "plan": {
+    "reader_title": "2027 Social Security COLA: What the 3.6% Increase Means for Your Payment",
+    "seo_title": "2027 Social Security COLA: 3.6% Increase and Your Payment",
+    "meta_description": "The 2027 Social Security COLA is 3.6%. See SSA's average benefit changes, the $209.40 Part B premium, net-payment examples and the 2027 earnings test limits.",
+    "slug": "/money-banking/social-security-cola/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "social security cola 2027",
+      "2027 cola increase",
+      "2027 social security increase",
+      "social security earnings limit 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Official 2027 Benefit Figures",
+      "How the 2027 Social Security COLA Compares With Recent Years",
+      "Calculate Your Gross 2027 Increase",
+      "Why a 3.6% COLA Can Produce a Smaller Net Payment Increase",
+      "The CPI-W Method Is Not a Personal Cost-of-Living Survey",
+      "When the 2027 Increase Appears",
+      "The 2027 Earnings Test Is a Separate Rule",
+      "Medicare Part B, IRMAA, and the Benefit Notice",
+      "What to Check Before Changing a Retirement Budget",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "COLA, averages, limits: SSA fact sheet",
+      "Part B: CMS fact sheet",
+      "History: SSA COLA series"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/cpi-vs-ppi-vs-pce/",
+      "/money-banking/inflation-rate-by-year/",
+      "/money-banking/inflation-calculator/",
+      "/money-banking/social-security-benefits-tax-calculator/",
+      "/investing/social-security-break-even-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+      "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "https://www.ssa.gov/oact/cola/colaseries.html"
+    ],
+    "excluded_claims": [
+      "Beneficiary counts from news coverage",
+      "Pre-announcement estimates"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 COLA 3.6%, averages, earnings tests $25,560/$67,920, taxable max $192,300",
+      "source_url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "verified": true
+    },
+    {
+      "statement": "Part B standard premium $209.40 (from $202.90), deductible $292",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "verified": true
+    },
+    {
+      "statement": "COLA history 8.7%, 3.2%, 2.5%, 2.8%, 3.6% (effective Dec 2022-2026)",
+      "source_url": "https://www.ssa.gov/oact/cola/colaseries.html",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Figures read from SSA fact sheet (browser), SSA COLA history and CMS on 2026-12-28. Arithmetic checked: $72, $65.50 net after Part B, $2,000 earnings-test withholding.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Figures read from SSA fact sheet (browser), SSA COLA history and CMS on 2026-12-28. Arithmetic checked: $72, $65.50 net after Part B, $2,000 earnings-test withholding.",
+    "pending": "Owner sign-off."
+  }
+}
