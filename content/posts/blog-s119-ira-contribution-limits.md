@@ -51,6 +51,8 @@ The 2027 Roth IRA contribution limits come from [IRS Notice 2026-66](https://www
 | Traditional IRA deduction phaseout, married filing jointly, contributing spouse covered | $133,000 to $153,000 |
 | Traditional IRA deduction phaseout, contributing spouse not covered but married to covered spouse | $250,000 to $260,000 |
 
+![IRS news release section listing the 2027 traditional IRA deduction phaseout ranges and the Roth IRA income phaseout of $158,000 to $173,000 for singles and $250,000 to $260,000 for married couples filing jointly](/assets/images/screenshots/irs-2027-ira-phaseouts.jpg "Screenshot: IRS, IR-2026-136 IRA phaseout ranges for 2027, November 12, 2026, captured December 28, 2026.")
+
 **Source:** [IRS 2027 contribution and phaseout release](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500), with detailed treatment in Notice 2026-66. Income thresholds depend on the tax definition of MAGI. The table is not a complete treatment of married-filing-separately rules, the spouse's coverage, or special taxpayer situations.
 
 A reader should not use the term "IRA income limit" without specifying which question is being answered. There is no single income ceiling that determines every permissible traditional contribution, Roth deposit, and traditional deduction in the same way.

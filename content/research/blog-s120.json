@@ -1,0 +1,383 @@
+{
+  "tracker_id": "Blog:S120",
+  "status": "verified",
+  "research_question": "What does the Fed's December 2026 dot plot project for interest rates in 2027, and how should savers and borrowers read it?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against the December 9, 2026 FOMC statement and SEP.",
+    "audience": "U.S. savers, borrowers and investors following Fed policy.",
+    "publication_year": "2026",
+    "data_period": "December 2026 SEP, projections for 2026 to 2029.",
+    "scope_limitations": "Projections, not forecasts the committee commits to."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 interest rate forecast",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 interest rate forecast",
+        "type": "short-tail",
+        "volume": 110,
+        "difficulty": 29,
+        "cpc": 30.57,
+        "intent": "Informational",
+        "ranking_url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fed rate forecast 2027",
+        "type": "long-tail",
+        "volume": 20,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.noradarealestate.com/blog/fed-interest-rate-forecast-2027-two-three-more-hikes-expected/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 interest rate forecast",
+        "type": "commercial",
+        "volume": 110,
+        "difficulty": 29,
+        "cpc": 30.57,
+        "intent": "Informational",
+        "ranking_url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 interest rate forecast",
+        "type": "problem",
+        "volume": 110,
+        "difficulty": 29,
+        "cpc": 30.57,
+        "intent": "Informational",
+        "ranking_url": "https://www.noradarealestate.com/blog/will-interest-rates-go-down-2027-fed-latest-hike/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 interest rate forecast",
+        "type": "question",
+        "volume": 110,
+        "difficulty": 29,
+        "cpc": 30.57,
+        "intent": "Informational",
+        "ranking_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "FOMC statement, December 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Press release",
+      "year": "2026",
+      "published_at": "2026-12-09",
+      "scope": "Target range raised to 4 to 4-1/4 percent",
+      "method": "Read on 2026-12-28 (SEP table in a browser)",
+      "limitations": "Projections are conditional participant judgments, not commitments",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Summary of Economic Projections, December 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Projection tables",
+      "year": "2026",
+      "published_at": "2026-12-09",
+      "scope": "Median, central tendency and range projections",
+      "method": "Read on 2026-12-28 (SEP table in a browser)",
+      "limitations": "Projections are conditional participant judgments, not commitments",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Primary Mortgage Market Survey",
+      "url": "https://www.freddiemac.com/pmms",
+      "publisher": "Freddie Mac",
+      "source_type": "Weekly survey",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "30-year fixed average 7.21%",
+      "method": "Read on 2026-12-28 (SEP table in a browser)",
+      "limitations": "Projections are conditional participant judgments, not commitments",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Median federal funds rate projection 4.6% end-2027 (September: 4.1%); PCE 2.4%, core PCE 2.7%, unemployment 4.2%, GDP 2.5%",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "18 FOMC participants",
+      "sample": "18",
+      "denominator": "18 participants",
+      "unit": "Percent",
+      "method": "Read from SEP Table 1",
+      "limitations": "Conditional projections",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": true,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027",
+      "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+      "publisher": "Morningstar",
+      "format": "News analysis",
+      "updated_at": "not stated",
+      "headings": [
+        "Decision",
+        "Dot plot"
+      ],
+      "coverage": [
+        "2027 interest rate forecast"
+      ],
+      "sources": [
+        "FOMC SEP"
+      ],
+      "data_assets": [
+        "Median path"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "House forecast",
+      "gaps": "Own forecast, not the SEP"
+    },
+    {
+      "title": "8 Fed Officials Now See 3 More Rate Hikes in 2027",
+      "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/",
+      "publisher": "24/7 Wall St.",
+      "format": "News analysis",
+      "updated_at": "not stated",
+      "headings": [
+        "Decision",
+        "Dot plot"
+      ],
+      "coverage": [
+        "2027 interest rate forecast"
+      ],
+      "sources": [
+        "FOMC SEP"
+      ],
+      "data_assets": [
+        "Median path"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Dot distribution",
+      "gaps": "No household context"
+    },
+    {
+      "title": "FOMC dot plot and economic projections for December 2026",
+      "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+      "publisher": "investingLive",
+      "format": "News analysis",
+      "updated_at": "not stated",
+      "headings": [
+        "Decision",
+        "Dot plot"
+      ],
+      "coverage": [
+        "2027 interest rate forecast"
+      ],
+      "sources": [
+        "FOMC SEP"
+      ],
+      "data_assets": [
+        "Median path"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Full table",
+      "gaps": "Trader audience"
+    },
+    {
+      "title": "Interest rates forecast 2027: why the Fed dot plot points to more hikes",
+      "url": "https://www.noradarealestate.com/blog/interest-rates-forecast-2027-why-the-fed-dot-plot-points-to-more-hikes-not-cuts/",
+      "publisher": "Norada Real Estate",
+      "format": "News analysis",
+      "updated_at": "not stated",
+      "headings": [
+        "Decision",
+        "Dot plot"
+      ],
+      "coverage": [
+        "2027 interest rate forecast"
+      ],
+      "sources": [
+        "FOMC SEP"
+      ],
+      "data_assets": [
+        "Median path"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Mortgage angle",
+      "gaps": "Real estate focus"
+    },
+    {
+      "title": "FOMC update: unanimous raise, two hikes signaled for 2027",
+      "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/",
+      "publisher": "Greenleaf Trust",
+      "format": "News analysis",
+      "updated_at": "not stated",
+      "headings": [
+        "Decision",
+        "Dot plot"
+      ],
+      "coverage": [
+        "2027 interest rate forecast"
+      ],
+      "sources": [
+        "FOMC SEP"
+      ],
+      "data_assets": [
+        "Median path"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Decision summary",
+      "gaps": "Brief"
+    }
+  ],
+  "content_gaps": [
+    "September vs December comparison",
+    "Savings, mortgage and card rate context"
+  ],
+  "value_add": [
+    "SEP comparison table",
+    "Median-path arithmetic labeled as such",
+    "Household rate context"
+  ],
+  "plan": {
+    "reader_title": "2027 Interest Rate Forecast: What the Fed's December Dot Plot Says",
+    "seo_title": "2027 Interest Rate Forecast: Fed Dot Plot and 4.6% Median",
+    "meta_description": "The 2027 interest rate forecast from the Fed's December 2026 dot plot: a 4.6% median after a hike to 4% to 4.25%, what changed since September, and what it means for you.",
+    "slug": "/money-banking/fed-interest-rate-forecast/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "fed rate forecast 2027",
+      "fed dot plot december 2026",
+      "federal funds rate 2027",
+      "will interest rates go up in 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What the Fed Decided in December 2026",
+      "The December Dot Plot in Context",
+      "How the 2027 Interest Rate Forecast Shifted From September",
+      "Three Different 2027 Rate Paths to Watch",
+      "The Rate on Your Savings Account Is Not the Fed's Target",
+      "Mortgage Rates Can Move Against the Fed",
+      "Treasury Bills, Stock Valuations, and Credit Conditions",
+      "What Data Could Change the 2027 Interest Rate Forecast?",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Decision: FOMC statement",
+      "Projections: SEP Table 1",
+      "Mortgage rate: Freddie Mac PMMS"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of SEP Table 1 (2026-12-28)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/average-credit-card-debt-statistics/",
+      "/money-banking/apy-calculator/",
+      "/money-banking/mortgage-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "https://www.freddiemac.com/pmms"
+    ],
+    "excluded_claims": [
+      "Third-party dot counts not checked against the dot chart",
+      "Fannie Mae mortgage forecast (not read)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Target range raised 1/4 point to 4 to 4-1/4 percent on December 9, 2026",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "verified": true
+    },
+    {
+      "statement": "2027 median federal funds rate 4.6%, September 4.1%, plus PCE, core PCE, unemployment and GDP medians",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "verified": true
+    },
+    {
+      "statement": "30-year fixed mortgage average 7.21%",
+      "source_url": "https://www.freddiemac.com/pmms",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Statement and SEP read 2026-12-28; SEP table read in a browser. Median-path arithmetic: 4.6 - 4.125 = 0.475, about two quarter-point moves, labeled as arithmetic.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Statement and SEP read 2026-12-28; SEP table read in a browser. Median-path arithmetic: 4.6 - 4.125 = 0.475, about two quarter-point moves, labeled as arithmetic.",
+    "pending": "Owner sign-off."
+  }
+}

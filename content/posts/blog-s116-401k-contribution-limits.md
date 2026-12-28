@@ -52,6 +52,8 @@ IRS Notice 2026-66 sets every 2027 retirement-plan dollar limit. The table compa
 | Compensation limit, section 401(a)(17) | $360,000 | $375,000 | +$15,000 |
 | Highly compensated employee threshold | $160,000 | $170,000 | +$10,000 |
 
+![IRS news release IR-2026-136 stating the 2027 401(k) deferral limit of $25,500, the $8,500 age-50 catch-up and the IRA limit of $7,500](/assets/images/screenshots/irs-2027-401k-ira-limits-release.jpg "Screenshot: IRS, IR-2026-136 2027 retirement plan limits, November 12, 2026, captured December 28, 2026.")
+
 **Source:** [IRS Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf) and IRS news release IR-2026-136, November 12, 2026. The Roth catch-up threshold for 2027 is tested against wages from 2026.
 
 The compensation limit is the most overlooked line in the table, and it mainly affects people with high salaries. A plan can only count the first $375,000 of a worker's pay in 2027 when it figures contributions, so a high earner's percentage match is capped there. The highly compensated threshold decides who faces the plan's annual nondiscrimination tests, which can limit what those employees defer.
