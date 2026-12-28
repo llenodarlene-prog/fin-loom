@@ -1,7 +1,7 @@
 ---
 title: "Stablecoin Statistics in 2026: Supply, Reserves and Transactions Are Not Adoption"
 seo_title: "Stablecoin Statistics 2026: Supply, Reserves and Transfers"
-description: "Stablecoin statistics explained with dated Circle and Tether figures: why supply, reserves and on-chain transfers measure different things, and how to read them."
+description: "Stablecoin statistics explained with dated Circle and Tether figures: why supply, reserves and on-chain transfers measure different things."
 slug: /crypto/stablecoin-statistics/
 type: blog
 schema: BlogPosting

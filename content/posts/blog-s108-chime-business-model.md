@@ -1,7 +1,7 @@
 ---
 title: "Chime Business Model: How Chime Makes Money From Payments and Bank Partners"
 seo_title: "Chime Business Model: How Chime Makes Money in 2026"
-description: "The Chime business model explained from its SEC filings: 2025 payments and platform revenue, the role of its two partner banks, active members and the risks behind it."
+description: "The Chime business model explained from its SEC filings: 2025 payments and platform revenue, its two partner banks, active members and the key risks."
 slug: /money-banking/chime-business-model/
 type: blog
 schema: BlogPosting

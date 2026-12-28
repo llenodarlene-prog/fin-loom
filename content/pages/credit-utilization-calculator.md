@@ -1,7 +1,7 @@
 ---
 title: Credit Utilization Calculator
 seo_title: Credit Utilization Calculator: Ratio by Card and Overall
-description: Free credit utilization calculator. Enter balances and limits for up to five cards to see each card's ratio, your overall ratio and how much to pay down to hit a target.
+description: Free credit utilization calculator. Enter balances and limits for up to five cards to see each ratio, your overall ratio and the pay-down to hit a target.
 slug: /money-banking/credit-utilization-calculator/
 type: page
 schema: WebPage

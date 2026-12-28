@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-12
-modified: 2026-11-12
+modified: 2026-12-28
 ---
 
 # Best HSA Accounts for 2026: Cash, Investing, and Fees Compared
@@ -69,6 +69,8 @@ Someone with enough cash elsewhere may want to leave the HSA invested for years.
 **Managed option:** Fidelity Go, $0 advisory fee under $25,000 and 0.35% at $25,000 or more
 
 [Fidelity's HSA page](https://www.fidelity.com/investing/hsa) states that there are zero account fees and zero account minimums for Fidelity HSAs offered through Fidelity.com to individuals and employers. Commissions or fund expenses can still apply to specific investments.
+
+![Fidelity Health app home screen showing a Health Savings Account and a Flexible Spending Account balance, with sample account data](/assets/images/screenshots/fidelity-health-app-hsa-1600.jpg "Screenshot: Fidelity Health app, product image with sample data supplied by the site owner on December 28, 2026; not a real account.")
 
 That combination suits people who want to pay current bills and invest the rest from the same account. You can pick investments yourself, or use Fidelity Go, which charges no advisory fee on balances under $25,000 and 0.35% a year at $25,000 or more.
 

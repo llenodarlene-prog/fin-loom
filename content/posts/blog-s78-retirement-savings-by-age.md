@@ -1,7 +1,7 @@
 ---
 title: Retirement Savings by Age: What U.S. Account Balances Reveal in 2025
 seo_title: Retirement Savings by Age: 2025 Federal Reserve Data
-description: Retirement savings by age from the Federal Reserve's 2025 Survey of Consumer Finances, with mean balances from 2016 to 2025, participation rates and why medians differ.
+description: Retirement savings by age from the Federal Reserve's 2025 Survey of Consumer Finances, with mean balances since 2016, participation and median gaps.
 slug: /investing/retirement-savings-by-age/
 type: blog
 schema: BlogPosting

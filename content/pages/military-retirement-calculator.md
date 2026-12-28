@@ -1,7 +1,7 @@
 ---
 title: Military Retirement Calculator
 seo_title: Military Retirement Calculator: High-3 and BRS Retired Pay
-description: Free military retirement calculator. Estimate monthly retired pay from your high-36 basic pay and years of service under High-3 or the Blended Retirement System.
+description: Free military retirement calculator. Estimate monthly retired pay from high-36 basic pay and years of service under High-3 or the Blended system.
 slug: /investing/military-retirement-calculator/
 type: page
 schema: WebPage

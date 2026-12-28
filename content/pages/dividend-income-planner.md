@@ -1,7 +1,7 @@
 ---
 title: Dividend Income Planner
 seo_title: Dividend Income Planner: Project Yearly Dividend Income
-description: Free dividend income planner. Project income from a portfolio's yield, dividend growth, contributions and reinvestment, and the portfolio needed for an income goal.
+description: Free dividend income planner. Project income from yield, dividend growth, contributions and reinvestment, and the portfolio needed for an income goal.
 slug: /investing/dividend-income-planner/
 type: page
 schema: WebPage

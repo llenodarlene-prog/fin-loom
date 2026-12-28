@@ -1,7 +1,7 @@
 ---
 title: CAGR Calculator
 seo_title: CAGR Calculator: Compound Annual Growth Rate Formula
-description: Free CAGR calculator. Enter a beginning value, ending value and number of years to find the compound annual growth rate, total change and the steady growth path.
+description: Free CAGR calculator. Enter a beginning value, ending value and years to find the compound annual growth rate, total change and the steady growth path.
 slug: /investing/cagr-calculator/
 type: page
 schema: WebPage

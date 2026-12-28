@@ -1,7 +1,7 @@
 ---
 title: Net Worth Calculator
 seo_title: Net Worth Calculator: Assets, Debts and 2025 Benchmarks
-description: Free net worth calculator. Add up assets and debts by category to see your net worth, home equity and debt ratio, compared with 2025 Federal Reserve figures by age.
+description: Free net worth calculator. Add up assets and debts to see your net worth, home equity and debt ratio, compared with 2025 Federal Reserve figures by age.
 slug: /money-banking/net-worth-calculator/
 type: page
 schema: WebPage

@@ -1,7 +1,7 @@
 ---
 title: RMD Calculator
 seo_title: RMD Calculator: Required Minimum Distribution by Age
-description: Free RMD calculator using the IRS Uniform Lifetime Table. Enter last year-end balance and your age to see this year's required minimum distribution and a projection.
+description: Free RMD calculator using the IRS Uniform Lifetime Table. Enter last year-end balance and your age to see this year's required minimum distribution.
 slug: /investing/rmd-calculator/
 type: page
 schema: WebPage

@@ -1,7 +1,7 @@
 ---
 title: Debt Snowball Calculator
 seo_title: Debt Snowball Calculator: Snowball vs Avalanche Payoff Plan
-description: Free debt snowball calculator. Enter up to five debts and a monthly budget to see payoff order, time and interest, and compare the snowball and avalanche methods.
+description: Free debt snowball calculator. Enter up to five debts and a monthly budget to see payoff order, time and interest, and compare snowball with avalanche.
 slug: /money-banking/debt-snowball-calculator/
 type: page
 schema: WebPage

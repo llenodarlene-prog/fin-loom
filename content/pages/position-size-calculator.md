@@ -1,7 +1,7 @@
 ---
 title: Position Size Calculator
 seo_title: Position Size Calculator: Shares From Account Risk and Stop
-description: Free position size calculator. Enter account size, percent risk, entry and stop-loss to see how many shares to trade, the dollars at risk and the reward-to-risk ratio.
+description: Free position size calculator. Enter account size, percent risk, entry and stop-loss to see the shares to trade, dollars at risk and reward-to-risk ratio.
 slug: /markets-stocks/position-size-calculator/
 type: page
 schema: WebPage

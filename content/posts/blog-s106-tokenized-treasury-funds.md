@@ -1,7 +1,7 @@
 ---
 title: "Tokenized Treasury Funds: What Investors Own, How Yield Works and Where Liquidity Can Fail"
 seo_title: "Tokenized Treasury Funds: What You Own and How Yield Works"
-description: "Tokenized Treasury funds explained with the SEC's 2026 staff statement and the BENJI fund: what a token represents, how yield accrues and where liquidity stalls."
+description: "Tokenized Treasury funds explained with the SEC's 2026 staff statement and the BENJI fund: what a token represents, how yield accrues and liquidity limits."
 slug: /crypto/tokenized-treasury-funds/
 type: blog
 schema: BlogPosting

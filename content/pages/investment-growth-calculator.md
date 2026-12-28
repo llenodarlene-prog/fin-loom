@@ -1,7 +1,7 @@
 ---
 title: Investment Growth Calculator
 seo_title: Investment Growth Calculator: Compound Returns Over Time
-description: Free investment growth calculator. Estimate how a starting balance and monthly contributions could compound at an assumed return, with inflation-adjusted value and scenarios.
+description: Free investment growth calculator. Estimate how a balance and monthly contributions could compound at an assumed return, with inflation-adjusted value.
 slug: /investing/investment-growth-calculator/
 type: page
 schema: WebPage

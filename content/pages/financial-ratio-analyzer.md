@@ -1,7 +1,7 @@
 ---
 title: Financial Ratio Analyzer
 seo_title: Financial Ratio Analyzer: Liquidity, Leverage and Profitability
-description: Free financial ratio analyzer. Enter figures from a company's balance sheet and income statement to calculate current, quick, debt-to-equity, margin and return ratios.
+description: Free financial ratio analyzer. Enter balance sheet and income statement figures to calculate current, quick, debt-to-equity, margin and return ratios.
 slug: /markets-stocks/financial-ratio-analyzer/
 type: page
 schema: WebPage
