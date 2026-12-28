@@ -15,12 +15,12 @@ research_record: content/research/blog-s5.json
 image: /assets/images/posts/dao-governance/governance-proposal-vote-1600.jpg
 image_alt: A laptop and phone showing a sample governance proposal and vote screen, with printed proposal documents
 link_placement_site: Use The Bitcoin
-charts_pending: 1
+charts_pending: 0
 ai_exceptions: 
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-28
 ---
 
 # DAO Governance and DeFi: What Token Voting Controls
@@ -30,6 +30,8 @@ A DAO can call itself decentralized and still have most practical voting power c
 That is why DAO governance should be evaluated as a system rather than a slogan. The basic idea is familiar: token holders or delegated representatives vote on proposals that affect a protocol and its shared resources. The details determine how meaningful that participation is.
 
 Uniswap provides a clear example because its [governance process is publicly documented](https://developers.uniswap.org/docs/ecosystem/governance/governance-process). As of 2026, its process includes an RFC stage, an off-chain Temperature Check, and a final on-chain vote. The current documented thresholds are specific. A Temperature Check needs 10 million UNI voting “for” to advance, submitting an on-chain proposal needs 1 million UNI delegated, and passing one needs 40 million UNI in favor.
+
+![Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass](/assets/images/charts/uniswap-governance-thresholds-1600.jpg "Chart: Fin Loom, from Uniswap governance process documentation, checked December 28, 2026.")
 
 Those rules are measurable. They still do not answer every governance question.
 

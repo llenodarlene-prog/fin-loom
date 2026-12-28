@@ -15,12 +15,12 @@ research_record: content/research/blog-s3.json
 image: /assets/images/posts/bitcoin-allocation/portfolio-allocation-report-1600.jpg
 image_alt: A laptop and printed report showing a sample portfolio allocation pie chart, with a gold coin beside them
 link_placement_site: Use The Bitcoin
-charts_pending: 1
+charts_pending: 0
 ai_exceptions: leverage
 ai_exception_reason: Leverage is used in its technical financial sense, describing borrowed exposure in futures.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-28
 ---
 
 # Bitcoin Allocation: Risk, Volatility, and Diversification in a Portfolio
@@ -74,6 +74,8 @@ An asset with much higher volatility can drive a larger share of changes in port
 | 1% | about 2% |
 | 2% | about 5% |
 | 4% | about 14% |
+
+![Bar chart comparing bitcoin capital weights of 1%, 2% and 4% with BlackRock estimated shares of portfolio risk of about 2%, 5% and 14% in a 60/40 portfolio](/assets/images/charts/bitcoin-weight-vs-risk-share-1600.jpg "Chart: Fin Loom, from BlackRock Investment Institute estimates (data December 2024; weekly returns May 2012 to July 2024).")
 
 The figures come from a specific methodology and a traditional 60/40 reference portfolio. They should not be copied into every investor’s plan. Their value is conceptual: risk can accelerate faster than capital weight.
 
