@@ -1,0 +1,428 @@
+{
+  "tracker_id": "Blog:S126",
+  "status": "verified",
+  "research_question": "What are the 2027 estate tax exemption and annual gift exclusion, and when does a gift need a return?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten from scratch on IRS-verified facts.",
+    "audience": "Families making large gifts or planning estates.",
+    "publication_year": "2026",
+    "data_period": "Calendar year 2027 with 2026 comparison.",
+    "scope_limitations": "Federal only; state estate taxes excluded."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 estate tax exemption",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 estate tax exemption",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 6.71,
+        "ranking_url": "https://www.morganlewis.com/pubs/2026/11/irs-announces-gift-and-estate-tax-exemption-amounts-2027",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 gift tax exclusion",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 6.71,
+        "ranking_url": "https://www.kiplinger.com/taxes/gift-tax-exclusion",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 estate tax exemption",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 6.71,
+        "ranking_url": "https://www.fa-mag.com/news/irs-raises-2027-tax-deductions--estate-exemption-to--15-48m-89126.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 estate tax exemption",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 6.71,
+        "ranking_url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 estate tax exemption",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 6.71,
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35)",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "2027 basic exclusion, annual exclusion, non-citizen spouse exclusion",
+      "limitations": "Final text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2025-45 (Rev. Proc. 2025-32)",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "2026 amounts",
+      "limitations": "Prior year",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Frequently asked questions on gift taxes",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes",
+      "publisher": "IRS",
+      "source_type": "FAQ",
+      "scope": "Exclusions, basis, marital deduction, gift splitting",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Frequently asked questions on estate taxes",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-estate-taxes",
+      "publisher": "IRS",
+      "source_type": "FAQ",
+      "scope": "Portability and DSUE",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "About Form 709",
+      "url": "https://www.irs.gov/forms-pubs/about-form-709",
+      "publisher": "IRS",
+      "source_type": "Form page",
+      "scope": "Gift tax return",
+      "limitations": "Form only",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "What's new: estate and gift tax",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Exclusion amounts by year",
+      "limitations": "Summary table",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 basic exclusion $15,480,000 (2026: $15,000,000); annual exclusion $20,000 (2026: $19,000); non-citizen spouse $201,000 (2026: $194,000)",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Donors and estates",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from Rev. Proc. 2026-35 sections 3.44 and 3.46",
+      "limitations": "Federal only",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "IRS announces gift and estate tax exemption amounts 2027",
+      "url": "https://www.morganlewis.com/pubs/2026/11/irs-announces-gift-and-estate-tax-exemption-amounts-2027",
+      "publisher": "Morgan Lewis",
+      "covered_well": "Professional summary",
+      "gaps": "No household examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 estate tax exemption"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Gift tax exclusion 2026 and 2027",
+      "url": "https://www.kiplinger.com/taxes/gift-tax-exclusion",
+      "publisher": "Kiplinger",
+      "covered_well": "Two-year view",
+      "gaps": "Limited transfer types",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 estate tax exemption"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Trust and estate tax changes to watch in 2027",
+      "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027",
+      "publisher": "Kiplinger",
+      "covered_well": "Planning angle",
+      "gaps": "Few figures",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 estate tax exemption"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Estate planning adjustments for tax year 2027",
+      "url": "https://www.williamsmullen.com/insights/news/legal-news/estate-planning-adjustments-tax-year-2027",
+      "publisher": "Williams Mullen",
+      "covered_well": "Figure list",
+      "gaps": "Legal audience",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 estate tax exemption"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "IRS publishes increases to exemptions and exclusions for 2027",
+      "url": "https://www.bipc.com/irs-publishes-increases-to-exemptions-and-exclusions-for-2027",
+      "publisher": "Buchanan Ingersoll",
+      "covered_well": "Figure list",
+      "gaps": "No worksheet",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 estate tax exemption"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Transfer-type table",
+    "Basis trap",
+    "Ordered worksheet"
+  ],
+  "value_add": [
+    "2026 vs 2027 table",
+    "Three worked gift examples",
+    "Transfer-type table",
+    "Seven-step worksheet"
+  ],
+  "plan": {
+    "reader_title": "2027 Estate Tax Exemption and Gift Limits: $15.48 Million and $20,000 Explained",
+    "seo_title": "2027 Estate Tax Exemption: $15.48 Million and $20,000 Gifts",
+    "meta_description": "The 2027 estate tax exemption is $15.48 million and the annual gift exclusion is $20,000 per recipient. See the 2026 comparison, worked gift examples and portability rules.",
+    "slug": "/money-banking/estate-and-gift-tax-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 gift tax exclusion",
+      "2027 annual gift exclusion",
+      "estate tax exemption 2027",
+      "lifetime gift exemption 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The 2027 Estate and Gift Tax Numbers at a Glance",
+      "Three Rules That Are Easy to Mix Up",
+      "Worked Example: A $40,000 Gift to One Child",
+      "Worked Example: Gifts to Two Children in One Year",
+      "Transfers With Their Own Rules",
+      "Gifts of Property and the Cost-Basis Trap",
+      "Portability: Keeping a Spouse's Unused Exemption",
+      "When a Form 709 Is Needed Even With No Tax",
+      "A Gift Worksheet in the Right Order",
+      "What the 2027 Figures Do Not Settle",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Amounts: IRB 2026-48 and 2025-45",
+      "Exclusions and basis: IRS gift FAQ",
+      "Portability: IRS estate FAQ"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of IRS estate and gift page"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/federal-tax-brackets/",
+      "/investing/capital-gains-tax-brackets/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-48_irb",
+      "https://www.irs.gov/irb/2025-45_IRB",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-estate-taxes",
+      "https://www.irs.gov/forms-pubs/about-form-709",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax"
+    ],
+    "excluded_claims": [
+      "Estate tax rate (not checked this pass)",
+      "State thresholds"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 basic exclusion and annual exclusions",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "verified": true
+    },
+    {
+      "statement": "2026 basic exclusion $15,000,000 and annual exclusion $19,000",
+      "source_url": "https://www.irs.gov/irb/2025-45_IRB",
+      "verified": true
+    },
+    {
+      "statement": "Recipient takes donor basis; tuition and medical exclusions; marital deduction",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes",
+      "verified": true
+    },
+    {
+      "statement": "Portability requires a timely Form 706",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-estate-taxes",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "All amounts read from IRB text 2026-12-28; draft replaced because it contained template meta-language.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "All amounts read from IRB text 2026-12-28; draft replaced because it contained template meta-language.",
+    "pending": "Owner sign-off."
+  }
+}

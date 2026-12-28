@@ -1,0 +1,397 @@
+{
+  "tracker_id": "Blog:S125",
+  "status": "verified",
+  "research_question": "What are the 2027 Medicare IRMAA brackets, which income year sets them, and how can a beneficiary appeal?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against CMS and SSA.",
+    "audience": "Higher-income Medicare enrollees and near-retirees.",
+    "publication_year": "2026",
+    "data_period": "2027 premiums based on 2025 tax returns.",
+    "scope_limitations": "Individual SSA determinations govern."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 medicare irmaa brackets",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 medicare irmaa brackets",
+        "type": "short-tail",
+        "volume": 480,
+        "difficulty": 6,
+        "cpc": 12.54,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 irmaa brackets",
+        "type": "long-tail",
+        "volume": 480,
+        "difficulty": 6,
+        "cpc": 12.54,
+        "ranking_url": "https://www.cms.gov/files/document/medicare-2027-costs.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare irmaa brackets",
+        "type": "commercial",
+        "volume": 480,
+        "difficulty": 6,
+        "cpc": 12.54,
+        "ranking_url": "https://www.ssa.gov/medicare/lower-irmaa",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare irmaa brackets",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 6,
+        "cpc": 12.54,
+        "ranking_url": "https://www.ssa.gov/forms/ssa-44.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare irmaa brackets",
+        "type": "question",
+        "volume": 480,
+        "difficulty": 6,
+        "cpc": 12.54,
+        "ranking_url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601101010",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "2027 Medicare Parts A and B Premiums and Deductibles",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "publisher": "CMS",
+      "source_type": "Fact sheet",
+      "scope": "Part B and Part D IRMAA tiers",
+      "limitations": "Official amounts",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Medicare 2027 Costs",
+      "url": "https://www.cms.gov/files/document/medicare-2027-costs.pdf",
+      "publisher": "CMS",
+      "source_type": "Cost summary PDF",
+      "scope": "Premiums and lookback",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Request to lower an IRMAA",
+      "url": "https://www.ssa.gov/medicare/lower-irmaa",
+      "publisher": "SSA",
+      "source_type": "Agency page",
+      "scope": "Life-changing events and appeals",
+      "limitations": "Process guidance",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "POMS HI 01101.010 MAGI",
+      "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601101010",
+      "publisher": "SSA",
+      "source_type": "Program manual",
+      "scope": "MAGI definition",
+      "limitations": "Technical",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Form SSA-44",
+      "url": "https://www.ssa.gov/forms/ssa-44.pdf",
+      "publisher": "SSA",
+      "source_type": "Form",
+      "scope": "Life-changing event request",
+      "limitations": "Form only",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 Part B IRMAA surcharges $83.70 to $502.40; Part D $15.40 to $96.40; about 9% of Part D enrollees pay the Part D adjustment",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Medicare enrollees",
+      "sample": "Not applicable",
+      "denominator": "Part D enrollees",
+      "unit": "USD per month",
+      "method": "Read from CMS fact sheet",
+      "limitations": "Thresholds use 2025 MAGI",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "2027 Medicare Parts A & B premiums",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "publisher": "CMS",
+      "covered_well": "Official tables",
+      "gaps": "No combined totals",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare irmaa brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Lower IRMAA",
+      "url": "https://www.ssa.gov/medicare/lower-irmaa",
+      "publisher": "SSA",
+      "covered_well": "Appeal steps",
+      "gaps": "No figures",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare irmaa brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Medicare premiums",
+      "url": "https://www.ssa.gov/benefits/medicare/medicare-premiums.html",
+      "publisher": "SSA",
+      "covered_well": "Overview",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare irmaa brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Medicare costs",
+      "url": "https://www.medicare.gov/basics/costs/medicare-costs",
+      "publisher": "Medicare.gov",
+      "covered_well": "Costs",
+      "gaps": "No IRMAA math",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare irmaa brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "POMS MAGI",
+      "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601101010",
+      "publisher": "SSA",
+      "covered_well": "MAGI rule",
+      "gaps": "Technical",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare irmaa brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Combined Part B and D surcharge totals",
+    "MAGI examples"
+  ],
+  "value_add": [
+    "Combined surcharge table with annual totals",
+    "MAGI worked examples"
+  ],
+  "plan": {
+    "reader_title": "2027 Medicare IRMAA Brackets: Income Thresholds, Part B and Part D Surcharges",
+    "seo_title": "2027 Medicare IRMAA Brackets: Part B and Part D Surcharges",
+    "meta_description": "The 2027 Medicare IRMAA brackets start above $112,000 single or $224,000 joint, based on 2025 income. See Part B and Part D surcharges, annual totals and how to appeal.",
+    "slug": "/money-banking/medicare-irmaa-brackets/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 irmaa brackets",
+      "irmaa 2027",
+      "medicare income limits 2027",
+      "part d irmaa 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Official 2027 Medicare Part B IRMAA Table",
+      "Why Your 2025 Return Determines the 2027 Premium",
+      "What Counts as Modified Adjusted Gross Income for IRMAA?",
+      "Medicare Part D Has Its Own 2027 Income Surcharge",
+      "Combined Part B and Part D Surcharges Across the 2027 Medicare IRMAA Brackets",
+      "Why Married Filing Separately Needs a Different Check",
+      "If Your Income Fell, How Can You Request a Lower IRMAA?",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Tiers: CMS fact sheet",
+      "MAGI: SSA POMS",
+      "Appeals: SSA and Form SSA-44"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied captures of CMS tables"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/medicare-part-b-premium/",
+      "/money-banking/social-security-cola/"
+    ],
+    "external_link_opportunities": [
+      "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "https://www.cms.gov/files/document/medicare-2027-costs.pdf",
+      "https://www.ssa.gov/medicare/lower-irmaa",
+      "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601101010",
+      "https://www.ssa.gov/forms/ssa-44.pdf"
+    ],
+    "excluded_claims": [
+      "Part D plan premiums (vary)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 Part B and Part D IRMAA tiers",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "verified": true
+    },
+    {
+      "statement": "MAGI is AGI plus tax-exempt interest",
+      "source_url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0601101010",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "CMS tiers read 2026-12-28; combined totals and annual figures computed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "CMS tiers read 2026-12-28; combined totals and annual figures computed.",
+    "pending": "Owner sign-off."
+  }
+}

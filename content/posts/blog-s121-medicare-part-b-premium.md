@@ -10,7 +10,7 @@ tracker_id: Blog:S121
 primary_keyword: 2027 medicare part b premium
 secondary_keywords: medicare part b premium 2027; 2027 part b deductible; 2027 irmaa brackets; medicare premium increase 2027
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/social-security-cola/; /money-banking/hsa-contribution-limits/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/social-security-cola/; /money-banking/medicare-irmaa-brackets/
 research_record: content/research/blog-s121.json
 image: /assets/images/posts/medicare-part-b-premium/medicare-card-calculator-bars-1600.jpg
 image_alt: A Medicare-style card, reading glasses, a calculator and rising blocks marked with dollar signs on a desk
@@ -32,7 +32,7 @@ The standard **2027 Medicare Part B premium** is **$209.40 per month**, an incre
 - The standard **2027 Part B monthly premium is $209.40**, versus $202.90 for 2026.
 - The annual Part B deductible is **$292**, compared with $283 for 2026.
 - A person paying the standard premium for all 12 months faces **$2,512.80 in annual premiums** before other Medicare expenses.
-- Income-related monthly adjustment amounts, known as **IRMAA**, increase Part B premiums for qualifying higher-income beneficiaries.
+- Income-related monthly adjustment amounts, known as **IRMAA**, increase Part B premiums for qualifying higher-income beneficiaries; the [2027 Medicare IRMAA brackets](/money-banking/medicare-irmaa-brackets/) list every tier.
 - CMS states that about **9% of people with Part B** are affected by its income-related adjustment schedule.
 - Part A deductibles, Part D premiums, supplemental coverage and other medical bills should not be presented as components of the standard Part B premium.
 
@@ -138,7 +138,7 @@ For source screenshots, capture the relevant table from the official CMS release
 
 The takeaway is that **2027 Medicare Part B premium** figures are a starting point for budgeting, not a complete forecast of healthcare expenses. Accurate planning depends on the beneficiary's coverage type, income-related surcharge determination and expected use of care.
 
-Part B costs come straight out of Social Security for most enrollees, so the [2027 Social Security COLA](/money-banking/social-security-cola/) shows how much of this year's 3.6% raise the higher premium absorbs. A steady income plan also depends on what sits outside those benefits, which the guide to [saving vs investing](/money-banking/saving-vs-investing/) covers, and the [2027 HSA contribution limits](/money-banking/hsa-contribution-limits/) explain the account that, once enrolled in Medicare, can still pay Part B premiums but no longer receives new contributions.
+Part B costs come straight out of Social Security for most enrollees, so the [2027 Social Security COLA](/money-banking/social-security-cola/) shows how much of this year's 3.6% raise the higher premium absorbs. A steady income plan also depends on what sits outside those benefits, which the guide to [saving vs investing](/money-banking/saving-vs-investing/) covers, and the 2027 HSA contribution limits guide explains the account that, once enrolled in Medicare, can still pay Part B premiums but no longer receives new contributions.
 
 ## Frequently Asked Questions
 

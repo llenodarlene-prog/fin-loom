@@ -4408,5 +4408,75 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/pub/irs-drop/rp-26-35.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
     "alt_guidance": "IRS Revenue Procedure 2026-35 page listing the 2027 maximum zero rate and maximum 15% rate amounts for each filing status, including $102,100 and $633,600 for married couples filing jointly"
+  },
+  {
+    "path": "/assets/images/posts/medicare-irmaa-brackets/couple-reviewing-medicare-costs-1600.jpg",
+    "title": "An older couple reviewing papers with a calculator beside an illustrated rising bar chart with health and checklist icons",
+    "use": "Featured image for medicare-irmaa-brackets",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "An older couple reviewing papers with a calculator beside an illustrated rising bar chart with health and checklist icons"
+  },
+  {
+    "path": "/assets/images/posts/medicare-irmaa-brackets/couple-reviewing-medicare-costs-800.jpg",
+    "title": "An older couple reviewing papers with a calculator beside an illustrated rising bar chart with health and checklist icons",
+    "use": "Featured image for medicare-irmaa-brackets",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "An older couple reviewing papers with a calculator beside an illustrated rising bar chart with health and checklist icons"
+  },
+  {
+    "path": "/assets/images/posts/estate-and-gift-tax-limits/tax-table-calculator-flag-1600.jpg",
+    "title": "A printed tax table with a Capitol emblem, a calculator, a notebook and a pen in front of a U.S. flag",
+    "use": "Featured image for estate-and-gift-tax-limits",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A printed tax table with a Capitol emblem, a calculator, a notebook and a pen in front of a U.S. flag"
+  },
+  {
+    "path": "/assets/images/posts/estate-and-gift-tax-limits/tax-table-calculator-flag-800.jpg",
+    "title": "A printed tax table with a Capitol emblem, a calculator, a notebook and a pen in front of a U.S. flag",
+    "use": "Featured image for estate-and-gift-tax-limits",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A printed tax table with a Capitol emblem, a calculator, a notebook and a pen in front of a U.S. flag"
+  },
+  {
+    "path": "/assets/images/screenshots/cms-2027-part-b-irmaa-table.jpg",
+    "title": "Screenshot: CMS",
+    "use": "Inline evidence screenshot in blog-s125-medicare-irmaa-brackets.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "CMS table of 2027 Part B income-related monthly adjustment amounts by individual and joint income, from the $209.40 standard premium up to $711.80"
+  },
+  {
+    "path": "/assets/images/screenshots/cms-2027-part-d-irmaa-table.jpg",
+    "title": "Screenshot: CMS",
+    "use": "Inline evidence screenshot in blog-s125-medicare-irmaa-brackets.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "CMS table of 2027 Part D income-related monthly adjustment amounts by income, from $15.40 to $96.40 a month on top of the plan premium"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-basic-exclusion-by-year.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s126-estate-and-gift-tax-limits.md",
+    "width": 570,
+    "height": 880,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS table of the basic estate exclusion amount by year of death, showing $15,480,000 for 2027"
   }
 ]
