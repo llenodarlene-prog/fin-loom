@@ -10,7 +10,7 @@ tracker_id: Blog:S120
 primary_keyword: 2027 interest rate forecast
 secondary_keywords: fed rate forecast 2027; fed dot plot december 2026; federal funds rate 2027; will interest rates go up in 2027
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/apy-calculator/; /money-banking/mortgage-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/mortgage-calculator/; /money-banking/mortgage-rate-forecast/
 research_record: content/research/blog-s120.json
 image: /assets/images/posts/fed-interest-rate-forecast/federal-reserve-building-rates-1600.jpg
 image_alt: The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart
@@ -104,7 +104,7 @@ For savers, the 2027 interest rate forecast is a guide to direction rather than 
 
 Suppose a hypothetical account holding $20,000 offers a 4.00% annual yield for a full year and ignores changing rates for illustration. That is roughly **$800** of earnings under the simple $20,000 × 0.04 approximation. If its rate became 3.50% for the entire year, the simplified result would be **$700**, a $100 difference. Actual APY uses compounding, and rates can change during the year, so these are **models, not rate quotes**.
 
-The point is the sensitivity of cash earnings to a half-percentage-point difference, not a claim that the Fed will make either rate happen. FinLoom's [APY calculator](/money-banking/apy-calculator/) can help explain the role of compounding once the reader has an actual rate quote from a deposit provider.
+The point is the sensitivity of cash earnings to a half-percentage-point difference, not a claim that the Fed will make either rate happen. The [2027 mortgage rate forecast](/money-banking/mortgage-rate-forecast/) shows how the same policy path reaches home loans, and an APY calculator can help explain the role of compounding once the reader has an actual rate quote from a deposit provider.
 
 ## Mortgage Rates Can Move Against the Fed
 

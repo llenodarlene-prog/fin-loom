@@ -4478,5 +4478,65 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax, captured 2026-12-28 (Asia/Manila); U.S. government work",
     "alt_guidance": "IRS table of the basic estate exclusion amount by year of death, showing $15,480,000 for 2027"
+  },
+  {
+    "path": "/assets/images/posts/social-security-earnings-limit/couple-reviewing-benefit-statement-1600.jpg",
+    "title": "An older couple at a kitchen table reading a benefit statement beside a laptop, with a rising bar chart in the background",
+    "use": "Featured image for social-security-earnings-limit",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "An older couple at a kitchen table reading a benefit statement beside a laptop, with a rising bar chart in the background"
+  },
+  {
+    "path": "/assets/images/posts/social-security-earnings-limit/couple-reviewing-benefit-statement-800.jpg",
+    "title": "An older couple at a kitchen table reading a benefit statement beside a laptop, with a rising bar chart in the background",
+    "use": "Featured image for social-security-earnings-limit",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "An older couple at a kitchen table reading a benefit statement beside a laptop, with a rising bar chart in the background"
+  },
+  {
+    "path": "/assets/images/posts/mortgage-rate-forecast/federal-reserve-globe-rates-1600.jpg",
+    "title": "The Federal Reserve building beneath a globe, with stacked coins, a percent sign and a rising line chart",
+    "use": "Featured image for mortgage-rate-forecast",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "The Federal Reserve building beneath a globe, with stacked coins, a percent sign and a rising line chart"
+  },
+  {
+    "path": "/assets/images/posts/mortgage-rate-forecast/federal-reserve-globe-rates-800.jpg",
+    "title": "The Federal Reserve building beneath a globe, with stacked coins, a percent sign and a rising line chart",
+    "use": "Featured image for mortgage-rate-forecast",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "The Federal Reserve building beneath a globe, with stacked coins, a percent sign and a rising line chart"
+  },
+  {
+    "path": "/assets/images/screenshots/ssa-2027-taxable-max-earnings-test.jpg",
+    "title": "Screenshot: SSA",
+    "use": "Inline evidence screenshot in blog-s127-social-security-earnings-limit.md",
+    "width": 795,
+    "height": 835,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.ssa.gov/news/en/cola/factsheets/2027.html, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "SSA 2027 fact sheet section listing the maximum taxable earnings of $192,300 and the retirement earnings test exempt amounts of $25,560 a year and $67,920 in the year of full retirement age, with withholding rules"
+  },
+  {
+    "path": "/assets/images/screenshots/freddie-mac-pmms-dec-24-2026.jpg",
+    "title": "Screenshot: Freddie Mac",
+    "use": "Inline evidence screenshot in blog-s128-mortgage-rate-forecast.md",
+    "width": 1275,
+    "height": 430,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.freddiemac.com/pmms, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "Freddie Mac Primary Mortgage Market Survey showing the 30-year fixed rate at 7.21% and the 15-year fixed rate at 6.59% for the week of December 24, 2026"
   }
 ]

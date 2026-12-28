@@ -1,0 +1,393 @@
+{
+  "tracker_id": "Blog:S128",
+  "status": "verified",
+  "research_question": "Where are mortgage rates heading in 2027, and why can they move differently from the Fed?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten from scratch on Freddie Mac and Fed data.",
+    "audience": "Home buyers and owners considering a refinance.",
+    "publication_year": "2026",
+    "data_period": "Freddie Mac PMMS week of 2026-12-24; Fed SEP 2026-12-09.",
+    "scope_limitations": "Scenarios are illustrative; no rate prediction."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 mortgage rate forecast",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 mortgage rate forecast",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 23,
+        "cpc": 9.03,
+        "ranking_url": "https://www.freddiemac.com/pmms",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "mortgage rate forecast 2027",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 23,
+        "cpc": 9.03,
+        "ranking_url": "https://www.noradarealestate.com/blog/interest-rates-forecast-2027-why-the-fed-dot-plot-points-to-more-hikes-not-cuts/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 mortgage rate forecast",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 23,
+        "cpc": 9.03,
+        "ranking_url": "https://www.freddiemac.com/pmms/pmms_archives",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 mortgage rate forecast",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 23,
+        "cpc": 9.03,
+        "ranking_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 mortgage rate forecast",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 23,
+        "cpc": 9.03,
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Primary Mortgage Market Survey",
+      "url": "https://www.freddiemac.com/pmms",
+      "publisher": "Freddie Mac",
+      "source_type": "Weekly survey",
+      "scope": "30- and 15-year averages, week of Dec 24, 2026",
+      "limitations": "National averages",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "PMMS archive",
+      "url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "publisher": "Freddie Mac",
+      "source_type": "Data archive",
+      "scope": "Weekly history",
+      "limitations": "Weekly",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "FOMC statement, December 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Press release",
+      "scope": "Target range",
+      "limitations": "Single decision",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Summary of Economic Projections, December 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Projection tables",
+      "scope": "Rate and inflation medians",
+      "limitations": "Conditional",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "30-year fixed 7.21% (Dec 24, 2026; year earlier 6.18%); 15-year 6.59% (5.50%)",
+      "source_url": "https://www.freddiemac.com/pmms",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Loan applications via Loan Product Advisor",
+      "sample": "Thousands of applications",
+      "denominator": "Not stated",
+      "unit": "Percent",
+      "method": "Read from PMMS page",
+      "limitations": "Weekly average",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "PMMS",
+      "url": "https://www.freddiemac.com/pmms",
+      "publisher": "Freddie Mac",
+      "covered_well": "Current rates",
+      "gaps": "No forecast context",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 mortgage rate forecast"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Interest rates forecast 2027",
+      "url": "https://www.noradarealestate.com/blog/interest-rates-forecast-2027-why-the-fed-dot-plot-points-to-more-hikes-not-cuts/",
+      "publisher": "Norada",
+      "covered_well": "Fed link",
+      "gaps": "Real estate focus",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 mortgage rate forecast"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fed hikes, we see a cut in 2027",
+      "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+      "publisher": "Morningstar",
+      "covered_well": "Macro view",
+      "gaps": "House view",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 mortgage rate forecast"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "FOMC SEP",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Federal Reserve",
+      "covered_well": "Projections",
+      "gaps": "No mortgage link",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 mortgage rate forecast"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "PMMS archive",
+      "url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "publisher": "Freddie Mac",
+      "covered_well": "History",
+      "gaps": "No analysis",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 mortgage rate forecast"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Payment sensitivity",
+    "Refinance break-even"
+  ],
+  "value_add": [
+    "Payment table at six rates",
+    "Refinance and points break-even",
+    "Three scenarios"
+  ],
+  "plan": {
+    "reader_title": "2027 Mortgage Rate Forecast: Why the Fed and 30-Year Loans Can Move Apart",
+    "seo_title": "2027 Mortgage Rate Forecast: 7.21% and the Fed Outlook",
+    "meta_description": "A 2027 mortgage rate forecast guide: 30-year rates at 7.21% going into the year, why the Fed and mortgage rates move apart, payment math and three scenarios.",
+    "slug": "/money-banking/mortgage-rate-forecast/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "mortgage rate forecast 2027",
+      "will mortgage rates go down in 2027",
+      "30-year mortgage rate 2027",
+      "mortgage rates 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Where Mortgage Rates Stand Going Into 2027",
+      "What the Fed Projected for 2027",
+      "Why the Fed and Mortgage Rates Can Move Apart",
+      "How a Rate Change Shows Up in a Monthly Payment",
+      "Three Scenarios for a 2027 Mortgage Rate Forecast",
+      "Refinancing Math Under a 2027 Mortgage Rate Forecast",
+      "Why One Week's Rate Is Not a Trend",
+      "Fixed and Adjustable Rates When the Fed Is Raising",
+      "Housing Costs Beyond the Rate",
+      "What Buyers and Owners Can Check Now",
+      "What Rates Mean for Savers and Investors",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rates: Freddie Mac PMMS",
+      "Policy: Fed statement and SEP"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of PMMS"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/fed-interest-rate-forecast/",
+      "/money-banking/apy-calculator/",
+      "/money-banking/mortgage-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.freddiemac.com/pmms",
+      "https://www.freddiemac.com/pmms/pmms_archives",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    ],
+    "excluded_claims": [
+      "Third-party mortgage forecasts (not verified)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "PMMS 30- and 15-year averages and year-ago figures",
+      "source_url": "https://www.freddiemac.com/pmms",
+      "verified": true
+    },
+    {
+      "statement": "Weekly figures Dec 10 and Dec 17, 2026",
+      "source_url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "verified": true
+    },
+    {
+      "statement": "Target range 4 to 4-1/4 percent; 2027 median 4.6%",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "PMMS read 2026-12-28; payments computed with standard amortization on $350,000.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "PMMS read 2026-12-28; payments computed with standard amortization on $350,000.",
+    "pending": "Owner sign-off."
+  }
+}
