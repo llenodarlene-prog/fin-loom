@@ -46,3 +46,15 @@ Your employer adds money based on what you contribute, often a share of your con
 ### Does the Calculator Apply IRS Limits?
 
 No. It does not cap contributions at IRS limits or include catch-up contributions. Check the current IRS limits and your plan rules for your situation.
+
+### What Is the 401(k) Contribution Limit for 2026?
+
+The [IRS sets](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) the 2026 employee elective deferral limit at $24,500. Workers 50 or older can add an $8,000 catch-up, and a higher $11,250 catch-up applies at ages 60 to 63 if the plan allows.
+
+### Is There a Limit on Employer Contributions Too?
+
+Yes. The [IRS caps](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) combined employee and employer contributions at $72,000 for 2026, not counting catch-up contributions.
+
+### What If I Withdraw From My 401(k) Early?
+
+The [IRS says](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions) withdrawals before age 59 1/2 generally owe an extra 10% tax on top of regular income tax, unless an exception applies.

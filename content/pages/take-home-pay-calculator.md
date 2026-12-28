@@ -46,3 +46,15 @@ The IRS set the 2026 standard deduction at $16,100 for single filers, $32,200 fo
 ### What Is the 2026 Social Security Wage Base?
 
 IRS Publication 15 lists a 2026 Social Security wage base of $184,500. Wages above that amount are not subject to the 6.2% Social Security tax.
+
+### How Can I Check My Federal Withholding?
+
+The [IRS Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) helps you complete a new Form W-4 for your employer, so you are less likely to owe a penalty or to have far too much withheld.
+
+### How Often Should I Review My Withholding?
+
+The [IRS suggests](https://www.irs.gov/individuals/tax-withholding-estimator) checking every January, and again after major life changes, to avoid an unexpected tax bill and keep take-home pay close to what you expect.
+
+### Do 401(k) Contributions Change My Take-Home Pay?
+
+Yes. Traditional 401(k) deferrals come out of pay before income tax. The [IRS limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) for 2026 elective deferrals is $24,500, plus catch-up contributions for workers 50 and older.

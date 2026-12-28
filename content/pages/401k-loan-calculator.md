@@ -54,3 +54,15 @@ The IRS requires repayment within 5 years in substantially equal payments made a
 ### What Happens If I Default on a 401(k) Loan?
 
 The IRS says a defaulted loan is generally treated as a taxable distribution of the outstanding balance, and extra taxes may apply depending on your age.
+
+### Can I Have More Than One 401(k) Loan?
+
+If your plan allows it, yes. The [IRS explains](https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans) that all outstanding loans together still cannot exceed the plan maximum, and the $50,000 cap is reduced by your highest loan balance over the past 12 months.
+
+### Can a 401(k) Loan for a Home Last Longer Than 5 Years?
+
+Possibly. The [IRS notes](https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans) that a loan used to buy your principal residence may be repaid over more than 5 years, if the plan permits.
+
+### Do Loan Repayments Count as 401(k) Contributions?
+
+No. The [IRS states](https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans) that loan repayments are not plan contributions, so repaying a loan does not use up your yearly contribution limit.
