@@ -1,6 +1,6 @@
 ---
 title: Portfolio Rebalancing Calculator
-seo_title: Portfolio Rebalancing Calculator: Allocation, Drift and Trades
+seo_title: Portfolio Rebalancing Calculator: Drift and Trades
 description: Free portfolio rebalancing calculator. Enter holdings and target weights to see your allocation, how far each has drifted and the trades to rebalance.
 slug: /investing/portfolio-rebalancing-calculator/
 type: page
