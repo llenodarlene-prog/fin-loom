@@ -1,0 +1,392 @@
+{
+  "tracker_id": "Blog:S132",
+  "status": "verified",
+  "research_question": "What do cross-border payments cost in 2027, how close is the world to the G20 targets, and how can senders compare quotes?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on FSB and Federal Reserve primary sources.",
+    "audience": "People and small businesses sending money abroad.",
+    "publication_year": "2026",
+    "data_period": "FSB targets 2021; FSB progress report November 16, 2026.",
+    "scope_limitations": "Global averages; corridor costs vary widely."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "cross-border payments",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "cross-border payments",
+        "type": "short-tail",
+        "volume": 880,
+        "difficulty": 40,
+        "cpc": 0,
+        "ranking_url": "https://www.fsb.org/2026/11/further-work-by-jurisdictional-authorities-and-private-sector-necessary-to-enhance-cross-border-payments/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "g20 cross-border payments targets",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 40,
+        "cpc": 0,
+        "ranking_url": "https://www.fsb.org/uploads/P131021-1.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "cross-border payments",
+        "type": "commercial",
+        "volume": 880,
+        "difficulty": 40,
+        "cpc": 0,
+        "ranking_url": "https://www.fsb.org/uploads/P161126.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "cross-border payments",
+        "type": "problem",
+        "volume": 880,
+        "difficulty": 40,
+        "cpc": 0,
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "cross-border payments",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 40,
+        "cpc": 0,
+        "ranking_url": "https://www.fsb.org/uploads/P161126.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Targets for addressing the four challenges of cross-border payments",
+      "url": "https://www.fsb.org/uploads/P131021-1.pdf",
+      "publisher": "FSB",
+      "source_type": "Report",
+      "scope": "G20 quantitative targets",
+      "limitations": "2021 targets",
+      "year": "2021",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "FSB press release on 2026 progress report",
+      "url": "https://www.fsb.org/2026/11/further-work-by-jurisdictional-authorities-and-private-sector-necessary-to-enhance-cross-border-payments/",
+      "publisher": "FSB",
+      "source_type": "Press release",
+      "scope": "Progress summary",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "G20 Roadmap consolidated progress report for 2026",
+      "url": "https://www.fsb.org/uploads/P161126.pdf",
+      "publisher": "FSB",
+      "source_type": "Report",
+      "scope": "2026 cost and speed KPIs",
+      "limitations": "Benchmark adjustments affect remittance trend",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "FedNow intermediary rule",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Press release",
+      "scope": "Intermediaries and cross-border use",
+      "limitations": "Effective after Federal Register publication",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Retail cross-border costs unchanged since 2023; B2B 1.5%, B2P 1.8%; receiver fees 1.4%; remittances 5.7% ($200), 3.8% ($500); 60% of remittances within one hour",
+      "source_url": "https://www.fsb.org/uploads/P161126.pdf",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Cross-border payments",
+      "sample": "FSB KPI monitoring",
+      "denominator": "Not stated",
+      "unit": "Percent",
+      "method": "Read from FSB 2026 report",
+      "limitations": "Remittance decline from benchmark adjustment",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "FSB 2026 progress report",
+      "url": "https://www.fsb.org/uploads/P161126.pdf",
+      "publisher": "FSB",
+      "covered_well": "Full KPIs",
+      "gaps": "Technical",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "cross-border payments"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "G20 roadmap 2026 analysis",
+      "url": "https://www.fxcintel.com/research/reports/ct-retail-payments-g20-cross-border-roadmap-2026",
+      "publisher": "FXC Intelligence",
+      "covered_well": "Data analysis",
+      "gaps": "Industry audience",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "cross-border payments"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Understanding the G20 targets",
+      "url": "https://thepaypers.com/payments/explainers/understanding-the-g20-cross-border-payments-targets",
+      "publisher": "The Paypers",
+      "covered_well": "Target explainer",
+      "gaps": "No sender guidance",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "cross-border payments"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "G20 expected to miss 2027 target",
+      "url": "https://thepaypers.com/payments/news/g20-expected-to-miss-2027-target-for-cross-border-payment-reforms",
+      "publisher": "The Paypers",
+      "covered_well": "News",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "cross-border payments"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "G20 likely will not meet goals",
+      "url": "https://www.paymentsjournal.com/g20-likely-wont-meet-goals-for-improving-cross-border-payments/amp/",
+      "publisher": "PaymentsJournal",
+      "covered_well": "News",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "cross-border payments"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Three-part cost breakdown",
+    "Sender checklist"
+  ],
+  "value_add": [
+    "Target and progress tables",
+    "Fee vs FX worked example",
+    "Checklist"
+  ],
+  "plan": {
+    "reader_title": "Cross-Border Payments in 2027: The Real Cost of Fees, FX and Settlement",
+    "seo_title": "Cross-Border Payments in 2027: Fees, FX and G20 Targets",
+    "meta_description": "Cross-border payments in 2027: G20 targets of 1% cost and one-hour delivery, FSB data showing remittances at 5.7%, the FedNow intermediary rule and a cost checklist.",
+    "slug": "/payments/cross-border-payments/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "cross-border payments",
+      "g20 cross-border payments targets",
+      "remittance costs 2026",
+      "international money transfer cost"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The G20 Targets for Cross-Border Payments",
+      "Where Things Stand: The 2026 Progress Report",
+      "Why Cross-Border Payments Cost More",
+      "The Three Parts of the Real Cost",
+      "How Faster Domestic Rails Fit In",
+      "Wire Transfers Remain the Default for Large Amounts",
+      "Access and Transparency Are Part of the Goal",
+      "What the 2027 Deadline Means for Senders",
+      "A Checklist Before Sending Money Abroad",
+      "How Payments Data Fits the Bigger Picture",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Targets: FSB 2021",
+      "Progress: FSB 2026",
+      "U.S. rail: Fed Dec 1, 2026 rule"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/fednow-vs-rtp/",
+      "/payments/what-is-a-wire-transfer/"
+    ],
+    "external_link_opportunities": [
+      "https://www.fsb.org/uploads/P131021-1.pdf",
+      "https://www.fsb.org/2026/11/further-work-by-jurisdictional-authorities-and-private-sector-necessary-to-enhance-cross-border-payments/",
+      "https://www.fsb.org/uploads/P161126.pdf",
+      "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    ],
+    "excluded_claims": [
+      "World Bank RPW Q3 2025 corridor capture (third-party; recipient currency not verified)",
+      "World Bank RPW site (bot check, not bypassed)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "G20 targets",
+      "source_url": "https://www.fsb.org/uploads/P131021-1.pdf",
+      "verified": true
+    },
+    {
+      "statement": "2026 KPI findings",
+      "source_url": "https://www.fsb.org/uploads/P161126.pdf",
+      "verified": true
+    },
+    {
+      "statement": "FedNow intermediary rule",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "FSB PDFs and Fed release read 2026-12-28.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "FSB PDFs and Fed release read 2026-12-28.",
+    "pending": "Owner sign-off."
+  }
+}

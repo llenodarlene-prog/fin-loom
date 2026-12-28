@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/; /payments/plaid-business-model/; /payments/payment-processing-statistics/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/; /payments/plaid-business-model/; /payments/payment-processing-statistics/; /payments/cross-border-payments/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -335,6 +335,8 @@ The PayPal statistics above run through the second quarter of 2026. The same rel
 PayPal said it raised its full-year guidance for transaction margin dollars and non-GAAP earnings per share with the second-quarter results. President and chief executive Enrique Lores said in the release, “We moved with urgency to sharpen our transformation plan.” Guidance is management's forecast, not a result. It can change with payment volumes, interest rates, credit performance, and currency moves.
 
 The guidance also shows why one metric is never enough. The company is guiding to a decline in GAAP earnings per share for 2026 while reporting faster payment volume growth. Volume, margin, and earnings are moving at different speeds, which is the main theme of the 2026 figures.
+
+PayPal and other digital wallets increasingly carry money across borders, and the guide to [cross-border payments](/payments/cross-border-payments/) shows what those transfers cost and how the G20 plans to cut that cost.
 
 ## Frequently Asked Questions
 

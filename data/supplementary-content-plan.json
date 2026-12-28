@@ -2386,6 +2386,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S131",
+      "working_title": "What Is a Neobank? How Neobanks Work, Make Money and Protect Your Deposits",
+      "primary_keyword": "neobank",
+      "secondary_keywords": "neobank economics; how do neobanks make money; what is a neobank; neobank vs traditional bank; pass-through deposit insurance",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/neobank/",
+      "seo_title": "What Is a Neobank? How Neobanks Work and Make Money",
+      "meta_description": "What is a neobank? How app-based banks use partner banks, earn interchange, and how pass-through FDIC insurance works, with a checklist before opening an account.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-09",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S132",
+      "working_title": "Cross-Border Payments in 2027: The Real Cost of Fees, FX and Settlement",
+      "primary_keyword": "cross-border payments",
+      "secondary_keywords": "cross-border payments; g20 cross-border payments targets; remittance costs 2026; international money transfer cost",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/cross-border-payments/",
+      "seo_title": "Cross-Border Payments in 2027: Fees, FX and G20 Targets",
+      "meta_description": "Cross-border payments in 2027: G20 targets of 1% cost and one-hour delivery, FSB data showing remittances at 5.7%, the FedNow intermediary rule and a cost checklist.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-09",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2578,7 +2622,8 @@
         "/money-banking/medicare-irmaa-brackets/",
         "/money-banking/estate-and-gift-tax-limits/",
         "/money-banking/social-security-earnings-limit/",
-        "/money-banking/mortgage-rate-forecast/"
+        "/money-banking/mortgage-rate-forecast/",
+        "/money-banking/neobank/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -2612,7 +2657,8 @@
         "/payments/plaid-business-model/",
         "/payments/stripe-vs-square/",
         "/payments/venmo-vs-zelle/",
-        "/payments/what-is-a-wire-transfer/"
+        "/payments/what-is-a-wire-transfer/",
+        "/payments/cross-border-payments/"
       ],
       "silo_role": "Hub",
       "pillar": "/payments/paypal-statistics/"
@@ -3848,7 +3894,7 @@
         "/payments/can-a-wire-transfer-be-reversed/",
         "/payments/fednow-fee-calculator/",
         "/payments/paypal-statistics/",
-        "/payments/stripe-vs-square/"
+        "/payments/cross-border-payments/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -3928,9 +3974,9 @@
       "url_slug": "/money-banking/chime-business-model/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/checking-vs-savings-account/",
         "/money-banking/embedded-finance-vs-baas/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/neobank/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4234,6 +4280,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S131",
+      "url_slug": "/money-banking/neobank/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/chime-business-model/",
+        "/money-banking/saving-vs-investing/",
+        "/payments/ach-vs-wire-transfer/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S132",
+      "url_slug": "/payments/cross-border-payments/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/fednow-vs-rtp/",
+        "/payments/paypal-statistics/",
+        "/payments/what-is-a-wire-transfer/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
     }
   ]
 }
