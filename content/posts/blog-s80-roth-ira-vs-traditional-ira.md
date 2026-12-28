@@ -10,7 +10,7 @@ tracker_id: Blog:S80
 primary_keyword: roth ira vs traditional ira
 secondary_keywords: roth vs traditional ira; traditional ira vs roth ira; roth ira income limits 2026; ira contribution limit 2026
 cluster: Investing
-approved_internal_links: /investing/401k-match-statistics/; /investing/crypto-vs-stocks/; /investing/rmd-calculator/; /investing/roth-vs-traditional-ira-calculator/
+approved_internal_links: /investing/401k-match-statistics/; /investing/crypto-vs-stocks/; /investing/rmd-calculator/; /investing/roth-vs-traditional-ira-calculator/; /money-banking/federal-tax-brackets/
 research_record: content/research/blog-s80.json
 image: /assets/images/posts/roth-ira-vs-traditional-ira/coin-jar-and-locked-folder-1600.jpg
 image_alt: A glass jar of coins beside a blue folder with a gold padlock, a calendar, a calculator and a notebook on a desk
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-28
 ---
 
 # Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2026
@@ -129,7 +129,7 @@ Future rates depend on retirement income, which includes Social Security, pensio
 
 ### Low-Income Years
 
-Years with unusually low income, such as early career, a gap between jobs or the first years of retirement, can favor Roth contributions. Tax paid in a low bracket may be less than tax paid later in a higher one.
+Years with unusually low income, such as early career, a gap between jobs or the first years of retirement, can favor Roth contributions. Tax paid in a low bracket may be less than tax paid later in a higher one. The [2027 tax brackets](/money-banking/federal-tax-brackets/) show where each federal rate begins for the coming tax year.
 
 ### High-Income Years
 

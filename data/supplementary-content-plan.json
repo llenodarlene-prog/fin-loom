@@ -2034,6 +2034,28 @@
       "scheduled_publish": "2026-12-29",
       "min_words": 2500,
       "no_word_ceiling": true
+    },
+    {
+      "type": "Blog",
+      "content_number": "S115",
+      "working_title": "2027 Tax Brackets and Standard Deduction: What Changes for Your Paycheck",
+      "primary_keyword": "2027 tax brackets",
+      "secondary_keywords": "2027 standard deduction; 2027 federal income tax brackets; tax brackets 2027 married filing jointly; 2027 head of household brackets",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/federal-tax-brackets/",
+      "seo_title": "2027 Tax Brackets and Standard Deduction by Filing Status",
+      "meta_description": "2027 tax brackets from IRS Rev. Proc. 2026-35: all seven rates by filing status, the $16,600 and $33,200 standard deductions, and worked paycheck examples.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-01",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2211,7 +2233,8 @@
         "/money-banking/statement-balance-vs-current-balance/",
         "/money-banking/treasury-bills-vs-cd/",
         "/money-banking/what-is-a-credit-score/",
-        "/payments/can-a-wire-transfer-be-reversed/"
+        "/payments/can-a-wire-transfer-be-reversed/",
+        "/money-banking/federal-tax-brackets/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3178,7 +3201,8 @@
         "/investing/401k-match-statistics/",
         "/investing/crypto-vs-stocks/",
         "/investing/rmd-calculator/",
-        "/investing/roth-vs-traditional-ira-calculator/"
+        "/investing/roth-vs-traditional-ira-calculator/",
+        "/money-banking/federal-tax-brackets/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3637,6 +3661,21 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S115",
+      "url_slug": "/money-banking/federal-tax-brackets/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/capital-gains-tax-calculator/",
+        "/investing/short-term-vs-long-term-capital-gains/",
+        "/money-banking/inflation-rate-by-year/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/take-home-pay-calculator/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
