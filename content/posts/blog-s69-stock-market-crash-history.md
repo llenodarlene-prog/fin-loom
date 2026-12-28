@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-11
-modified: 2026-11-11
+modified: 2026-12-28
 ---
 
 # Stock Market Crash History: 1929, 1987, 2008 and What Makes 2026 Different
@@ -196,6 +196,10 @@ Not on the evidence so far. A correction measures a fall in prices. A financial 
 ### Which Was the Largest One-Day Crash?
 
 Federal Reserve History describes October 19, 1987, when the Dow fell 22.6%, as the largest one-day stock market decline in history.
+
+### When Were the Biggest Stock Market Crashes?
+
+Major dates include the 1929 to 1932 decline, when the Dow fell about 89% from its peak, and October 19, 1987, when the Dow dropped 22.6% in one session.
 
 ## Resources
 

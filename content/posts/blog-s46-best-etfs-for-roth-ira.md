@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-12-26
+modified: 2026-12-28
 ---
 
 # Best ETFs for Roth IRA Accounts in 2026: Six Funds for Different Portfolio Roles
@@ -197,6 +197,10 @@ The total IRA limit for 2026 is $7,500, or $8,600 at age 50 or older, capped at 
 ### What Are the Best ETFs for Roth IRA Beginners?
 
 A single global stock fund such as VT, or VTI paired with VXUS, keeps things simple. Bond funds can be added later as your time horizon and risk tolerance change.
+
+### Can I Hold Index Mutual Funds Instead of ETFs in a Roth IRA?
+
+Yes, if your provider offers them. A Roth IRA is an account structure, so eligible investments can include index mutual funds as well as ETFs, depending on the provider.
 
 ## Resources
 

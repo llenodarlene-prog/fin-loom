@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-15
-modified: 2026-11-15
+modified: 2026-12-28
 ---
 
 # VOO vs SPY in 2026: Same S&P 500, Different Costs and Structure
@@ -186,6 +186,10 @@ Owning both adds little because they track the same index. It mostly doubles the
 ### What Is the Expense Ratio Difference in VOO vs SPY?
 
 VOO lists 0.03% and SPY lists 0.0945% gross, a gap of 6.45 basis points. On an unchanged $10,000 balance, that is about $6.45 a year.
+
+### What Is the Expense Ratio of VOO?
+
+Vanguard lists a 0.03% expense ratio for VOO as of April 28, 2026, compared with a 0.0945% gross expense ratio that State Street lists for SPY.
 
 ## Resources
 
