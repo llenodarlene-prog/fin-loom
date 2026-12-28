@@ -4088,5 +4088,25 @@
     "rights_status": "approved",
     "rights_source": "Original chart drawn by Fin Loom on 2026-12-28 from sourced figures cited in the post",
     "alt_guidance": "Bar chart of Uniswap governance thresholds: 10 million UNI for a Temperature Check, 1 million UNI delegated to submit, and 40 million UNI in favor to pass"
+  },
+  {
+    "path": "/assets/images/screenshots/fidelity-health-app-hsa-1600.jpg",
+    "title": "Screenshot: Fidelity Health app home screen showing a Health Savings Account and a Flexible Spending Account balance, with sample account data",
+    "use": "Inline product image in posts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (Fidelity Health app product image with sample data; not a personal account)",
+    "alt_guidance": "Fidelity Health app home screen showing a Health Savings Account and a Flexible Spending Account balance, with sample account data"
+  },
+  {
+    "path": "/assets/images/screenshots/fidelity-health-app-hsa-800.jpg",
+    "title": "Screenshot: Fidelity Health app home screen showing a Health Savings Account and a Flexible Spending Account balance, with sample account data",
+    "use": "Inline product image in posts",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (Fidelity Health app product image with sample data; not a personal account)",
+    "alt_guidance": "Fidelity Health app home screen showing a Health Savings Account and a Flexible Spending Account balance, with sample account data"
   }
 ]
