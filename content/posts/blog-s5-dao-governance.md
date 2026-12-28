@@ -10,7 +10,7 @@ tracker_id: Blog:S5
 primary_keyword: DAO governance
 secondary_keywords: DAO governance model; token voting; governance token; Uniswap governance
 cluster: Fintech
-approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/
+approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/; /fintech/ai-in-finance/
 research_record: content/research/blog-s5.json
 image: /assets/images/posts/dao-governance/governance-proposal-vote-1600.jpg
 image_alt: A laptop and phone showing a sample governance proposal and vote screen, with printed proposal documents
@@ -92,7 +92,7 @@ Delegation allows a token holder to keep ownership while assigning voting power 
 
 This solves a practical problem. Many token holders do not have the time or expertise to evaluate every proposal.
 
-Delegation allows specialized participants to become governance representatives. It also creates a second-order question: how concentrated is delegated power? A DAO with millions of token holders can still have most active voting power controlled by a relatively small delegate set.
+Delegation allows specialized participants to become governance representatives. It also creates a second-order question: how concentrated is delegated power? A DAO with millions of token holders can still have most active voting power controlled by a relatively small delegate set. Automated decision tools raise similar accountability questions in traditional finance, covered in the guide to [AI in finance](/fintech/ai-in-finance/).
 
 ## Uniswap’s Three-Phase Governance Process
 

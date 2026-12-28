@@ -2342,6 +2342,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S129",
+      "working_title": "ETF Statistics 2026: Record $3 Trillion Inflows, Active ETFs and the 2027 Outlook",
+      "primary_keyword": "etf statistics",
+      "secondary_keywords": "etf industry outlook 2027; active etf inflows 2026; global etf assets; largest etf providers",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/etf-statistics/",
+      "seo_title": "ETF Statistics 2026: $3 Trillion Inflows and Active ETFs",
+      "meta_description": "ETF statistics for 2026: a record $3.00 trillion of global inflows through November, $23.52 trillion in assets, active ETF growth, top providers and what to watch in 2027.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-08",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S130",
+      "working_title": "AI in Finance in 2027: Real Bank Uses, Model Risk and What It Means for Customers",
+      "primary_keyword": "ai in finance",
+      "secondary_keywords": "ai in banking; artificial intelligence in finance; bank chatbots; ai credit decisions",
+      "cluster": "Fintech",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/fintech/ai-in-finance/",
+      "seo_title": "AI in Finance in 2027: Bank Uses, Model Risk and Customers",
+      "meta_description": "AI in finance in 2027: CFPB data on bank chatbots, an OECD survey of 450 firms, credit-denial rules for algorithms, model risk guidance and what customers can check.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-08",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2408,7 +2452,8 @@
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
         "/crypto/crypto-custody/",
-        "/crypto/usdc-vs-usdt/"
+        "/crypto/usdc-vs-usdt/",
+        "/fintech/ai-in-finance/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -2453,7 +2498,8 @@
         "/investing/401k-contribution-limits/",
         "/investing/ira-contribution-limits/",
         "/investing/savers-match/",
-        "/investing/capital-gains-tax-brackets/"
+        "/investing/capital-gains-tax-brackets/",
+        "/investing/etf-statistics/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3431,7 +3477,8 @@
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
         "/investing/dollar-cost-averaging-statistics/",
-        "/investing/expense-ratio-calculator/"
+        "/investing/expense-ratio-calculator/",
+        "/investing/etf-statistics/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3528,9 +3575,9 @@
       "url_slug": "/money-banking/rogue-ai-agent-banking-liability/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/identity-theft-statistics/",
         "/money-banking/saving-vs-investing/",
-        "/payments/ach-vs-wire-transfer/"
+        "/payments/ach-vs-wire-transfer/",
+        "/fintech/ai-in-finance/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3570,7 +3617,8 @@
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
         "/investing/expense-ratio-calculator/",
-        "/investing/spy-vs-voo-vs-ivv/"
+        "/investing/spy-vs-voo-vs-ivv/",
+        "/investing/etf-statistics/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4160,6 +4208,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S129",
+      "url_slug": "/investing/etf-statistics/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/etf-vs-index-fund/",
+        "/investing/expense-ratio-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S130",
+      "url_slug": "/fintech/ai-in-finance/",
+      "primary_silo_hub": "/fintech/",
+      "approved_outbound_targets": [
+        "/fintech/dao-governance/",
+        "/investing/crypto-vs-stocks/",
+        "/money-banking/rogue-ai-agent-banking-liability/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/fintech/dao-governance/"
     }
   ]
 }

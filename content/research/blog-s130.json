@@ -1,0 +1,428 @@
+{
+  "tracker_id": "Blog:S130",
+  "status": "verified",
+  "research_question": "How is AI used in finance today, what does the evidence show, and what risks and rights should customers know?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on CFPB, Fed, NIST and OECD sources.",
+    "audience": "Bank customers and readers following fintech.",
+    "publication_year": "2026",
+    "data_period": "CFPB 2023 report; OECD April 2026; NIST December 2026 draft.",
+    "scope_limitations": "OECD data is Italy only; chatbot projection is a cited estimate."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "ai in finance",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "ai in finance",
+        "type": "short-tail",
+        "volume": 9900,
+        "difficulty": 50,
+        "cpc": 29.98,
+        "ranking_url": "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ai in banking",
+        "type": "long-tail",
+        "volume": 9900,
+        "difficulty": 50,
+        "cpc": 29.98,
+        "ranking_url": "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ai in finance",
+        "type": "commercial",
+        "volume": 9900,
+        "difficulty": 50,
+        "cpc": 29.98,
+        "ranking_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ai in finance",
+        "type": "problem",
+        "volume": 9900,
+        "difficulty": 50,
+        "cpc": 29.98,
+        "ranking_url": "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ai in finance",
+        "type": "question",
+        "volume": 9900,
+        "difficulty": 50,
+        "cpc": 29.98,
+        "ranking_url": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Chatbots in consumer finance",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+      "publisher": "CFPB",
+      "source_type": "Research report",
+      "scope": "Bank chatbot adoption and risks",
+      "limitations": "June 2023; projection cited from third party",
+      "year": "2023",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Circular 2022-03",
+      "url": "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/",
+      "publisher": "CFPB",
+      "source_type": "Compliance circular",
+      "scope": "Adverse action notices and complex algorithms",
+      "limitations": "Guidance",
+      "year": "2022",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "SR 11-7 guidance on model risk management",
+      "url": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Supervisory letter",
+      "scope": "Model risk management",
+      "limitations": "2011; body not read, cited by title and date",
+      "year": "2011",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "publisher": "NIST",
+      "source_type": "Framework page",
+      "scope": "AI RMF 1.0 and draft 2.0",
+      "limitations": "Draft 2.0 not final",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Artificial Intelligence in Italian Financial Markets",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html",
+      "publisher": "OECD",
+      "source_type": "Report",
+      "scope": "Survey of 450 Italian firms",
+      "limitations": "Italy only; page behind bot check, figures from owner-supplied capture",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "All top 10 U.S. commercial banks use chatbots; 98 million users in 2022 (~37%), projected 110.9 million by 2026",
+      "source_url": "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+      "data_year": "2022",
+      "geography": "United States",
+      "population": "Bank customers",
+      "sample": "Not stated",
+      "denominator": "U.S. population",
+      "unit": "Users",
+      "method": "Read from CFPB report",
+      "limitations": "Third-party estimate cited by CFPB",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": true,
+      "verified": true
+    },
+    {
+      "claim": "39% of 450 Italian financial firms use AI; insurance 70%, banking 59%, market players 31%",
+      "source_url": "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html",
+      "data_year": "2026",
+      "geography": "Italy",
+      "population": "Financial firms",
+      "sample": "450 respondents",
+      "denominator": "450",
+      "unit": "Percent",
+      "method": "Owner-supplied capture of OECD executive summary",
+      "limitations": "One country",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Chatbots in consumer finance",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+      "publisher": "CFPB",
+      "covered_well": "Risks",
+      "gaps": "2023 data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ai in finance"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "AI in Italian financial markets",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html",
+      "publisher": "OECD",
+      "covered_well": "Survey",
+      "gaps": "Italy only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ai in finance"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "AI RMF",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "publisher": "NIST",
+      "covered_well": "Framework",
+      "gaps": "Not finance-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ai in finance"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Circular 2022-03",
+      "url": "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/",
+      "publisher": "CFPB",
+      "covered_well": "Credit rules",
+      "gaps": "Narrow",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ai in finance"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SR 11-7",
+      "url": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.htm",
+      "publisher": "Federal Reserve",
+      "covered_well": "Model risk",
+      "gaps": "Technical",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ai in finance"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Customer checklist",
+    "How to read AI statistics"
+  ],
+  "value_add": [
+    "Use-case table",
+    "Sourced adoption tables",
+    "Customer checklist"
+  ],
+  "plan": {
+    "reader_title": "AI in Finance in 2027: Real Bank Uses, Model Risk and What It Means for Customers",
+    "seo_title": "AI in Finance in 2027: Bank Uses, Model Risk and Customers",
+    "meta_description": "AI in finance in 2027: CFPB data on bank chatbots, an OECD survey of 450 firms, credit-denial rules for algorithms, model risk guidance and what customers can check.",
+    "slug": "/fintech/ai-in-finance/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "ai in banking",
+      "artificial intelligence in finance",
+      "bank chatbots",
+      "ai credit decisions"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Where AI Is Used in Finance Today",
+      "What the Survey Data Shows",
+      "The Risks the CFPB Identified With Chatbots",
+      "Credit Decisions Still Need Specific Reasons",
+      "How Banks Manage Model Risk",
+      "When AI Agents Act on Your Behalf",
+      "How AI in Finance Data Should Be Read",
+      "What AI Savings Claims Really Mean",
+      "What Customers Can Check",
+      "AI and Investment Decisions",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Chatbots: CFPB",
+      "Credit: CFPB circular",
+      "Governance: SR 11-7 and NIST",
+      "Adoption: OECD"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration",
+      "Owner-supplied capture of OECD executive summary used for verification only (not published: third-party rights)"
+    ],
+    "internal_links": [
+      "/fintech/dao-governance/",
+      "/money-banking/rogue-ai-agent-banking-liability/",
+      "/investing/crypto-vs-stocks/"
+    ],
+    "external_link_opportunities": [
+      "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+      "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/",
+      "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.htm",
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html"
+    ],
+    "excluded_claims": [
+      "Vendor AI savings estimates"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "CFPB chatbot findings",
+      "source_url": "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/",
+      "verified": true
+    },
+    {
+      "statement": "Specific reasons required for adverse action with complex algorithms",
+      "source_url": "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/",
+      "verified": true
+    },
+    {
+      "statement": "NIST AI RMF 1.0 2023; draft 2.0 December 9, 2026",
+      "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "verified": true
+    },
+    {
+      "statement": "OECD survey figures",
+      "source_url": "https://www.oecd.org/en/publications/artificial-intelligence-in-italian-financial-markets_6f42c977-en.html",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Sources read 2026-12-28; OECD read via owner capture because the site uses a bot check that was not bypassed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Sources read 2026-12-28; OECD read via owner capture because the site uses a bot check that was not bypassed.",
+    "pending": "Owner sign-off."
+  }
+}

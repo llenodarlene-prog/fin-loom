@@ -10,7 +10,7 @@ tracker_id: Blog:S73
 primary_keyword: expense ratio
 secondary_keywords: expense ratios; average expense ratio; etf expense ratio; mutual fund expense ratio
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/dollar-cost-averaging-statistics/; /investing/expense-ratio-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/dollar-cost-averaging-statistics/; /investing/expense-ratio-calculator/; /investing/etf-statistics/
 research_record: content/research/blog-s73.json
 image: /assets/images/posts/expense-ratio-statistics/laptop-charts-coins-calculator-1600.jpg
 image_alt: A laptop showing bar and donut charts beside stacked coins, a calculator and printed reports on a desk
@@ -103,7 +103,7 @@ The biggest driver, per ICI, was a move toward no-load funds. In 2024, 92% of gr
 
 ### The Role of Index Funds
 
-Index funds have also pulled the average down, and their share of fund assets has grown steadily over the past two decades. ICI's figures show index equity mutual funds had an asset-weighted average of 0.05% in 2024. At year-end 2024, the average index equity mutual fund held $13.6 billion, compared with $2.5 billion for the average actively managed equity fund, and larger funds can spread fixed costs further.
+Index funds have also pulled the average down, and their share of fund assets has grown steadily over the past two decades. ICI's figures show index equity mutual funds had an asset-weighted average of 0.05% in 2024. At year-end 2024, the average index equity mutual fund held $13.6 billion, compared with $2.5 billion for the average actively managed equity fund, and larger funds can spread fixed costs further. Scale keeps growing: the [ETF statistics](/investing/etf-statistics/) show three providers holding 58.5% of global ETF assets.
 
 ### Costs by Fund Size and Sponsor
 
