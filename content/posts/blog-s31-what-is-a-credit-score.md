@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-22
-modified: 2026-10-22
+modified: 2026-12-28
 ---
 
 # What Is a Credit Score? How Scores Work and What Affects Them
@@ -215,6 +215,10 @@ The CFPB says lenders use different scoring models and that your scores can diff
 ### What Is a Credit Score in Simple Terms?
 
 A credit score is a number that predicts how likely you are to repay borrowed money as agreed, based mainly on the information in your credit reports.
+
+### What Are the Credit Score Ranges?
+
+Many scores run from 300 to 850. FICO groups its base scores into bands from Poor (300 to 579) up to Exceptional (800 to 850), shown in the table above.
 
 ### What Is a Good Credit Score?
 
