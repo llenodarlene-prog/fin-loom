@@ -2254,6 +2254,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S125",
+      "working_title": "2027 Medicare IRMAA Brackets: Income Thresholds, Part B and Part D Surcharges",
+      "primary_keyword": "2027 medicare irmaa brackets",
+      "secondary_keywords": "2027 irmaa brackets; irmaa 2027; medicare income limits 2027; part d irmaa 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/medicare-irmaa-brackets/",
+      "seo_title": "2027 Medicare IRMAA Brackets: Part B and Part D Surcharges",
+      "meta_description": "The 2027 Medicare IRMAA brackets start above $112,000 single or $224,000 joint, based on 2025 income. See Part B and Part D surcharges, annual totals and how to appeal.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-06",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S126",
+      "working_title": "2027 Estate Tax Exemption and Gift Limits: $15.48 Million and $20,000 Explained",
+      "primary_keyword": "2027 estate tax exemption",
+      "secondary_keywords": "2027 gift tax exclusion; 2027 annual gift exclusion; estate tax exemption 2027; lifetime gift exemption 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/estate-and-gift-tax-limits/",
+      "seo_title": "2027 Estate Tax Exemption: $15.48 Million and $20,000 Gifts",
+      "meta_description": "The 2027 estate tax exemption is $15.48 million and the annual gift exclusion is $20,000 per recipient. See the 2026 comparison, worked gift examples and portability rules.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-06",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2440,7 +2484,9 @@
         "/money-banking/social-security-cola/",
         "/money-banking/hsa-contribution-limits/",
         "/money-banking/fed-interest-rate-forecast/",
-        "/money-banking/medicare-part-b-premium/"
+        "/money-banking/medicare-part-b-premium/",
+        "/money-banking/medicare-irmaa-brackets/",
+        "/money-banking/estate-and-gift-tax-limits/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3883,9 +3929,9 @@
       "approved_outbound_targets": [
         "/investing/capital-gains-tax-calculator/",
         "/investing/short-term-vs-long-term-capital-gains/",
-        "/money-banking/inflation-rate-by-year/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/take-home-pay-calculator/"
+        "/money-banking/take-home-pay-calculator/",
+        "/money-banking/estate-and-gift-tax-limits/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3968,9 +4014,9 @@
       "url_slug": "/money-banking/medicare-part-b-premium/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/hsa-contribution-limits/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/social-security-cola/"
+        "/money-banking/social-security-cola/",
+        "/money-banking/medicare-irmaa-brackets/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4014,6 +4060,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S125",
+      "url_slug": "/money-banking/medicare-irmaa-brackets/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/medicare-part-b-premium/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/social-security-cola/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S126",
+      "url_slug": "/money-banking/estate-and-gift-tax-limits/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/capital-gains-tax-brackets/",
+        "/money-banking/federal-tax-brackets/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
