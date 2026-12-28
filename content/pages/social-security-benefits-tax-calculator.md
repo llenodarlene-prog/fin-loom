@@ -1,6 +1,6 @@
 ---
 title: Social Security Benefits Tax Calculator
-seo_title: Social Security Benefits Tax Calculator: How Much Is Taxable?
+seo_title: Social Security Benefits Tax Calculator
 description: Free calculator to estimate how much of your Social Security benefits are taxable, using the IRS Publication 915 base amounts and 50% and 85% thresholds.
 slug: /money-banking/social-security-benefits-tax-calculator/
 type: page

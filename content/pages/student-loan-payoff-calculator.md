@@ -1,6 +1,6 @@
 ---
 title: Student Loan Payoff Calculator
-seo_title: Student Loan Payoff Calculator: Payment, Interest and Extra Payments
+seo_title: Student Loan Payoff Calculator: Interest and Extra Payments
 description: Free student loan payoff calculator. Enter your balance, rate and term to see the monthly payment and total interest, and how much an extra payment could save.
 slug: /money-banking/student-loan-payoff-calculator/
 type: page

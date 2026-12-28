@@ -46,3 +46,15 @@ It is the total of all loans secured by the home divided by its value. A $300,00
 ### Is a Home Equity Loan Fixed Rate?
 
 Many home equity loans have a fixed rate and set payments, while lines of credit can have variable rates. Check the terms of any offer you receive.
+
+### What Is Home Equity?
+
+Equity is what your home is currently worth minus what you still owe on any mortgage, as the [CFPB defines it](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/). A home equity loan lets you borrow against that amount as a lump sum.
+
+### What Happens If I Cannot Repay a Home Equity Loan?
+
+Your home secures the loan, so the [CFPB warns](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) that the lender could foreclose if you cannot pay it back. Compare upfront fees and costs, not only the monthly payment.
+
+### Should I Use a Home Equity Loan to Pay Off Other Debts?
+
+The [CFPB suggests](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) talking to a qualified, often nonprofit, credit counselor first, because consolidating unsecured debt into a home equity loan puts your home at risk if payments become hard to make.

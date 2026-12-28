@@ -1,6 +1,6 @@
 ---
 title: Mortgage Refinance Calculator
-seo_title: Mortgage Refinance Calculator: Payment, Savings and Break-Even
+seo_title: Mortgage Refinance Calculator: Savings and Break-Even
 description: Free mortgage refinance calculator. Compare your payment with a new rate and term, and see monthly savings, total interest and the closing-cost break-even.
 slug: /money-banking/mortgage-refinance-calculator/
 type: page
@@ -50,3 +50,15 @@ Yes. A longer new term can reduce the monthly payment while increasing the total
 ### Should I Roll Closing Costs Into the Loan?
 
 It avoids paying cash upfront, but the costs are added to the balance and repaid with interest, which raises the total cost of the loan.
+
+### What Closing Costs Come With a Refinance?
+
+Common charges include appraisal fees, title insurance, government taxes and prepaid items, as the [CFPB lists](https://www.consumerfinance.gov/ask-cfpb/what-are-closing-costs-en-1845/) for mortgage closings. Enter the total from your Loan Estimate to see the break-even month.
+
+### Can I Avoid Paying Closing Costs Up Front?
+
+Sometimes, but the [CFPB warns](https://www.consumerfinance.gov/ask-cfpb/what-are-closing-costs-en-1845/) that a lender credit usually comes with a larger loan or a higher interest rate. The cost is still paid, just through the loan instead of at closing.
+
+### Could My Current Loan Charge a Prepayment Penalty?
+
+Some mortgages do. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/) a prepayment penalty typically applies if you pay off the whole loan, for example by refinancing, within a set number of years, often three or five. Check your loan documents.

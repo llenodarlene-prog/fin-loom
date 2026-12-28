@@ -46,3 +46,15 @@ The full balance must be repaid in fewer years once the interest-only period end
 ### Do Interest-Only Loans Cost More?
 
 Usually yes over the full term, because the balance stays higher for longer and accrues more interest than a loan that amortizes from the start.
+
+### Does an Interest-Only Period Affect When PMI Ends?
+
+It can. The [CFPB notes](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/) that PMI must end at the midpoint of a loan's amortization schedule, a rule more likely to apply to loans with an interest-only period, provided payments are current.
+
+### Is the APR Higher Than the Interest Rate?
+
+Usually. The [CFPB explains](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/) that the APR includes points, broker fees and other charges, and that for adjustable-rate loans it does not show the maximum rate the loan could reach.
+
+### Can I Pay Off an Interest-Only Loan Early?
+
+Check for a prepayment penalty. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/) some mortgages charge one for paying off the whole balance within a set number of years, often three or five.
