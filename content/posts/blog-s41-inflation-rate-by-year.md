@@ -1,7 +1,7 @@
 ---
 title: U.S. Inflation Rate Year by Year: CPI Data From 2000 to 2026
-seo_title: Inflation Rate Year by Year: U.S. CPI History to 2026
-description: The U.S. inflation rate year by year from 2000 to 2025, plus the September 2026 CPI reading, with BLS data and annual-average vs 12-month explained.
+seo_title: Inflation Rate Year by Year: Last 10 Years of U.S. CPI
+description: Inflation rate year by year from BLS CPI data: 2.6% in 2025, a 35.8% price rise over the last 10 years (2015 to 2025), and the latest 2026 reading.
 slug: /money-banking/inflation-rate-by-year/
 type: blog
 schema: BlogPosting
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-31
-modified: 2026-10-31
+modified: 2026-12-28
 ---
 
 # U.S. Inflation Rate Year by Year: CPI Data From 2000 to 2026
@@ -32,6 +32,7 @@ A final figure for 2026 does not exist yet, because the year is still in progres
 ## Key Takeaways
 
 - The annual-average U.S. inflation rate was 2.6% in 2025, down from 2.9% in 2024.
+- Over the last 10 years, the annual-average CPI-U rose 35.8%, from 2015 to 2025, about 3.1% a year compounded.
 - Inflation averaged 8.0% in 2022, the highest annual-average CPI-U rate since 1981.
 - Annual-average inflation slowed to 4.1% in 2023 after the 2022 peak.
 - The September 2026 CPI-U was 3.7% above September 2025, driven largely by energy prices.
@@ -83,6 +84,25 @@ BLS did not collect CPI data for October 2025 during the 2025 lapse in federal a
 ### What the Table Does Not Show
 
 The table tracks the national average for urban consumers. It does not show regional differences, the experience of a single household, or price changes inside a single year. A year with a 2% average can still include months of faster and slower price growth, and an individual household's spending mix can produce a different personal inflation rate from the national figure.
+
+## Inflation Over the Last 10 Years
+
+Over the last 10 full calendar years, from the 2015 annual average to the 2025 annual average, the CPI-U rose **35.8%**. That works out to about **3.1% a year** compounded. Something that cost $100 on average in 2015 cost about $135.80 on average in 2025.
+
+| Year | Annual-Average CPI-U Inflation |
+|---:|---:|
+| 2016 | 1.3% |
+| 2017 | 2.1% |
+| 2018 | 2.4% |
+| 2019 | 1.8% |
+| 2020 | 1.2% |
+| 2021 | 4.7% |
+| 2022 | 8.0% |
+| 2023 | 4.1% |
+| 2024 | 2.9% |
+| 2025 | 2.6% |
+
+The 10-year figures are Fin Loom calculations from the BLS annual-average CPI-U index levels, 237.017 for 2015 and 321.943 for 2025, the same data used in the Fin Loom inflation calculator. The 2025 average uses 11 months because no October 2025 index was published. More than half of the 10-year rise came in 2021 to 2023, so the average hides how uneven the decade was.
 
 ## What Is the Inflation Rate in 2026?
 
