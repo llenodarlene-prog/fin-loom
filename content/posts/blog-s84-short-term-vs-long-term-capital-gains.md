@@ -10,7 +10,7 @@ tracker_id: Blog:S84
 primary_keyword: short term vs long term capital gains
 secondary_keywords: long term capital gains tax rate; short term capital gains tax; capital gains holding period; capital loss carryover
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/wash-sale-rule/; /investing/capital-gains-tax-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/wash-sale-rule/; /investing/capital-gains-tax-calculator/; /investing/capital-gains-tax-brackets/
 research_record: content/research/blog-s84.json
 image: /assets/images/posts/short-term-vs-long-term-capital-gains/capital-gains-holding-folders-1600.jpg
 image_alt: Two folders with calendars side by side, comparing short and long holding periods
@@ -98,7 +98,7 @@ These bands decide how much of a gain lands in each rate when you compare short 
 
 ### How to Read the Thresholds
 
-The thresholds apply to taxable income, which includes the gain itself. A taxpayer near the top of the 0% band can see part of a long-term gain taxed at 0% and the rest at 15%. The rate is not a single switch that flips for the whole gain. It applies to the portion of income that falls in each band.
+The thresholds apply to taxable income, which includes the gain itself. A taxpayer near the top of the 0% band can see part of a long-term gain taxed at 0% and the rest at 15%. The rate is not a single switch that flips for the whole gain. It applies to the portion of income that falls in each band. The [2027 capital gains tax brackets](/investing/capital-gains-tax-brackets/) give next year's thresholds for every filing status.
 
 Thresholds also change every year for inflation. The table above is labeled 2025 because that is what the IRS page shows. Anyone estimating tax for a later year should check the IRS figures for that year before relying on any number, including the ones in this table.
 

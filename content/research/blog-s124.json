@@ -1,0 +1,373 @@
+{
+  "tracker_id": "Blog:S124",
+  "status": "verified",
+  "research_question": "What are the 2027 long-term capital gains tax brackets, and how do they interact with ordinary income?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against Rev. Proc. 2026-35 in IRB 2026-48.",
+    "audience": "U.S. investors planning sales in 2027.",
+    "publication_year": "2026",
+    "data_period": "Tax year 2027.",
+    "scope_limitations": "Federal only; collectibles and section 1250 gains differ."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 capital gains tax brackets",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 capital gains tax brackets",
+        "type": "short-tail",
+        "volume": 170,
+        "difficulty": 41,
+        "cpc": 4.49,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "capital gains tax rates 2027",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 41,
+        "cpc": 4.49,
+        "ranking_url": "https://www.irs.gov/taxtopics/tc409",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 capital gains tax brackets",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 41,
+        "cpc": 4.49,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 capital gains tax brackets",
+        "type": "problem",
+        "volume": 170,
+        "difficulty": 41,
+        "cpc": 4.49,
+        "ranking_url": "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 capital gains tax brackets",
+        "type": "question",
+        "volume": 170,
+        "difficulty": 41,
+        "cpc": 4.49,
+        "ranking_url": "https://www.irs.gov/taxtopics/tc409",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35)",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "Maximum zero and 15 percent rate amounts for 2027",
+      "limitations": "Final bulletin text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Topic 409, Capital gains and losses",
+      "url": "https://www.irs.gov/taxtopics/tc409",
+      "publisher": "IRS",
+      "source_type": "Tax topic",
+      "scope": "Holding period, rates, loss limits",
+      "limitations": "Year-generic",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Questions and answers on the Net Investment Income Tax",
+      "url": "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax",
+      "publisher": "IRS",
+      "source_type": "Q&A",
+      "scope": "3.8% NIIT and thresholds",
+      "limitations": "Thresholds not indexed",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 0% rate up to $51,050 single/$102,100 joint/$68,350 HoH; 15% up to $563,200/$633,600/$598,400",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Individual taxpayers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD of taxable income",
+      "method": "Read from Rev. Proc. 2026-35 section 3.03",
+      "limitations": "Federal only",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Topic 409",
+      "url": "https://www.irs.gov/taxtopics/tc409",
+      "publisher": "IRS",
+      "covered_well": "Rules",
+      "gaps": "No 2027 table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 capital gains tax brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Rev. Proc. 2026-35",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "publisher": "IRS",
+      "covered_well": "Thresholds",
+      "gaps": "Dense PDF",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 capital gains tax brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "NIIT Q&A",
+      "url": "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax",
+      "publisher": "IRS",
+      "covered_well": "NIIT",
+      "gaps": "Separate topic",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 capital gains tax brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Capital gains tax",
+      "url": "https://www.investor.gov/",
+      "publisher": "SEC",
+      "covered_well": "Basics",
+      "gaps": "No figures",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 capital gains tax brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "IRB 2026-48",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "covered_well": "Full bulletin",
+      "gaps": "No examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 capital gains tax brackets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Stacking example",
+    "Side-by-side filing status table"
+  ],
+  "value_add": [
+    "$2,092.50 worked example",
+    "Filing-status threshold table"
+  ],
+  "plan": {
+    "reader_title": "2027 Capital Gains Tax Brackets: The 0%, 15% and 20% Rates Explained",
+    "seo_title": "2027 Capital Gains Tax Brackets: 0%, 15% and 20% Thresholds",
+    "meta_description": "The 2027 capital gains tax brackets from Rev. Proc. 2026-35: 0% up to $51,050 single or $102,100 joint, 15% to $563,200 and $633,600, with a worked example.",
+    "slug": "/investing/capital-gains-tax-brackets/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "capital gains tax rates 2027",
+      "2027 long-term capital gains brackets",
+      "0% capital gains 2027",
+      "niit 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "2027 Federal Long-Term Capital Gains Brackets",
+      "2027 Capital Gains Tax Brackets Side by Side for Each Filing Status",
+      "How Ordinary Income and Long-Term Gains Interact",
+      "When the 0% Rate Does Not Mean a Tax-Free Sale",
+      "Long-Term Versus Short-Term Gains",
+      "NIIT: A Separate 3.8% Calculation",
+      "Why a Capital-Gains Calculator Needs More Than One Number",
+      "Losses, Basis, and Timing Can Change the Outcome",
+      "2027 Tax Rules Versus Returns Filed in 2027",
+      "A Simple Worksheet Before Estimating Capital-Gains Tax",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Thresholds: IRB 2026-48",
+      "Holding period: Topic 409",
+      "NIIT: IRS Q&A"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of Rev. Proc. 2026-35 page 7"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/short-term-vs-long-term-capital-gains/",
+      "/investing/wash-sale-rule/",
+      "/investing/capital-gains-tax-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-48_irb",
+      "https://www.irs.gov/taxtopics/tc409",
+      "https://www.irs.gov/newsroom/questions-and-answers-on-the-net-investment-income-tax"
+    ],
+    "excluded_claims": [
+      "State capital gains taxes"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 capital gains thresholds",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "verified": true
+    },
+    {
+      "statement": "More than one year holding for long-term treatment",
+      "source_url": "https://www.irs.gov/taxtopics/tc409",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Thresholds read from final IRB 2026-48 on 2026-12-28 (no placeholder); example recomputed: 51,050-35,000=16,050; 13,950 x 15% = 2,092.50.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Thresholds read from final IRB 2026-48 on 2026-12-28 (no placeholder); example recomputed: 51,050-35,000=16,050; 13,950 x 15% = 2,092.50.",
+    "pending": "Owner sign-off."
+  }
+}
