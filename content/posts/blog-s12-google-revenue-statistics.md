@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Operating leverage is a technical financial term and is used in that sense only.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-12-26
+modified: 2026-12-28
 ---
 
 # Google Revenue Statistics 2026: Search, YouTube, Cloud, and the Business Mix
@@ -380,6 +380,10 @@ Google Cloud generated $17.7 billion in the fourth quarter of 2025, up 48%. By t
 ### Is Google Still Mainly an Advertising Company?
 
 Yes. Advertising, led by Search and YouTube, is still the largest revenue source. However, Cloud and subscriptions are growing faster and make up a rising share of the total.
+
+### What Is Google's Annual Revenue?
+
+Alphabet, Google's parent, reported more than $400 billion in annual revenue for the first time in 2025, with YouTube alone passing $60 billion across ads and subscriptions.
 
 ## Resources
 

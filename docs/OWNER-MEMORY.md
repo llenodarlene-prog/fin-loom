@@ -42,6 +42,7 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 - 2026-12-26: FAQ pages built to at least 12 sourced questions per topic.
 - 2026-12-28: Fee report switched from Wise vs Revolut to Wise vs Remitly. Exchange rates change, so the report compares published fees, uses owner-supplied app images as illustrations, and tells readers to check the live rate in each app.
 - 2026-12-28: New blogs pause. Optimize existing posts and pages first, using the validated editorial brief and Search Console data. New blog topics move to February 2027; January 2027 is reserved for the owner's "in 2027" posts.
+- 2026-12-28: The validated brief's 170 new-keyword candidates are paused. The owner is writing the January 2027 posts; Claude works through the remaining existing-content optimization briefs meanwhile.
 - 2026-12-28: The brief's FL-O089 (SCHD vs VYM title pointing to the boat loan calculator) is on hold until the owner confirms the target.
 
 ## Open items waiting on the owner

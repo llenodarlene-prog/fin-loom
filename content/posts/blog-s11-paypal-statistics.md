@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Operating leverage is a technical financial term and is used in that sense only.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-28
 ---
 
 # PayPal Statistics 2026: Volume, Accounts, Revenue, and Payment Economics
@@ -357,6 +357,10 @@ Yes, in payment volume and revenue. However, growth differs by metric: second-qu
 ### Is Venmo Part of PayPal?
 
 Yes. PayPal owns Venmo, and it forms part of the company's consumer wallet and payments business alongside the PayPal-branded checkout and peer-to-peer services.
+
+### How Many People Use PayPal?
+
+PayPal reported 439 million active accounts at the end of 2025, up about 1%. Accounts are not unique people, since some people hold more than one.
 
 ## Resources
 

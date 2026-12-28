@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-05
-modified: 2026-12-05
+modified: 2026-12-28
 ---
 
 # Statement Balance vs Current Balance: What to Pay and When
@@ -186,6 +186,10 @@ No. The minimum keeps the account current, but interest can still apply to the u
 ### Do Cash Advances Have a Grace Period?
 
 Generally no. The CFPB says interest on cash advances and convenience checks usually starts on the transaction date, even if you pay your statement in full.
+
+### Should I Pay the Statement Balance or Current Balance?
+
+Paying the statement balance in full by the due date usually avoids interest on purchases. Paying the current balance also covers newer charges, which is fine but not required.
 
 ## Resources
 

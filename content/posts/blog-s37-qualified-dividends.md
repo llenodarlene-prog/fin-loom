@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-28
-modified: 2026-10-28
+modified: 2026-12-28
 ---
 
 # Qualified Dividends: 2026 Tax Rates, Holding Rules, and Examples
@@ -258,6 +258,10 @@ Many REIT distributions are not qualified. Only part of a REIT or fund distribut
 ### Where Are Qualified Dividends Shown on Form 1099-DIV?
 
 They appear in box 1b. That amount is already included in the total ordinary dividends in box 1a, so the two boxes should never be added together.
+
+### What Is the Tax Rate on Qualified Dividends in 2026?
+
+Qualified dividends are taxed at 0%, 15% or 20%. For a single filer in 2026, the 0% band runs to $49,450 of taxable income and 15% to $545,500.
 
 ## Resources
 
