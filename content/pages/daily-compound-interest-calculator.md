@@ -59,3 +59,7 @@ Usually only slightly. At 5%, daily compounding gives an effective yield of abou
 ### Why Might My Bank's Interest Differ From This Result?
 
 Banks can use a 360-day year, credit interest on their own schedule, change variable rates, or charge fees. The disclosed APY remains the official account figure.
+
+### What Is the Daily Interest Formula?
+
+Daily interest is the balance times the annual rate divided by 365. On $10,000 at 4%, one day earns about $1.10. With daily compounding, that interest is added to the balance before the next day.

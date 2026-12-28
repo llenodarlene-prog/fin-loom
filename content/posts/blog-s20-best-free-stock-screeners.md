@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-15
-modified: 2026-10-18
+modified: 2026-12-28
 ---
 
 # Best Stock Screener for Free: What You Can Do Without Paying
@@ -252,6 +252,10 @@ TradingView fits technical investors best because its screener opens directly in
 ### When Should I Pay for a Stock Screener?
 
 Pay when longer history, real-time data, exports, alerts, or saved screens would remove friction you meet every week, rather than simply adding more metrics to browse occasionally.
+
+### What Is a Stock Screener?
+
+A stock screener filters stocks by rules you set, such as market cap, P/E ratio or dividend yield. Free screeners cover the basics and paid tiers add depth.
 
 ## Resources
 

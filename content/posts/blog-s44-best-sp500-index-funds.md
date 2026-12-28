@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-12-26
+modified: 2026-12-28
 ---
 
 # Best S&P 500 Index Funds for 2026: Four Low-Cost Choices Compared
@@ -193,6 +193,10 @@ Often yes, but recurring purchases and fractional shares vary by broker. Check t
 ### Why Is the Best S&P 500 Index Fund Not the One With the Best Returns?
 
 Funds tracking the same index return almost the same amount before fees. Small return gaps mostly reflect cost and tracking differences, so past returns are a poor way to choose.
+
+### How Do I Invest in the S&P 500 Index?
+
+You cannot buy the index itself. Open a brokerage or retirement account and buy an index fund or ETF that tracks it, such as FXAIX, VOO, IVV or SPYM.
 
 ## Resources
 

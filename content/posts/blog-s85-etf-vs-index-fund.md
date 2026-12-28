@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-26
-modified: 2026-11-26
+modified: 2026-12-28
 ---
 
 # ETF vs Index Fund: Structure, Strategy, Costs and Trading Compared
@@ -199,6 +199,10 @@ Often, in taxable accounts. FINRA says ETFs might reduce capital gains distribut
 ### Can an ETF Price Differ From Its Value?
 
 Yes. FINRA warns that ETF market prices can deviate from the fund's underlying value, creating a premium or discount. Limit orders can help manage that risk.
+
+### Are Index Funds ETFs?
+
+Some are. An index fund is any fund that tracks an index, and it can be a mutual fund or an ETF. Many ETFs are index funds, but not all.
 
 ## Resources
 

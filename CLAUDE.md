@@ -2,6 +2,12 @@
 
 This is the source-of-truth repository for Fin Loom. Implement approved work without inventing brand facts, content evidence, publication dates, authors, or deployment credentials.
 
+## Owner memory
+
+Standing owner rules and decisions live in `docs/OWNER-MEMORY.md`. Read it every session, and add a dated entry there whenever the owner sets a new rule or decision.
+
+@docs/OWNER-MEMORY.md
+
 ## Authority order
 
 1. The current task packet.
