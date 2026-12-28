@@ -10,7 +10,7 @@ tracker_id: Blog:S81
 primary_keyword: 401k match
 secondary_keywords: 401(k) match; employer 401k match; average 401k match; 401k matching contributions
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /investing/401k-match-calculator/
+approved_internal_links: /investing/401k-contribution-limits/; /investing/401k-match-calculator/; /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/
 research_record: content/research/blog-s81.json
 image: /assets/images/posts/401k-match-statistics/benefits-review-at-work-1600.jpg
 image_alt: An employee and a colleague with a lanyard reviewing printed documents together at an office table
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-28
 ---
 
 # 401k Match Statistics: Employer Contributions, Limits and Growth
@@ -31,7 +31,7 @@ There is also a difference between a worked example and a statistic about what e
 
 ## Key Takeaways
 
-- **Employee limit is $24,500:** the IRS set the 2026 401(k) elective deferral limit at $24,500, with an $8,000 catch-up for most participants aged 50 or older.
+- **Employee limit is $24,500:** the IRS set the 2026 401(k) elective deferral limit at $24,500, with an $8,000 catch-up for most participants aged 50 or older. The [2027 401k contribution limits](/investing/401k-contribution-limits/) rise to $25,500 and $8,500.
 - **Ages 60 to 63 get more:** a higher catch-up of $11,250 applies in 2026 for employees aged 60, 61, 62 or 63 in eligible plans.
 - **Total additions cap is $72,000:** employer and employee contributions together are limited to $72,000 in 2026, before catch-ups.
 - **Saving rates in practice:** Vanguard found 73% of eligible employees in its small-business plans participated, saving 11% of pay on average, combining employee and employer money.
