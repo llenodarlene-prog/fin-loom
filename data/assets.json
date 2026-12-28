@@ -4298,5 +4298,65 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied capture of the public official page https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm, captured 2026-12-28 (Asia/Manila); U.S. government work",
     "alt_guidance": "Federal Reserve December 2026 Summary of Economic Projections Table 1 showing median projections, including a 4.6% federal funds rate for 2027 and 2.4% PCE inflation, with the September figures beneath"
+  },
+  {
+    "path": "/assets/images/posts/medicare-part-b-premium/medicare-card-calculator-bars-1600.jpg",
+    "title": "A Medicare-style card, reading glasses, a calculator and rising blocks marked with dollar signs on a desk",
+    "use": "Featured image for medicare-part-b-premium",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A Medicare-style card, reading glasses, a calculator and rising blocks marked with dollar signs on a desk"
+  },
+  {
+    "path": "/assets/images/posts/medicare-part-b-premium/medicare-card-calculator-bars-800.jpg",
+    "title": "A Medicare-style card, reading glasses, a calculator and rising blocks marked with dollar signs on a desk",
+    "use": "Featured image for medicare-part-b-premium",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A Medicare-style card, reading glasses, a calculator and rising blocks marked with dollar signs on a desk"
+  },
+  {
+    "path": "/assets/images/posts/savers-match/certificate-coins-rising-arrow-1600.jpg",
+    "title": "A certificate with a government building emblem beside stacks of coins, a rising arrow, a calendar and a calculator",
+    "use": "Featured image for savers-match",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A certificate with a government building emblem beside stacks of coins, a rising arrow, a calendar and a calculator"
+  },
+  {
+    "path": "/assets/images/posts/savers-match/certificate-coins-rising-arrow-800.jpg",
+    "title": "A certificate with a government building emblem beside stacks of coins, a rising arrow, a calendar and a calculator",
+    "use": "Featured image for savers-match",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A certificate with a government building emblem beside stacks of coins, a rising arrow, a calendar and a calculator"
+  },
+  {
+    "path": "/assets/images/screenshots/cms-2027-part-b-premium.jpg",
+    "title": "Screenshot: CMS",
+    "use": "Inline evidence screenshot in blog-s121-medicare-part-b-premium.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "CMS fact sheet stating the 2027 Medicare Part B standard monthly premium of $209.40, up from $202.90 in 2026, and the annual deductible of $292"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-savers-match-income-limits.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s122-savers-match.md",
+    "width": 1336,
+    "height": 928,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/credits-deductions/savers-match, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS Saver's Match page showing eligibility rules and the income limits by filing status for the full 50% match, a partial match and no match"
   }
 ]

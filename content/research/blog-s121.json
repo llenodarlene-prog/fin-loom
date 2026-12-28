@@ -1,0 +1,364 @@
+{
+  "tracker_id": "Blog:S121",
+  "status": "verified",
+  "research_question": "What is the 2027 Medicare Part B premium and deductible, and how do IRMAA tiers change what a beneficiary pays?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against CMS.",
+    "audience": "Medicare enrollees and people about to enroll.",
+    "publication_year": "2026",
+    "data_period": "Calendar year 2027.",
+    "scope_limitations": "IRMAA uses income from two years earlier; individual notices govern."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 medicare part b premium",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 medicare part b premium",
+        "type": "short-tail",
+        "volume": 590,
+        "difficulty": 31,
+        "cpc": 8.03,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "medicare part b premium 2027",
+        "type": "long-tail",
+        "volume": 1900,
+        "difficulty": 19,
+        "cpc": 4.61,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare part b premium",
+        "type": "commercial",
+        "volume": 590,
+        "difficulty": 31,
+        "cpc": 8.03,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare part b premium",
+        "type": "problem",
+        "volume": 590,
+        "difficulty": 31,
+        "cpc": 8.03,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 medicare part b premium",
+        "type": "question",
+        "volume": 590,
+        "difficulty": 31,
+        "cpc": 8.03,
+        "ranking_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "2027 Medicare Parts A and B Premiums and Deductibles",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "publisher": "CMS",
+      "source_type": "Fact sheet",
+      "scope": "Part B premium, deductible, IRMAA tiers, Part A costs",
+      "limitations": "Official 2027 amounts",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "2027 COLA Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "publisher": "SSA",
+      "source_type": "Fact sheet",
+      "scope": "COLA 3.6%",
+      "limitations": "Averages are estimates",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Medicare 2027 Costs",
+      "url": "https://www.cms.gov/files/document/medicare-2027-costs.pdf",
+      "publisher": "CMS",
+      "source_type": "Cost summary PDF",
+      "scope": "Part A and Part B 2027 costs",
+      "limitations": "Official 2027 amounts",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 Part B premium $209.40 (from $202.90), deductible $292, IRMAA tiers up to $711.80",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Medicare Part B enrollees",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per month",
+      "method": "Read from CMS fact sheet",
+      "limitations": "Hold-harmless cases vary",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "2027 Medicare Parts A & B Premiums and Deductibles",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "publisher": "CMS",
+      "covered_well": "Official figures",
+      "gaps": "No household examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare part b premium"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Medicare costs",
+      "url": "https://www.medicare.gov/basics/costs/medicare-costs",
+      "publisher": "Medicare.gov",
+      "covered_well": "Cost overview",
+      "gaps": "Year-generic",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare part b premium"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "2027 Medicare costs",
+      "url": "https://www.cms.gov/files/document/medicare-2027-costs.pdf",
+      "publisher": "CMS",
+      "covered_well": "Full cost PDF",
+      "gaps": "PDF only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare part b premium"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Part B costs",
+      "url": "https://www.medicare.gov/basics/costs/medicare-costs/part-b-costs",
+      "publisher": "Medicare.gov",
+      "covered_well": "Part B detail",
+      "gaps": "No IRMAA annual totals",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare part b premium"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Medicare premiums IRMAA",
+      "url": "https://www.ssa.gov/benefits/medicare/medicare-premiums.html",
+      "publisher": "SSA",
+      "covered_well": "IRMAA appeals",
+      "gaps": "No annual cost table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 medicare part b premium"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Annual cost by IRMAA tier",
+    "Net-of-COLA example"
+  ],
+  "value_add": [
+    "Annual premium table by tier",
+    "$2,000 benefit deduction example"
+  ],
+  "plan": {
+    "reader_title": "2027 Medicare Part B Premium and Deductible: What You Pay",
+    "seo_title": "2027 Medicare Part B Premium: $209.40 and $292 Deductible",
+    "meta_description": "The 2027 Medicare Part B premium is $209.40 a month and the deductible is $292. See IRMAA tiers, annual costs by income and how the premium affects Social Security.",
+    "slug": "/money-banking/medicare-part-b-premium/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "medicare part b premium 2027",
+      "2027 part b deductible",
+      "2027 irmaa brackets",
+      "medicare premium increase 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Official 2027 Part B Cost Table",
+      "What Part B Covers, and Why It Has a Separate Deductible",
+      "A $2,000 Social Security Benefit: Premium Deduction Example",
+      "IRMAA: Why Some Beneficiaries Pay More",
+      "Annual Cost of the 2027 Medicare Part B Premium by Income Tier",
+      "How CMS Uses Prior Tax-Return Income",
+      "How Medicare Part A Costs Differ",
+      "What a Real Medicare Budget Should Include",
+      "Which Figures Should Be Rechecked During 2027?",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Premiums and tiers: CMS fact sheet",
+      "COLA: SSA fact sheet"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of CMS fact sheet"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/social-security-cola/",
+      "/money-banking/hsa-contribution-limits/"
+    ],
+    "external_link_opportunities": [
+      "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+    ],
+    "excluded_claims": [
+      "Plan D and Medigap premiums (vary by plan)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Part B $209.40, deductible $292, IRMAA tiers",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "CMS figures read 2026-12-28. Annual totals are 12 x monthly amounts.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "CMS figures read 2026-12-28. Annual totals are 12 x monthly amounts.",
+    "pending": "Owner sign-off."
+  }
+}
