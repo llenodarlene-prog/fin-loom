@@ -10,7 +10,7 @@ tracker_id: Blog:S47
 primary_keyword: hsa vs fsa
 secondary_keywords: fsa vs hsa; difference between hsa and fsa; fsa carryover; can you have an hsa and fsa
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/best-hsa-accounts/; /money-banking/best-budgeting-apps/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/best-budgeting-apps/; /money-banking/hsa-contribution-limits/
 research_record: content/research/blog-s47.json
 image: /assets/images/posts/hsa-vs-fsa/health-card-receipt-piggy-bank-1600.jpg
 image_alt: A health insurance card, pharmacy receipt, pill bottle, stethoscope and piggy bank on a desk
@@ -150,7 +150,7 @@ Budgeting tools can help with that planning. FinLoom's comparison of the [best b
 
 If an HSA fits, the provider you choose shapes the fees you pay and how you can invest. Some providers charge no account fees, while others charge a percentage on invested money, and the default cash position differs from one provider to another.
 
-The guide to the [best HSA accounts](/money-banking/best-hsa-accounts/) compares account fees, investment fees and cash options across several providers, using each one's own pages and the 2026 IRS limits.
+The guide to the best HSA accounts compares account fees, investment fees and cash options across several providers. For next year's caps, the [2027 HSA contribution limits](/money-banking/hsa-contribution-limits/) rise to $4,500 for self-only and $9,000 for family coverage.
 
 ## What to Check During Open Enrollment
 

@@ -2100,6 +2100,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S118",
+      "working_title": "2027 HSA Contribution Limits: Self-Only, Family and HDHP Rules",
+      "primary_keyword": "2027 hsa contribution limits",
+      "secondary_keywords": "hsa contribution limit 2027; 2027 hdhp minimum deductible; 2027 hsa catch-up; family hsa limit 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/hsa-contribution-limits/",
+      "seo_title": "2027 HSA Contribution Limits: $4,500, $9,000 and HDHP Rules",
+      "meta_description": "2027 HSA contribution limits from IRS Rev. Proc. 2026-24: $4,500 self-only, $9,000 family, the $1,000 catch-up and the HDHP deductible and out-of-pocket rules.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-02",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2280,7 +2302,8 @@
         "/money-banking/what-is-a-credit-score/",
         "/payments/can-a-wire-transfer-be-reversed/",
         "/money-banking/federal-tax-brackets/",
-        "/money-banking/social-security-cola/"
+        "/money-banking/social-security-cola/",
+        "/money-banking/hsa-contribution-limits/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -2819,8 +2842,8 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/money-banking/best-budgeting-apps/",
-        "/money-banking/best-hsa-accounts/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/hsa-contribution-limits/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3752,6 +3775,19 @@
         "/money-banking/inflation-rate-by-year/",
         "/money-banking/saving-vs-investing/",
         "/money-banking/social-security-benefits-tax-calculator/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S118",
+      "url_slug": "/money-banking/hsa-contribution-limits/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/best-hsa-accounts/",
+        "/money-banking/hsa-vs-fsa/",
+        "/money-banking/saving-vs-investing/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
