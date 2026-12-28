@@ -10,7 +10,7 @@ tracker_id: Blog:S98
 primary_keyword: cd ladder
 secondary_keywords: how to build a cd ladder; cd ladder strategy; cd ladder example; cd rates 2026
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/fdic-vs-sipc/; /money-banking/cd-interest-calculator/
+approved_internal_links: /money-banking/cd-interest-calculator/; /money-banking/fdic-vs-sipc/; /money-banking/saving-vs-investing/; /money-banking/social-security-cola/
 research_record: content/research/blog-s98.json
 image: /assets/images/posts/cd-ladder/cd-ladder-steps-1600.jpg
 image_alt: Certificates of deposit on rising steps labeled from 3-month to 3-year with a glowing timeline
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-04
-modified: 2026-12-04
+modified: 2026-12-28
 ---
 
 # How to Build a CD Ladder: A Worked Example With Maturity Dates
@@ -121,7 +121,7 @@ A calendar reminder a week or two before each maturity date gives time to shop a
 
 ### When to Rebuild
 
-Major changes in plans may call for rebuilding the ladder. A new expense, a change in income or a large shift in rates can make a different design more useful. Rebuilding does not require breaking existing CDs. New rungs can be shaped differently as old ones mature.
+Major changes in plans may call for rebuilding the ladder. A new expense, a change in income or a large shift in rates can make a different design more useful. For retirees, income changes each January with the [2027 Social Security COLA](/money-banking/social-security-cola/), which can change how much a ladder needs to supply. Rebuilding does not require breaking existing CDs. New rungs can be shaped differently as old ones mature.
 
 Reviewing the ladder once or twice a year, alongside other savings, keeps it aligned with current goals. A short note of why each rung exists makes those reviews faster.
 

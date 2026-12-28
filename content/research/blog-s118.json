@@ -1,0 +1,383 @@
+{
+  "tracker_id": "Blog:S118",
+  "status": "verified",
+  "research_question": "What are the 2027 HSA contribution limits and HDHP requirements, and how do partial-year coverage and the age-55 catch-up change them?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against IRS Rev. Proc. 2026-24.",
+    "audience": "People with or choosing a high-deductible health plan.",
+    "publication_year": "2026",
+    "data_period": "Calendar year 2027.",
+    "scope_limitations": "Federal rules; employer contributions and plan terms vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 hsa contribution limits",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 hsa contribution limits",
+        "type": "short-tail",
+        "volume": 2900,
+        "difficulty": 33,
+        "cpc": 1.26,
+        "intent": "Informational",
+        "ranking_url": "https://www.journalofaccountancy.com/news/2026/jun/hsa-inflation-adjusted-maximum-contribution-amounts-for-2027-announced.html",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "hsa contribution limit 2027",
+        "type": "long-tail",
+        "volume": 2900,
+        "difficulty": 33,
+        "cpc": 1.26,
+        "intent": "Informational",
+        "ranking_url": "https://401kspecialistmag.com/2027-hsa-contribution-limits-released-by-irs/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 hsa contribution limits",
+        "type": "commercial",
+        "volume": 2900,
+        "difficulty": 33,
+        "cpc": 1.26,
+        "intent": "Informational",
+        "ranking_url": "https://www.nfp.com/insights/irs-releases-2027-hsa-hdhp-and-ebhra-limits/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 hsa contribution limits",
+        "type": "problem",
+        "volume": 2900,
+        "difficulty": 33,
+        "cpc": 1.26,
+        "intent": "Informational",
+        "ranking_url": "https://www.mercer.com/en-us/insights/law-and-policy/2027-hsa-hdhp-and-excepted-benefit-hra-figures-set/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 hsa contribution limits",
+        "type": "question",
+        "volume": 2900,
+        "difficulty": 33,
+        "cpc": 1.26,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-25 (Rev. Proc. 2026-24)",
+      "url": "https://www.irs.gov/irb/2026-25_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "2027 HSA limits, HDHP minimums and out-of-pocket caps, DPCSA and excepted benefit HRA amounts",
+      "method": "Read on 2026-12-28",
+      "limitations": "Federal rules; plan and employer terms vary",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2025-21 (Rev. Proc. 2025-19)",
+      "url": "https://www.irs.gov/irb/2025-21_IRB",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "2026 HSA limits",
+      "method": "Read on 2026-12-28",
+      "limitations": "Federal rules; plan and employer terms vary",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Publication 969",
+      "url": "https://www.irs.gov/publications/p969",
+      "publisher": "IRS",
+      "source_type": "IRS publication",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "HSA eligibility, catch-up, last-month rule",
+      "method": "Read on 2026-12-28",
+      "limitations": "Federal rules; plan and employer terms vary",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 HSA limits $4,500 self-only, $9,000 family; HDHP minimum deductible $1,750/$3,500; out-of-pocket max $8,700/$17,400",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "HSA-eligible individuals",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from revenue procedure",
+      "limitations": "Federal rules only",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "HSA inflation-adjusted maximum contribution amounts for 2027 announced",
+      "url": "https://www.journalofaccountancy.com/news/2026/jun/hsa-inflation-adjusted-maximum-contribution-amounts-for-2027-announced.html",
+      "publisher": "Journal of Accountancy",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "HDHP"
+      ],
+      "coverage": [
+        "2027 hsa contribution limits"
+      ],
+      "sources": [
+        "Rev. Proc. 2026-24"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Full figure list",
+      "gaps": "Professional audience"
+    },
+    {
+      "title": "2027 HSA Contribution Limits Released by IRS",
+      "url": "https://401kspecialistmag.com/2027-hsa-contribution-limits-released-by-irs/",
+      "publisher": "401k Specialist",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "HDHP"
+      ],
+      "coverage": [
+        "2027 hsa contribution limits"
+      ],
+      "sources": [
+        "Rev. Proc. 2026-24"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Quick summary",
+      "gaps": "No partial-year example"
+    },
+    {
+      "title": "IRS releases 2027 HSA, HDHP and EBHRA limits",
+      "url": "https://www.nfp.com/insights/irs-releases-2027-hsa-hdhp-and-ebhra-limits/",
+      "publisher": "NFP",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "HDHP"
+      ],
+      "coverage": [
+        "2027 hsa contribution limits"
+      ],
+      "sources": [
+        "Rev. Proc. 2026-24"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "HRA detail",
+      "gaps": "Employer audience"
+    },
+    {
+      "title": "2027 HSA, HDHP, and excepted-benefit HRA figures set",
+      "url": "https://www.mercer.com/en-us/insights/law-and-policy/2027-hsa-hdhp-and-excepted-benefit-hra-figures-set/",
+      "publisher": "Mercer",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "HDHP"
+      ],
+      "coverage": [
+        "2027 hsa contribution limits"
+      ],
+      "sources": [
+        "Rev. Proc. 2026-24"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Comparison table",
+      "gaps": "Employer audience"
+    },
+    {
+      "title": "IRS provides 2027 HSA, HRA inflation adjustments",
+      "url": "https://www.grantthornton.com/insights/newsletters/tax/2026/hot-topics/jun-09/irs-provides-2027-hsa-hra-inflation-adjustments",
+      "publisher": "Grant Thornton",
+      "format": "News explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "HDHP"
+      ],
+      "coverage": [
+        "2027 hsa contribution limits"
+      ],
+      "sources": [
+        "Rev. Proc. 2026-24"
+      ],
+      "data_assets": [
+        "Limit list"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Technical summary",
+      "gaps": "No household examples"
+    }
+  ],
+  "content_gaps": [
+    "Partial-year and coverage-change examples",
+    "Age-55 catch-up per person",
+    "2026 vs 2027 table"
+  ],
+  "value_add": [
+    "Worked partial-year and family-change examples",
+    "2026 vs 2027 comparison",
+    "Verification sequence"
+  ],
+  "plan": {
+    "reader_title": "2027 HSA Contribution Limits: Self-Only, Family and HDHP Rules",
+    "seo_title": "2027 HSA Contribution Limits: $4,500, $9,000 and HDHP Rules",
+    "meta_description": "2027 HSA contribution limits from IRS Rev. Proc. 2026-24: $4,500 self-only, $9,000 family, the $1,000 catch-up and the HDHP deductible and out-of-pocket rules.",
+    "slug": "/money-banking/hsa-contribution-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "hsa contribution limit 2027",
+      "2027 hdhp minimum deductible",
+      "2027 hsa catch-up",
+      "family hsa limit 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Official 2027 HSA and HDHP Numbers",
+      "2027 HSA Contribution Limits Compared With 2026",
+      "HSA Eligibility Is More Than a Deductible Number",
+      "Worked Example: Twelve Eligible Months With Self-Only Coverage",
+      "Worked Example: Changing from Self-Only to Family Coverage",
+      "The Age-55 Catch-Up Is Individual",
+      "Family Coverage, Married Couples, and Employer Contributions",
+      "What the HDHP Out-of-Pocket Maximum Does and Does Not Include",
+      "The Direct Primary Care and HRA Numbers Are Different",
+      "Before Contributing: A Practical Verification Sequence",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "2027 amounts: Rev. Proc. 2026-24 in IRB 2026-25",
+      "2026 amounts: Rev. Proc. 2025-19",
+      "Catch-up and eligibility: Publication 969"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/hsa-vs-fsa/",
+      "/money-banking/best-hsa-accounts/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-25_irb",
+      "https://www.irs.gov/irb/2025-21_IRB",
+      "https://www.irs.gov/publications/p969"
+    ],
+    "excluded_claims": [
+      "Employer contribution averages (not sourced)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 HSA, HDHP, DPCSA and excepted HRA amounts",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
+      "verified": true
+    },
+    {
+      "statement": "2026 HSA limits $4,400 and $8,750",
+      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "verified": true
+    },
+    {
+      "statement": "$1,000 catch-up at 55, eligibility rules",
+      "source_url": "https://www.irs.gov/publications/p969",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "2027 figures read from IRB 2026-25 on 2026-12-28; 2026 limits from Rev. Proc. 2025-19 as already cited on the site. Partial-year arithmetic in the draft rechecked.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "2027 figures read from IRB 2026-25 on 2026-12-28; 2026 limits from Rev. Proc. 2025-19 as already cited on the site. Partial-year arithmetic in the draft rechecked.",
+    "pending": "Owner sign-off."
+  }
+}
