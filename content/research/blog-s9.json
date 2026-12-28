@@ -459,7 +459,9 @@
       "/money-banking/fed-interest-rate-forecast/",
       "/money-banking/medicare-part-b-premium/",
       "/money-banking/medicare-irmaa-brackets/",
-      "/money-banking/estate-and-gift-tax-limits/"
+      "/money-banking/estate-and-gift-tax-limits/",
+      "/money-banking/social-security-earnings-limit/",
+      "/money-banking/mortgage-rate-forecast/"
     ],
     "external_link_opportunities": [
       "https://www.fdic.gov/resources/bankers/national-rates/",

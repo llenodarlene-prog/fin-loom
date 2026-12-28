@@ -10,7 +10,7 @@ tracker_id: Blog:S117
 primary_keyword: 2027 social security cola
 secondary_keywords: social security cola 2027; 2027 cola increase; 2027 social security increase; social security earnings limit 2027
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cpi-vs-ppi-vs-pce/; /money-banking/inflation-calculator/; /money-banking/social-security-benefits-tax-calculator/; /investing/social-security-break-even-calculator/; /money-banking/medicare-part-b-premium/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/inflation-calculator/; /money-banking/social-security-benefits-tax-calculator/; /investing/social-security-break-even-calculator/; /money-banking/medicare-part-b-premium/; /money-banking/social-security-earnings-limit/
 research_record: content/research/blog-s117.json
 image: /assets/images/posts/social-security-cola/retired-couple-benefit-letters-1600.jpg
 image_alt: A retired couple at a kitchen table reviewing benefit letters with a calculator, a calendar and a jar of coins
@@ -65,7 +65,7 @@ The 2027 Social Security COLA of 3.6% is higher than the three adjustments befor
 | January 2026 | 2.8% | 2025 |
 | January 2027 | 3.6% | 2026 |
 
-A larger COLA is not a raise in real terms. It follows the CPI-W, so it mostly restores buying power that prices already took away. The guide to [CPI vs PPI vs PCE](/money-banking/cpi-vs-ppi-vs-pce/) explains how the CPI family differs from the measures the Federal Reserve watches, and the inflation rate by year table shows the wider CPI-U record.
+A larger COLA is not a raise in real terms. It follows the CPI-W, so it mostly restores buying power that prices already took away. The CPI family differs from the measures the Federal Reserve watches, and retirees who still work should check the [2027 Social Security earnings limit](/money-banking/social-security-earnings-limit/) as well, and the inflation rate by year table shows the wider CPI-U record.
 
 ## Calculate Your Gross 2027 Increase
 
