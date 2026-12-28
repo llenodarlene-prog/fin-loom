@@ -4358,5 +4358,55 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/credits-deductions/savers-match, captured 2026-12-28 (Asia/Manila); U.S. government work",
     "alt_guidance": "IRS Saver's Match page showing eligibility rules and the income limits by filing status for the full 50% match, a partial match and no match"
+  },
+  {
+    "path": "/assets/images/posts/stock-market-forecast/laptop-chart-globe-coins-1600.jpg",
+    "title": "A laptop showing market charts beside a glass globe, stacked coins and a pen, with a columned government building behind",
+    "use": "Featured image for stock-market-forecast",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A laptop showing market charts beside a glass globe, stacked coins and a pen, with a columned government building behind"
+  },
+  {
+    "path": "/assets/images/posts/stock-market-forecast/laptop-chart-globe-coins-800.jpg",
+    "title": "A laptop showing market charts beside a glass globe, stacked coins and a pen, with a columned government building behind",
+    "use": "Featured image for stock-market-forecast",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A laptop showing market charts beside a glass globe, stacked coins and a pen, with a columned government building behind"
+  },
+  {
+    "path": "/assets/images/posts/capital-gains-tax-brackets/tax-forms-calculator-flag-1600.jpg",
+    "title": "Tax forms, a pen and a calculator on a desk beside stacked coins, a small wooden house and a U.S. flag",
+    "use": "Featured image for capital-gains-tax-brackets",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "Tax forms, a pen and a calculator on a desk beside stacked coins, a small wooden house and a U.S. flag"
+  },
+  {
+    "path": "/assets/images/posts/capital-gains-tax-brackets/tax-forms-calculator-flag-800.jpg",
+    "title": "Tax forms, a pen and a calculator on a desk beside stacked coins, a small wooden house and a U.S. flag",
+    "use": "Featured image for capital-gains-tax-brackets",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "Tax forms, a pen and a calculator on a desk beside stacked coins, a small wooden house and a U.S. flag"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-rp-2026-35-capital-gains.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s124-capital-gains-tax-brackets.md",
+    "width": 660,
+    "height": 825,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/pub/irs-drop/rp-26-35.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS Revenue Procedure 2026-35 page listing the 2027 maximum zero rate and maximum 15% rate amounts for each filing status, including $102,100 and $633,600 for married couples filing jointly"
   }
 ]

@@ -2210,6 +2210,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S123",
+      "working_title": "Stock Market Forecast 2027: Earnings, Valuation and Three Economic Scenarios",
+      "primary_keyword": "stock market forecast 2027",
+      "secondary_keywords": "2027 stock market outlook; s&p 500 forecast 2027; stock market predictions 2027; will the stock market go up in 2027",
+      "cluster": "Markets & Stocks",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/stock-market-forecast/",
+      "seo_title": "Stock Market Forecast 2027: Earnings, Valuation, Scenarios",
+      "meta_description": "A stock market forecast 2027 guide: how earnings and valuation drive index targets, what the Fed projections say, and ten years of S&P 500 returns for context.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-05",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S124",
+      "working_title": "2027 Capital Gains Tax Brackets: The 0%, 15% and 20% Rates Explained",
+      "primary_keyword": "2027 capital gains tax brackets",
+      "secondary_keywords": "capital gains tax rates 2027; 2027 long-term capital gains brackets; 0% capital gains 2027; niit 2027",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/capital-gains-tax-brackets/",
+      "seo_title": "2027 Capital Gains Tax Brackets: 0%, 15% and 20% Thresholds",
+      "meta_description": "The 2027 capital gains tax brackets from Rev. Proc. 2026-35: 0% up to $51,050 single or $102,100 joint, 15% to $563,200 and $633,600, with a worked example.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-05",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2320,7 +2364,8 @@
         "/investing/wash-sale-rule/",
         "/investing/401k-contribution-limits/",
         "/investing/ira-contribution-limits/",
-        "/investing/savers-match/"
+        "/investing/savers-match/",
+        "/investing/capital-gains-tax-brackets/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -2524,7 +2569,8 @@
         "/markets-stocks/zacks-stock-screener/",
         "/markets-stocks/10-k-vs-10-q/",
         "/markets-stocks/stop-loss-vs-stop-limit/",
-        "/markets-stocks/market-order-vs-limit-order/"
+        "/markets-stocks/market-order-vs-limit-order/",
+        "/markets-stocks/stock-market-forecast/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -2666,7 +2712,8 @@
       "approved_outbound_targets": [
         "/markets-stocks/best-stock-analysis-apps/",
         "/markets-stocks/position-size-calculator/",
-        "/markets-stocks/stock-analysis-fundamentals/"
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/stock-market-forecast/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -3417,7 +3464,8 @@
       "approved_outbound_targets": [
         "/investing/capital-gains-tax-calculator/",
         "/investing/crypto-vs-stocks/",
-        "/investing/wash-sale-rule/"
+        "/investing/wash-sale-rule/",
+        "/investing/capital-gains-tax-brackets/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3936,6 +3984,33 @@
         "/investing/crypto-vs-stocks/",
         "/investing/ira-contribution-limits/",
         "/investing/roth-ira-vs-traditional-ira/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S123",
+      "url_slug": "/markets-stocks/stock-market-forecast/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/market-breadth-statistics-2026/",
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/stock-market-return-by-year/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S124",
+      "url_slug": "/investing/capital-gains-tax-brackets/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/capital-gains-tax-calculator/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/short-term-vs-long-term-capital-gains/",
+        "/investing/wash-sale-rule/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"

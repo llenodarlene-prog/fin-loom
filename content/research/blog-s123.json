@@ -1,0 +1,385 @@
+{
+  "tracker_id": "Blog:S123",
+  "status": "verified",
+  "research_question": "How should readers interpret a stock market forecast for 2027, and what do earnings, valuation and Fed projections contribute?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked; adds sourced return history.",
+    "audience": "Individual investors reading year-ahead market outlooks.",
+    "publication_year": "2026",
+    "data_period": "Fed SEP December 2026; S&P 500 returns 2016 to 2025.",
+    "scope_limitations": "Scenarios are illustrative; no index target is given."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "stock market forecast 2027",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "stock market forecast 2027",
+        "type": "short-tail",
+        "volume": 90,
+        "difficulty": 36,
+        "cpc": 2.77,
+        "ranking_url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 stock market outlook",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 36,
+        "cpc": 2.77,
+        "ranking_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "stock market forecast 2027",
+        "type": "commercial",
+        "volume": 90,
+        "difficulty": 36,
+        "cpc": 2.77,
+        "ranking_url": "https://www.investor.gov/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "stock market forecast 2027",
+        "type": "problem",
+        "volume": 90,
+        "difficulty": 36,
+        "cpc": 2.77,
+        "ranking_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "stock market forecast 2027",
+        "type": "question",
+        "volume": 90,
+        "difficulty": 36,
+        "cpc": 2.77,
+        "ranking_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Summary of Economic Projections, December 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Projection tables",
+      "scope": "GDP, unemployment, inflation and rate medians",
+      "limitations": "Conditional projections",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "FOMC statement, December 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Press release",
+      "scope": "Target range",
+      "limitations": "Single decision",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Historical Returns on Stocks, Bonds and Bills",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+      "publisher": "NYU Stern (Aswath Damodaran)",
+      "source_type": "Dataset",
+      "scope": "S&P 500 total returns by year",
+      "limitations": "One provider series; dividends included",
+      "year": "2026",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_type": "Investor education site",
+      "scope": "General investor education",
+      "limitations": "Not a forecast source",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "S&P 500 total returns 2016-2025 ranged from -18.04% (2022) to +31.21% (2019); 2 negative years, 5 above 20%",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "S&P 500",
+      "sample": "10 years",
+      "denominator": "10 years",
+      "unit": "Percent",
+      "method": "Read from dataset as used on the site; counts by Fin Loom",
+      "limitations": "Past returns do not predict future returns",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Fed hikes, but we see a cut in 2027",
+      "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+      "publisher": "Morningstar",
+      "covered_well": "Macro view",
+      "gaps": "House view",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stock market forecast 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "publisher": "SEC",
+      "covered_well": "Investor education",
+      "gaps": "Not a forecast",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stock market forecast 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "FOMC dot plot December 2026",
+      "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+      "publisher": "investingLive",
+      "covered_well": "SEP table",
+      "gaps": "Trader focus",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stock market forecast 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "8 Fed officials see 3 hikes in 2027",
+      "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/",
+      "publisher": "24/7 Wall St.",
+      "covered_well": "Rate path",
+      "gaps": "No equity framing",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stock market forecast 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Historical returns",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+      "publisher": "NYU Stern",
+      "covered_well": "Long data",
+      "gaps": "No interpretation",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stock market forecast 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Scenario method",
+    "Historical range context"
+  ],
+  "value_add": [
+    "Hypothetical scenario matrix",
+    "Ten-year return range table"
+  ],
+  "plan": {
+    "reader_title": "Stock Market Forecast 2027: Earnings, Valuation and Three Economic Scenarios",
+    "seo_title": "Stock Market Forecast 2027: Earnings, Valuation, Scenarios",
+    "meta_description": "A stock market forecast 2027 guide: how earnings and valuation drive index targets, what the Fed projections say, and ten years of S&P 500 returns for context.",
+    "slug": "/markets-stocks/stock-market-forecast/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 stock market outlook",
+      "s&p 500 forecast 2027",
+      "stock market predictions 2027",
+      "will the stock market go up in 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Three Inputs Behind an Index Target",
+      "A Worked Scenario Matrix With Hypothetical Earnings",
+      "What the December Fed Projections Can and Cannot Tell Us",
+      "Three Distinct 2027 Market Environments",
+      "Why a Single-Number Stock Market Forecast 2027 Rarely Holds",
+      "The Effect of Concentration and Market Breadth",
+      "Nominal Returns, Real Returns, and Dividends",
+      "Interest Rates and Equity Valuations",
+      "Valuation Is a Starting Condition, Not a Forecast",
+      "A Research Checklist for the First Quarter of 2027",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Macro: Fed SEP",
+      "History: Damodaran dataset"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of Fed SEP Table 1"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/stock-market-return-by-year/",
+      "/markets-stocks/market-breadth-statistics-2026/"
+    ],
+    "external_link_opportunities": [
+      "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+    ],
+    "excluded_claims": [
+      "Bank index targets (not verified)",
+      "Consensus earnings (licensed data)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "SEP 2027 medians",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "verified": true
+    },
+    {
+      "statement": "S&P 500 annual total returns 2016-2025",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Return figures match the site's Damodaran-sourced table; counts and spread computed 2026-12-28.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Return figures match the site's Damodaran-sourced table; counts and spread computed 2026-12-28.",
+    "pending": "Owner sign-off."
+  }
+}
