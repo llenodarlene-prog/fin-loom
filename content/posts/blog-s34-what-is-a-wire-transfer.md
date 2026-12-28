@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-27
-modified: 2026-12-14
+modified: 2026-12-28
 ---
 
 # What Is a Wire Transfer? How Bank Wires Work
@@ -47,6 +47,18 @@ A wire transfer is a bank-to-bank payment instruction. The sender asks their ban
 The word "wire" comes from the telegraph era, but no physical cash travels anywhere today. What moves is an electronic message, followed by settlement between the two banks. That is why a wire can move a very large amount quickly: the banks settle the payment between themselves, then post it to customer accounts.
 
 The answer to what is a wire transfer also depends on where the money goes. The CFPB separates domestic wires, which move funds between two U.S. accounts, from international wires, which move money between a U.S. account and a foreign one. International consumer transfers can also fall under extra federal rules, described in the remittance section below.
+
+## How to Send a Wire Transfer
+
+You send a wire through your own bank or credit union, in a branch, by phone or in online banking if your bank offers it. The [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-wire-transfer-en-1163/) notes that wires can go between two U.S. accounts or between a U.S. account and one abroad, and that you should contact the company that sent the wire right away if something goes wrong.
+
+### Steps at Your Bank
+
+First, collect the recipient's full name, bank name, routing number and account number, or the SWIFT code and IBAN for most international wires. Next, choose the amount and confirm the fee and, for an international wire, the exchange rate. Then review the instruction carefully and submit it before your bank's daily cutoff so it can go out the same business day.
+
+### Checks Before You Confirm
+
+Wires are hard to reverse once sent, so the last check counts most. Confirm the account details by calling the recipient on a phone number you already know, not one from an email. Watch for last-minute changes to payment instructions, a common sign of the business email compromise scams described below, and keep the confirmation your bank provides.
 
 ## How a Wire Transfer Works Step by Step
 
@@ -221,6 +233,10 @@ Understanding what is a wire transfer, how Fedwire settles it, and which protect
 ### What Is a Wire Transfer in Simple Terms?
 
 A wire transfer is an electronic bank-to-bank payment instruction that moves money between accounts, often for urgent, large, or international payments, with settlement usually completed the same day.
+
+### How Do I Send a Wire Transfer?
+
+Ask your bank or credit union, in a branch, by phone or online. Give the recipient's name, bank, routing and account numbers, confirm the fee and submit before the cutoff.
 
 ### Is a Wire Transfer Immediate?
 

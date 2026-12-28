@@ -17,6 +17,10 @@ This FHA loan calculator estimates the monthly payment on an FHA-insured mortgag
 fha-loan
 ```
 
+## What Is an FHA Loan?
+
+An FHA loan is a mortgage insured by the Federal Housing Administration, part of HUD. Because FHA insures the loan, [HUD explains](https://www.hud.gov/buying/loans) that lenders can offer easier credit qualifying, low closing costs and a down payment as low as 3.5% of the purchase price on 1 to 4 unit properties. You apply through an FHA-approved lender, not through HUD itself, and the insurance is paid for through the mortgage insurance premiums this calculator adds.
+
 ## Upfront and Annual MIP
 
 HUD Mortgagee Letter 2023-05 sets the upfront mortgage insurance premium at 1.75% of the base loan amount for most FHA mortgages. For terms over 15 years, annual MIP is 50 basis points for base loans up to $726,200 at 95% loan-to-value or less, and 55 basis points above 95%. Larger loans pay 70 or 75 basis points.
@@ -46,3 +50,11 @@ For terms over 15 years, it ranges from 50 to 75 basis points depending on loan 
 ### Does FHA Mortgage Insurance Ever End?
 
 At 90% loan-to-value or less, annual MIP lasts 11 years. Above 90%, HUD rules keep it for the mortgage term.
+
+### What Is the Minimum Down Payment on an FHA Loan?
+
+[HUD says](https://www.hud.gov/buying/loans) the down payment can be as low as 3.5% of the purchase price. On a $300,000 home, that is $10,500, before closing costs.
+
+### Who Offers FHA Loans?
+
+FHA-approved lenders, such as banks, credit unions and mortgage companies. HUD insures the loan rather than lending directly, and HUD-approved housing counselors can help you compare options.

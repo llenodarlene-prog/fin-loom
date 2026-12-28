@@ -63,3 +63,15 @@ Yes. It uses the 2026 ordinary brackets and capital gains thresholds from IRS Re
 ### Does the Estimate Include State Tax or the 3.8% NIIT?
 
 No. State taxes are excluded, and the 3.8% Net Investment Income Tax is flagged when your income may reach its threshold but is not added.
+
+### What Are the 2026 Capital Gains Tax Brackets?
+
+For long-term gains, the 0% rate applies to taxable income up to $49,450 for single filers and $98,900 for married couples filing jointly, per [IRS Rev. Proc. 2025-32](https://www.irs.gov/irb/2025-45_IRB). The 20% rate starts above $545,500 single and $613,700 joint.
+
+### How Is Capital Gains Tax Calculated on a Sale?
+
+Subtract your cost basis from the sale price to find the gain. Long-term gains are stacked on top of your other taxable income, so part can fall in the 0% band and part in the 15% band.
+
+### Can You Show a Worked Example?
+
+A single filer with $40,000 of other taxable income and a $20,000 long-term gain has $9,450 taxed at 0% and $10,550 at 15%, about $1,582.50 in federal tax, a Fin Loom calculation.

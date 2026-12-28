@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-28
 ---
 
 # How Long Does a Wire Transfer Take? Domestic vs International Timing
@@ -95,6 +95,18 @@ Banks need time to prepare a wire before they release it. A typical sending bank
 - **Format the Instruction:** Build the payment message in the format the network requires.
 
 Because of those steps, a bank may stop accepting same-day retail wires in the early afternoon while Fedwire keeps processing until the evening. The bank's published cutoff, not the network's closing time, decides whether a wire can still go out today.
+
+## How to Find Your Bank's Wire Cutoff Time
+
+A wire cutoff time is the latest point in the day a bank accepts a wire instruction for same-day processing. Each bank sets its own cutoff, and it is usually earlier than the Fedwire closing time shown above, so the bank's own schedule decides whether a wire leaves today.
+
+### Where Banks Publish Cutoffs
+
+Look in the bank's wire transfer agreement, the online banking wire screen, or the bank's help pages, which often state the cutoff in Eastern Time. Cutoffs can differ for online and branch requests, for domestic and international wires, and for larger amounts that need extra review. If you cannot find it, the bank's customer service line can confirm the current time.
+
+### Questions to Ask Before a Deadline
+
+Before a closing or a payment due date, ask the bank three things: what today's cutoff is in your time zone, whether the wire needs a call-back or other review that adds time, and whether the receiving bank posts incoming wires the same day. Submitting well before the cutoff leaves room to fix a missing detail.
 
 ## How Long Does a Wire Transfer Take Inside the United States?
 
@@ -229,6 +241,10 @@ It varies by route and provider. Citi says international wires may take up to 5 
 ### Do Wire Transfers Go Through on Weekends?
 
 Not through Fedwire under the October 2026 schedule. Saturdays, Sundays, and Federal Reserve holidays are non-business days, and expanded operating days are planned no earlier than 2028.
+
+### What Is a Wire Cutoff Time?
+
+It is the latest time a bank accepts a wire for same-day sending. Each bank sets its own, often earlier than Fedwire's closing time, so check your bank's wire page.
 
 ### Why Is My Wire Transfer Taking So Long?
 

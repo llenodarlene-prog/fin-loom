@@ -53,3 +53,15 @@ It is a fee for taking money out before the term ends. Many banks charge a set n
 ### Can a CD Penalty Reduce My Deposit?
 
 Yes. If you withdraw early enough, the penalty can be larger than the interest earned so far, so you could receive less than you deposited.
+
+### How Much Interest Does a $10,000 CD Earn?
+
+At an assumed 4% APY for 12 months, a $10,000 CD earns about $400. Change the rate and term in the calculator to match a quote. Results are estimates before tax.
+
+### What Does a 3-Month Interest Penalty Cost?
+
+On $10,000 at 4% APY, three months of interest is about $98.53, a Fin Loom calculation. Banks set their own penalties, so check the CD's account disclosure before opening it.
+
+### Is CD Interest Taxable?
+
+Generally yes. The [IRS lists](https://www.irs.gov/taxtopics/tc403) interest on certificates of deposit as taxable, and you should get Form 1099-INT if you received $10 or more. Report it even without the form.
