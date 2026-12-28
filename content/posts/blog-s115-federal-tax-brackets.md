@@ -10,7 +10,7 @@ tracker_id: Blog:S115
 primary_keyword: 2027 tax brackets
 secondary_keywords: 2027 standard deduction; 2027 federal income tax brackets; tax brackets 2027 married filing jointly; 2027 head of household brackets
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/inflation-rate-by-year/; /investing/short-term-vs-long-term-capital-gains/; /money-banking/take-home-pay-calculator/; /investing/capital-gains-tax-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /investing/short-term-vs-long-term-capital-gains/; /money-banking/take-home-pay-calculator/; /investing/capital-gains-tax-calculator/; /money-banking/estate-and-gift-tax-limits/
 research_record: content/research/blog-s115.json
 image: /assets/images/posts/federal-tax-brackets/tax-table-clipboard-capitol-1600.jpg
 image_alt: A tax rate table on a clipboard beside a calculator, a pen and dollar bills, with the U.S. Capitol and flag behind
@@ -62,7 +62,7 @@ Married people who file separate returns use the single-filer thresholds up to t
 
 ### Why the Thresholds Moved
 
-The IRS adjusts the 2027 tax brackets, like every year's, for inflation, so a raise that only keeps pace with prices does not automatically push income into a higher rate. That adjustment protects the thresholds, not your total bill. If your taxable income rises faster than the brackets, more of it can still land in a higher bracket. The [inflation rate by year](/money-banking/inflation-rate-by-year/) table shows how much prices have risen in recent years.
+The IRS adjusts the 2027 tax brackets, like every year's, for inflation, so a raise that only keeps pace with prices does not automatically push income into a higher rate. That adjustment protects the thresholds, not your total bill. If your taxable income rises faster than the brackets, more of it can still land in a higher bracket. The same inflation adjustment lifts other limits too, including the [2027 estate tax exemption](/money-banking/estate-and-gift-tax-limits/), which rises to $15.48 million.
 
 ## How the 2027 Standard Deduction Changes the Calculation
 
