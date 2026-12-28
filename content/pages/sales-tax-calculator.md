@@ -50,3 +50,15 @@ Divide the total by one plus the tax rate. A $108.25 total at 8.25% tax was $100
 ### Why Does Sales Tax Vary by Location?
 
 States, counties, cities and special districts can each add their own rate, so the combined rate depends on where the purchase is made.
+
+### What Is $16.99 Plus Tax?
+
+It depends on your local rate. At an example 8% rate, tax is $16.99 x 0.08 = $1.3592, which rounds to $1.36, for a total of $18.35. Enter your own rate to get your total.
+
+### How Do I Add Tax on a Basic Calculator?
+
+Multiply the price by 1 plus the rate as a decimal. For $16.99 at 8%, enter 16.99 x 1.08 = 18.35. This calculator does the same and shows the tax amount separately.
+
+### How Do I Remove Sales Tax From a Total?
+
+Divide the total by 1 plus the rate. A $53.99 receipt at 8% tax had a pre-tax price of $53.99 / 1.08 = $49.99. Use the calculator's remove-tax mode for this.
