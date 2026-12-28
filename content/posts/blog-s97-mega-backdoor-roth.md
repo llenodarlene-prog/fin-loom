@@ -10,7 +10,7 @@ tracker_id: Blog:S97
 primary_keyword: mega backdoor roth
 secondary_keywords: after-tax 401k contributions; in-plan roth conversion; 415 annual additions limit 2027; after-tax rollover to roth ira
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-401k-vs-traditional-401k/; /investing/401k-match-calculator/
+approved_internal_links: /investing/401k-match-calculator/; /investing/crypto-vs-stocks/; /investing/ira-contribution-limits/; /investing/roth-401k-vs-traditional-401k/
 research_record: content/research/blog-s97.json
 image: /assets/images/posts/mega-backdoor-roth/plan-review-meeting-1600.jpg
 image_alt: A financial professional reviewing retirement plan documents with a client at a desk
@@ -20,12 +20,12 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-03
-modified: 2026-12-03
+modified: 2026-12-28
 ---
 
 # Mega Backdoor Roth Explained: Plan Features, 2027 Limits and Tax Traps
 
-A mega backdoor Roth is not a type of account, even though the name sounds like one. It is a strategy that uses after-tax, non-Roth contributions to a workplace retirement plan, then moves that money into Roth treatment through an in-plan Roth conversion or a rollover to a Roth IRA. Whether it works at all depends on features many 401(k) plans do not offer.
+A mega backdoor Roth is not a type of account, even though the name sounds like one. It is a strategy that uses after-tax, non-Roth contributions to a workplace retirement plan, then moves that money into Roth treatment through an in-plan Roth conversion or a rollover to a Roth IRA. Whether it works at all depends on features many 401(k) plans do not offer. It often comes up for people whose income is above the direct Roth IRA limits, which the guide to the [2027 Roth IRA contribution limits](/investing/ira-contribution-limits/) sets out.
 
 The first step is not calculating a maximum. It is asking the plan administrator whether the plan allows after-tax contributions and a way to convert them. This guide explains the contribution types, the 2027 limits from the IRS, the routes into Roth and the tax rules that catch people out. Sources were reviewed on November 26, 2026.
 

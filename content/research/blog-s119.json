@@ -1,0 +1,397 @@
+{
+  "tracker_id": "Blog:S119",
+  "status": "verified",
+  "research_question": "What are the 2027 IRA contribution limits, Roth income phaseouts and traditional IRA deduction ranges, and how do they work for real households?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against IR-2026-136 and Notice 2026-66.",
+    "audience": "U.S. savers using traditional or Roth IRAs.",
+    "publication_year": "2026",
+    "data_period": "Tax year 2027.",
+    "scope_limitations": "Federal rules; Publication 590-A 2027 edition not yet released."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 roth ira contribution limits",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 roth ira contribution limits",
+        "type": "short-tail",
+        "volume": 3600,
+        "difficulty": 33,
+        "cpc": 5.54,
+        "intent": "Informational",
+        "ranking_url": "https://www.kiplinger.com/retirement/roth-ira-limits",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 ira contribution limits",
+        "type": "long-tail",
+        "volume": 1300,
+        "difficulty": 40,
+        "cpc": 4.16,
+        "intent": "Informational",
+        "ranking_url": "https://weneedacpa.com/2026/11/2027-ira-contribution-limits/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 roth ira contribution limits",
+        "type": "commercial",
+        "volume": 3600,
+        "difficulty": 33,
+        "cpc": 5.54,
+        "intent": "Informational",
+        "ranking_url": "https://www.sofi.com/invest/ira/roth-ira/contribution-limits/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 roth ira contribution limits",
+        "type": "problem",
+        "volume": 3600,
+        "difficulty": 33,
+        "cpc": 5.54,
+        "intent": "Informational",
+        "ranking_url": "https://www.fidelity.com/learning-center/smart-money/roth-ira-income-limit",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 roth ira contribution limits",
+        "type": "question",
+        "volume": 3600,
+        "difficulty": 33,
+        "cpc": 5.54,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (IR-2026-136)",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "publisher": "IRS",
+      "source_type": "News release",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "IRA limit, catch-up, Roth and deduction phaseouts",
+      "method": "Read on 2026-12-28",
+      "limitations": "2027 amounts; Publication 590-A worksheet text is the 2025 edition",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Notice 2026-66",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "publisher": "IRS",
+      "source_type": "IRS notice",
+      "year": "2026",
+      "published_at": "not stated",
+      "scope": "2027 retirement limits",
+      "method": "Read on 2026-12-28",
+      "limitations": "2027 amounts; Publication 590-A worksheet text is the 2025 edition",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Publication 590-A",
+      "url": "https://www.irs.gov/publications/p590a",
+      "publisher": "IRS",
+      "source_type": "IRS publication",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Deduction and Roth worksheets, rounding rules",
+      "method": "Read on 2026-12-28",
+      "limitations": "2027 amounts; Publication 590-A worksheet text is the 2025 edition",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Publication 590-B",
+      "url": "https://www.irs.gov/publications/p590b",
+      "publisher": "IRS",
+      "source_type": "IRS publication",
+      "year": "2025",
+      "published_at": "not stated",
+      "scope": "Distributions and conversions",
+      "method": "Read on 2026-12-28",
+      "limitations": "2027 amounts; Publication 590-A worksheet text is the 2025 edition",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 IRA limit $7,500, catch-up $1,100; Roth phaseout $158,000-$173,000 single, $250,000-$260,000 joint; deduction phaseouts $83,000-$93,000, $133,000-$153,000, $250,000-$260,000",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "IRA contributors",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS release",
+      "limitations": "MAGI definitions apply",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Roth IRA Contribution Limits for 2026 and 2027",
+      "url": "https://www.kiplinger.com/retirement/roth-ira-limits",
+      "publisher": "Kiplinger",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Income ranges"
+      ],
+      "coverage": [
+        "2027 roth ira contribution limits"
+      ],
+      "sources": [
+        "IRS"
+      ],
+      "data_assets": [
+        "Phaseout table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Two-year comparison",
+      "gaps": "No deduction worksheet math"
+    },
+    {
+      "title": "Roth IRA contribution limits",
+      "url": "https://www.sofi.com/invest/ira/roth-ira/contribution-limits/",
+      "publisher": "SoFi",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Income ranges"
+      ],
+      "coverage": [
+        "2027 roth ira contribution limits"
+      ],
+      "sources": [
+        "IRS"
+      ],
+      "data_assets": [
+        "Phaseout table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Brief overview",
+      "gaps": "Commercial context"
+    },
+    {
+      "title": "Roth IRA income limit",
+      "url": "https://www.fidelity.com/learning-center/smart-money/roth-ira-income-limit",
+      "publisher": "Fidelity",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Income ranges"
+      ],
+      "coverage": [
+        "2027 roth ira contribution limits"
+      ],
+      "sources": [
+        "IRS"
+      ],
+      "data_assets": [
+        "Phaseout table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Income-limit focus",
+      "gaps": "No traditional deduction example"
+    },
+    {
+      "title": "2027 IRA contribution limits",
+      "url": "https://weneedacpa.com/2026/11/2027-ira-contribution-limits/",
+      "publisher": "We Need a CPA",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Income ranges"
+      ],
+      "coverage": [
+        "2027 roth ira contribution limits"
+      ],
+      "sources": [
+        "IRS"
+      ],
+      "data_assets": [
+        "Phaseout table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Deadline table",
+      "gaps": "Thin explanation"
+    },
+    {
+      "title": "IRA contribution and income limits",
+      "url": "https://thecollegeinvestor.com/20903/ira-contribution-income-limits/",
+      "publisher": "The College Investor",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Limits",
+        "Income ranges"
+      ],
+      "coverage": [
+        "2027 roth ira contribution limits"
+      ],
+      "sources": [
+        "IRS"
+      ],
+      "data_assets": [
+        "Phaseout table"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ],
+      "covered_well": "Historical table",
+      "gaps": "No household example"
+    }
+  ],
+  "content_gaps": [
+    "Worked deduction and reduced-Roth calculations",
+    "Spousal coverage contrast"
+  ],
+  "value_add": [
+    "Two worksheet-method calculations ($4,880 deduction, $4,000 Roth)",
+    "Household coverage example"
+  ],
+  "plan": {
+    "reader_title": "2027 Roth IRA Contribution Limits and Traditional IRA Rules: Income, Deductions and Examples",
+    "seo_title": "2027 Roth IRA Contribution Limits and Income Phaseouts",
+    "meta_description": "2027 Roth IRA contribution limits: $7,500, or $8,600 at 50+, Roth phaseouts of $158,000 to $173,000 single, traditional deduction ranges and worked examples.",
+    "slug": "/investing/ira-contribution-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 ira contribution limits",
+      "roth ira income limits 2027",
+      "traditional ira deduction limits 2027",
+      "ira catch-up 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Official 2027 IRA Limits and Income Ranges",
+      "One Combined Contribution Limit, Two Account Types",
+      "Roth IRA Income Eligibility: The Role of MAGI",
+      "Traditional IRA Deduction: Workplace Coverage Changes the Test",
+      "A Household Example: Two Spouses With Different Workplace Coverage",
+      "Worked Example: A Reduced Roth Contribution Under the 2027 Roth IRA Contribution Limits",
+      "Age 50 Changes the Ceiling, Not Every Other Rule",
+      "IRA Deposits and Roth Conversions Are Different Transactions",
+      "Choosing the Correct Year and Deadline",
+      "A Better Eligibility Worksheet Than “Am I Above the Limit?”",
+      "Where IRAs Fit Next to Workplace Plans",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits and ranges: IR-2026-136 and Notice 2026-66",
+      "Worksheet method: Publication 590-A (2025)",
+      "Conversions: Publication 590-B"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28); similar to image 03, flagged for replacement"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/roth-ira-vs-traditional-ira/",
+      "/investing/mega-backdoor-roth/",
+      "/investing/roth-vs-traditional-ira-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "https://www.irs.gov/publications/p590a",
+      "https://www.irs.gov/publications/p590b"
+    ],
+    "excluded_claims": [
+      "Deadline date from third-party table (stated generally instead)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 IRA limits and phaseout ranges",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified": true
+    },
+    {
+      "statement": "2027 limits published in Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Worksheet rounding to next $10, $200 minimum",
+      "source_url": "https://www.irs.gov/publications/p590a",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Figures read from IR-2026-136 and Notice 2026-66 on 2026-12-28. Calculations: (153,000-140,000) x 0.375 = 4,875, rounded to $4,880; 7,500 x 7,000/15,000 = 3,500 reduction, $4,000 allowed.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Figures read from IR-2026-136 and Notice 2026-66 on 2026-12-28. Calculations: (153,000-140,000) x 0.375 = 4,875, rounded to $4,880; 7,500 x 7,000/15,000 = 3,500 reduction, $4,000 allowed.",
+    "pending": "Owner sign-off."
+  }
+}

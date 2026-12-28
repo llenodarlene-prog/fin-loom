@@ -2122,6 +2122,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S119",
+      "working_title": "2027 Roth IRA Contribution Limits and Traditional IRA Rules: Income, Deductions and Examples",
+      "primary_keyword": "2027 roth ira contribution limits",
+      "secondary_keywords": "2027 ira contribution limits; roth ira income limits 2027; traditional ira deduction limits 2027; ira catch-up 2027",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/ira-contribution-limits/",
+      "seo_title": "2027 Roth IRA Contribution Limits and Income Phaseouts",
+      "meta_description": "2027 Roth IRA contribution limits: $7,500, or $8,600 at 50+, Roth phaseouts of $158,000 to $173,000 single, traditional deduction ranges and worked examples.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-03",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2230,7 +2252,8 @@
         "/investing/vti-vs-voo/",
         "/investing/vug-vs-voo/",
         "/investing/wash-sale-rule/",
-        "/investing/401k-contribution-limits/"
+        "/investing/401k-contribution-limits/",
+        "/investing/ira-contribution-limits/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3497,7 +3520,8 @@
       "approved_outbound_targets": [
         "/investing/401k-match-calculator/",
         "/investing/crypto-vs-stocks/",
-        "/investing/roth-401k-vs-traditional-401k/"
+        "/investing/roth-401k-vs-traditional-401k/",
+        "/investing/ira-contribution-limits/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3791,6 +3815,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S119",
+      "url_slug": "/investing/ira-contribution-limits/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/mega-backdoor-roth/",
+        "/investing/roth-ira-vs-traditional-ira/",
+        "/investing/roth-vs-traditional-ira-calculator/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
     }
   ]
 }
