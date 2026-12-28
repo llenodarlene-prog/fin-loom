@@ -436,7 +436,8 @@
       "/payments/fednow-vs-rtp/",
       "/payments/stripe-vs-square/",
       "/payments/plaid-business-model/",
-      "/payments/payment-processing-statistics/"
+      "/payments/payment-processing-statistics/",
+      "/payments/cross-border-payments/"
     ],
     "external_link_opportunities": [
       "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm",

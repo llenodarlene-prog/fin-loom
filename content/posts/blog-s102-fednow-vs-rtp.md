@@ -10,7 +10,7 @@ tracker_id: Blog:S102
 primary_keyword: fednow vs rtp
 secondary_keywords: rtp vs fednow; fednow vs rtp comparison; instant payments; real-time payments network
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/stripe-vs-square/; /payments/fednow-fee-calculator/
+approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/fednow-fee-calculator/; /payments/cross-border-payments/
 research_record: content/research/blog-s102.json
 image: /assets/images/posts/fednow-vs-rtp/cafe-checkout-counter-1600.jpg
 image_alt: Customers paying by card and phone at a busy cafe counter while a staff member records orders
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-16
-modified: 2026-12-16
+modified: 2026-12-28
 ---
 
 # FedNow vs RTP in 2026: Two Instant Payment Rails, Different Settlement Models
@@ -141,7 +141,7 @@ In 2023, monthly fast payments per person reached 35 in Thailand through PromptP
 
 ### Very Different Payment Sizes
 
-The average payment abroad is small. The Richmond Fed cites averages of around $60 for PromptPay, $92 for Pix, $57 for Swish and $6 for UPI. Those systems carry everyday purchases and transfers between people. U.S. instant payments, at $3,750 on RTP and $99,414 on FedNow, still lean toward larger business payments. Card networks and apps continue to handle most [small U.S. purchases](/payments/stripe-vs-square/).
+The average payment abroad is small. The Richmond Fed cites averages of around $60 for PromptPay, $92 for Pix, $57 for Swish and $6 for UPI. Those systems carry everyday purchases and transfers between people. U.S. instant payments, at $3,750 on RTP and $99,414 on FedNow, still lean toward larger business payments. Card networks and apps continue to handle most small U.S. purchases.
 
 ## Does Either Rail Show Up in Your Banking App?
 
@@ -166,6 +166,10 @@ ACH batches payments and settles them on a schedule, which is cheap and familiar
 ### Compared With Cards and Payment Apps
 
 Card networks and apps such as PayPal sit on top of the banking system rather than replacing it. They offer purchase protections and dispute rights that bank-to-bank transfers usually lack. FinLoom's [PayPal statistics](/payments/paypal-statistics/) guide shows how one large digital payment network has grown. That helps explain why U.S. instant rails still carry a small share of everyday consumer spending.
+
+## December 2026 Update: FedNow Opens to Intermediaries
+
+On December 1, 2026, the Federal Reserve [finalized a rule](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm) allowing banks and credit unions to use intermediaries to send funds through the FedNow Service. Until then, a FedNow transfer could involve only two U.S. banks. The Fed said the change would, for example, let participants use FedNow with correspondent banks to handle the international portion of a cross-border payment. The rule is consistent with an April 2026 proposal and takes effect 30 days after publication in the Federal Register. How that fits into international transfers, and what they cost, is covered in the guide to [cross-border payments](/payments/cross-border-payments/).
 
 ## Common Mistakes When Reading FedNow vs RTP Numbers
 

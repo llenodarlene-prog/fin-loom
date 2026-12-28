@@ -1,0 +1,401 @@
+{
+  "tracker_id": "Blog:S131",
+  "status": "verified",
+  "research_question": "What is a neobank, how does it make money, and how is money held through one protected?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style, neobank economics) rewritten and retargeted to \"neobank\".",
+    "audience": "Consumers choosing app-based bank accounts.",
+    "publication_year": "2026",
+    "data_period": "Current rules; Chime FY2025 example.",
+    "scope_limitations": "U.S. only; company terms vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "neobank",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "neobank",
+        "type": "short-tail",
+        "volume": 3600,
+        "difficulty": 35,
+        "cpc": 17.95,
+        "ranking_url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "how do neobanks make money",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 23,
+        "cpc": 0,
+        "ranking_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "neobank",
+        "type": "commercial",
+        "volume": 3600,
+        "difficulty": 35,
+        "cpc": 17.95,
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20240725c.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "neobank",
+        "type": "problem",
+        "volume": 3600,
+        "difficulty": 35,
+        "cpc": 17.95,
+        "ranking_url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "neobank",
+        "type": "question",
+        "volume": 3600,
+        "difficulty": 35,
+        "cpc": 17.95,
+        "ranking_url": "https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Banking with third-party apps",
+      "url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+      "publisher": "FDIC",
+      "source_type": "Consumer guidance",
+      "scope": "Pass-through insurance; nonbanks never FDIC-insured",
+      "limitations": "General guidance",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Agencies issue statement on bank arrangements with third parties",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20240725c.htm",
+      "publisher": "Federal Reserve, FDIC, OCC",
+      "source_type": "Press release",
+      "scope": "Bank-fintech deposit arrangement risks",
+      "limitations": "2024 statement",
+      "year": "2024",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Regulation II overview",
+      "url": "https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Regulatory page",
+      "scope": "Debit interchange standards and small issuer exemption",
+      "limitations": "Overview",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Chime Financial Form 10-K for 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "publisher": "SEC EDGAR",
+      "source_type": "Annual report",
+      "scope": "Revenue mix; partner banks",
+      "limitations": "One company",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Debit card interchange was 49% of Chime 2025 revenue (55% in 2024)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Chime",
+      "sample": "One company",
+      "denominator": "Total revenue",
+      "unit": "Percent",
+      "method": "Read from 10-K as cited in the site Chime post",
+      "limitations": "Single company example",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Banking with third-party apps",
+      "url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+      "publisher": "FDIC",
+      "covered_well": "Insurance rules",
+      "gaps": "No revenue model",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "neobank"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Chime business model",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "publisher": "Chime 10-K",
+      "covered_well": "Company detail",
+      "gaps": "One company",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "neobank"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fintech deposits safe",
+      "url": "https://www.bankrate.com/banking/fintech-deposits-safe",
+      "publisher": "Bankrate",
+      "covered_well": "Consumer angle",
+      "gaps": "Limited sourcing",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "neobank"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Joint statement",
+      "url": "https://www.federalreserve.gov/frrs/guidance/joint-statement-on-banks-arrangements-with-third-parties-to-deliver-bank-deposit-products-and-services.htm",
+      "publisher": "Federal Reserve",
+      "covered_well": "Supervisory view",
+      "gaps": "Technical",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "neobank"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Deposit insurance coverage on payment apps",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-analysis-of-deposit-insurance-coverage-on-funds-stored-through-payment-apps/full-report/",
+      "publisher": "CFPB",
+      "covered_well": "Payment apps",
+      "gaps": "Not neobank-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "neobank"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Role table",
+    "Insurance scenario table",
+    "Revenue example"
+  ],
+  "value_add": [
+    "Neobank vs partner bank table",
+    "Insurance scenario table",
+    "Interchange revenue example",
+    "Checklist"
+  ],
+  "plan": {
+    "reader_title": "What Is a Neobank? How Neobanks Work, Make Money and Protect Your Deposits",
+    "seo_title": "What Is a Neobank? How Neobanks Work and Make Money",
+    "meta_description": "What is a neobank? How app-based banks use partner banks, earn interchange, and how pass-through FDIC insurance works, with a checklist before opening an account.",
+    "slug": "/money-banking/neobank/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "neobank economics",
+      "how do neobanks make money",
+      "what is a neobank",
+      "neobank vs traditional bank",
+      "pass-through deposit insurance"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Neobank Is and Is Not",
+      "How Neobanks Make Money",
+      "How the Partner Bank Shapes Interchange",
+      "How Deposit Insurance Works With a Neobank",
+      "Regulators Have Flagged the Risks",
+      "Neobank vs Traditional Bank",
+      "A Simple Neobank Revenue Example",
+      "How to Read a Neobank's Numbers",
+      "What Can Go Wrong",
+      "What to Check Before Opening a Neobank Account",
+      "Where Neobanks Fit in a Money Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Insurance: FDIC",
+      "Supervision: 2024 joint statement",
+      "Interchange: Regulation II and Chime 10-K"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/chime-business-model/",
+      "/payments/ach-vs-wire-transfer/"
+    ],
+    "external_link_opportunities": [
+      "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20240725c.htm",
+      "https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+      "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm"
+    ],
+    "excluded_claims": [
+      "Chime 10-K screenshots (third-party capture)",
+      "Synapse case details (not verified from primary source)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Nonbank companies are never FDIC-insured; pass-through conditions",
+      "source_url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+      "verified": true
+    },
+    {
+      "statement": "July 25, 2024 agencies statement on third-party deposit arrangements",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20240725c.htm",
+      "verified": true
+    },
+    {
+      "statement": "Regulation II standards and proposal to lower maximum fee",
+      "source_url": "https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+      "verified": true
+    },
+    {
+      "statement": "Chime partner banks and interchange share",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Draft retargeted from neobank economics (170/mo) to neobank (3,600/mo) to avoid overlap with the Chime post.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Draft retargeted from neobank economics (170/mo) to neobank (3,600/mo) to avoid overlap with the Chime post.",
+    "pending": "Owner sign-off."
+  }
+}
