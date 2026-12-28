@@ -2298,6 +2298,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S127",
+      "working_title": "2027 Social Security Earnings Limit vs the Payroll Tax Cap: Two Rules, Different People",
+      "primary_keyword": "2027 social security earnings limit",
+      "secondary_keywords": "social security earnings test 2027; 2027 taxable maximum; social security wage base 2027; working while collecting social security 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/social-security-earnings-limit/",
+      "seo_title": "2027 Social Security Earnings Limit and $192,300 Tax Cap",
+      "meta_description": "The 2027 Social Security earnings limit is $25,560, or $67,920 in the year you reach full retirement age. See how withholding works and how it differs from the $192,300 tax cap.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-07",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S128",
+      "working_title": "2027 Mortgage Rate Forecast: Why the Fed and 30-Year Loans Can Move Apart",
+      "primary_keyword": "2027 mortgage rate forecast",
+      "secondary_keywords": "mortgage rate forecast 2027; will mortgage rates go down in 2027; 30-year mortgage rate 2027; mortgage rates 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/mortgage-rate-forecast/",
+      "seo_title": "2027 Mortgage Rate Forecast: 7.21% and the Fed Outlook",
+      "meta_description": "A 2027 mortgage rate forecast guide: 30-year rates at 7.21% going into the year, why the Fed and mortgage rates move apart, payment math and three scenarios.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-07",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2486,7 +2530,9 @@
         "/money-banking/fed-interest-rate-forecast/",
         "/money-banking/medicare-part-b-premium/",
         "/money-banking/medicare-irmaa-brackets/",
-        "/money-banking/estate-and-gift-tax-limits/"
+        "/money-banking/estate-and-gift-tax-limits/",
+        "/money-banking/social-security-earnings-limit/",
+        "/money-banking/mortgage-rate-forecast/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3958,11 +4004,11 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/investing/social-security-break-even-calculator/",
-        "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/inflation-calculator/",
         "/money-banking/saving-vs-investing/",
         "/money-banking/social-security-benefits-tax-calculator/",
-        "/money-banking/medicare-part-b-premium/"
+        "/money-banking/medicare-part-b-premium/",
+        "/money-banking/social-security-earnings-limit/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4000,10 +4046,10 @@
       "url_slug": "/money-banking/fed-interest-rate-forecast/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/apy-calculator/",
         "/money-banking/average-credit-card-debt-statistics/",
         "/money-banking/mortgage-calculator/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/mortgage-rate-forecast/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4082,6 +4128,34 @@
       "approved_outbound_targets": [
         "/investing/capital-gains-tax-brackets/",
         "/money-banking/federal-tax-brackets/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S127",
+      "url_slug": "/money-banking/social-security-earnings-limit/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/social-security-break-even-calculator/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/social-security-benefits-tax-calculator/",
+        "/money-banking/social-security-cola/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S128",
+      "url_slug": "/money-banking/mortgage-rate-forecast/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/apy-calculator/",
+        "/money-banking/fed-interest-rate-forecast/",
+        "/money-banking/mortgage-calculator/",
         "/money-banking/saving-vs-investing/"
       ],
       "silo_role": "Supporting",

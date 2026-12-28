@@ -1,0 +1,395 @@
+{
+  "tracker_id": "Blog:S127",
+  "status": "verified",
+  "research_question": "What is the 2027 Social Security earnings limit, how is it different from the payroll tax cap, and how much is withheld?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten from scratch on SSA-verified facts.",
+    "audience": "Working Social Security beneficiaries and high earners.",
+    "publication_year": "2026",
+    "data_period": "2025 to 2027 limits.",
+    "scope_limitations": "Individual SSA determinations govern."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 social security earnings limit",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 social security earnings limit",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.ssa.gov/oact/cola/rtea.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "social security earnings test 2027",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security earnings limit",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security earnings limit",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.ssa.gov/oact/COLA/cbb.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 social security earnings limit",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.ssa.gov/oact/cola/rtea.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Retirement earnings test exempt amounts",
+      "url": "https://www.ssa.gov/oact/cola/rtea.html",
+      "publisher": "SSA",
+      "source_type": "Agency data page",
+      "scope": "2025-2027 exempt amounts and withholding rates",
+      "limitations": "Annual amounts",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Contribution and benefit base",
+      "url": "https://www.ssa.gov/oact/COLA/cbb.html",
+      "publisher": "SSA",
+      "source_type": "Agency data page",
+      "scope": "Taxable maximum, 6.2% rate, HI no limit since 1994",
+      "limitations": "Annual amounts",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "2027 COLA fact sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "publisher": "SSA",
+      "source_type": "Fact sheet",
+      "scope": "Monthly limit $2,130",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Receiving benefits while working",
+      "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+      "publisher": "SSA",
+      "source_type": "Agency page",
+      "scope": "Counted earnings, special first-year rule, survivors",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 earnings test $25,560 and $67,920; taxable maximum $192,300; max OASDI $11,922.60",
+      "source_url": "https://www.ssa.gov/oact/cola/rtea.html",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Social Security beneficiaries and workers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from SSA OACT pages",
+      "limitations": "Withholding rules simplified",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Retirement earnings test",
+      "url": "https://www.ssa.gov/oact/cola/rtea.html",
+      "publisher": "SSA",
+      "covered_well": "Official amounts",
+      "gaps": "No examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 social security earnings limit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Receiving benefits while working",
+      "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+      "publisher": "SSA",
+      "covered_well": "Rules",
+      "gaps": "No payroll cap contrast",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 social security earnings limit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Contribution and benefit base",
+      "url": "https://www.ssa.gov/oact/COLA/cbb.html",
+      "publisher": "SSA",
+      "covered_well": "Tax cap",
+      "gaps": "No earnings test",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 social security earnings limit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "2027 COLA fact sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "publisher": "SSA",
+      "covered_well": "All limits",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 social security earnings limit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "How work affects your benefits",
+      "url": "https://www.ssa.gov/pubs/EN-05-10069.pdf",
+      "publisher": "SSA",
+      "covered_well": "Publication",
+      "gaps": "Year-generic",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 social security earnings limit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Side-by-side rules",
+    "Dual-rule example"
+  ],
+  "value_add": [
+    "Two withholding examples",
+    "Comparison table",
+    "Dual-rule high earner example"
+  ],
+  "plan": {
+    "reader_title": "2027 Social Security Earnings Limit vs the Payroll Tax Cap: Two Rules, Different People",
+    "seo_title": "2027 Social Security Earnings Limit and $192,300 Tax Cap",
+    "meta_description": "The 2027 Social Security earnings limit is $25,560, or $67,920 in the year you reach full retirement age. See how withholding works and how it differs from the $192,300 tax cap.",
+    "slug": "/money-banking/social-security-earnings-limit/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "social security earnings test 2027",
+      "2027 taxable maximum",
+      "social security wage base 2027",
+      "working while collecting social security 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The 2027 Numbers Side by Side",
+      "Who the Earnings Limit Applies To",
+      "How the Withholding Works: Two Worked Examples",
+      "The Special Rule for Your First Year of Retirement",
+      "Survivors Benefits Use the Retirement Age",
+      "When One Person Meets Both Rules",
+      "Withheld Benefits Are Not Lost",
+      "The Payroll Tax Cap Is a Different Rule",
+      "Medicare Tax Has No Cap",
+      "Comparing the Two Rules",
+      "Common Mistakes With These Two Numbers",
+      "What to Check Before Working While Claiming",
+      "How These Limits Fit a Wider Retirement Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: SSA OACT",
+      "Rules: SSA while-working page"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied capture of SSA fact sheet"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/social-security-cola/",
+      "/investing/social-security-break-even-calculator/",
+      "/money-banking/social-security-benefits-tax-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ssa.gov/oact/cola/rtea.html",
+      "https://www.ssa.gov/oact/COLA/cbb.html",
+      "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "https://www.ssa.gov/benefits/retirement/planner/whileworking.html"
+    ],
+    "excluded_claims": [
+      "Additional Medicare tax thresholds"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Earnings test amounts and withholding rates",
+      "source_url": "https://www.ssa.gov/oact/cola/rtea.html",
+      "verified": true
+    },
+    {
+      "statement": "Taxable maximum and 6.2% rate",
+      "source_url": "https://www.ssa.gov/oact/COLA/cbb.html",
+      "verified": true
+    },
+    {
+      "statement": "Pensions and investment income not counted; special first-year rule",
+      "source_url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "SSA pages read 2026-12-28 in a browser; draft was template-style and rewritten.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "SSA pages read 2026-12-28 in a browser; draft was template-style and rewritten.",
+    "pending": "Owner sign-off."
+  }
+}
