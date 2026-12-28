@@ -1,7 +1,7 @@
 ---
 title: Buy the Dip Statistics: What History Can and Cannot Tell Investors
 seo_title: Buy the Dip Statistics: History, Timing and Risk
-description: Buy the dip explained with dated 2026 market figures, long-run return data and labeled examples comparing investing now, waiting for a lower price and dollar-cost averaging.
+description: Buy the dip explained with dated 2026 market figures, long-run return data and labeled examples comparing investing now, waiting and dollar-cost averaging.
 slug: /investing/buy-the-dip-statistics/
 type: blog
 schema: BlogPosting

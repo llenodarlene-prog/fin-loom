@@ -1,7 +1,7 @@
 ---
 title: 401k Match Statistics: Employer Contributions, Limits and Growth
 seo_title: 401k Match Statistics: 2026 Limits and Examples
-description: 401k match explained with 2026 IRS contribution limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.
+description: 401k match explained with 2026 IRS limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.
 slug: /investing/401k-match-statistics/
 type: blog
 schema: BlogPosting

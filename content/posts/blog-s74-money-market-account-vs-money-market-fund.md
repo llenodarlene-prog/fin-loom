@@ -1,7 +1,7 @@
 ---
 title: Money Market Account vs Money Market Fund: Insurance, Yield and Access
 seo_title: Money Market Account vs Money Market Fund in 2026
-description: Money market account vs money market fund compared with FDIC national rates, FRED fund asset data and ICI fees, plus who insures each and how to read the yields.
+description: Money market account vs money market fund compared with FDIC national rates, FRED asset data and ICI fees, plus who insures each and how to read yields.
 slug: /money-banking/money-market-account-vs-money-market-fund/
 type: blog
 schema: BlogPosting

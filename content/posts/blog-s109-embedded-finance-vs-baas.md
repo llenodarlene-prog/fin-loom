@@ -1,7 +1,7 @@
 ---
 title: "Embedded Finance vs Banking as a Service: Who Owns the Customer and the Risk?"
 seo_title: "Embedded Finance vs Banking as a Service: Who Holds Risk"
-description: "Embedded finance vs banking as a service explained with the 2024 joint statement from U.S. bank regulators: who holds deposits, keeps the ledger and carries the risk."
+description: "Embedded finance vs banking as a service explained with the 2024 U.S. bank regulators' statement: who holds deposits, keeps the ledger and carries risk."
 slug: /money-banking/embedded-finance-vs-baas/
 type: blog
 schema: BlogPosting

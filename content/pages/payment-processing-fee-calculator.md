@@ -1,7 +1,7 @@
 ---
 title: Payment Processing Fee Calculator
 seo_title: Payment Processing Fee Calculator: Stripe and Venmo Fees
-description: Free payment processing fee calculator. See the fee and net amount on a payment at Stripe and Venmo published rates or your own rate, and what to charge to net a full amount.
+description: Free payment processing fee calculator. See the fee and net amount at Stripe and Venmo rates or your own, and what to charge to net a full amount.
 slug: /payments/payment-processing-fee-calculator/
 type: page
 schema: WebPage

@@ -50,15 +50,38 @@
     {
       "title": "Editorial Control",
       "text": "Fin Loom may edit, decline, or remove partner content. Partners have no say over our own research."
+    },
+    {
+      "title": "Placement and Labels",
+      "text": "The sponsor disclosure appears before the first paid recommendation, and every paid entry is labeled where it appears, including in comparison tables, shortlists, charts and images. A caption alone does not count as disclosure."
+    },
+    {
+      "title": "Sponsored Link Attributes",
+      "text": "Every paid link carries the rel=\"sponsored\" attribute, including buttons and linked images. Links we choose on our own for readers stay editorial and are reviewed separately."
+    },
+    {
+      "title": "Paid Position Is Not a Ranking",
+      "text": "If payment affects where a product appears, we say so on the page. Paid order is kept separate from any editorial assessment, and payment never changes a calculator result or a fact-checked figure."
+    },
+    {
+      "title": "No Guarantees We Cannot Keep",
+      "text": "We do not sell guaranteed search rankings, traffic, links that pass ranking credit, or placement in AI-generated answers. We also do not publish unlabeled paid links or hidden placements."
+    },
+    {
+      "title": "Corrections From Partners",
+      "text": "Partners may send factual corrections about their own products with a source we can check. Documented limitations and editorial conclusions stay in place unless the evidence changes."
     }
   ],
   "start_heading": "How to Start",
   "start_copy": [
-    "Send one email with the details below. We review relevant messages as soon as practical."
+    "Send one email with the details below. We review relevant messages as soon as practical and reply with any questions before agreeing to anything.",
+    "Agreed terms, fees and dates are handled privately by email. They are never published on the site, but the disclosure that a page is sponsored always is."
   ],
   "start_list": [
     "Who you are and the company or publication you represent",
     "What you would like to publish or propose",
-    "Links to previous work or to the product involved"
+    "Links to previous work or to the product involved",
+    "Whether the work is paid, and if so, which pages, positions or links it would cover",
+    "Any timing, such as a launch date or how long a placement should run"
   ]
 }

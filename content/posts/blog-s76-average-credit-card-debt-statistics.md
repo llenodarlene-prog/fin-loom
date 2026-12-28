@@ -1,7 +1,7 @@
 ---
 title: Average Credit Card Debt in America: Balances and Financial Strain in 2026
 seo_title: Average Credit Card Debt in America: 2026 Statistics
-description: Average credit card debt in 2026 from the New York Fed's Q3 report and the Fed's household survey, with balance growth by financial well-being and card interest rates.
+description: Average credit card debt in 2026 from the New York Fed's Q3 report and the Fed's household survey, with balance growth and card interest rates.
 slug: /money-banking/average-credit-card-debt-statistics/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: Mortgage Refinance Calculator
 seo_title: Mortgage Refinance Calculator: Payment, Savings and Break-Even
-description: Free mortgage refinance calculator. Compare your current payment with a new rate and term, see monthly savings, total interest and how many months to recover closing costs.
+description: Free mortgage refinance calculator. Compare your payment with a new rate and term, and see monthly savings, total interest and the closing-cost break-even.
 slug: /money-banking/mortgage-refinance-calculator/
 type: page
 schema: WebPage

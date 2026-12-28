@@ -1,7 +1,7 @@
 ---
 title: "Statement Balance vs Current Balance: What to Pay and When"
 seo_title: "Statement Balance vs Current Balance: Which to Pay?"
-description: "Statement balance vs current balance explained with CFPB rules: why the two differ, how paying the statement balance keeps a grace period and what minimums cost."
+description: "Statement balance vs current balance explained with CFPB rules: why they differ, how paying the statement balance keeps a grace period and minimum costs."
 slug: /money-banking/statement-balance-vs-current-balance/
 type: blog
 schema: BlogPosting

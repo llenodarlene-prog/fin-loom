@@ -1,7 +1,7 @@
 ---
 title: Treasury Bill Calculator
 seo_title: Treasury Bill Calculator: Price, Discount Rate and Yield
-description: Free Treasury bill calculator using TreasuryDirect formulas. Enter face value, discount rate or price, and days to maturity to see the cost, interest and investment rate.
+description: Free Treasury bill calculator using TreasuryDirect formulas. Enter face value, discount rate or price, and days to maturity to see cost and yield.
 slug: /investing/treasury-bill-calculator/
 type: page
 schema: WebPage

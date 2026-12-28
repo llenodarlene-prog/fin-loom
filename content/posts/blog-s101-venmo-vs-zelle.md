@@ -1,7 +1,7 @@
 ---
 title: "Venmo vs Zelle: Transfers, Purchase Protection and Payment Mistakes"
 seo_title: "Venmo vs Zelle: Protection, Scams and Payment Mistakes"
-description: "Venmo vs Zelle compared from each service's own terms: which payments Venmo Purchase Protection covers, what Zelle says about scams and what to do after a mistake."
+description: "Venmo vs Zelle compared from each service's own terms: what Venmo Purchase Protection covers, what Zelle says about scams and what to do after a mistake."
 slug: /payments/venmo-vs-zelle/
 type: blog
 schema: BlogPosting

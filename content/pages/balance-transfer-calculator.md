@@ -1,7 +1,7 @@
 ---
 title: Balance Transfer Calculator
 seo_title: Balance Transfer Calculator: Fees, Promo APR and Savings
-description: Free balance transfer calculator. Compare keeping a card balance with moving it to a promotional APR offer, including the transfer fee and the rate after the promotion.
+description: Free balance transfer calculator. Compare keeping a card balance with a promotional APR offer, including the transfer fee and the rate after the promo.
 slug: /money-banking/balance-transfer-calculator/
 type: page
 schema: WebPage

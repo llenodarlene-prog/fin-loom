@@ -1,7 +1,7 @@
 ---
 title: Investment Withdrawal Calculator
 seo_title: Investment Withdrawal Calculator: How Long Will It Last?
-description: Free investment withdrawal calculator. Estimate how long a portfolio could last at a monthly withdrawal, or how much you could withdraw each month over a set number of years.
+description: Free investment withdrawal calculator. Estimate how long a portfolio could last at a monthly withdrawal, or how much you could withdraw over set years.
 slug: /investing/investment-withdrawal-calculator/
 type: page
 schema: WebPage

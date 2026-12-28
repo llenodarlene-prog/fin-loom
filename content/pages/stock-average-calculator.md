@@ -1,7 +1,7 @@
 ---
 title: Stock Average Cost Calculator
 seo_title: Stock Average Calculator: Average Cost Per Share
-description: Free stock average calculator: add up to 50 purchases with fees to find your average cost per share, total invested, break-even price, and unrealized gain or loss.
+description: Free stock average calculator: add up to 50 purchases with fees to find average cost per share, total invested, break-even price and unrealized gain.
 slug: /markets-stocks/stock-average-calculator/
 type: page
 schema: WebPage

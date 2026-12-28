@@ -1,7 +1,7 @@
 ---
 title: VIX Index Statistics: What Volatility Showed During the 2026 Selloff
 seo_title: VIX Index Statistics: October and November 2026 Volatility
-description: VIX index readings from October 30 to November 6, 2026, what the volatility index measures, how to read a jump from 16.61 to 28.18, and why it is not a forecast.
+description: VIX index readings from October 30 to November 6, 2026: what the volatility index measures, how to read a jump from 16.61 to 28.18, and its limits.
 slug: /markets-stocks/vix-index-statistics-2026/
 type: blog
 schema: BlogPosting

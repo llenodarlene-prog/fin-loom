@@ -1,7 +1,7 @@
 ---
 title: Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2026
 seo_title: Roth IRA vs Traditional IRA: 2026 Rules and Examples
-description: Roth IRA vs traditional IRA compared with 2026 IRS limits and income phase-outs, labeled tax examples, withdrawal rules and the questions that decide which fits.
+description: Roth IRA vs traditional IRA compared with 2026 IRS limits and phase-outs, labeled tax examples, withdrawal rules and the questions that decide fit.
 slug: /investing/roth-ira-vs-traditional-ira/
 type: blog
 schema: BlogPosting

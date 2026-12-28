@@ -1,7 +1,7 @@
 ---
 title: Inflation Calculator
 seo_title: Inflation Calculator: U.S. Dollar Value by Year (CPI)
-description: Free inflation calculator using official BLS CPI-U data from 1913 to 2026. See what a dollar amount from any year equals today, with cumulative and average inflation.
+description: Free inflation calculator using official BLS CPI-U data from 1913 to 2026. See what any year's dollars equal today, with cumulative and average inflation.
 slug: /money-banking/inflation-calculator/
 type: page
 schema: WebPage

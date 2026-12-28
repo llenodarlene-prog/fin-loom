@@ -1,7 +1,7 @@
 ---
 title: 401(k) Match Calculator
 seo_title: 401(k) Match Calculator: Employer Match and 2026 Limits
-description: Free 401(k) match calculator. Enter your salary, contribution rate and employer match formula to see the match you earn, any match left unclaimed and your 2026 limit.
+description: Free 401(k) match calculator. Enter salary, contribution rate and match formula to see the match you earn, any match left unclaimed and your 2026 limit.
 slug: /investing/401k-match-calculator/
 type: page
 schema: WebPage
