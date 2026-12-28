@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-21
-modified: 2026-11-21
+modified: 2026-12-28
 ---
 
 # Money Market Account vs Money Market Fund: Insurance, Yield and Access
@@ -224,6 +224,10 @@ It depends on access, insurance needs and fees. An insured bank account gives pr
 ### How Is a Money Market Fund Taxed?
 
 Dividends from most taxable money market funds count as ordinary income. Government funds may pass through income exempt from state tax, and municipal funds may avoid federal tax.
+
+### Are Money Market Funds FDIC Insured?
+
+No. The FDIC states that mutual funds, including money market funds, are not insured deposits. A money market deposit account at a bank can be covered by deposit insurance.
 
 ## Resources
 

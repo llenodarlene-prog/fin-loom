@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-30
-modified: 2026-10-30
+modified: 2026-12-28
 ---
 
 # Bear vs Bull Stock Market: What Each Market Cycle Means
@@ -201,6 +201,10 @@ No. A bear market is a large fall in stock prices, while a recession is a broad 
 ### Was the Stock Market in a Bear Market in October 2026?
 
 No. FRED data show the S&P 500 up about 13.3% for 2026 through October 21, and its deepest 2026 drop was about 9.1%, below even a correction.
+
+### What Is the Definition of a Bull and Bear Market?
+
+By market convention, a bear market is a closing drop of at least 20% from a recent high, and a bull market is a 20% gain from a recent low.
 
 ## Resources
 

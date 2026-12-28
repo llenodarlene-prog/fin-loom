@@ -236,6 +236,10 @@ No. Checking your own credit information is treated as a soft inquiry rather tha
 
 Scores differ because lenders use different models and versions, the data at each credit bureau can vary, and account information can change between the dates scores are calculated.
 
+### How Does a Credit Score Work?
+
+A credit score predicts how likely you are to repay borrowed money as agreed, based on your credit reports. Payment history and amounts owed carry the most weight.
+
 ## Resources
 
 - [CFPB: What Is a Credit Score?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/)

@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-25
-modified: 2026-11-25
+modified: 2026-12-28
 ---
 
 # Short Term vs Long Term Capital Gains: Holding Periods and Tax Examples
@@ -211,6 +211,10 @@ Up to $3,000 of net capital loss, or $1,500 if married filing separately, can re
 ### Does the 3.8% Tax Apply to Everyone?
 
 No. The net investment income tax applies only when modified adjusted gross income exceeds IRS thresholds, such as $200,000 for single filers or $250,000 for joint filers.
+
+### What Is the Tax Rate on Long-Term vs Short-Term Capital Gains?
+
+Short-term gains on assets held one year or less are taxed at ordinary income rates. Long-term gains are generally taxed at 0%, 15% or 20%, depending on taxable income.
 
 ## Resources
 

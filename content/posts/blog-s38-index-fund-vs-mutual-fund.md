@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-28
-modified: 2026-10-28
+modified: 2026-12-28
 ---
 
 # Index Fund vs Mutual Fund: What Is the Real Difference?
@@ -232,6 +232,10 @@ Mutual fund shares are priced once a day at net asset value, calculated after ma
 ### Can an Index Fund Beat Its Index?
 
 That is not its goal. An index fund aims to match its benchmark, and after expenses and trading costs it usually trails the index by a small margin over time.
+
+### What Is the Difference Between a Mutual Fund and an Index Fund?
+
+An index fund is a strategy, not a structure: it can be a mutual fund or an ETF. Active mutual funds instead try to beat a benchmark.
 
 ## Resources
 

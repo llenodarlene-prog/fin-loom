@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-14
-modified: 2026-11-14
+modified: 2026-12-28
 ---
 
 # Calculation of Earnings Per Share: Basic and Diluted EPS Explained
@@ -195,6 +195,10 @@ EPS can rise because margins improved, a one-time gain occurred, costs fell or t
 ### Is Higher EPS Always Better?
 
 No. Higher EPS can reflect stronger operations or simply fewer shares, and it can include one-time items. Compare EPS changes with cash flow, revenue and how buybacks were funded.
+
+### What Is the EPS Formula?
+
+Basic EPS equals net income minus preferred dividends, divided by the weighted-average number of common shares outstanding. Diluted EPS also counts shares that options and convertibles could add.
 
 ## Resources
 
