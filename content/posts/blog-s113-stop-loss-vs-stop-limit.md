@@ -12,8 +12,8 @@ secondary_keywords: what is a stop limit order; stop loss vs stop limit order; t
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/technical-analysis-for-stocks/; /markets-stocks/bear-vs-bull-market/; /markets-stocks/position-size-calculator/
 research_record: content/research/blog-s113.json
-image: /assets/images/posts/stop-loss-vs-stop-limit/stop-and-limit-price-diagram-1600.jpg
-image_alt: Diagram of a stock price falling through a stop price, showing a stop loss order filling at the next market price and a stop limit order waiting at its limit price
+image: /assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg
+image_alt: Candlestick chart illustration labeling a stop-loss order that triggers a market sell and a stop-limit order that may not execute if the price keeps falling
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

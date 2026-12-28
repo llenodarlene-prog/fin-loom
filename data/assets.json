@@ -3988,5 +3988,65 @@
     "rights_status": "approved",
     "rights_source": "Original diagram drawn by Fin Loom on 2026-12-27 from the hypothetical prices in the post",
     "alt_guidance": "Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price"
+  },
+  {
+    "path": "/assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg",
+    "title": "Candlestick chart illustration labeling a stop-loss order that triggers a market sell and a stop-limit order that may not execute if the price keeps falling",
+    "use": "Featured image for stop-loss-vs-stop-limit",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Candlestick chart illustration labeling a stop-loss order that triggers a market sell and a stop-limit order that may not execute if the price keeps falling"
+  },
+  {
+    "path": "/assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-800.jpg",
+    "title": "Candlestick chart illustration labeling a stop-loss order that triggers a market sell and a stop-limit order that may not execute if the price keeps falling",
+    "use": "Featured image for stop-loss-vs-stop-limit",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Candlestick chart illustration labeling a stop-loss order that triggers a market sell and a stop-limit order that may not execute if the price keeps falling"
+  },
+  {
+    "path": "/assets/images/posts/10-k-vs-10-q/form-10k-10q-illustration-1600.jpg",
+    "title": "Illustration of a Form 10-K and a Form 10-Q on a desk, each showing a sample income statement with placeholder figures",
+    "use": "Featured image for 10-k-vs-10-q",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Illustration of a Form 10-K and a Form 10-Q on a desk, each showing a sample income statement with placeholder figures"
+  },
+  {
+    "path": "/assets/images/posts/10-k-vs-10-q/form-10k-10q-illustration-800.jpg",
+    "title": "Illustration of a Form 10-K and a Form 10-Q on a desk, each showing a sample income statement with placeholder figures",
+    "use": "Featured image for 10-k-vs-10-q",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Illustration of a Form 10-K and a Form 10-Q on a desk, each showing a sample income statement with placeholder figures"
+  },
+  {
+    "path": "/assets/images/posts/market-order-vs-limit-order/market-limit-order-book-1600.jpg",
+    "title": "Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side",
+    "use": "Featured image for market-order-vs-limit-order",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side"
+  },
+  {
+    "path": "/assets/images/posts/market-order-vs-limit-order/market-limit-order-book-800.jpg",
+    "title": "Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side",
+    "use": "Featured image for market-order-vs-limit-order",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image)",
+    "alt_guidance": "Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side"
   }
 ]

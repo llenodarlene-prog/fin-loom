@@ -12,8 +12,8 @@ secondary_keywords: what is a limit order; what is a market order; limit order n
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stop-loss-vs-stop-limit/; /markets-stocks/stock-screener-metrics-guide/; /markets-stocks/stock-profit-calculator/
 research_record: content/research/blog-s114.json
-image: /assets/images/posts/market-order-vs-limit-order/bid-ask-order-diagram-1600.jpg
-image_alt: Diagram of a bid price and an ask price with a market buy order filling at the ask and a limit buy order waiting at a lower limit price
+image: /assets/images/posts/market-order-vs-limit-order/market-limit-order-book-1600.jpg
+image_alt: Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
