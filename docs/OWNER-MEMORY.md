@@ -44,6 +44,7 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 - 2026-12-28: New blogs pause. Optimize existing posts and pages first, using the validated editorial brief and Search Console data. New blog topics move to February 2027; January 2027 is reserved for the owner's "in 2027" posts.
 - 2026-12-28: The validated brief's 170 new-keyword candidates are paused. The owner is writing the January 2027 posts; Claude works through the remaining existing-content optimization briefs meanwhile.
 - 2026-12-28: January 2027 posts (31 owner drafts) are scheduled two per day. Claude rewrites each draft until it passes every check; none publish until they pass.
+- 2026-12-28: January 2027 posts may use FAQ answers of 40 words or more (plan record field faq_answer_words: [40, 120]); older supplementary posts keep the 20 to 30 word rule.
 - 2026-12-28: URLs drop the year (for example /money-banking/estate-and-gift-tax-limits/, not /2027-estate-and-gift-tax-limits/). The year stays in the SEO title, H1, description, schema, llms.txt and on-page copy, so the URL can be refreshed each year.
 - 2026-12-28: Where a new draft overlaps an existing page, Claude checks each one and decides: keep it separate if the reader decision is distinct, otherwise fold the new material into the existing page.
 - 2026-12-28: The brief's FL-O089 (SCHD vs VYM title pointing to the boat loan calculator) is on hold until the owner confirms the target.
