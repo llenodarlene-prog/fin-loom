@@ -2166,6 +2166,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S121",
+      "working_title": "2027 Medicare Part B Premium and Deductible: What You Pay",
+      "primary_keyword": "2027 medicare part b premium",
+      "secondary_keywords": "medicare part b premium 2027; 2027 part b deductible; 2027 irmaa brackets; medicare premium increase 2027",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/medicare-part-b-premium/",
+      "seo_title": "2027 Medicare Part B Premium: $209.40 and $292 Deductible",
+      "meta_description": "The 2027 Medicare Part B premium is $209.40 a month and the deductible is $292. See IRMAA tiers, annual costs by income and how the premium affects Social Security.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-04",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S122",
+      "working_title": "2027 Saver's Match: Income Limits, Examples and When You Claim It",
+      "primary_keyword": "2027 saver's match",
+      "secondary_keywords": "2027 savers match; saver's match income limits; saver's match 2027; federal retirement match",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/savers-match/",
+      "seo_title": "2027 Saver's Match: Income Limits and the $1,000 Match",
+      "meta_description": "The 2027 Saver's Match pays up to 50% of retirement contributions, up to $1,000 a person. See the IRS income limits, worked examples and how to claim it in 2028.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-04",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2275,7 +2319,8 @@
         "/investing/vug-vs-voo/",
         "/investing/wash-sale-rule/",
         "/investing/401k-contribution-limits/",
-        "/investing/ira-contribution-limits/"
+        "/investing/ira-contribution-limits/",
+        "/investing/savers-match/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -2349,7 +2394,8 @@
         "/money-banking/federal-tax-brackets/",
         "/money-banking/social-security-cola/",
         "/money-banking/hsa-contribution-limits/",
-        "/money-banking/fed-interest-rate-forecast/"
+        "/money-banking/fed-interest-rate-forecast/",
+        "/money-banking/medicare-part-b-premium/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3805,8 +3851,8 @@
         "/investing/401k-match-calculator/",
         "/investing/401k-match-statistics/",
         "/investing/crypto-vs-stocks/",
-        "/investing/roth-401k-vs-traditional-401k/",
-        "/investing/roth-vs-traditional-ira-calculator/"
+        "/investing/roth-vs-traditional-ira-calculator/",
+        "/investing/savers-match/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3820,9 +3866,9 @@
         "/investing/social-security-break-even-calculator/",
         "/money-banking/cpi-vs-ppi-vs-pce/",
         "/money-banking/inflation-calculator/",
-        "/money-banking/inflation-rate-by-year/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/social-security-benefits-tax-calculator/"
+        "/money-banking/social-security-benefits-tax-calculator/",
+        "/money-banking/medicare-part-b-premium/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3867,6 +3913,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S121",
+      "url_slug": "/money-banking/medicare-part-b-premium/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/hsa-contribution-limits/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/social-security-cola/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S122",
+      "url_slug": "/investing/savers-match/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/ira-contribution-limits/",
+        "/investing/roth-ira-vs-traditional-ira/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
     }
   ]
 }
