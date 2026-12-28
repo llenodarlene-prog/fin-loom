@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-21
-modified: 2026-10-21
+modified: 2026-12-28
 ---
 
 # APY vs Interest Rate: Why the Numbers Are Different
@@ -233,6 +233,10 @@ Yes. Variable-rate savings and money market accounts can change their APY whenev
 ### Is APY the Same as APR?
 
 No. APY measures deposit yield including compounding, while APR measures borrowing cost and can include a loan's interest rate plus certain fees charged by the lender.
+
+### Is a Higher or Lower APY Better?
+
+For a savings account or CD, a higher APY means you earn more interest on the same balance. For comparing loans, look at the APR instead, where lower costs less.
 
 ## Resources
 

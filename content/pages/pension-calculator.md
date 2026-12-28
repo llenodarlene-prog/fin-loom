@@ -46,3 +46,7 @@ It is the yearly return the lump sum would need to earn to pay the same monthly 
 ### Does the Calculator Include Taxes?
 
 No. Pension payments and lump-sum withdrawals can be taxed differently, and rollover options vary. Check the tax treatment of your plan's choices.
+
+### How Do I Compare a Pension Lump Sum With Monthly Payments?
+
+Compare the lump sum with what it would take to fund the same monthly income for your expected years, at an assumed return. Taxes and survivor options also affect the choice.

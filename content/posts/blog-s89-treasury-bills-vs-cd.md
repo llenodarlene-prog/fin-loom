@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-28
-modified: 2026-11-28
+modified: 2026-12-28
 ---
 
 # Treasury Bills vs CD: Rates, Pricing, Taxes and Access Compared
@@ -188,6 +188,10 @@ Yes, by selling it before maturity. The price depends on market rates that day. 
 ### Why Do CD Averages Look So Low Compared With Bills?
 
 The FDIC's national averages include many banks paying low rates. Individual CDs can pay much more. Bill rates use a discount basis, which differs from a CD's APY.
+
+### Should I Choose a T-Bill or a CD?
+
+Compare after-tax yield and access. Treasury bill interest is exempt from state and local income tax, while CD interest is not. CDs may charge penalties for early withdrawal.
 
 ## Resources
 

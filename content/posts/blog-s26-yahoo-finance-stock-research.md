@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-18
-modified: 2026-12-27
+modified: 2026-12-28
 ---
 
 # Yahoo Finance Stock Research: What the Free Tools Cover and When Premium Adds Value
@@ -246,6 +246,10 @@ Silver is the main research tier. It adds the Morningstar Rating, thousands of r
 ### Where Do Yahoo Finance Research Reports Come From?
 
 Yahoo says its subscription research reports come from partners Morningstar, Argus, and Vickers, and can be filtered by date, frequency, report type, and sector.
+
+### Is Yahoo Finance Reliable for Stock Research?
+
+It is a widely used starting point, but its figures come from data providers and can differ in period or units. Check key numbers against the company's SEC filings.
 
 ## Resources
 

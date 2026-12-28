@@ -61,3 +61,7 @@ Yes, if you enter them. Fees are added to total cost, so the average cost per sh
 ### What Is a Break-Even Price?
 
 It is the share price at which the position's market value equals what you paid, including purchase fees. Selling costs and taxes would raise the true break-even point.
+
+### How Do I Find the Average Cost of a Stock?
+
+Add up what you paid for every purchase, including fees, and divide by the total number of shares. The calculator does this for up to 50 purchases.

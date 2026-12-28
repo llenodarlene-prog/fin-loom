@@ -64,3 +64,7 @@ According to the [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-
 ### Can You Show a DTI Example?
 
 The [CFPB's example](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/): a $1,500 mortgage, a $100 auto loan and $400 of other debt total $2,000 a month. On $6,000 of gross monthly income, the DTI is 33%.
+
+### How Do I Calculate My DTI?
+
+Add your monthly debt payments, divide by your gross monthly income and multiply by 100. The calculator does this for you and shows how much debt to cut to reach a target.

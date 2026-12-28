@@ -58,3 +58,7 @@ Your home secures the loan, so the [CFPB warns](https://www.consumerfinance.gov/
 ### Should I Use a Home Equity Loan to Pay Off Other Debts?
 
 The [CFPB suggests](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) talking to a qualified, often nonprofit, credit counselor first, because consolidating unsecured debt into a home equity loan puts your home at risk if payments become hard to make.
+
+### How Much Home Equity Can I Borrow?
+
+Lenders usually cap total borrowing at a share of your home's value, called combined loan-to-value. Enter your home value, mortgage balance and the lender's limit to estimate it.

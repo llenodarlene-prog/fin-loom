@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-28
-modified: 2026-10-28
+modified: 2026-12-28
 ---
 
 # Dividend Reinvestment Plan Calculator: How DRIP Compounding Works
@@ -208,6 +208,10 @@ Many brokerage DRIPs support fractional shares, but rules differ. Company plans 
 ### What Happens If the Dividend Is Cut?
 
 A dividend cut reduces the cash available for reinvestment and can sharply lower projected income. The calculator lets you test lower or zero dividend growth to see the effect.
+
+### How Does a Dividend Reinvestment Calculator Work?
+
+It uses dividends to buy more shares, which then earn their own dividends. Enter a starting amount, yield, growth and years to see how reinvesting changes the result.
 
 ## Resources
 
