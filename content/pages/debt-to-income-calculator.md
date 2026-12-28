@@ -1,7 +1,7 @@
 ---
 title: Debt-to-Income Ratio Calculator
 seo_title: Debt-to-Income Ratio Calculator: Find Your DTI
-description: Free debt-to-income ratio calculator. Add your monthly debt payments and gross income to see your DTI, your housing ratio and how much debt to cut to reach a target.
+description: Free debt-to-income ratio calculator. Add monthly debt payments and gross income to see your DTI, housing ratio and how much debt to cut to hit a target.
 slug: /money-banking/debt-to-income-calculator/
 type: page
 schema: WebPage

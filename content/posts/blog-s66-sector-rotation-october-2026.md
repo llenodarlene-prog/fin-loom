@@ -1,7 +1,7 @@
 ---
 title: Sector Rotation Statistics: All 11 S&P 500 Sectors in October 2026
 seo_title: Sector Rotation: All 11 S&P 500 Sectors in October 2026
-description: Sector rotation in October 2026 in one table: all 11 S&P 500 sector returns, why energy and defensive sectors led, and why last month's winner is not a forecast.
+description: Sector rotation in October 2026 in one table: all 11 S&P 500 sector returns, why energy and defensive sectors led, and why a winner is not a forecast.
 slug: /markets-stocks/sector-rotation-october-2026-statistics/
 type: blog
 schema: BlogPosting

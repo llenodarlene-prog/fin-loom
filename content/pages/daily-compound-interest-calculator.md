@@ -1,7 +1,7 @@
 ---
 title: Daily Compound Interest Calculator
 seo_title: Daily Compound Interest Calculator: Growth by Day
-description: Free daily compound interest calculator. Enter a balance, rate, and number of days to see interest, effective annual yield, and daily vs monthly vs annual compounding.
+description: Free daily compound interest calculator. Enter a balance, rate and days to see interest, effective annual yield and daily vs monthly vs annual compounding.
 slug: /money-banking/daily-compound-interest-calculator/
 type: page
 schema: WebPage

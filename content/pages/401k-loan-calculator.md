@@ -1,7 +1,7 @@
 ---
 title: 401(k) Loan Calculator
 seo_title: 401(k) Loan Calculator: Payments, IRS Limits and Lost Growth
-description: Free 401(k) loan calculator. See the IRS maximum for your vested balance, the payment for your term and frequency, interest repaid and the growth the loan could cost.
+description: Free 401(k) loan calculator. See the IRS maximum for your vested balance, the payment for your term, interest repaid and the growth the loan could cost.
 slug: /investing/401k-loan-calculator/
 type: page
 schema: WebPage

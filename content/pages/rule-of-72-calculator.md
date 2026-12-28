@@ -1,7 +1,7 @@
 ---
 title: Rule of 72 Calculator
 seo_title: Rule of 72 Calculator: How Long to Double Your Money
-description: Free Rule of 72 calculator. See how many years money takes to double at a given rate, compared with the exact answer, and the rate needed to double in a set time.
+description: Free Rule of 72 calculator. See how many years money takes to double at a given rate, compared with the exact answer, and the rate to double in set time.
 slug: /investing/rule-of-72-calculator/
 type: page
 schema: WebPage

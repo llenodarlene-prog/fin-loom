@@ -1,7 +1,7 @@
 ---
 title: Financial Goal Planner
 seo_title: Financial Goal Planner: Monthly Savings for Each Goal
-description: Free financial goal planner. Enter up to four goals with targets, deadlines and current savings to see the monthly deposit each needs and whether your plan is on track.
+description: Free financial goal planner. Enter up to four goals with targets, deadlines and savings to see the monthly deposit each needs and whether you are on track.
 slug: /money-banking/financial-goal-planner/
 type: page
 schema: WebPage

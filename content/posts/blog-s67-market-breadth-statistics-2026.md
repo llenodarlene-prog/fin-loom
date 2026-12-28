@@ -1,7 +1,7 @@
 ---
 title: Market Breadth Statistics: Why the S&P 500 Hid October 2026's Rotation
 seo_title: Market Breadth Statistics: October 2026 S&P 500 Rotation
-description: Market breadth improved in October 2026 even as the S&P 500 fell. Equal-weight returns and the share of stocks above 50-day and 200-day averages, dated and sourced.
+description: Market breadth improved in October 2026 as the S&P 500 fell: equal-weight returns and the share of stocks above 50-day and 200-day averages, dated.
 slug: /markets-stocks/market-breadth-statistics-2026/
 type: blog
 schema: BlogPosting

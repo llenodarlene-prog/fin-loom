@@ -1,7 +1,7 @@
 ---
 title: Magnificent 7 Stocks in 2026: Concentration Statistics From the Pullback
 seo_title: Magnificent 7 Stocks: October 2026 Concentration Statistics
-description: Magnificent 7 stocks fell 4.7% as a group in October 2026 while the equal-weight S&P 500 rose 5.0%. Dated figures on concentration and what it means for index funds.
+description: Magnificent 7 stocks fell 4.7% as a group in October 2026 while the equal-weight S&P 500 rose 5.0%. Dated figures on concentration and index funds.
 slug: /markets-stocks/magnificent-seven-2026-selloff-statistics/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: Coast FIRE Calculator
 seo_title: Coast FIRE Calculator: Your Coast Number and Retirement Gap
-description: Free Coast FIRE calculator. See how much you need invested today to reach your retirement goal with no new contributions, using your own return, inflation and spending.
+description: Free Coast FIRE calculator. See how much you need invested today to reach a retirement goal with no new contributions, using your own return and spending.
 slug: /investing/coast-fire-calculator/
 type: page
 schema: WebPage

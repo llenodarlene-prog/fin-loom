@@ -1,7 +1,7 @@
 ---
 title: High Yield Savings Account vs CD: Rates, Access and Penalties in 2026
 seo_title: High Yield Savings Account vs CD: 2026 Rate Data
-description: High yield savings account vs CD compared with FDIC national rates from October 2026, Treasury yields, labeled rate-drop and penalty examples, and access trade-offs.
+description: High yield savings account vs CD compared with FDIC rates from October 2026, Treasury yields, labeled rate-drop and penalty examples, and access.
 slug: /money-banking/high-yield-savings-account-vs-cd/
 type: blog
 schema: BlogPosting

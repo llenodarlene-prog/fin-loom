@@ -1,7 +1,7 @@
 ---
 title: Net Worth by Age: Median and Average Wealth in America in 2025
 seo_title: Net Worth by Age: 2025 Federal Reserve Statistics
-description: Net worth by age from the Federal Reserve's 2025 Survey of Consumer Finances, with median and mean wealth, 2022 comparisons, homeowner and renter gaps, and income groups.
+description: Net worth by age from the Federal Reserve's 2025 Survey of Consumer Finances: median and mean wealth, 2022 comparisons and homeowner and renter gaps.
 slug: /money-banking/net-worth-by-age-statistics/
 type: blog
 schema: BlogPosting

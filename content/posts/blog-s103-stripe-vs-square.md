@@ -1,7 +1,7 @@
 ---
 title: "Stripe vs Square Fees in 2026: What a Merchant Pays at Different Ticket Sizes"
 seo_title: "Stripe vs Square Fees: What Merchants Pay per Sale in 2026"
-description: "Stripe vs Square compared with published U.S. rates: worked fees at $10 to $1,000 tickets, in-person vs online pricing, paid plans and costs a rate table leaves out."
+description: "Stripe vs Square compared with published U.S. rates: worked fees at $10 to $1,000 tickets, in-person vs online pricing, paid plans and hidden costs."
 slug: /payments/stripe-vs-square/
 type: blog
 schema: BlogPosting

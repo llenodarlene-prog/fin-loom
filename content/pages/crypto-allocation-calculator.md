@@ -1,7 +1,7 @@
 ---
 title: Crypto Allocation Calculator
 seo_title: Crypto Allocation Calculator: Share of Portfolio and Risk
-description: Free crypto allocation calculator. See what share of your portfolio is in crypto, the change needed to reach your own target and how a crypto price fall would affect the whole.
+description: Free crypto allocation calculator. See your portfolio's crypto share, the change needed to reach your target and how a crypto price fall would affect it.
 slug: /crypto/crypto-allocation-calculator/
 type: page
 schema: WebPage

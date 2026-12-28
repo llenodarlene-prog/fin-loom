@@ -1,7 +1,7 @@
 ---
 title: Credit Card Delinquency Rate Statistics: Where U.S. Borrowers Are Falling Behind
 seo_title: Credit Card Delinquency Rate Statistics for 2026
-description: Credit card delinquency rate data for 2026 from the New York Fed's Q3 report and Federal Reserve bank series, with the difference between flow, stock and charge-off rates.
+description: Credit card delinquency rate data for 2026 from the New York Fed's Q3 report and Fed bank series, and how flow, stock and charge-off rates differ.
 slug: /money-banking/credit-card-delinquency-rate-statistics/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: Credit Card Comparison Worksheet
 seo_title: Credit Card Comparison Worksheet: Rewards, Fees and Interest
-description: Free credit card comparison worksheet. Enter up to three cards' fees, APRs, rewards and bonuses with your spending to compare estimated first-year and ongoing value.
+description: Free credit card comparison worksheet. Enter up to three cards' fees, APRs, rewards and bonuses with your spending to compare first-year and ongoing value.
 slug: /money-banking/credit-card-comparison-worksheet/
 type: page
 schema: WebPage

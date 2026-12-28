@@ -1,7 +1,7 @@
 ---
 title: Stock Market Crash History: 1929, 1987, 2008 and What Makes 2026 Different
 seo_title: Stock Market Crash History: 1929, 1987, 2008 and 2026
-description: Stock market crash history compared by what was measured: one-day falls, multi-year declines and calendar-year returns, from 1929 and 1987 to the 2026 correction.
+description: Stock market crash history compared by what was measured: one-day falls, multi-year declines and calendar-year returns, from 1929 to the 2026 correction.
 slug: /markets-stocks/stock-market-crash-history-statistics/
 type: blog
 schema: BlogPosting

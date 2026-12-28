@@ -1,7 +1,7 @@
 ---
 title: Financial Calculators and Reference Tools
 seo_title: Financial Calculators and Reference Tools | Fin Loom
-description: Free Fin Loom financial calculators for debt payoff, inflation, compound interest, investing, dividends, retirement withdrawals, taxes, and stocks, with formulas explained.
+description: Free Fin Loom financial calculators for debt payoff, inflation, compound interest, investing, dividends, retirement, taxes and stocks, with formulas.
 slug: /tools/
 type: page
 schema: WebPage

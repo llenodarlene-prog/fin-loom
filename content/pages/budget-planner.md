@@ -1,7 +1,7 @@
 ---
 title: Budget Planner
 seo_title: Budget Planner and Expense Tracker: Budget vs Actual
-description: Free budget planner and expense tracker. Set a monthly budget by category, enter what you spent, and see the differences, your savings rate and a downloadable CSV.
+description: Free budget planner and expense tracker. Set a monthly budget by category, log spending, and see the differences, your savings rate and a CSV download.
 slug: /money-banking/budget-planner/
 type: page
 schema: WebPage

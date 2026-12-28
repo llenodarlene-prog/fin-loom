@@ -1,7 +1,7 @@
 ---
 title: Interest-Only Loan Calculator
 seo_title: Interest-Only Loan Calculator: Payments Before and After
-description: Free interest-only loan calculator. See the payment during the interest-only period, the higher payment afterward and the extra interest compared with an amortizing loan.
+description: Free interest-only loan calculator. See the interest-only payment, the higher payment afterward and the extra interest versus an amortizing loan.
 slug: /money-banking/interest-only-loan-calculator/
 type: page
 schema: WebPage

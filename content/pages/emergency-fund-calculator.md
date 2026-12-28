@@ -1,7 +1,7 @@
 ---
 title: Emergency Fund Calculator
 seo_title: Emergency Fund Calculator: Target, Shortfall and Timeline
-description: Free emergency fund calculator. Enter essential monthly expenses, months of cover, savings and a monthly deposit to see your target, the gap and how long it could take.
+description: Free emergency fund calculator. Enter monthly expenses, months of cover, savings and a deposit to see your target, the gap and how long it could take.
 slug: /money-banking/emergency-fund-calculator/
 type: page
 schema: WebPage
