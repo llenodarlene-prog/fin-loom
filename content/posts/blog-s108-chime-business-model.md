@@ -10,7 +10,7 @@ tracker_id: Blog:S108
 primary_keyword: chime business model
 secondary_keywords: how does chime make money; chime revenue; chime interchange; is chime a bank
 cluster: Money and Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/embedded-finance-vs-baas/; /money-banking/checking-vs-savings-account/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/embedded-finance-vs-baas/; /money-banking/neobank/
 research_record: content/research/blog-s108.json
 image: /assets/images/posts/chime-business-model/banking-app-and-green-card-1600.jpg
 image_alt: A smartphone showing a banking app with recent transactions next to a green debit card on a wooden kitchen table
@@ -99,7 +99,7 @@ FDIC insurance covers qualifying deposits at insured banks, up to the legal limi
 
 ### Checking and Savings Basics
 
-Chime's accounts work like other checking and savings accounts: one for spending and bills, the other for money set aside. Its savings balances also earn interest, which shows up in Chime's revenue as net revenue on high-yield savings balances. FinLoom's comparison of [checking vs savings accounts](/money-banking/checking-vs-savings-account/) explains how the two account types differ on access, fees and interest.
+Chime's accounts work like other checking and savings accounts: one for spending and bills, the other for money set aside. Its savings balances also earn interest, which shows up in Chime's revenue as net revenue on high-yield savings balances. Chime is one example of a wider model; the guide to what a [neobank](/money-banking/neobank/) is explains how app-based banks and their partner banks work in general.
 
 ## Active Members and Revenue per Member
 
