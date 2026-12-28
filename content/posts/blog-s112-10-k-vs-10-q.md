@@ -12,8 +12,8 @@ secondary_keywords: 10-k and 10-q difference; form 10-q filing deadline; form 10
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/best-stock-analysis-apps/; /markets-stocks/how-to-calculate-earnings-per-share/
 research_record: content/research/blog-s112.json
-image: /assets/images/posts/10-k-vs-10-q/microsoft-10k-and-10q-income-statements-1600.jpg
-image_alt: Microsoft's fiscal 2026 Form 10-K income statement beside its Form 10-Q income statement for the quarter ended September 30, 2026, both from SEC EDGAR
+image: /assets/images/posts/10-k-vs-10-q/form-10k-10q-illustration-1600.jpg
+image_alt: Illustration of a Form 10-K and a Form 10-Q on a desk, each showing a sample income statement with placeholder figures
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
