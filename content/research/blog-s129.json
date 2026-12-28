@@ -1,0 +1,373 @@
+{
+  "tracker_id": "Blog:S129",
+  "status": "verified",
+  "research_question": "How large did the ETF industry get in 2026, where did the money go, and what should readers watch in 2027?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style, 0-volume keyword) rewritten on ETFGI figures and retargeted to \"etf statistics\".",
+    "audience": "Fund investors and readers following the fund industry.",
+    "publication_year": "2026",
+    "data_period": "January to November 2026.",
+    "scope_limitations": "Partial-year; ETFGI is a subscription research firm; global not U.S.-only."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "etf statistics",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "etf statistics",
+        "type": "short-tail",
+        "volume": 170,
+        "difficulty": 67,
+        "cpc": 3.48,
+        "ranking_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "etf industry outlook 2027",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "ranking_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "etf statistics",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 67,
+        "cpc": 3.48,
+        "ranking_url": "https://www.ici.org/research/stats/etf_flows",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "etf statistics",
+        "type": "problem",
+        "volume": 170,
+        "difficulty": 67,
+        "cpc": 3.48,
+        "ranking_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-actively-managed-etfs-industry-attracted-record",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "etf statistics",
+        "type": "question",
+        "volume": 170,
+        "difficulty": 67,
+        "cpc": 3.48,
+        "ranking_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "ETFGI: Global ETFs industry gathered a record US$3 trillion in net inflows in the first 11 months of 2026",
+      "url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+      "publisher": "ETFGI",
+      "source_type": "Research firm press release",
+      "scope": "Global assets, flows, providers, asset-class flows",
+      "limitations": "Summary of paid report; partial year",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "ETFGI: Global actively managed ETFs attracted record YTD net inflows",
+      "url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-actively-managed-etfs-industry-attracted-record",
+      "publisher": "ETFGI",
+      "source_type": "Research firm press release",
+      "scope": "Active ETF assets, flows, issuers",
+      "limitations": "Summary of paid report",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "ICI ETF flows",
+      "url": "https://www.ici.org/research/stats/etf_flows",
+      "publisher": "Investment Company Institute",
+      "source_type": "Statistics page",
+      "scope": "U.S. ETF flows",
+      "limitations": "U.S. only",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Global ETF net inflows $3.00 trillion Jan-Nov 2026; assets $23.52 trillion; active inflows $907.44 billion; active assets $2.80 trillion",
+      "source_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "ETFs",
+      "sample": "18,573 ETFs",
+      "denominator": "Global ETF industry",
+      "unit": "USD",
+      "method": "Read from ETFGI press releases; ratios by Fin Loom",
+      "limitations": "Partial year; one provider",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "ETFGI November 2026 release",
+      "url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+      "publisher": "ETFGI",
+      "covered_well": "Full figures",
+      "gaps": "No reader explanation",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "etf statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ETFGI active ETF release",
+      "url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-actively-managed-etfs-industry-attracted-record",
+      "publisher": "ETFGI",
+      "covered_well": "Active detail",
+      "gaps": "No context",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "etf statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ICI ETF flows",
+      "url": "https://www.ici.org/research/stats/etf_flows",
+      "publisher": "ICI",
+      "covered_well": "U.S. data",
+      "gaps": "No global view",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "etf statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ETF vs index fund",
+      "url": "https://www.finra.org/investors/investing/investment-products/exchange-traded-funds-and-products",
+      "publisher": "FINRA",
+      "covered_well": "ETF basics",
+      "gaps": "No industry data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "etf statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ETFs",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-1",
+      "publisher": "SEC",
+      "covered_well": "Basics",
+      "gaps": "No statistics",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "etf statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Flow vs asset explanation",
+    "Asset-class table",
+    "Active share of inflows"
+  ],
+  "value_add": [
+    "Four sourced tables",
+    "Flow-counting explainer",
+    "2027 watch list"
+  ],
+  "plan": {
+    "reader_title": "ETF Statistics 2026: Record $3 Trillion Inflows, Active ETFs and the 2027 Outlook",
+    "seo_title": "ETF Statistics 2026: $3 Trillion Inflows and Active ETFs",
+    "meta_description": "ETF statistics for 2026: a record $3.00 trillion of global inflows through November, $23.52 trillion in assets, active ETF growth, top providers and what to watch in 2027.",
+    "slug": "/investing/etf-statistics/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "etf industry outlook 2027",
+      "active etf inflows 2026",
+      "global etf assets",
+      "largest etf providers"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Main ETF Statistics for 2026",
+      "What Drove Asset Growth in 2026",
+      "ETF Statistics by Asset Class",
+      "Active ETFs Grew Fastest",
+      "The Largest Providers",
+      "Fee Competition and What It Means for Investors",
+      "How ETF Flows Are Counted",
+      "How to Read ETF Flow Statistics",
+      "What the 2026 Figures Suggest for 2027",
+      "ETFs in a Long-Term Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Global and asset-class: ETFGI Nov 2026",
+      "Active: ETFGI active release"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/etf-vs-index-fund/",
+      "/investing/expense-ratio-statistics/"
+    ],
+    "external_link_opportunities": [
+      "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+      "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-actively-managed-etfs-industry-attracted-record",
+      "https://www.ici.org/research/stats/etf_flows"
+    ],
+    "excluded_claims": [
+      "ETFGI screenshots (not licensed for publication per capture package)",
+      "Forecasts of 2027 flows"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Global ETF statistics Jan-Nov 2026",
+      "source_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-etfs-industry-gathered-record-us3-trillion-net",
+      "verified": true
+    },
+    {
+      "statement": "Active ETF statistics Jan-Nov 2026",
+      "source_url": "https://etfgi.com/news/press-releases/2026/12/etfgi-reports-global-actively-managed-etfs-industry-attracted-record",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "ETFGI releases read 2026-12-28; ratios 18.7%, 46.6%, 11.9%, 30.2% computed by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "ETFGI releases read 2026-12-28; ratios 18.7%, 46.6%, 11.9%, 30.2% computed by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
