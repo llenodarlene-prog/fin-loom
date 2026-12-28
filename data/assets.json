@@ -4188,5 +4188,115 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
     "alt_guidance": "A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk"
+  },
+  {
+    "path": "/assets/images/posts/ira-contribution-limits/couple-reviewing-retirement-papers-1600.jpg",
+    "title": "A smiling older couple reviewing paperwork at a laptop with a rising bar chart and the U.S. Capitol in the background",
+    "use": "Featured image for ira-contribution-limits",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A smiling older couple reviewing paperwork at a laptop with a rising bar chart and the U.S. Capitol in the background"
+  },
+  {
+    "path": "/assets/images/posts/ira-contribution-limits/couple-reviewing-retirement-papers-800.jpg",
+    "title": "A smiling older couple reviewing paperwork at a laptop with a rising bar chart and the U.S. Capitol in the background",
+    "use": "Featured image for ira-contribution-limits",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A smiling older couple reviewing paperwork at a laptop with a rising bar chart and the U.S. Capitol in the background"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-rp-2026-35-tax-tables.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s115-federal-tax-brackets.md",
+    "width": 660,
+    "height": 847,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/pub/irs-drop/rp-26-35.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS Revenue Procedure 2026-35 page showing 2027 tax rate tables for married couples filing jointly and heads of household, with each bracket's income range and tax formula"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-2027-inflation-adjustments-release.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s115-federal-tax-brackets.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS news release IR-2026-133 listing the 2027 standard deductions of $33,200 for married couples filing jointly and $16,600 for single filers, and the 2027 marginal rates"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-2027-401k-ira-limits-release.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s116-401k-contribution-limits.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS news release IR-2026-136 stating the 2027 401(k) deferral limit of $25,500, the $8,500 age-50 catch-up and the IRA limit of $7,500"
+  },
+  {
+    "path": "/assets/images/screenshots/ssa-2027-average-benefits.jpg",
+    "title": "Screenshot: SSA",
+    "use": "Inline evidence screenshot in blog-s117-social-security-cola.md",
+    "width": 795,
+    "height": 540,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.ssa.gov/news/en/cola/factsheets/2027.html, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "SSA table of estimated average monthly benefits before and after the 3.6% COLA, such as $2,095 rising to $2,170 for all retired workers and $1,642 to $1,701 for all disabled workers"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-rp-2026-24-hsa-limits.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s118-hsa-contribution-limits.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/irb/2026-25_irb, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "Internal Revenue Bulletin 2026-25 text of Revenue Procedure 2026-24 giving the 2027 HSA limits of $4,500 self-only and $9,000 family and the HDHP deductible and out-of-pocket amounts"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-2027-ira-phaseouts.jpg",
+    "title": "Screenshot: IRS",
+    "use": "Inline evidence screenshot in blog-s119-ira-contribution-limits.md",
+    "width": 1336,
+    "height": 918,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "IRS news release section listing the 2027 traditional IRA deduction phaseout ranges and the Roth IRA income phaseout of $158,000 to $173,000 for singles and $250,000 to $260,000 for married couples filing jointly"
+  },
+  {
+    "path": "/assets/images/posts/fed-interest-rate-forecast/federal-reserve-building-rates-1600.jpg",
+    "title": "The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart",
+    "use": "Featured image for fed-interest-rate-forecast",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart"
+  },
+  {
+    "path": "/assets/images/posts/fed-interest-rate-forecast/federal-reserve-building-rates-800.jpg",
+    "title": "The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart",
+    "use": "Featured image for fed-interest-rate-forecast",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart"
+  },
+  {
+    "path": "/assets/images/screenshots/fed-sep-december-2026-table1.jpg",
+    "title": "Screenshot: Federal Reserve",
+    "use": "Inline evidence screenshot in blog-s120-fed-interest-rate-forecast.md",
+    "width": 770,
+    "height": 1015,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "Federal Reserve December 2026 Summary of Economic Projections Table 1 showing median projections, including a 4.6% federal funds rate for 2027 and 2.4% PCE inflation, with the September figures beneath"
   }
 ]

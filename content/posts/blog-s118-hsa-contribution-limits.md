@@ -46,6 +46,8 @@ The IRS's [2027 HSA inflation-adjustment release](https://www.irs.gov/irb/2026-2
 | Minimum qualifying HDHP annual deductible | $1,750 | $3,500 |
 | Maximum qualifying HDHP annual out-of-pocket amount | $8,700 | $17,400 |
 
+![Internal Revenue Bulletin 2026-25 text of Revenue Procedure 2026-24 giving the 2027 HSA limits of $4,500 self-only and $9,000 family and the HDHP deductible and out-of-pocket amounts](/assets/images/screenshots/irs-rp-2026-24-hsa-limits.jpg "Screenshot: IRS, Internal Revenue Bulletin 2026-25, Rev. Proc. 2026-24, captured December 28, 2026.")
+
 These are **calendar year 2027** federal values. They do not establish what a particular insurer charges, how much an employer contributes, or what healthcare services are covered. Some plans have different network terms, exclusions, prescription rules, and reimbursement procedures. A reader comparing plans should read the plan's Summary of Benefits and Coverage alongside the IRS eligibility requirements.
 
 The self-only and family limits are not additive. One person with family coverage does not add the $4,500 figure to the $9,000 figure and receive a $13,500 basic allowance. The applicable limit depends on eligibility and the coverage held during the relevant months, subject to specific IRS rules.

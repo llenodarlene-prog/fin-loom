@@ -47,6 +47,8 @@ SSA's published fact sheet includes average or maximum figures for several benef
 | All disabled workers, estimated average | $1,642 | $1,701 | $59 |
 | Aged widow(er) alone, estimated average | $1,936 | $2,005 | $69 |
 
+![SSA table of estimated average monthly benefits before and after the 3.6% COLA, such as $2,095 rising to $2,170 for all retired workers and $1,642 to $1,701 for all disabled workers](/assets/images/screenshots/ssa-2027-average-benefits.jpg "Screenshot: SSA, 2027 COLA Fact Sheet, estimated average monthly benefits payable in January 2027, captured December 28, 2026.")
+
 **Source:** [SSA, 2027 Cost-of-Living Adjustment Fact Sheet](https://www.ssa.gov/news/en/cola/factsheets/2027.html). The figures are rounded agency estimates. Their dollar differences do not need to equal exactly 3.6% of a displayed rounded average.
 
 The **2027 Social Security COLA** also applies to categories beyond retired workers, including eligible survivors, disability beneficiaries, and SSI recipients. Eligibility and benefit calculation rules differ by program. Readers should not use the retired-worker average to estimate an SSI payment or the payment of someone with a different earnings record.

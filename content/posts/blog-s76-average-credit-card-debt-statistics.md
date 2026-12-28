@@ -10,7 +10,7 @@ tracker_id: Blog:S76
 primary_keyword: average credit card debt
 secondary_keywords: credit card debt statistics; average credit card balance; total credit card debt; credit card debt in america
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/credit-card-delinquency-rate-statistics/; /money-banking/credit-card-payoff-calculator/
+approved_internal_links: /money-banking/credit-card-delinquency-rate-statistics/; /money-banking/credit-card-payoff-calculator/; /money-banking/fed-interest-rate-forecast/; /money-banking/saving-vs-investing/
 research_record: content/research/blog-s76.json
 image: /assets/images/posts/average-credit-card-debt-statistics/blue-card-calculator-notebook-1600.jpg
 image_alt: A blue credit card, a calculator, a notebook with a pen and printed statements on a kitchen table
@@ -126,7 +126,7 @@ As a hypothetical illustration, a $7,279 balance at 22.36% would build about $1,
 
 ### Rates Barely Moved
 
-Card rates eased only slightly over the year to August 2026. Card rates are often tied to the prime rate plus a margin, and margins have stayed wide. For borrowers, that means paying down a balance can save far more than most savings accounts earn.
+Card rates eased only slightly over the year to August 2026. Card rates are often tied to the prime rate plus a margin, and margins have stayed wide. The prime rate moves with the Fed, so the [2027 interest rate forecast](/money-banking/fed-interest-rate-forecast/) is a guide to where variable card rates could go. For borrowers, that means paying down a balance can save far more than most savings accounts earn.
 
 ## How Do Banks Report Card Debt Problems?
 
