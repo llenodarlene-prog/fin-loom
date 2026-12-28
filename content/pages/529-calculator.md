@@ -46,3 +46,15 @@ The earnings portion is taxed as income plus a 10% additional federal tax. Contr
 ### Why Compare a 529 With a Custodial Account?
 
 Both are common ways to save for a child. The 529 offers tax-free growth for education, while a custodial account allows wider use but taxes its gains.
+
+### Are 529 Contributions Tax-Deductible?
+
+Not federally. The [IRS says](https://www.irs.gov/newsroom/529-plans-questions-and-answers) contributions to a 529 plan are not deductible, though earnings are not federally taxed when used for qualified education expenses. Some states offer their own deductions.
+
+### Can I Change the Beneficiary of a 529 Plan?
+
+Yes. The [IRS says](https://www.irs.gov/newsroom/529-plans-questions-and-answers) there are no tax consequences if you change the designated beneficiary to another member of the family, such as a sibling.
+
+### What Types of 529 Plans Are There?
+
+The [IRS describes](https://www.irs.gov/newsroom/529-plans-questions-and-answers) two basic types: prepaid tuition plans and savings plans. Each state runs its own plan, and this calculator models a savings plan.
