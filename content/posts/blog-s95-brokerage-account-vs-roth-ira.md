@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-02
-modified: 2026-12-02
+modified: 2026-12-28
 ---
 
 # Brokerage Account vs Roth IRA: Taxes, Access and 2027 Rules
@@ -192,6 +192,10 @@ Publication 590-B says distributions that return regular contributions are not i
 ### Are Brokerage Account Gains Taxed Every Year?
 
 Gains are generally taxed when you sell, not while you hold. Dividends and interest are generally taxed in the year paid, even when reinvested in the account.
+
+### Is a Roth IRA or a Brokerage Account Better?
+
+Neither is better for everyone. A Roth IRA offers tax-free qualified withdrawals but has limits and rules, while a brokerage account offers open access with taxable gains and dividends.
 
 ## Resources
 

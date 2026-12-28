@@ -46,3 +46,7 @@ Many lenders ask for one, and the amount varies. A larger down payment lowers th
 ### Does the Payment Include Insurance?
 
 No. The payment covers principal and interest only. Insurance, storage, maintenance and other ownership costs are extra.
+
+### How Much Is a Boat Payment?
+
+It depends on price, down payment, rate and term. Enter the figures from your quote, and the calculator estimates the monthly payment and total interest for a boat or personal watercraft.

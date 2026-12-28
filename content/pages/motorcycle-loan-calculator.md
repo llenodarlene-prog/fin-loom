@@ -46,3 +46,7 @@ It can be. Enter your state and local rate to finance the tax, or set it to 0 if
 ### How Can I Lower My Motorcycle Payment?
 
 A bigger down payment, a lower rate or a longer term lowers the payment. A longer term usually adds interest, so compare total cost too.
+
+### Does This Work as a Dirt Bike or Bike Payment Calculator?
+
+Yes. Enter the vehicle price, down payment, tax, fees, rate and term for any motorcycle, dirt bike or scooter loan to estimate the monthly payment and total interest.

@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-22
-modified: 2026-10-22
+modified: 2026-12-28
 ---
 
 # APY Calculator: Calculate Annual Percentage Yield
@@ -228,6 +228,10 @@ Yes, for a simple one-year illustration. Multiply the opening balance by the APY
 ### Is a Bank's Disclosed APY More Accurate Than My Calculation?
 
 For comparing regulated deposit accounts, use the disclosed APY. Banks calculate it under Regulation DD rules that can be more detailed than a simplified consumer formula or calculator.
+
+### How Do I Calculate APY on a Savings Account?
+
+APY = (1 + rate / n)^n - 1, where n is the number of compounding periods a year. A 4% rate compounded daily works out to about 4.08% APY.
 
 ## Resources
 

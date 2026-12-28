@@ -50,3 +50,7 @@ No. The rate and remaining term stay the same. The payment falls only because th
 ### Is a Recast Better Than a Refinance?
 
 It depends. A recast keeps your rate and charges a servicer fee, while a refinance can change the rate but usually involves closing costs. Compare both with your own numbers.
+
+### How Much Does It Cost to Recast a Mortgage?
+
+Lenders that allow recasting usually charge a fee and require a minimum lump-sum payment. Ask your servicer for its current fee and minimum before comparing a recast with other options.

@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-21
-modified: 2026-11-21
+modified: 2026-12-28
 ---
 
 # High Yield Savings Account vs CD: Rates, Access and Penalties in 2026
@@ -232,6 +232,10 @@ Emergency money usually needs quick access. A CD's penalty can cost money if cas
 ### Are CDs and Savings Accounts Both FDIC Insured?
 
 Yes. The FDIC lists both as insured deposit products at insured banks, up to $250,000 per depositor, per bank, for each account ownership category.
+
+### Should I Choose a High Yield Savings Account or a CD?
+
+A high yield savings account keeps money available at a variable rate, while a CD fixes the rate for a term and usually charges for early withdrawal.
 
 ## Resources
 

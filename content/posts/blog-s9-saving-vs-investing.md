@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-20
+modified: 2026-12-28
 ---
 
 # Saving vs Investing: How Time Horizon and Liquidity Change the Decision
@@ -435,6 +435,10 @@ Yes. Market investments can decline, sometimes substantially, and returns are ne
 ### Should I Invest While Paying Off Debt?
 
 It depends on the debt's interest rate, your liquidity needs, employer benefits, taxes, and risk tolerance. Very high-interest debt, such as credit-card balances, often deserves priority.
+
+### Should I Save or Invest My Money?
+
+It depends on when you need it. Money for near-term goals or emergencies usually fits savings, while money for goals many years away may be invested, accepting market risk.
 
 ## Resources
 
