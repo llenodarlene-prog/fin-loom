@@ -73,3 +73,7 @@ Yes. The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-
 ### Do Extra Payments Lower My Escrow Payment?
 
 No. Extra principal reduces the loan balance, but the [CFPB notes](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) that escrow covers property taxes and insurance, which change with those bills rather than with your loan balance.
+
+### When Will My Mortgage Be Paid Off?
+
+Enter your balance, rate and monthly payment, and the calculator shows the payoff date. Add an extra monthly or one-time payment to see how much earlier it could be.

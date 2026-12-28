@@ -46,3 +46,7 @@ Some lenders allow it. Add any financed fees in the fees field, or leave it at 0
 ### Does the Payment Include Property Tax?
 
 No. The payment covers principal and interest only. Property taxes and other ownership costs are paid separately.
+
+### How Much Land Can I Afford?
+
+Start with the payment you can manage. Enter a price, down payment, rate and term to see the payment, then adjust the price until the payment fits your budget.

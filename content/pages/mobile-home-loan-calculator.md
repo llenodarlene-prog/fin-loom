@@ -46,3 +46,7 @@ Rules vary by state and by whether the home is new or used. Enter your rate if t
 ### Does the Payment Include Lot Rent?
 
 No. The payment covers principal and interest on the loan only. Lot rent, taxes and insurance are separate monthly costs.
+
+### Can I Use This for a Used or Modular Home?
+
+Yes. Enter the price, down payment, rate and term from your quote. Used manufactured homes and modular homes often have different rates and terms, so use the lender's figures.

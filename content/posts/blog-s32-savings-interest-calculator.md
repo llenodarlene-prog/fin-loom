@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-23
-modified: 2026-10-23
+modified: 2026-12-28
 ---
 
 # Savings Interest Calculator: See How Your Savings Can Grow
@@ -222,6 +222,10 @@ Yes. Each contribution starts earning interest after it is added. Contributions 
 ### Is the Calculator Result Guaranteed?
 
 No. It is an estimate that assumes a constant APY and no fees, taxes, or withdrawals. Variable savings rates can change, so actual interest earned may differ.
+
+### How Is Savings Account Interest Calculated?
+
+The bank applies the rate to your balance each compounding period and adds the interest to it. At an assumed 4% APY, $10,000 left for a year earns about $400.
 
 ## Resources
 

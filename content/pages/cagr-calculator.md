@@ -48,3 +48,7 @@ Yes. If the ending value is lower than the beginning value, CAGR is negative, sh
 ### Is CAGR the Same as Annual Return?
 
 Not exactly. CAGR is the steady rate that links two values. Actual yearly returns may have been higher in some years and lower or negative in others.
+
+### How Do I Calculate Annual Growth Over Several Years?
+
+Divide the ending value by the beginning value, raise it to the power of 1 divided by the years, and subtract 1. That gives the compound annual growth rate.

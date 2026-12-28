@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-12-02
-modified: 2026-12-02
+modified: 2026-12-28
 ---
 
 # Roth 401k vs Traditional 401k: Taxes Today, Taxes Later and 2027 Limits
@@ -192,6 +192,10 @@ Under SECURE 2.0, plans can let employees designate certain matching and nonelec
 ### What Is the 401(k) Limit for 2027?
 
 The IRS set the 2027 employee deferral limit at $25,500, up from $24,500. Catch-ups are $8,500 for most workers 50 and older and $11,750 for ages 60 to 63.
+
+### What Is the Difference Between Pre-Tax and Roth Deferrals?
+
+Pre-tax deferrals lower your taxable income now and are taxed when withdrawn. Roth deferrals are taxed now, and qualified withdrawals, including earnings, are tax-free later.
 
 ## Resources
 

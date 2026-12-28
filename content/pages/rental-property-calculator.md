@@ -52,3 +52,7 @@ It is net operating income divided by the purchase price. A property with $19,67
 ### What Is Cash-on-Cash Return?
 
 It is yearly cash flow divided by the cash you invested, including the down payment and closing costs. It shows the return on your own money.
+
+### Can This Calculate Rental Property Cash Flow?
+
+Yes. Enter rent, vacancy, expenses and the mortgage payment, and the calculator shows monthly cash flow. Results depend on your estimates, so test a lower rent and higher costs too.

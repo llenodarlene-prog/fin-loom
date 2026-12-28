@@ -21,7 +21,7 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2026-11-18
 publish_time: 15:00
-modified: 2026-11-18
+modified: 2026-12-28
 ---
 
 # Money Market vs CD in 2026: Flexible Access or a Locked-In Rate?
@@ -200,6 +200,10 @@ Yes, at insured banks and credit unions. Both are covered by the FDIC or NCUA up
 ### What Is the Main Difference in Money Market vs CD?
 
 A money market account offers ongoing access with a usually variable rate. A CD locks your money for a set term at a usually fixed rate.
+
+### What Is the Difference Between a CD and a Money Market Account?
+
+A CD locks a rate for a set term, with a penalty for early withdrawal. A money market account pays a variable rate and lets you withdraw when needed.
 
 ## Resources
 

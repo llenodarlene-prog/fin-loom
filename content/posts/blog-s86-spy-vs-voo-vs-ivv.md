@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-26
-modified: 2026-11-26
+modified: 2026-12-28
 ---
 
 # SPY vs VOO vs IVV: Three S&P 500 ETFs Compared on Cost, Structure and Size
@@ -186,6 +186,10 @@ Owning more than one adds little diversification because they track the same ind
 ### How Much Does the Fee Gap Cost Each Year?
 
 On a constant $10,000 balance, SPY's 0.0945% equals $9.45 a year and VOO's or IVV's 0.03% equals $3, a $6.45 gap. Real costs vary with your balance.
+
+### What Is the SPY Management Fee?
+
+State Street lists a 0.0945% gross expense ratio for SPY. On a $10,000 balance, that is about $9.45 a year, compared with about $3 for VOO at 0.03%.
 
 ## Resources
 

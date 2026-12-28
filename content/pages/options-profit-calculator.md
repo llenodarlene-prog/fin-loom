@@ -46,3 +46,7 @@ It is the strike minus the premium and fees per share. The stock must fall below
 ### Can I Lose More Than the Premium When Buying Options?
 
 Not when buying a call or put. The maximum loss is the premium plus fees. Selling options can carry larger losses, which this calculator does not cover.
+
+### How Do I Calculate the Profit on a Call Option?
+
+At expiration, a long call is worth the stock price minus the strike, if positive. Subtract the premium paid and multiply by 100 shares per contract to get the profit or loss.

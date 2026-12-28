@@ -50,3 +50,7 @@ It is the sell price at which proceeds after fees equal the amount you invested.
 ### Does the Calculator Include Taxes?
 
 No. It shows the result before taxes. Gains and losses on crypto can have tax consequences, so check current rules for your situation.
+
+### Can I Use This for Any Coin?
+
+Yes. Enter the buy price, sell price, amount and fees for any coin or token. The calculator shows profit or loss before tax, and results depend entirely on your inputs.
