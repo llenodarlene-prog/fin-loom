@@ -10,7 +10,7 @@ tracker_id: Blog:S116
 primary_keyword: 2027 401k contribution limits
 secondary_keywords: 401k contribution limit 2027; 2027 401k catch-up; 2027 annual additions limit; roth catch-up wage threshold 2027
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-match-statistics/; /investing/roth-401k-vs-traditional-401k/; /investing/401k-match-calculator/; /investing/roth-vs-traditional-ira-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-match-statistics/; /investing/401k-match-calculator/; /investing/roth-vs-traditional-ira-calculator/; /investing/savers-match/
 research_record: content/research/blog-s116.json
 image: /assets/images/posts/401k-contribution-limits/coins-nest-eggs-retirement-1600.jpg
 image_alt: Rising stacks of coins beside a nest of golden eggs, a calculator and a laptop showing retirement account charts
@@ -105,7 +105,7 @@ Employers may not have automatic visibility into the employee's prior-year-to-da
 
 The IRS also announced a **$7,500 regular IRA contribution limit** for 2027. That does not mean the IRA's regular annual ceiling should be added directly to the 401(k) figure as if both accounts shared identical tax treatment or eligibility. A person may be allowed to contribute to both a workplace plan and an IRA, but IRA deductibility and direct Roth IRA eligibility can depend on income, filing status and other conditions.
 
-FinLoom's [Roth versus traditional IRA calculator](/investing/roth-vs-traditional-ira-calculator/) addresses a separate retirement-account tax decision, not this contribution cap. Choosing between the two workplace buckets is covered in [Roth 401k vs traditional 401k](/investing/roth-401k-vs-traditional-401k/).
+FinLoom's [Roth versus traditional IRA calculator](/investing/roth-vs-traditional-ira-calculator/) addresses a separate retirement-account tax decision, not this contribution cap. Choosing between the two workplace buckets is covered in the Roth 401k vs traditional 401k guide. Workers with modest incomes should also check the [2027 Saver's Match](/investing/savers-match/), which can add up to $1,000 a year to a 401(k) or IRA.
 
 Within the workplace plan, traditional 401(k) employee deferrals and designated Roth 401(k) deferrals share the relevant aggregate employee limit. A participant who contributes $15,000 to the traditional bucket and $10,500 to the Roth bucket has reached the $25,500 regular employee cap under this illustrative situation.
 

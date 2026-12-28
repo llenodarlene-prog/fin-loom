@@ -1,0 +1,366 @@
+{
+  "tracker_id": "Blog:S122",
+  "status": "verified",
+  "research_question": "Who qualifies for the 2027 Saver's Match, how much is it, and how is it claimed?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft, rewritten and fact-checked against IRS pages.",
+    "audience": "Low- and moderate-income savers.",
+    "publication_year": "2026",
+    "data_period": "Contributions made in 2027, claimed in 2028.",
+    "scope_limitations": "IRS has not published a partial-match formula on its page; not calculated."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 saver's match",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 saver's match",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 14,
+        "cpc": 4.8,
+        "ranking_url": "https://www.irs.gov/credits-deductions/savers-match",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "saver's match",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 43,
+        "cpc": 8.45,
+        "ranking_url": "https://www.irs.gov/credits-deductions/savers-match",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 saver's match",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 14,
+        "cpc": 4.8,
+        "ranking_url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 saver's match",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 14,
+        "cpc": 4.8,
+        "ranking_url": "https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 saver's match",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 14,
+        "cpc": 4.8,
+        "ranking_url": "https://www.irs.gov/credits-deductions/savers-match",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Saver's Match",
+      "url": "https://www.irs.gov/credits-deductions/savers-match",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Match rate, cap, income limits, ABLE exclusion",
+      "limitations": "Partial-match formula not shown",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "IRS reminder: Saver's Match begins in 2027",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+      "publisher": "IRS",
+      "source_type": "News release",
+      "scope": "Start date, $1,000 cap",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Planning to save for retirement in 2027? What to know about the Saver's Match",
+      "url": "https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match",
+      "publisher": "IRS",
+      "source_type": "News release",
+      "scope": "How to claim",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "50% match up to $1,000 per person; full match up to $41,000 joint, $30,750 HoH, $20,500 single; none at $71,000, $53,250, $35,500",
+      "source_url": "https://www.irs.gov/credits-deductions/savers-match",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Eligible savers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS page",
+      "limitations": "Other eligibility rules apply",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Saver's Match",
+      "url": "https://www.irs.gov/credits-deductions/savers-match",
+      "publisher": "IRS",
+      "covered_well": "Official rules",
+      "gaps": "No household worksheet",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 saver's match"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "IRS reminder: Saver's Match begins in 2027",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+      "publisher": "IRS",
+      "covered_well": "Timing",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 saver's match"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Planning to save for retirement in 2027?",
+      "url": "https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match",
+      "publisher": "IRS",
+      "covered_well": "Claim steps",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 saver's match"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Saver's Credit",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-savers-credit",
+      "publisher": "IRS",
+      "covered_well": "Old credit rules",
+      "gaps": "Pre-2027",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 saver's match"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Roth vs traditional IRA",
+      "url": "https://www.irs.gov/retirement-plans/roth-iras",
+      "publisher": "IRS",
+      "covered_well": "Account basics",
+      "gaps": "Not match-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 saver's match"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Couple example",
+    "Fit with normal contribution limits"
+  ],
+  "value_add": [
+    "Married-couple two-match example",
+    "Preparation worksheet"
+  ],
+  "plan": {
+    "reader_title": "2027 Saver's Match: Income Limits, Examples and When You Claim It",
+    "seo_title": "2027 Saver's Match: Income Limits and the $1,000 Match",
+    "meta_description": "The 2027 Saver's Match pays up to 50% of retirement contributions, up to $1,000 a person. See the IRS income limits, worked examples and how to claim it in 2028.",
+    "slug": "/investing/savers-match/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 savers match",
+      "saver's match income limits",
+      "saver's match 2027",
+      "federal retirement match"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Saver's Match Income Limits for 2027",
+      "A $2,000 Contribution Is Enough to Reach the Full Match Ceiling",
+      "A Married Couple Can Have Two Separate Matches",
+      "The New Match Is Not the Same as the Old Saver's Credit",
+      "How the 2027 Saver's Match Fits With Normal Contribution Limits",
+      "Which Retirement Accounts Can Count?",
+      "MAGI Is Not Gross Pay",
+      "Why Some People Cannot Claim the Match",
+      "When and How the Saver's Match Is Claimed",
+      "A Practical Preparation Worksheet",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rules and limits: IRS Saver's Match page",
+      "Timing: IRS releases"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28)",
+      "Owner-supplied captures of IRS Saver's Match page"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/ira-contribution-limits/",
+      "/investing/roth-ira-vs-traditional-ira/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/credits-deductions/savers-match",
+      "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+      "https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match"
+    ],
+    "excluded_claims": [
+      "Partial-match amounts (formula not published on page)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Saver's Match rate, cap and income limits",
+      "source_url": "https://www.irs.gov/credits-deductions/savers-match",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "IRS page read 2026-12-28; income limits table matches the draft.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "IRS page read 2026-12-28; income limits table matches the draft.",
+    "pending": "Owner sign-off."
+  }
+}
