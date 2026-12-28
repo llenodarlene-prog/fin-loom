@@ -20,7 +20,7 @@ ai_exceptions: leverage
 ai_exception_reason: Operating leverage is a technical financial term and is used in that sense only.
 author: Darlene Aberin
 published: 2026-10-04
-modified: 2026-10-18
+modified: 2026-12-28
 ---
 
 # Amazon Statistics 2026: Revenue, AWS, Profit, and the Business Behind the Marketplace
@@ -334,6 +334,10 @@ Yes. Second-quarter 2026 net sales rose 20% and AWS sales rose 37%. For the thir
 ### Why Did Amazon Free Cash Flow Fall?
 
 Amazon sharply increased purchases of property and equipment, largely for infrastructure. Operating cash flow still grew, but spending grew faster, so free cash flow fell.
+
+### What Is Amazon's Profit Margin?
+
+Amazon reported $77.7 billion of net income on $716.9 billion of net sales in 2025, a net margin of about 10.8%, by our calculation from those figures.
 
 ## Resources
 

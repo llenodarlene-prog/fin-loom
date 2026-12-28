@@ -194,6 +194,10 @@ No. Securities in an HSA investment account are not FDIC-insured deposits. Cash 
 
 The IRS limits for 2026 are $4,400 for self-only coverage and $8,750 for family coverage. People aged 55 or older at year-end can usually contribute $1,000 more.
 
+### Where Can I Open an HSA?
+
+You can open one at a bank, credit union or specialist provider if you have an eligible high-deductible health plan. Compare account fees, cash rates and investment options first.
+
 ## Resources
 
 - [Fidelity HSA](https://www.fidelity.com/investing/hsa)

@@ -63,3 +63,7 @@ Money added at the start of each month earns one more month of growth than money
 ### What Does the Inflation-Adjusted Value Mean?
 
 It estimates the ending balance in today's dollars by removing the inflation rate you enter, which gives a rough sense of future buying power.
+
+### Can I Use This as an Index Fund Calculator?
+
+Yes. Enter your starting balance, monthly contribution and an assumed annual return for the index fund, net of its expense ratio. The result is an illustration, not a forecast, since index returns vary each year.

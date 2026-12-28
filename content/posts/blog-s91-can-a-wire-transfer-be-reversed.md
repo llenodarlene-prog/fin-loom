@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-29
-modified: 2026-12-14
+modified: 2026-12-28
 ---
 
 # Can a Wire Transfer Be Reversed? Cancellation, Recall and Error Rights
@@ -180,6 +180,10 @@ Call your bank's fraud department at once and ask for a recall. Then file a repo
 ### How Long Do I Have to Report a Remittance Error?
 
 Regulation E gives senders 180 days from the disclosed date of availability to report certain remittance errors, with some extensions if the provider requested more information.
+
+### How Do I Cancel or Stop a Wire Transfer?
+
+Call your bank immediately and ask it to stop or recall the wire. Domestic wires are usually final once sent, but international consumer transfers may be cancelled within 30 minutes.
 
 ## Resources
 

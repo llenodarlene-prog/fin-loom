@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-11
-modified: 2026-11-11
+modified: 2026-12-28
 ---
 
 # Stock Market Return by Year: S&P 500 Data From 2008 to 2025 and Where 2026 Stands
@@ -224,6 +224,10 @@ No. As of November 6, 2026, the year is unfinished. Janus Henderson reported the
 ### How Many Years Did the S&P 500 Lose Money?
 
 In Damodaran's series, 26 of the 98 years from 1928 to 2025 had a negative total return, including 2008, 2018 and 2022 in the last two decades.
+
+### What Was the Average Stock Market Return Over the Last 10 Years?
+
+From 2016 to 2025, the S&P 500 with dividends returned about 14.7% a year compounded, by our calculation from the table above. Past returns do not predict future results.
 
 ## Resources
 

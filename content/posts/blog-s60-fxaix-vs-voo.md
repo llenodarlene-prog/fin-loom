@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-16
-modified: 2026-11-16
+modified: 2026-12-28
 ---
 
 # FXAIX vs VOO in 2026: Fidelity Mutual Fund or Vanguard ETF?
@@ -200,6 +200,10 @@ No. Both track the S&P 500 and hold the same large companies. The wrapper change
 ### Which Is Better for a Roth IRA, FXAIX or VOO?
 
 Inside a Roth IRA, tax differences between the wrappers mostly disappear. The choice depends on which fund your broker offers cheaply and how you prefer to contribute.
+
+### Is FXAIX an ETF?
+
+No. FXAIX is a Fidelity mutual fund that prices once a day after the close, while VOO is an ETF that trades all day. Both track the S&P 500.
 
 ## Resources
 
