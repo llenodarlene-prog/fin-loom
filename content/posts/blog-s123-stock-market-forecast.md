@@ -108,7 +108,7 @@ Capitalization-weighted indexes give larger companies more influence on the head
 
 Market breadth can be examined using the proportion of securities rising versus falling, advance-decline measures, and equal-weight versus market-cap-weight performance. Each measure captures a different aspect of participation. A broad index gain accompanied by weak participation does not automatically forecast a crash, but it can help explain where performance is concentrated.
 
-FinLoom already has [market breadth statistics](/markets-stocks/market-breadth-statistics-2026/) and prior sector-rotation coverage. A January 2027 outlook should use that background selectively and then answer the forward-looking decision question, rather than create another headline about the October 2026 selloff.
+The Fin Loom [market breadth statistics](/markets-stocks/market-breadth-statistics-2026/) track these measures through 2026. They show how concentrated recent gains have been, which is useful context for any 2027 forecast but not a prediction in itself.
 
 ## Nominal Returns, Real Returns, and Dividends
 

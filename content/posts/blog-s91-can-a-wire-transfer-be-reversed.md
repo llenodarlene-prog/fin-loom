@@ -10,7 +10,7 @@ tracker_id: Blog:S91
 primary_keyword: can a wire transfer be reversed
 secondary_keywords: wire transfer reversal; cancel wire transfer; wire recall; remittance transfer cancellation
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/ach-vs-wire-transfer/; /payments/how-long-does-a-wire-transfer-take/
+approved_internal_links: /payments/paypal-statistics/; /payments/how-long-does-a-wire-transfer-take/; /payments/payment-fraud/
 research_record: content/research/blog-s91.json
 image: /assets/images/posts/can-a-wire-transfer-be-reversed/wire-transfer-reversal-laptop-1600.jpg
 image_alt: A laptop screen showing a money transfer with a curved arrow pointing back toward the sender
@@ -64,7 +64,7 @@ Regulation E is the rule that gives consumers dispute rights for many electronic
 
 ### How Wires Compare With ACH
 
-ACH transfers work differently. They move in batches and have their own rules for returns in some circumstances. The [ACH vs wire transfer](/payments/ach-vs-wire-transfer/) comparison sets out the main differences in speed, cost and reversibility between the two systems.
+ACH transfers work differently. They move in batches and have their own rules for returns in some circumstances. ACH and wire transfers differ in speed, cost and reversibility, and the guide to [payment fraud](/payments/payment-fraud/) shows how scammers exploit the fastest, least reversible methods.
 
 That difference shapes how people choose a payment method. ACH can be slower but more forgiving in some cases. Wires are faster and final. For high-value payments where finality is the goal, a wire suits the purpose. For payments where a mistake is more likely, the reversal options tilt toward ACH.
 

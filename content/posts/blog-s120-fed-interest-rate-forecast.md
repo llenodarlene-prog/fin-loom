@@ -10,7 +10,7 @@ tracker_id: Blog:S120
 primary_keyword: 2027 interest rate forecast
 secondary_keywords: fed rate forecast 2027; fed dot plot december 2026; federal funds rate 2027; will interest rates go up in 2027
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/mortgage-calculator/; /money-banking/mortgage-rate-forecast/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/mortgage-calculator/; /money-banking/mortgage-rate-forecast/; /markets-stocks/corporate-bond-spreads/
 research_record: content/research/blog-s120.json
 image: /assets/images/posts/fed-interest-rate-forecast/federal-reserve-building-rates-1600.jpg
 image_alt: The Federal Reserve building at dusk beside stacked gold coins, a percent sign, a calendar and a rising line chart
@@ -118,7 +118,7 @@ The appropriate [mortgage calculator](/money-banking/mortgage-calculator/) can e
 
 ## Treasury Bills, Stock Valuations, and Credit Conditions
 
-Short Treasury maturities are often sensitive to changes in expected short-term rates. Longer-term Treasury yields also reflect inflation expectations, term premiums, and demand for duration. Corporate bonds add credit risk and liquidity considerations. Equities can react to rates through discount rates and financing assumptions, but earnings expectations, valuations, and risk appetite may dominate a day's market move.
+Short Treasury maturities are often sensitive to changes in expected short-term rates. Longer-term Treasury yields also reflect inflation expectations, term premiums, and demand for duration. Corporate bonds add credit risk and liquidity considerations, which the guide to [corporate bond spreads](/markets-stocks/corporate-bond-spreads/) explains. Equities can react to rates through discount rates and financing assumptions, but earnings expectations, valuations, and risk appetite may dominate a day's market move.
 
 The relationship is a mechanism, not a directional guarantee. A higher yield can coexist with stronger stock prices if growth expectations or profits improve. A policy cut can accompany falling asset values if investors respond to deteriorating economic prospects. That is why the article should avoid turning a Fed scenario into an asset-buying recommendation.
 
@@ -132,7 +132,7 @@ When the data changes materially, update the corresponding section and revision 
 
 The most useful result of a **2027 interest rate forecast** is not a confident single-digit prediction. It is a framework for distinguishing observed rates, conditional policy choices, and the financial products that respond in different ways.
 
-Rates touch every part of a household plan. Card balances are among the most rate-sensitive debts, and the figures on [average credit card debt](/money-banking/average-credit-card-debt-statistics/) show how large those balances are. For money with a long horizon, the guide to [saving vs investing](/money-banking/saving-vs-investing/) explains how to match cash and investments to the time you have.
+Rates touch every part of a household plan. Card balances are among the most rate-sensitive debts, and average credit card debt figures show how large those balances are. For money with a long horizon, the guide to [saving vs investing](/money-banking/saving-vs-investing/) explains how to match cash and investments to the time you have.
 
 ## Frequently Asked Questions
 
