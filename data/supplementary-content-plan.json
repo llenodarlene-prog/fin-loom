@@ -2562,6 +2562,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S139",
+      "working_title": "Student Loan Interest Deduction for 2026 and 2027: The $2,500 Limit and Income Phaseouts",
+      "primary_keyword": "student loan interest deduction",
+      "secondary_keywords": "2027 student loan interest deduction; student loan interest deduction 2026; student loan interest income limit; form 1098-e",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/student-loan-interest-deduction/",
+      "seo_title": "Student Loan Interest Deduction 2026 and 2027: $2,500 Limit",
+      "meta_description": "The student loan interest deduction is up to $2,500. See the 2026 and 2027 income phaseouts, who qualifies, what counts as interest, worked examples and how to claim it.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-13",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2759,7 +2781,8 @@
         "/money-banking/social-security-earnings-limit/",
         "/money-banking/mortgage-rate-forecast/",
         "/money-banking/neobank/",
-        "/money-banking/buy-now-pay-later/"
+        "/money-banking/buy-now-pay-later/",
+        "/money-banking/student-loan-interest-deduction/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4206,10 +4229,10 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/investing/capital-gains-tax-calculator/",
-        "/investing/short-term-vs-long-term-capital-gains/",
         "/money-banking/saving-vs-investing/",
         "/money-banking/take-home-pay-calculator/",
-        "/money-banking/estate-and-gift-tax-limits/"
+        "/money-banking/estate-and-gift-tax-limits/",
+        "/money-banking/student-loan-interest-deduction/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4522,6 +4545,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S139",
+      "url_slug": "/money-banking/student-loan-interest-deduction/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/ira-contribution-limits/",
+        "/money-banking/federal-tax-brackets/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
