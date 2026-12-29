@@ -2518,6 +2518,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S137",
+      "working_title": "Payment Fraud in 2027: Authorized Push Payment Scams, Instant Transfers and How to Protect Yourself",
+      "primary_keyword": "payment fraud",
+      "secondary_keywords": "authorized push payment scams; app scams; instant payment fraud; scam losses 2025",
+      "cluster": "Payments",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/payments/payment-fraud/",
+      "seo_title": "Payment Fraud in 2027: Push Payment Scams and Protection",
+      "meta_description": "Payment fraud in 2027: U.S. consumers reported losing about $16 billion to fraud in 2025, the FTC says. See how push payment scams work, which methods cost most and what to do.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-12",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S138",
+      "working_title": "Corporate Bond Spreads in 2027: What the Fed Says About Credit Risk, Refinancing and Defaults",
+      "primary_keyword": "corporate bond spreads",
+      "secondary_keywords": "corporate credit outlook 2027; credit spreads; high yield spreads; refinancing risk",
+      "cluster": "Markets & Stocks",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/corporate-bond-spreads/",
+      "seo_title": "Corporate Bond Spreads in 2027: Fed View on Credit Risk",
+      "meta_description": "Corporate bond spreads entered 2027 near the low end of their range while business debt stayed high, the Fed found. See what spreads measure, refinancing risk and how to read them.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-12",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2750,7 +2794,8 @@
         "/payments/stripe-vs-square/",
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/",
-        "/payments/cross-border-payments/"
+        "/payments/cross-border-payments/",
+        "/payments/payment-fraud/"
       ],
       "silo_role": "Hub",
       "pillar": "/payments/paypal-statistics/"
@@ -2846,7 +2891,8 @@
         "/markets-stocks/10-k-vs-10-q/",
         "/markets-stocks/stop-loss-vs-stop-limit/",
         "/markets-stocks/market-order-vs-limit-order/",
-        "/markets-stocks/stock-market-forecast/"
+        "/markets-stocks/stock-market-forecast/",
+        "/markets-stocks/corporate-bond-spreads/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -3833,9 +3879,9 @@
       "url_slug": "/payments/can-a-wire-transfer-be-reversed/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/ach-vs-wire-transfer/",
         "/payments/how-long-does-a-wire-transfer-take/",
-        "/payments/paypal-statistics/"
+        "/payments/paypal-statistics/",
+        "/payments/payment-fraud/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -4232,10 +4278,10 @@
       "url_slug": "/money-banking/fed-interest-rate-forecast/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/average-credit-card-debt-statistics/",
         "/money-banking/mortgage-calculator/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/mortgage-rate-forecast/"
+        "/money-banking/mortgage-rate-forecast/",
+        "/markets-stocks/corporate-bond-spreads/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4450,6 +4496,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S137",
+      "url_slug": "/payments/payment-fraud/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/can-a-wire-transfer-be-reversed/",
+        "/payments/fednow-vs-rtp/",
+        "/payments/paypal-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S138",
+      "url_slug": "/markets-stocks/corporate-bond-spreads/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/stock-market-forecast/",
+        "/money-banking/fed-interest-rate-forecast/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
     }
   ]
 }

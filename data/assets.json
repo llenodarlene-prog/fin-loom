@@ -4708,5 +4708,55 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
     "alt_guidance": "A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops"
+  },
+  {
+    "path": "/assets/images/posts/payment-fraud/support-agent-headset-office-1600.jpg",
+    "title": "A customer support agent wearing a headset and listening carefully at a desk in an office",
+    "use": "Featured image for payment-fraud",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A customer support agent wearing a headset and listening carefully at a desk in an office"
+  },
+  {
+    "path": "/assets/images/posts/payment-fraud/support-agent-headset-office-800.jpg",
+    "title": "A customer support agent wearing a headset and listening carefully at a desk in an office",
+    "use": "Featured image for payment-fraud",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A customer support agent wearing a headset and listening carefully at a desk in an office"
+  },
+  {
+    "path": "/assets/images/posts/corporate-bond-spreads/warehouse-trucks-loading-docks-1600.jpg",
+    "title": "Delivery trucks parked at the loading docks of a large warehouse at dusk",
+    "use": "Featured image for corporate-bond-spreads",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "Delivery trucks parked at the loading docks of a large warehouse at dusk"
+  },
+  {
+    "path": "/assets/images/posts/corporate-bond-spreads/warehouse-trucks-loading-docks-800.jpg",
+    "title": "Delivery trucks parked at the loading docks of a large warehouse at dusk",
+    "use": "Featured image for corporate-bond-spreads",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "Delivery trucks parked at the loading docks of a large warehouse at dusk"
+  },
+  {
+    "path": "/assets/images/screenshots/ftc-2025-older-adult-payment-methods.jpg",
+    "title": "Screenshot: FTC",
+    "use": "Inline evidence screenshot in blog-s137-payment-fraud.md",
+    "width": 610,
+    "height": 555,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "FTC chart of 2025 reported losses by payment method for adults aged 60 and over, showing bank transfers or payments and cryptocurrency with the largest losses"
   }
 ]

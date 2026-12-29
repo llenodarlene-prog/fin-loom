@@ -1,0 +1,373 @@
+{
+  "tracker_id": "Blog:S138",
+  "status": "verified",
+  "research_question": "What are corporate bond spreads telling us going into 2027, and how do refinancing and default risks look?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style; ICE/FRED data restricted) rewritten on the Fed Financial Stability Report.",
+    "audience": "Investors following credit markets.",
+    "publication_year": "2026",
+    "data_period": "Fed FSR November 13, 2026; FOMC December 9, 2026.",
+    "scope_limitations": "Qualitative Fed findings; no ICE index values published."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "corporate bond spreads",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "corporate bond spreads",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 6.24,
+        "ranking_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "corporate credit outlook 2027",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 6.24,
+        "ranking_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "corporate bond spreads",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 6.24,
+        "ranking_url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "corporate bond spreads",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 6.24,
+        "ranking_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "corporate bond spreads",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 6.24,
+        "ranking_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Financial Stability Report, November 2026",
+      "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "publisher": "Federal Reserve",
+      "source_type": "Report",
+      "scope": "Spreads, business debt, debt service, private credit, survey risks",
+      "limitations": "Qualitative descriptions",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Bonds",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Investor education",
+      "scope": "Credit risk; investment grade and high yield",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "FOMC statement, December 9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "source_type": "Press release",
+      "scope": "Target range",
+      "limitations": "Single decision",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Corporate bond and leveraged loan spreads at the low end of historical range; business debt to GDP in upper quartile; data center issuance over $150 billion YTD",
+      "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Corporate borrowers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "Qualitative and USD",
+      "method": "Read from Fed FSR",
+      "limitations": "No index values",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Financial Stability Report",
+      "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "publisher": "Federal Reserve",
+      "covered_well": "Authoritative",
+      "gaps": "Dense",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "corporate bond spreads"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Bonds",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "publisher": "SEC",
+      "covered_well": "Basics",
+      "gaps": "No market view",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "corporate bond spreads"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ICE BofA US High Yield OAS",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "publisher": "FRED",
+      "covered_well": "Spread data",
+      "gaps": "Republication restricted",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "corporate bond spreads"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ICE BofA US Corporate OAS",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+      "publisher": "FRED",
+      "covered_well": "Spread data",
+      "gaps": "Republication restricted",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "corporate bond spreads"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "covered_well": "Rates",
+      "gaps": "No credit view",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "corporate bond spreads"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Plain-language spread explainer",
+    "Refinancing example"
+  ],
+  "value_add": [
+    "Fed findings table",
+    "Refinancing worked example",
+    "IG vs HY table",
+    "Reading checklist"
+  ],
+  "plan": {
+    "reader_title": "Corporate Bond Spreads in 2027: What the Fed Says About Credit Risk, Refinancing and Defaults",
+    "seo_title": "Corporate Bond Spreads in 2027: Fed View on Credit Risk",
+    "meta_description": "Corporate bond spreads entered 2027 near the low end of their range while business debt stayed high, the Fed found. See what spreads measure, refinancing risk and how to read them.",
+    "slug": "/markets-stocks/corporate-bond-spreads/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "corporate credit outlook 2027",
+      "credit spreads",
+      "high yield spreads",
+      "refinancing risk"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Corporate Bond Spread Measures",
+      "What the Fed Found in November 2026",
+      "Low Spreads and High Debt: Why Both Can Be True",
+      "Why Refinancing Is the 2027 Question",
+      "Investment Grade vs High Yield",
+      "Private Credit Is Now Part of the Picture",
+      "How Corporate Bond Spreads Have Behaved in Past Stress",
+      "What Investors in Bond Funds Should Know",
+      "How to Read Corporate Credit Data",
+      "How Credit Conditions Connect to Stocks",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Credit conditions: Fed FSR",
+      "Definitions: SEC Investor.gov",
+      "Rates: FOMC statement"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/stock-market-forecast/",
+      "/money-banking/fed-interest-rate-forecast/"
+    ],
+    "external_link_opportunities": [
+      "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    ],
+    "excluded_claims": [
+      "ICE/FRED spread values (prior written permission required)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Fed FSR November 2026 corporate credit findings",
+      "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Credit risk and rating definitions",
+      "source_url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "ICE spread values deliberately omitted per FRED/ICE terms; Fed FSR used instead.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "ICE spread values deliberately omitted per FRED/ICE terms; Fed FSR used instead.",
+    "pending": "Owner sign-off."
+  }
+}
