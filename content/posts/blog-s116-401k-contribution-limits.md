@@ -10,7 +10,7 @@ tracker_id: Blog:S116
 primary_keyword: 2027 401k contribution limits
 secondary_keywords: 401k contribution limit 2027; 2027 401k catch-up; 2027 annual additions limit; roth catch-up wage threshold 2027
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-match-statistics/; /investing/401k-match-calculator/; /investing/roth-vs-traditional-ira-calculator/; /investing/savers-match/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-match-calculator/; /investing/roth-vs-traditional-ira-calculator/; /investing/savers-match/; /investing/simple-ira-contribution-limits/
 research_record: content/research/blog-s116.json
 image: /assets/images/posts/401k-contribution-limits/coins-nest-eggs-retirement-1600.jpg
 image_alt: Rising stacks of coins beside a nest of golden eggs, a calculator and a laptop showing retirement account charts
@@ -79,7 +79,7 @@ A third issue is whether catch-up contributions are permitted and how they are c
 
 The 2027 401k contribution limits treat your own deferrals and your employer's money separately. Suppose an employee younger than 50 contributes $20,000 from wages in 2027. Their employer contributes another $6,000 under the plan's matching formula. Under this illustrative scenario, the employee has used $20,000 of the $25,500 regular elective-deferral ceiling, leaving $5,500 of that regular employee allowance unused, assuming no deferrals to another plan that must be aggregated.
 
-The $6,000 employer match does not consume the employee's elective-deferral ceiling. The [401(k) match calculator](/investing/401k-match-calculator/) can model a specific employer formula, and the [401k match statistics](/investing/401k-match-statistics/) guide shows how common match formulas compare. It does count when the plan checks the applicable annual-additions restrictions. For a participant whose compensation supports it, a plan may in some cases receive substantially more than the employee deferral limit through employer and other permitted amounts, but that is not a license to transfer any arbitrary amount into the account.
+The $6,000 employer match does not consume the employee's elective-deferral ceiling. The [401(k) match calculator](/investing/401k-match-calculator/) can model a specific employer formula, and small employers without a 401(k) often use the plans covered in the [2027 SIMPLE IRA contribution limits](/investing/simple-ira-contribution-limits/) guide. It does count when the plan checks the applicable annual-additions restrictions. For a participant whose compensation supports it, a plan may in some cases receive substantially more than the employee deferral limit through employer and other permitted amounts, but that is not a license to transfer any arbitrary amount into the account.
 
 ## What Changes When You Turn 50 or 60?
 

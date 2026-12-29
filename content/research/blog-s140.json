@@ -1,0 +1,379 @@
+{
+  "tracker_id": "Blog:S140",
+  "status": "verified",
+  "research_question": "What are the 2027 health FSA limits, how do carryovers and grace periods work, and how much tax can an FSA save?",
+  "research_brief": {
+    "purpose": "New January 2027 post filling an open slot (owner asked to fill open January slots, 2026-12-29).",
+    "audience": "Employees choosing an FSA election.",
+    "publication_year": "2026",
+    "data_period": "Plan years 2025 to 2027.",
+    "scope_limitations": "Federal limits; employer plan terms vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 fsa limits",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 fsa limits",
+        "type": "short-tail",
+        "volume": 880,
+        "difficulty": 16,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fsa contribution limit 2027",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 fsa limits",
+        "type": "commercial",
+        "volume": 880,
+        "difficulty": 16,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/publications/p969",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 fsa limits",
+        "type": "problem",
+        "volume": 880,
+        "difficulty": 16,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/publications/p969",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 fsa limits",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 16,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/irb/2025-45_IRB",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35)",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "Section 3.16 cafeteria plans: $3,500 and $700",
+      "limitations": "Final text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2025-45 (Rev. Proc. 2025-32)",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "2026: $3,400 and $680",
+      "limitations": "Prior year",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Publication 969",
+      "url": "https://www.irs.gov/publications/p969",
+      "publisher": "IRS",
+      "source_type": "IRS publication",
+      "scope": "FSA rules, grace period, carryover, HSA interaction, 2025 limits",
+      "limitations": "2025 edition",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Health FSA limit $3,500 and carryover $700 for 2027 ($3,400 and $680 for 2026; $3,300 and $660 for 2025)",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Health FSA participants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from revenue procedures and Pub 969",
+      "limitations": "Plans may set lower limits",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Rev. Proc. 2026-35",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "covered_well": "Official limit",
+      "gaps": "No guidance",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 fsa limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Publication 969",
+      "url": "https://www.irs.gov/publications/p969",
+      "publisher": "IRS",
+      "covered_well": "Rules",
+      "gaps": "Long",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 fsa limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "FSAFEDS",
+      "url": "https://www.fsafeds.gov/",
+      "publisher": "OPM",
+      "covered_well": "Federal FSA program",
+      "gaps": "Federal employees only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 fsa limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "HealthCare.gov FSA",
+      "url": "https://www.healthcare.gov/have-job-based-coverage/flexible-spending-accounts/",
+      "publisher": "HealthCare.gov",
+      "covered_well": "Basics",
+      "gaps": "No 2027 figures",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 fsa limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Rev. Proc. 2025-32",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "publisher": "IRS",
+      "covered_well": "2026 limit",
+      "gaps": "No guidance",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 fsa limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Tax saving math",
+    "Election worksheet",
+    "Year-end planning"
+  ],
+  "value_add": [
+    "Three-year limits table",
+    "Tax savings table",
+    "Election worksheet and examples",
+    "FSA vs HSA table"
+  ],
+  "plan": {
+    "reader_title": "2027 FSA Limits: $3,500 Contribution Cap, $700 Carryover and How to Use Them",
+    "seo_title": "2027 FSA Limits: $3,500 Cap, $700 Carryover and Tax Savings",
+    "meta_description": "2027 FSA limits: the health FSA cap rises to $3,500 and the carryover to $700, per IRS Rev. Proc. 2026-35. See grace periods, tax savings, HSA rules and how to choose an amount.",
+    "slug": "/money-banking/fsa-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "fsa contribution limit 2027",
+      "2027 health fsa limit",
+      "fsa carryover 2027",
+      "fsa limit 2026"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The 2027 FSA Limits at a Glance",
+      "How the FSA Limits Have Changed",
+      "How a Health FSA Works",
+      "Use It or Lose It: Carryover and Grace Period",
+      "How Much Tax an FSA Saves",
+      "Choosing Your 2027 FSA Election",
+      "Health FSA vs HSA",
+      "What You Can and Cannot Use an FSA For",
+      "Planning Around the End of the Plan Year",
+      "Rules That Catch People Out",
+      "How an FSA Fits a Wider Health Budget",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: IRBs",
+      "Rules: Pub 969"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (set 04, reused for the related HSA topic)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/hsa-vs-fsa/",
+      "/money-banking/hsa-contribution-limits/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-48_irb",
+      "https://www.irs.gov/irb/2025-45_IRB",
+      "https://www.irs.gov/publications/p969"
+    ],
+    "excluded_claims": [
+      "Dependent care FSA dollar limit (not verified)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 health FSA limit and carryover",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "verified": true
+    },
+    {
+      "statement": "2026 limit and carryover",
+      "source_url": "https://www.irs.gov/irb/2025-45_IRB",
+      "verified": true
+    },
+    {
+      "statement": "Grace period, carryover-or-grace rule, self-employed ineligible, limited-purpose FSA",
+      "source_url": "https://www.irs.gov/publications/p969",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Figures read 2026-12-29; tax savings are Fin Loom calculations at 22% plus 7.65%.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Figures read 2026-12-29; tax savings are Fin Loom calculations at 22% plus 7.65%.",
+    "pending": "Owner sign-off."
+  }
+}

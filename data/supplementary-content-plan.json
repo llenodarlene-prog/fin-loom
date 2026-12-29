@@ -2584,6 +2584,72 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S140",
+      "working_title": "2027 FSA Limits: $3,500 Contribution Cap, $700 Carryover and How to Use Them",
+      "primary_keyword": "2027 fsa limits",
+      "secondary_keywords": "fsa contribution limit 2027; 2027 health fsa limit; fsa carryover 2027; fsa limit 2026",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/fsa-limits/",
+      "seo_title": "2027 FSA Limits: $3,500 Cap, $700 Carryover and Tax Savings",
+      "meta_description": "2027 FSA limits: the health FSA cap rises to $3,500 and the carryover to $700, per IRS Rev. Proc. 2026-35. See grace periods, tax savings, HSA rules and how to choose an amount.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-13",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S141",
+      "working_title": "2027 SIMPLE IRA Contribution Limits and SEP IRA Limits for Small Businesses",
+      "primary_keyword": "2027 simple ira contribution limits",
+      "secondary_keywords": "2027 sep ira contribution limits; simple ira limit 2027; sep ira 2027; simple ira catch-up 2027",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/simple-ira-contribution-limits/",
+      "seo_title": "2027 SIMPLE IRA Contribution Limits and SEP IRA Limits",
+      "meta_description": "2027 SIMPLE IRA contribution limits: $17,500, or $19,100 at small employers, plus catch-ups. SEP IRA limit: 25% of pay up to $75,000. Examples, rules and a comparison.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-14",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S142",
+      "working_title": "Earned Income Credit 2027: Maximum Amounts, Income Limits and Who Qualifies",
+      "primary_keyword": "earned income credit 2027",
+      "secondary_keywords": "eitc 2027; earned income tax credit 2027; eitc 2026; earned income credit income limits",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/earned-income-credit/",
+      "seo_title": "Earned Income Credit 2027: Amounts, Income Limits and Rules",
+      "meta_description": "Earned income credit 2027: up to $8,496 with three or more children and $685 with none, per IRS Rev. Proc. 2026-35. See 2026 and 2027 limits, eligibility and refund timing.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-14",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2700,7 +2766,8 @@
         "/investing/savers-match/",
         "/investing/capital-gains-tax-brackets/",
         "/investing/etf-statistics/",
-        "/investing/ibit/"
+        "/investing/ibit/",
+        "/investing/simple-ira-contribution-limits/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -2782,7 +2849,9 @@
         "/money-banking/mortgage-rate-forecast/",
         "/money-banking/neobank/",
         "/money-banking/buy-now-pay-later/",
-        "/money-banking/student-loan-interest-deduction/"
+        "/money-banking/student-loan-interest-deduction/",
+        "/money-banking/fsa-limits/",
+        "/money-banking/earned-income-credit/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4244,10 +4313,10 @@
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
         "/investing/401k-match-calculator/",
-        "/investing/401k-match-statistics/",
         "/investing/crypto-vs-stocks/",
         "/investing/roth-vs-traditional-ira-calculator/",
-        "/investing/savers-match/"
+        "/investing/savers-match/",
+        "/investing/simple-ira-contribution-limits/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4274,9 +4343,9 @@
       "url_slug": "/money-banking/hsa-contribution-limits/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/best-hsa-accounts/",
         "/money-banking/hsa-vs-fsa/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/fsa-limits/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4330,7 +4399,7 @@
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
         "/investing/ira-contribution-limits/",
-        "/investing/roth-ira-vs-traditional-ira/"
+        "/money-banking/earned-income-credit/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4553,6 +4622,45 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/investing/ira-contribution-limits/",
+        "/money-banking/federal-tax-brackets/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S140",
+      "url_slug": "/money-banking/fsa-limits/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/hsa-contribution-limits/",
+        "/money-banking/hsa-vs-fsa/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S141",
+      "url_slug": "/investing/simple-ira-contribution-limits/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/401k-contribution-limits/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/ira-contribution-limits/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S142",
+      "url_slug": "/money-banking/earned-income-credit/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/investing/savers-match/",
         "/money-banking/federal-tax-brackets/",
         "/money-banking/saving-vs-investing/"
       ],

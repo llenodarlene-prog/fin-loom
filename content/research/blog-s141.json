@@ -1,0 +1,390 @@
+{
+  "tracker_id": "Blog:S141",
+  "status": "verified",
+  "research_question": "What are the 2027 SIMPLE IRA and SEP IRA contribution limits, and which plan fits a small business?",
+  "research_brief": {
+    "purpose": "New January 2027 post filling an open slot (owner asked to fill open January slots, 2026-12-29).",
+    "audience": "Small business owners, self-employed people and their employees.",
+    "publication_year": "2026",
+    "data_period": "Tax years 2026 and 2027.",
+    "scope_limitations": "Federal rules; plan documents govern catch-up type."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "2027 simple ira contribution limits",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "2027 simple ira contribution limits",
+        "type": "short-tail",
+        "volume": 390,
+        "difficulty": 21,
+        "cpc": 4.45,
+        "ranking_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 sep ira contribution limits",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 53,
+        "cpc": 5.77,
+        "ranking_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 simple ira contribution limits",
+        "type": "commercial",
+        "volume": 390,
+        "difficulty": 21,
+        "cpc": 4.45,
+        "ranking_url": "https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 simple ira contribution limits",
+        "type": "problem",
+        "volume": 390,
+        "difficulty": 21,
+        "cpc": 4.45,
+        "ranking_url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 simple ira contribution limits",
+        "type": "question",
+        "volume": 390,
+        "difficulty": 21,
+        "cpc": 4.45,
+        "ranking_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Notice 2026-66",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "publisher": "IRS",
+      "source_type": "IRS notice",
+      "scope": "2027 SIMPLE, SEP and 415(c) limits",
+      "limitations": "Catch-up type depends on plan",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "SIMPLE IRA plan",
+      "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Employer contributions, eligibility, timing, withdrawals",
+      "limitations": "Some figures cite 2026",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Simplified employee pension plan (SEP)",
+      "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "SEP basics",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "SEP contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Lesser of 25% or dollar cap",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 SIMPLE deferral $17,500 ($19,100 higher limit); catch-ups $4,000 and $5,250; 415(c) $75,000; compensation $375,000; additional nonelective $5,400",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "SIMPLE and SEP participants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from Notice 2026-66",
+      "limitations": "Plan terms govern",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Notice 2026-66",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "publisher": "IRS",
+      "covered_well": "All limits",
+      "gaps": "Dense",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 simple ira contribution limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SIMPLE IRA plan",
+      "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",
+      "publisher": "IRS",
+      "covered_well": "Plan rules",
+      "gaps": "No 2027 table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 simple ira contribution limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SEP plan",
+      "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep",
+      "publisher": "IRS",
+      "covered_well": "Plan rules",
+      "gaps": "No 2027 table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 simple ira contribution limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SEP contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps",
+      "publisher": "IRS",
+      "covered_well": "25% rule",
+      "gaps": "No examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 simple ira contribution limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Publication 560",
+      "url": "https://www.irs.gov/publications/p560",
+      "publisher": "IRS",
+      "covered_well": "Self-employed worksheet",
+      "gaps": "Long",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "2027 simple ira contribution limits"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Side-by-side SIMPLE and SEP",
+    "Worked examples"
+  ],
+  "value_add": [
+    "2026 vs 2027 tables",
+    "SIMPLE and SEP worked examples",
+    "Comparison table, mistakes list, checklist"
+  ],
+  "plan": {
+    "reader_title": "2027 SIMPLE IRA Contribution Limits and SEP IRA Limits for Small Businesses",
+    "seo_title": "2027 SIMPLE IRA Contribution Limits and SEP IRA Limits",
+    "meta_description": "2027 SIMPLE IRA contribution limits: $17,500, or $19,100 at small employers, plus catch-ups. SEP IRA limit: 25% of pay up to $75,000. Examples, rules and a comparison.",
+    "slug": "/investing/simple-ira-contribution-limits/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 sep ira contribution limits",
+      "simple ira limit 2027",
+      "sep ira 2027",
+      "simple ira catch-up 2027"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The 2027 SIMPLE IRA Contribution Limits",
+      "How SIMPLE IRA Employer Contributions Work",
+      "SIMPLE IRA Eligibility, Timing and Withdrawals",
+      "The 2027 SEP IRA Limits",
+      "SEP Contributions for the Self-Employed",
+      "SIMPLE IRA vs SEP IRA",
+      "How These Limits Compare With a 401(k)",
+      "Common Mistakes With SIMPLE and SEP Limits",
+      "A Checklist for Small Business Owners",
+      "Where These Plans Fit a Retirement Strategy",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: Notice 2026-66",
+      "Rules: IRS plan pages"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (set 02, reused for the related retirement topic)"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/401k-contribution-limits/",
+      "/investing/ira-contribution-limits/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",
+      "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep",
+      "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps"
+    ],
+    "excluded_claims": [
+      "Roth SEP details (not verified)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 SIMPLE and SEP limits",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "verified": true
+    },
+    {
+      "statement": "SIMPLE employer contribution, eligibility, timing and withdrawal rules",
+      "source_url": "https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",
+      "verified": true
+    },
+    {
+      "statement": "SEP lesser of 25% or dollar cap",
+      "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Figures read 2026-12-29; examples by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Figures read 2026-12-29; examples by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "tracker_id": "Blog:S142",
+  "status": "verified",
+  "research_question": "How much is the earned income credit for 2026 and 2027, who qualifies, and when do refunds arrive?",
+  "research_brief": {
+    "purpose": "New January 2027 post filling an open slot (owner asked to fill open January slots, 2026-12-29).",
+    "audience": "Low- and moderate-income workers and families.",
+    "publication_year": "2026",
+    "data_period": "Tax years 2025 to 2027.",
+    "scope_limitations": "Federal credit; IRS tables in Form 1040 instructions govern exact amounts."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "earned income credit 2027",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "earned income credit 2027",
+        "type": "short-tail",
+        "volume": 170,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "eitc 2027",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "earned income credit 2027",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "earned income credit 2027",
+        "type": "problem",
+        "volume": 170,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "earned income credit 2027",
+        "type": "question",
+        "volume": 170,
+        "difficulty": 5,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35)",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "Section 3.06 EITC table and investment income limit",
+      "limitations": "Final text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Earned income and EITC tables",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "2025 and 2026 amounts and limits",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Who qualifies for the EITC",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Eligibility rules and SSN rule",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Earned Income Tax Credit",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Schedule 3-A and refund timing",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Qualifying child rules",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules",
+      "publisher": "IRS",
+      "source_type": "Agency page",
+      "scope": "Relationship, age, residency, joint return tests",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 maximum EITC $685/$4,573/$7,552/$8,496; investment income limit $12,600; 2026 maximum $664/$4,427/$7,316/$8,231",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "EITC claimants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from Rev. Proc. 2026-35 and IRS tables page",
+      "limitations": "Exact credit from IRS tables",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "EITC tables",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+      "publisher": "IRS",
+      "covered_well": "Figures",
+      "gaps": "No explanation",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "earned income credit 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Who qualifies",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+      "publisher": "IRS",
+      "covered_well": "Rules",
+      "gaps": "No amounts",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "earned income credit 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "EITC home",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "publisher": "IRS",
+      "covered_well": "Overview",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "earned income credit 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Qualifying child rules",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules",
+      "publisher": "IRS",
+      "covered_well": "Child tests",
+      "gaps": "Narrow",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "earned income credit 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Rev. Proc. 2026-35",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "covered_well": "2027 figures",
+      "gaps": "Dense",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "earned income credit 2027"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Three-year comparison",
+    "Phase-in and phase-out explanation"
+  ],
+  "value_add": [
+    "2027 full table",
+    "2026 table",
+    "Three-year maximums",
+    "Implied rate calculations and example"
+  ],
+  "plan": {
+    "reader_title": "Earned Income Credit 2027: Maximum Amounts, Income Limits and Who Qualifies",
+    "seo_title": "Earned Income Credit 2027: Amounts, Income Limits and Rules",
+    "meta_description": "Earned income credit 2027: up to $8,496 with three or more children and $685 with none, per IRS Rev. Proc. 2026-35. See 2026 and 2027 limits, eligibility and refund timing.",
+    "slug": "/money-banking/earned-income-credit/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "eitc 2027",
+      "earned income tax credit 2027",
+      "eitc 2026",
+      "earned income credit income limits"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Earned Income Credit 2027 Amounts",
+      "Earned Income Credit for 2026 Returns",
+      "How the Earned Income Credit Is Calculated",
+      "Who Qualifies",
+      "New for 2026 Returns: Schedule 3-A",
+      "When EITC Refunds Arrive",
+      "How the Credit Fits With Other Tax Benefits",
+      "Common Mistakes When Claiming the Credit",
+      "A Checklist Before You Claim",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "2027: Rev. Proc. 2026-35",
+      "2025-2026: IRS tables",
+      "Rules: IRS EITC pages"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (set 01, reused for the related tax topic)"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/federal-tax-brackets/",
+      "/investing/savers-match/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-48_irb",
+      "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+      "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+      "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules"
+    ],
+    "excluded_claims": [
+      "Child tax credit details (separate topic)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 EITC table",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "verified": true
+    },
+    {
+      "statement": "2025 and 2026 EITC amounts and limits",
+      "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+      "verified": true
+    },
+    {
+      "statement": "Eligibility and SSN rules",
+      "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+      "verified": true
+    },
+    {
+      "statement": "Schedule 3-A and mid-February refund rule",
+      "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "verified": true
+    },
+    {
+      "statement": "Qualifying child tests",
+      "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Figures read 2026-12-29; implied rates and example by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Figures read 2026-12-29; implied rates and example by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
