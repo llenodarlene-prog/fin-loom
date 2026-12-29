@@ -10,7 +10,7 @@ tracker_id: Blog:S118
 primary_keyword: 2027 hsa contribution limits
 secondary_keywords: hsa contribution limit 2027; 2027 hdhp minimum deductible; 2027 hsa catch-up; family hsa limit 2027
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/hsa-vs-fsa/; /money-banking/best-hsa-accounts/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/hsa-vs-fsa/; /money-banking/fsa-limits/
 research_record: content/research/blog-s118.json
 image: /assets/images/posts/hsa-contribution-limits/coin-jar-medical-shield-1600.jpg
 image_alt: A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk
@@ -127,7 +127,7 @@ This is a source-interpretation trap: someone scanning the IRS release can see s
 
 For this reason, the table above includes only the HSA and qualifying HDHP measurements relevant to the main reader task. Other benefits deserve their own analysis only if a separate search intent and sufficient evidence justify another URL.
 
-Choosing where to hold the account is a separate step. The guide to the [best HSA accounts](/money-banking/best-hsa-accounts/) compares providers' fees and cash options.
+Choosing where to hold the account is a separate step. Comparing HSA providers' fees and cash options is a separate step. If your employer offers a flexible spending account instead, the [2027 FSA limits](/money-banking/fsa-limits/) work differently.
 
 ## Before Contributing: A Practical Verification Sequence
 

@@ -10,7 +10,7 @@ tracker_id: Blog:S122
 primary_keyword: 2027 saver's match
 secondary_keywords: 2027 savers match; saver's match income limits; saver's match 2027; federal retirement match
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/ira-contribution-limits/; /investing/roth-ira-vs-traditional-ira/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/ira-contribution-limits/; /money-banking/earned-income-credit/
 research_record: content/research/blog-s122.json
 image: /assets/images/posts/savers-match/certificate-coins-rising-arrow-1600.jpg
 image_alt: A certificate with a government building emblem beside stacks of coins, a rising arrow, a calendar and a calculator
@@ -97,7 +97,7 @@ The IRS describes qualifying deposits to traditional or Roth IRAs and eligible w
 
 The government match is intended for a designated eligible retirement account, not a generic savings balance.
 
-FinLoom's [2027 IRA contribution limits article](/investing/roth-ira-vs-traditional-ira/) can help explain the tax treatment of the underlying accounts, but the Saver's Match is a separate eligibility program. The shared use of an IRA does not make the search intent duplicative.
+The Saver's Match is a separate program from other tax benefits for lower-income workers, such as the [earned income credit 2027](/money-banking/earned-income-credit/), and each has its own eligibility rules. The shared use of an IRA does not make the search intent duplicative.
 
 ## MAGI Is Not Gross Pay
 

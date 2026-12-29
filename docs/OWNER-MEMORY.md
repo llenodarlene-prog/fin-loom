@@ -49,6 +49,7 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 - 2026-12-28: Where a new draft overlaps an existing page, Claude checks each one and decides: keep it separate if the reader decision is distinct, otherwise fold the new material into the existing page.
 - 2026-12-28: The brief's FL-O089 (SCHD vs VYM title pointing to the boat loan calculator) is on hold until the owner confirms the target.
 - 2026-12-29: January 2027 set finished at 25 posts (January 1 to 13). Folded under the overlap rule: inflation outlook (covered by the 2027 interest rate forecast), instant payments (added as a dated update to FedNow vs RTP) and real-world asset tokenization (keyword added to tokenized treasury funds). Banking-as-a-service risk was folded earlier; crypto regulation and open banking stay on hold.
+- 2026-12-29: Owner asked Claude to fill the open January slots. Added 2027 FSA limits (January 13), 2027 SIMPLE IRA contribution limits and earned income credit 2027 (January 14), all built on IRS primary sources. January now has 28 posts, two per day from January 1 to 14.
 - 2026-12-29: Third-party captures marked "not a publication licence" (ETFGI, OECD, Stripe, iShares, KPMG, Chime) are used only to check figures. ICE data via FRED is never republished without ICE's written permission.
 
 ## Open items waiting on the owner
@@ -57,5 +58,5 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 - Go-ahead for the remaining 12 MCP calculators.
 - Next FAQ accordion batch.
 - Regenerated January featured images for sets 18, 19, 22, 23, 24, 27, 28, 29, 30 and 31 (each currently cropped below a collage seam).
-- Open January slots: January 13 (second slot) and January 14 (both slots).
+- New featured images for the three January slot-fill posts (2027 FSA limits, 2027 SIMPLE IRA contribution limits, earned income credit 2027), which reuse images 04, 02 and 01 for now.
 - In Search Console, request indexing for the bare URLs of /money-banking/inflation-rate-by-year/ and /markets-stocks/stock-market-return-by-year/ (still reported under www).
