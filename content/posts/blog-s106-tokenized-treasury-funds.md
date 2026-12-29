@@ -8,7 +8,7 @@ schema: BlogPosting
 draft: false
 tracker_id: Blog:S106
 primary_keyword: tokenized treasury funds
-secondary_keywords: tokenized treasuries; tokenized money market fund; benji token; tokenized securities
+secondary_keywords: tokenized treasuries; tokenized money market fund; benji token; tokenized securities; real world asset tokenization
 cluster: Crypto
 approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/; /money-banking/treasury-bills-vs-cd/
 research_record: content/research/blog-s106.json

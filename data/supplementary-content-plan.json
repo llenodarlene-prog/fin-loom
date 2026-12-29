@@ -2474,6 +2474,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S135",
+      "working_title": "IBIT Explained: What the iShares Bitcoin Trust Holds and What Its Flows Show",
+      "primary_keyword": "ibit",
+      "secondary_keywords": "bitcoin etf flows; ishares bitcoin trust; ibit holdings; ibit etf; bitcoin etf creations and redemptions",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/ibit/",
+      "seo_title": "IBIT Explained: Holdings, Baskets and Bitcoin Trust Flows",
+      "meta_description": "IBIT explained: the iShares Bitcoin Trust held 702,692 bitcoin and $34.2 billion in net assets in late December 2026. See how baskets, flows, fees and risks work.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-11",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S136",
+      "working_title": "Fintech Funding in 2026 and the 2027 Outlook: Deals, VC and Acquisitions Tell Different Stories",
+      "primary_keyword": "fintech funding",
+      "secondary_keywords": "fintech investment 2026; fintech funding outlook 2027; fintech venture capital; fintech m&a",
+      "cluster": "Fintech",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/fintech/fintech-funding/",
+      "seo_title": "Fintech Funding 2026: $103.1 Billion, Fewer Deals and 2027",
+      "meta_description": "Fintech funding hit $103.1 billion in H1 2026 as deals fell to 2,100, KPMG found. See how M&A, VC and private equity differ, where the money went and what to watch in 2027.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-11",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2542,7 +2586,8 @@
       "approved_outbound_targets": [
         "/crypto/crypto-custody/",
         "/crypto/usdc-vs-usdt/",
-        "/fintech/ai-in-finance/"
+        "/fintech/ai-in-finance/",
+        "/fintech/fintech-funding/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -2588,7 +2633,8 @@
         "/investing/ira-contribution-limits/",
         "/investing/savers-match/",
         "/investing/capital-gains-tax-brackets/",
-        "/investing/etf-statistics/"
+        "/investing/etf-statistics/",
+        "/investing/ibit/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4308,8 +4354,8 @@
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
-        "/investing/etf-vs-index-fund/",
-        "/investing/expense-ratio-statistics/"
+        "/investing/expense-ratio-statistics/",
+        "/investing/ibit/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4321,8 +4367,8 @@
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
         "/fintech/dao-governance/",
-        "/investing/crypto-vs-stocks/",
-        "/money-banking/rogue-ai-agent-banking-liability/"
+        "/money-banking/rogue-ai-agent-banking-liability/",
+        "/fintech/fintech-funding/"
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
@@ -4378,6 +4424,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S135",
+      "url_slug": "/investing/ibit/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/bitcoin-allocation/",
+        "/investing/crypto-vs-stocks/",
+        "/investing/etf-statistics/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S136",
+      "url_slug": "/fintech/fintech-funding/",
+      "primary_silo_hub": "/fintech/",
+      "approved_outbound_targets": [
+        "/fintech/ai-in-finance/",
+        "/fintech/dao-governance/",
+        "/money-banking/neobank/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/fintech/dao-governance/"
     }
   ]
 }

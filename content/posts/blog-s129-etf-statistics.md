@@ -10,7 +10,7 @@ tracker_id: Blog:S129
 primary_keyword: etf statistics
 secondary_keywords: etf industry outlook 2027; active etf inflows 2026; global etf assets; largest etf providers
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/etf-vs-index-fund/; /investing/expense-ratio-statistics/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/expense-ratio-statistics/; /investing/ibit/
 research_record: content/research/blog-s129.json
 image: /assets/images/posts/etf-statistics/golden-nest-egg-chart-laptop-1600.jpg
 image_alt: A golden egg in a nest beside stacked coins, an hourglass, a calculator and a laptop showing a rising chart
@@ -94,7 +94,7 @@ The active segment is where the 2026 ETF statistics changed most. ETFGI's [activ
 
 By Fin Loom's calculation, active ETF assets rose about 47% over the 11 months, compared with about 19% for all ETFs. Active funds held about 12% of global ETF assets but drew about 30% of the year's net inflows. That is a much larger share of new money than of existing assets.
 
-An active ETF is run by a manager who picks holdings instead of tracking an index. It trades on an exchange like any ETF, but its costs and results depend on the manager's choices. The guide to [ETF vs index fund](/investing/etf-vs-index-fund/) explains how the fund structure differs from the investment approach inside it.
+An active ETF is run by a manager who picks holdings instead of tracking an index. It trades on an exchange like any ETF, but its costs and results depend on the manager's choices. The comparison of ETFs with index funds explains how the fund structure differs from the investment approach inside it.
 
 ## The Largest Providers
 
@@ -156,7 +156,7 @@ None of these is a forecast of returns. They are measures to check when the full
 
 ## ETFs in a Long-Term Plan
 
-ETFs are one way to hold investments, not an investment decision in themselves. What the fund holds drives most of the result. The comparison of [crypto vs stocks](/investing/crypto-vs-stocks/) covers how two very different asset types behave over long periods, a choice that sits above the question of which fund wrapper to use.
+ETFs are one way to hold investments, not an investment decision in themselves. Single-asset funds work differently again, as the guide to [IBIT](/investing/ibit/), the iShares Bitcoin Trust, shows. What the fund holds drives most of the result. The comparison of [crypto vs stocks](/investing/crypto-vs-stocks/) covers how two very different asset types behave over long periods, a choice that sits above the question of which fund wrapper to use.
 
 ## Frequently Asked Questions
 
