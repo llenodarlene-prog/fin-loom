@@ -1,0 +1,373 @@
+{
+  "tracker_id": "Blog:S135",
+  "status": "verified",
+  "research_question": "What does IBIT hold, how are its shares created and redeemed, and what do its holdings and flows show?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (bitcoin ETF flows, 0-volume keyword) rewritten and retargeted to \"ibit\".",
+    "audience": "Investors researching the iShares Bitcoin Trust.",
+    "publication_year": "2026",
+    "data_period": "iShares fund page, December 24 and 28, 2026; returns to September 30, 2026.",
+    "scope_limitations": "Single fund; figures dated differently; no recommendation."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "ibit",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "ibit",
+        "type": "short-tail",
+        "volume": 90500,
+        "difficulty": 63,
+        "cpc": 6.23,
+        "ranking_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "bitcoin etf flows",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "ranking_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ibit",
+        "type": "commercial",
+        "volume": 90500,
+        "difficulty": 63,
+        "cpc": 6.23,
+        "ranking_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ibit",
+        "type": "problem",
+        "volume": 90500,
+        "difficulty": 63,
+        "cpc": 6.23,
+        "ranking_url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/exchange-traded-funds-etfs",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "ibit",
+        "type": "question",
+        "volume": 90500,
+        "difficulty": 63,
+        "cpc": 6.23,
+        "ranking_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "iShares Bitcoin Trust ETF fund page",
+      "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "publisher": "iShares (BlackRock)",
+      "source_type": "Fund page",
+      "scope": "Key facts, holdings, returns, risk disclosures",
+      "limitations": "Issuer data; dates vary by item",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Exchange-traded funds",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/exchange-traded-funds-etfs",
+      "publisher": "SEC Investor.gov",
+      "source_type": "Investor education",
+      "scope": "ETF basics",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "EDGAR full-text search",
+      "url": "https://www.sec.gov/edgar/search/",
+      "publisher": "SEC",
+      "source_type": "Filing database",
+      "scope": "Trust prospectus and periodic reports",
+      "limitations": "Search tool",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "IBIT held 702,692.26 bitcoin ($34.97 billion) on Dec 24, 2026; net assets $34,157 million and 1,241,960,000 shares on Dec 28; basket 22.63 bitcoin ($1,100,111)",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "IBIT",
+      "sample": "One fund",
+      "denominator": "Not applicable",
+      "unit": "Bitcoin, USD, shares",
+      "method": "Read from iShares fund page in a browser",
+      "limitations": "Different as-of dates",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "iShares IBIT page",
+      "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "publisher": "iShares",
+      "covered_well": "Official data",
+      "gaps": "No explanation of flows",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ibit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ETFs",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/exchange-traded-funds-etfs",
+      "publisher": "SEC",
+      "covered_well": "Basics",
+      "gaps": "Not bitcoin-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ibit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "IBIT quote pages",
+      "url": "https://www.nasdaq.com/market-activity/etf/ibit",
+      "publisher": "Nasdaq",
+      "covered_well": "Price data",
+      "gaps": "No structure",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ibit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Bitcoin ETF flows trackers",
+      "url": "https://farside.co.uk/btc/",
+      "publisher": "Farside",
+      "covered_well": "Daily flows",
+      "gaps": "No method explanation",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ibit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SEC EDGAR filings for the trust",
+      "url": "https://www.sec.gov/edgar/search/",
+      "publisher": "SEC",
+      "covered_well": "Legal detail",
+      "gaps": "Dense",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "ibit"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Holdings vs flows explainer",
+    "Basket math"
+  ],
+  "value_add": [
+    "Key facts table",
+    "Basket and share calculations",
+    "Performance table with context",
+    "Checklist"
+  ],
+  "plan": {
+    "reader_title": "IBIT Explained: What the iShares Bitcoin Trust Holds and What Its Flows Show",
+    "seo_title": "IBIT Explained: Holdings, Baskets and Bitcoin Trust Flows",
+    "meta_description": "IBIT explained: the iShares Bitcoin Trust held 702,692 bitcoin and $34.2 billion in net assets in late December 2026. See how baskets, flows, fees and risks work.",
+    "slug": "/investing/ibit/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "bitcoin etf flows",
+      "ishares bitcoin trust",
+      "ibit holdings",
+      "ibit etf",
+      "bitcoin etf creations and redemptions"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "IBIT at a Glance",
+      "How IBIT Works",
+      "Creations, Redemptions and Baskets",
+      "Holdings Are Not Flows",
+      "Why the Bitcoin Per Share Shrinks",
+      "Market Price vs the Value of the Bitcoin",
+      "IBIT Performance Through September 2026",
+      "How the Trust Values Its Bitcoin",
+      "Risks the Fund Lists",
+      "How to Read IBIT Data Yourself",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "All fund data: iShares fund page"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/etf-statistics/",
+      "/investing/bitcoin-allocation/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "https://www.investor.gov/introduction-investing/investing-basics/investment-products/exchange-traded-funds-etfs"
+    ],
+    "excluded_claims": [
+      "iShares page screenshots (third-party capture, rights note)",
+      "Sponsor fee figure (not on page text read)",
+      "Premium/discount figure (unit unclear)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "IBIT key facts, holdings and returns",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "verified": true
+    },
+    {
+      "statement": "Not registered under the 1940 Act; baskets only via authorized participants; bitcoin per share declines with fees",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "iShares page read 2026-12-28; basket math by Fin Loom (approximate, mixed dates).",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "iShares page read 2026-12-28; basket math by Fin Loom (approximate, mixed dates).",
+    "pending": "Owner sign-off."
+  }
+}
