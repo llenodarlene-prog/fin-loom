@@ -1,0 +1,374 @@
+{
+  "tracker_id": "Blog:S133",
+  "status": "verified",
+  "research_question": "How does buy now pay later work, what does it cost, and what does the CFPB data show about use, late fees and credit reporting?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on CFPB reports; keyword volume corrected.",
+    "audience": "Shoppers considering pay-in-four loans.",
+    "publication_year": "2026",
+    "data_period": "CFPB data 2019 to 2023; Fed survey 2024.",
+    "scope_limitations": "Six-lender sample; per-lender user counts may double count."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "buy now pay later",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "buy now pay later",
+        "type": "short-tail",
+        "volume": 74000,
+        "difficulty": 28,
+        "cpc": 8.8,
+        "ranking_url": "https://www.consumerfinance.gov/data-research/research-reports/the-buy-now-pay-later-market/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "bnpl statistics",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 23,
+        "cpc": 0,
+        "ranking_url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "buy now pay later",
+        "type": "commercial",
+        "volume": 74000,
+        "difficulty": 28,
+        "cpc": 8.8,
+        "ranking_url": "https://www.consumerfinance.gov/data-research/research-reports/the-buy-now-pay-later-market/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "buy now pay later",
+        "type": "problem",
+        "volume": 74000,
+        "difficulty": 28,
+        "cpc": 8.8,
+        "ranking_url": "https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "buy now pay later",
+        "type": "question",
+        "volume": 74000,
+        "difficulty": 28,
+        "cpc": 8.8,
+        "ranking_url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Buy Now, Pay Later Market",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/the-buy-now-pay-later-market/",
+      "publisher": "CFPB",
+      "source_type": "Research report page",
+      "scope": "Six lenders, 2019-2023",
+      "limitations": "Sample of six firms",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "The Buy Now, Pay Later Market, full report",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+      "publisher": "CFPB",
+      "source_type": "Research report PDF",
+      "scope": "Tables 1-4: originations, users, late fees, charge-offs",
+      "limitations": "Inflation-adjusted; possible double counting",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Consumer Use of Buy Now, Pay Later and Other Unsecured Debt",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/",
+      "publisher": "CFPB",
+      "source_type": "Research report",
+      "scope": "Credit reporting gap",
+      "limitations": "January 2025",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2023: 335.8 million loans, $45.2 billion, $135 average; 53.6 million consumers; late fee on 4.1% of loans; 1.83% charged off",
+      "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+      "data_year": "2023",
+      "geography": "United States",
+      "population": "Six large BNPL lenders",
+      "sample": "Six lenders",
+      "denominator": "Loans originated",
+      "unit": "Count, USD, percent",
+      "method": "Read from CFPB report tables",
+      "limitations": "Users may be counted at multiple lenders",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "The BNPL market",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/the-buy-now-pay-later-market/",
+      "publisher": "CFPB",
+      "covered_well": "Market data",
+      "gaps": "Technical",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "buy now pay later"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Consumer use of BNPL",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/",
+      "publisher": "CFPB",
+      "covered_well": "Credit records",
+      "gaps": "Research audience",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "buy now pay later"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "BNPL explained",
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/answers/key-terms/",
+      "publisher": "CFPB",
+      "covered_well": "Key terms",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "buy now pay later"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Economic Well-Being of U.S. Households",
+      "url": "https://www.federalreserve.gov/publications/report-economic-well-being-us-households.htm",
+      "publisher": "Federal Reserve",
+      "covered_well": "Survey",
+      "gaps": "Not BNPL-focused",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "buy now pay later"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "BNPL credit scores",
+      "url": "https://www.experian.com/blogs/ask-experian/fico-10-score-changes-what-it-means-to-your-credit/",
+      "publisher": "Experian",
+      "covered_well": "Credit angle",
+      "gaps": "Vendor",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "buy now pay later"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Stacking example",
+    "User count comparison"
+  ],
+  "value_add": [
+    "2023 data table",
+    "Five-year growth table",
+    "Stacking worked example",
+    "Card comparison and checklist"
+  ],
+  "plan": {
+    "reader_title": "Buy Now Pay Later in 2027: How It Works, What It Costs and What the CFPB Data Shows",
+    "seo_title": "Buy Now Pay Later in 2027: Costs, Late Fees and CFPB Data",
+    "meta_description": "Buy now pay later explained: how pay-in-four loans work, CFPB data on 335.8 million loans and late fees, loan stacking, credit reporting and a checklist before you use it.",
+    "slug": "/money-banking/buy-now-pay-later/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "bnpl",
+      "bnpl statistics",
+      "pay in four",
+      "buy now pay later credit score",
+      "loan stacking"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How Buy Now Pay Later Works",
+      "What the CFPB Data Shows",
+      "Loan Stacking: The Risk That Is Hard to See",
+      "Three Ways to Count Buy Now Pay Later Users",
+      "Buy Now Pay Later and Credit Reports",
+      "How Buy Now Pay Later Compares With a Credit Card",
+      "Returns, Refunds and Disputes",
+      "What to Check Before Using Buy Now Pay Later",
+      "Where Buy Now Pay Later Fits in a Budget",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Market: CFPB Dec 2025",
+      "Credit reporting: CFPB Jan 2025"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration",
+      "Owner-supplied captures of CFPB report"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/what-is-a-credit-score/",
+      "/money-banking/average-credit-card-debt-statistics/"
+    ],
+    "external_link_opportunities": [
+      "https://www.consumerfinance.gov/data-research/research-reports/the-buy-now-pay-later-market/",
+      "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+      "https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/"
+    ],
+    "excluded_claims": [
+      "FICO BNPL score details (primary page not reachable)",
+      "Provider rankings"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "CFPB 2023 BNPL figures and 2019-2023 series",
+      "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Loans typically not reported to nationwide credit bureaus",
+      "source_url": "https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Keyword volume in draft (40) was for bnpl statistics; buy now pay later is 74,000/mo.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Keyword volume in draft (40) was for bnpl statistics; buy now pay later is 74,000/mo.",
+    "pending": "Owner sign-off."
+  }
+}
