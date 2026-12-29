@@ -10,7 +10,7 @@ tracker_id: Blog:S4
 primary_keyword: crypto custody
 secondary_keywords: institutional crypto custody; crypto custody services; self custody crypto; bank crypto custody
 cluster: Crypto & Digital Assets
-approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/; /crypto/tokenized-treasury-funds/
+approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/; /crypto/tokenized-treasury-funds/; /crypto/stablecoin-payments/
 research_record: content/research/blog-s4.json
 image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
 image_alt: A hardware wallet and a handwritten seed backup card beside a laptop showing a sample account overview
@@ -344,6 +344,8 @@ In addition, find out whether customer assets are ever lent or pledged, and whet
 Finally, ask how the provider handles a bad day. Recovery procedures should be written down and tested, not improvised, and the departure of a key signer should not put assets at risk.
 
 A custody provider should be able to explain these controls clearly. If the answers lean on phrases such as “institutional grade” without detail, treat that as a finding in itself.
+
+Custody also shapes how stablecoins are spent. The guide to [stablecoin payments](/crypto/stablecoin-payments/) explains how merchant checkout works, what it costs and why refunds go back to the original wallet.
 
 ## Frequently Asked Questions
 
