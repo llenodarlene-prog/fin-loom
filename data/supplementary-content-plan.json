@@ -2430,6 +2430,50 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S133",
+      "working_title": "Buy Now Pay Later in 2027: How It Works, What It Costs and What the CFPB Data Shows",
+      "primary_keyword": "buy now pay later",
+      "secondary_keywords": "bnpl; bnpl statistics; pay in four; buy now pay later credit score; loan stacking",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/buy-now-pay-later/",
+      "seo_title": "Buy Now Pay Later in 2027: Costs, Late Fees and CFPB Data",
+      "meta_description": "Buy now pay later explained: how pay-in-four loans work, CFPB data on 335.8 million loans and late fees, loan stacking, credit reporting and a checklist before you use it.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-10",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S134",
+      "working_title": "Stablecoin Payments in 2027: What Merchants Pay, What Customers Get and How to Measure Real Use",
+      "primary_keyword": "stablecoin payments",
+      "secondary_keywords": "accept stablecoin payments; stripe stablecoin payments; usdc payments; stablecoin checkout",
+      "cluster": "Crypto",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/crypto/stablecoin-payments/",
+      "seo_title": "Stablecoin Payments in 2027: Fees, Refunds and Real Use",
+      "meta_description": "Stablecoin payments in 2027: Stripe charges 1.5% versus 2.9% plus 30 cents for cards, settles in dollars and offers no disputes. See fees, refunds and how to measure real use.",
+      "link_placement_site": "",
+      "source_file": "Owner-supplied January 2027 draft (2026-12-28); rewritten by Claude after the final AI QA and fact-check layer",
+      "scheduled_publish": "2027-01-10",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2484,7 +2528,8 @@
         "/crypto/crypto-analytics-tools/",
         "/crypto/stablecoin-statistics/",
         "/crypto/tokenized-treasury-funds/",
-        "/crypto/usdc-vs-usdt/"
+        "/crypto/usdc-vs-usdt/",
+        "/crypto/stablecoin-payments/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -2623,7 +2668,8 @@
         "/money-banking/estate-and-gift-tax-limits/",
         "/money-banking/social-security-earnings-limit/",
         "/money-banking/mortgage-rate-forecast/",
-        "/money-banking/neobank/"
+        "/money-banking/neobank/",
+        "/money-banking/buy-now-pay-later/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -2950,9 +2996,9 @@
       "approved_outbound_targets": [
         "/money-banking/auto-loan-calculator/",
         "/money-banking/credit-utilization-calculator/",
-        "/money-banking/identity-theft-statistics/",
         "/money-banking/rogue-ai-agent-banking-liability/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/buy-now-pay-later/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3933,9 +3979,9 @@
       "url_slug": "/crypto/stablecoin-statistics/",
       "primary_silo_hub": "/crypto/",
       "approved_outbound_targets": [
-        "/crypto/crypto-analytics-tools/",
         "/crypto/crypto-custody/",
-        "/crypto/usdc-vs-usdt/"
+        "/crypto/usdc-vs-usdt/",
+        "/crypto/stablecoin-payments/"
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
@@ -4306,6 +4352,32 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S133",
+      "url_slug": "/money-banking/buy-now-pay-later/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/average-credit-card-debt-statistics/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/what-is-a-credit-score/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S134",
+      "url_slug": "/crypto/stablecoin-payments/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-custody/",
+        "/crypto/stablecoin-statistics/",
+        "/crypto/usdc-vs-usdt/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
     }
   ]
 }

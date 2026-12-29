@@ -10,7 +10,7 @@ tracker_id: Blog:S105
 primary_keyword: stablecoin statistics
 secondary_keywords: stablecoin market cap; stablecoin supply; usdt supply; usdc circulation
 cluster: Crypto
-approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/; /crypto/crypto-analytics-tools/
+approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-payments/
 research_record: content/research/blog-s105.json
 image: /assets/images/posts/stablecoin-statistics/analyst-dashboard-monitors-1600.jpg
 image_alt: A man at an office desk studying charts and data tables on two dashboard monitors
@@ -136,7 +136,7 @@ A token can exist on several blockchains. Moving it from one chain to another ma
 
 ### Building a Reconciliation Note
 
-When two sources disagree, a short note keeps the comparison honest. It should state the token, the chains included, the time zone and cutoff, how bridge contracts are treated and whether issuer treasury wallets are excluded. If a gap remains, the note should show it rather than hide it. On-chain checks of this kind rely on the same [crypto analytics tools](/crypto/crypto-analytics-tools/) investors use for wider token research.
+When two sources disagree, a short note keeps the comparison honest. It should state the token, the chains included, the time zone and cutoff, how bridge contracts are treated and whether issuer treasury wallets are excluded. If a gap remains, the note should show it rather than hide it. On-chain checks of this kind say little about shopping; the guide to [stablecoin payments](/crypto/stablecoin-payments/) shows how merchant use is better measured from the payment side.
 
 ## Three Worked Interpretation Exercises
 

@@ -4618,5 +4618,55 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
     "alt_guidance": "A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map"
+  },
+  {
+    "path": "/assets/images/posts/buy-now-pay-later/shopper-checking-payments-laptop-1600.jpg",
+    "title": "A woman with headphones around her neck checking payments on a laptop in a bright office",
+    "use": "Featured image for buy-now-pay-later",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A woman with headphones around her neck checking payments on a laptop in a bright office"
+  },
+  {
+    "path": "/assets/images/posts/buy-now-pay-later/shopper-checking-payments-laptop-800.jpg",
+    "title": "A woman with headphones around her neck checking payments on a laptop in a bright office",
+    "use": "Featured image for buy-now-pay-later",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A woman with headphones around her neck checking payments on a laptop in a bright office"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-payments/shop-counter-card-payment-1600.jpg",
+    "title": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal",
+    "use": "Featured image for stablecoin-payments",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-payments/shop-counter-card-payment-800.jpg",
+    "title": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal",
+    "use": "Featured image for stablecoin-payments",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
+    "alt_guidance": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal"
+  },
+  {
+    "path": "/assets/images/screenshots/cfpb-bnpl-table2-usage.jpg",
+    "title": "Screenshot: CFPB",
+    "use": "Inline evidence screenshot in blog-s133-buy-now-pay-later.md",
+    "width": 630,
+    "height": 245,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied capture of the public official page https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
+    "alt_guidance": "CFPB table of buy now pay later usage metrics comparing 2022 and 2023, including the number of consumers and average loans and dollars per consumer"
   }
 ]
