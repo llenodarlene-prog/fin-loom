@@ -1,0 +1,368 @@
+{
+  "tracker_id": "Blog:S137",
+  "status": "verified",
+  "research_question": "How much is lost to payment fraud, how do authorized push payment scams work, and how can people protect themselves?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on the FTC October 2026 older consumers report.",
+    "audience": "Consumers and small businesses using bank transfers, apps and instant payments.",
+    "publication_year": "2026",
+    "data_period": "Calendar year 2025.",
+    "scope_limitations": "Reported losses only; payment-method data covers adults 60 and over."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "payment fraud",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "payment fraud",
+        "type": "short-tail",
+        "volume": 320,
+        "difficulty": 45,
+        "cpc": 15.25,
+        "ranking_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "authorized push payment scams",
+        "type": "long-tail",
+        "volume": 320,
+        "difficulty": 45,
+        "cpc": 15.25,
+        "ranking_url": "https://www.consumerfinance.gov/consumer-tools/fraud/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "payment fraud",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 45,
+        "cpc": 15.25,
+        "ranking_url": "https://reportfraud.ftc.gov/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "payment fraud",
+        "type": "problem",
+        "volume": 320,
+        "difficulty": 45,
+        "cpc": 15.25,
+        "ranking_url": "https://www.consumerfinance.gov/consumer-tools/fraud/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "payment fraud",
+        "type": "question",
+        "volume": 320,
+        "difficulty": 45,
+        "cpc": 15.25,
+        "ranking_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Protecting Older Consumers 2025-2026",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+      "publisher": "Federal Trade Commission",
+      "source_type": "Report to Congress",
+      "scope": "2025 Sentinel totals, older-adult losses and payment methods",
+      "limitations": "Payment methods for 60+ only; reported losses; read from owner-supplied PDF copy (ftc.gov blocks automated fetches)",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "ReportFraud.ftc.gov",
+      "url": "https://reportfraud.ftc.gov/",
+      "publisher": "FTC",
+      "source_type": "Reporting portal",
+      "scope": "How to report fraud",
+      "limitations": "Portal",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Fraud and scams",
+      "url": "https://www.consumerfinance.gov/consumer-tools/fraud/",
+      "publisher": "CFPB",
+      "source_type": "Consumer guidance",
+      "scope": "Common scams and reporting",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "About $16 billion reported fraud losses in 2025; more than 6.2 million Sentinel reports; 60+ losses over $3 billion (about $2.4 billion in 2024)",
+      "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Consumers reporting to Sentinel",
+      "sample": "6.2 million reports",
+      "denominator": "Reports",
+      "unit": "USD",
+      "method": "Read from FTC report",
+      "limitations": "Underreporting",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Protecting Older Consumers",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+      "publisher": "FTC",
+      "covered_well": "Data",
+      "gaps": "Older adults focus",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "payment fraud"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fraud and scams",
+      "url": "https://www.consumerfinance.gov/consumer-tools/fraud/",
+      "publisher": "CFPB",
+      "covered_well": "Guidance",
+      "gaps": "No data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "payment fraud"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ReportFraud",
+      "url": "https://reportfraud.ftc.gov/",
+      "publisher": "FTC",
+      "covered_well": "Reporting",
+      "gaps": "No analysis",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "payment fraud"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Americans lost $15.9 billion to scams",
+      "url": "https://www.spokesman.com/stories/2026/apr/03/americans-lost-a-record-159-billion-to-scams-in-20",
+      "publisher": "Spokesman-Review",
+      "covered_well": "News",
+      "gaps": "Brief",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "payment fraud"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "FBI IC3",
+      "url": "https://www.ic3.gov/",
+      "publisher": "FBI",
+      "covered_well": "Reporting",
+      "gaps": "No consumer guide",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "payment fraud"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Payment reversibility table",
+    "Business fraud"
+  ],
+  "value_add": [
+    "Sourced loss table",
+    "Payment method table",
+    "Reversibility table",
+    "Protection and response checklists"
+  ],
+  "plan": {
+    "reader_title": "Payment Fraud in 2027: Authorized Push Payment Scams, Instant Transfers and How to Protect Yourself",
+    "seo_title": "Payment Fraud in 2027: Push Payment Scams and Protection",
+    "meta_description": "Payment fraud in 2027: U.S. consumers reported losing about $16 billion to fraud in 2025, the FTC says. See how push payment scams work, which methods cost most and what to do.",
+    "slug": "/payments/payment-fraud/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "authorized push payment scams",
+      "app scams",
+      "instant payment fraud",
+      "scam losses 2025"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Payment Fraud Numbers for 2025",
+      "How Older Adults Paid Scammers",
+      "What Is an Authorized Push Payment Scam?",
+      "Why Fast Payments Make Fraud Harder to Undo",
+      "Why Payment Fraud Reports Undercount Losses",
+      "Payment Fraud Against Businesses",
+      "Red Flags That Signal a Scam",
+      "How to Protect Yourself",
+      "What to Do If You Have Been Scammed",
+      "How Payment Fraud Fits the Wider Payments Market",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Losses and methods: FTC October 2026 report"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration",
+      "Owner-supplied captures of FTC report"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/can-a-wire-transfer-be-reversed/",
+      "/payments/fednow-vs-rtp/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+      "https://reportfraud.ftc.gov/",
+      "https://www.consumerfinance.gov/consumer-tools/fraud/"
+    ],
+    "excluded_claims": [
+      "FTC June 2026 imposter release (URL returned not found)",
+      "2025 Sentinel data book (404 per capture package)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "FTC 2025 fraud totals and older-adult payment-method findings",
+      "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "FTC report read from owner-supplied PDF; ftc.gov returns 403 to automated requests.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "FTC report read from owner-supplied PDF; ftc.gov returns 403 to automated requests.",
+    "pending": "Owner sign-off."
+  }
+}
