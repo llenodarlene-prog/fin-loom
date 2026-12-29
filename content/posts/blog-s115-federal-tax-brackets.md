@@ -10,7 +10,7 @@ tracker_id: Blog:S115
 primary_keyword: 2027 tax brackets
 secondary_keywords: 2027 standard deduction; 2027 federal income tax brackets; tax brackets 2027 married filing jointly; 2027 head of household brackets
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /investing/short-term-vs-long-term-capital-gains/; /money-banking/take-home-pay-calculator/; /investing/capital-gains-tax-calculator/; /money-banking/estate-and-gift-tax-limits/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/take-home-pay-calculator/; /investing/capital-gains-tax-calculator/; /money-banking/estate-and-gift-tax-limits/; /money-banking/student-loan-interest-deduction/
 research_record: content/research/blog-s115.json
 image: /assets/images/posts/federal-tax-brackets/tax-table-clipboard-capitol-1600.jpg
 image_alt: A tax rate table on a clipboard beside a calculator, a pen and dollar bills, with the U.S. Capitol and flag behind
@@ -142,7 +142,7 @@ The rates did not change. The thresholds rose, the standard deduction rose and s
 
 ## Income That Uses Different Rules
 
-Not every dollar follows the ordinary brackets above. Long-term capital gains and qualified dividends use their own 0%, 15% and 20% rates, stacked on top of ordinary income. The guide to [short-term vs long-term capital gains](/investing/short-term-vs-long-term-capital-gains/) explains the holding-period line, and the Fin Loom [capital gains tax calculator](/investing/capital-gains-tax-calculator/) runs the stacking math. Self-employment tax, the net investment income tax and state income taxes are also separate from these tables.
+Not every dollar follows the ordinary brackets above. Long-term capital gains and qualified dividends use their own 0%, 15% and 20% rates, stacked on top of ordinary income. The Fin Loom [capital gains tax calculator](/investing/capital-gains-tax-calculator/) runs the stacking math. Some adjustments lower income before the brackets apply, including the [student loan interest deduction](/money-banking/student-loan-interest-deduction/) of up to $2,500. Self-employment tax, the net investment income tax and state income taxes are also separate from these tables.
 
 ## How Taxes Fit a Saving and Investing Plan
 

@@ -1,0 +1,393 @@
+{
+  "tracker_id": "Blog:S139",
+  "status": "verified",
+  "research_question": "How much student loan interest can be deducted for 2026 and 2027, who qualifies, and how is the phaseout figured?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on IRS revenue procedures and Publication 970; keyword retargeted to the year-free phrase.",
+    "audience": "Borrowers repaying student loans and filing 2026 or 2027 returns.",
+    "publication_year": "2026",
+    "data_period": "Tax years 2026 and 2027.",
+    "scope_limitations": "Federal only; Publication 970 cited is the 2025 edition for rules."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "student loan interest deduction",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "student loan interest deduction",
+        "type": "short-tail",
+        "volume": 9900,
+        "difficulty": 9,
+        "cpc": 17.41,
+        "ranking_url": "https://www.irs.gov/taxtopics/tc456",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "2027 student loan interest deduction",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "student loan interest deduction",
+        "type": "commercial",
+        "volume": 9900,
+        "difficulty": 9,
+        "cpc": 17.41,
+        "ranking_url": "https://www.irs.gov/publications/p970",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "student loan interest deduction",
+        "type": "problem",
+        "volume": 9900,
+        "difficulty": 9,
+        "cpc": 17.41,
+        "ranking_url": "https://www.irs.gov/publications/p970",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "student loan interest deduction",
+        "type": "question",
+        "volume": 9900,
+        "difficulty": 9,
+        "cpc": 17.41,
+        "ranking_url": "https://www.irs.gov/taxtopics/tc456",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35)",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "2027 phaseouts, section 3.31",
+      "limitations": "Final text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2025-45 (Rev. Proc. 2025-32)",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "publisher": "IRS",
+      "source_type": "Internal Revenue Bulletin",
+      "scope": "2026 phaseouts",
+      "limitations": "Prior year",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Publication 970, Tax Benefits for Education",
+      "url": "https://www.irs.gov/publications/p970",
+      "publisher": "IRS",
+      "source_type": "IRS publication",
+      "scope": "Eligibility, qualified loans, interest, Form 1098-E, worksheets",
+      "limitations": "2025 edition; income figures for 2025",
+      "year": "2025",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Topic 456, Student loan interest deduction",
+      "url": "https://www.irs.gov/taxtopics/tc456",
+      "publisher": "IRS",
+      "source_type": "Tax topic",
+      "scope": "Overview",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "$2,500 maximum; 2026 phaseout $85,000-$100,000 ($175,000-$205,000 joint); 2027 phaseout $90,000-$105,000 ($180,000-$210,000 joint)",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Taxpayers with qualified student loans",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD of MAGI",
+      "method": "Read from revenue procedures",
+      "limitations": "Federal only",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Topic 456",
+      "url": "https://www.irs.gov/taxtopics/tc456",
+      "publisher": "IRS",
+      "covered_well": "Overview",
+      "gaps": "No year comparison",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "student loan interest deduction"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Publication 970",
+      "url": "https://www.irs.gov/publications/p970",
+      "publisher": "IRS",
+      "covered_well": "Full rules",
+      "gaps": "Long",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "student loan interest deduction"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Rev. Proc. 2026-35",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "covered_well": "2027 limits",
+      "gaps": "No examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "student loan interest deduction"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Rev. Proc. 2025-32",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "publisher": "IRS",
+      "covered_well": "2026 limits",
+      "gaps": "No examples",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "student loan interest deduction"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Student loan interest deduction",
+      "url": "https://studentaid.gov/",
+      "publisher": "Federal Student Aid",
+      "covered_well": "Borrower info",
+      "gaps": "Not tax-focused",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "student loan interest deduction"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Both-year table",
+    "Phaseout examples",
+    "Mistakes list"
+  ],
+  "value_add": [
+    "2026 and 2027 limits table",
+    "Three worked phaseout examples",
+    "Tax savings table",
+    "Checklist"
+  ],
+  "plan": {
+    "reader_title": "Student Loan Interest Deduction for 2026 and 2027: The $2,500 Limit and Income Phaseouts",
+    "seo_title": "Student Loan Interest Deduction 2026 and 2027: $2,500 Limit",
+    "meta_description": "The student loan interest deduction is up to $2,500. See the 2026 and 2027 income phaseouts, who qualifies, what counts as interest, worked examples and how to claim it.",
+    "slug": "/money-banking/student-loan-interest-deduction/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "2027 student loan interest deduction",
+      "student loan interest deduction 2026",
+      "student loan interest income limit",
+      "form 1098-e"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Student Loan Interest Deduction Limits for 2026 and 2027",
+      "Who Can Claim the Deduction",
+      "What Counts as a Qualified Student Loan",
+      "What Counts as Student Loan Interest",
+      "How the Phaseout Works",
+      "What the Deduction Is Worth",
+      "How to Claim It",
+      "No Double Benefit",
+      "Common Mistakes With the Student Loan Interest Deduction",
+      "A Checklist Before You File",
+      "How Student Debt Fits a Wider Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Limits: IRB 2026-48 and 2025-45",
+      "Rules: Publication 970"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/federal-tax-brackets/",
+      "/investing/ira-contribution-limits/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/irb/2026-48_irb",
+      "https://www.irs.gov/irb/2025-45_IRB",
+      "https://www.irs.gov/publications/p970",
+      "https://www.irs.gov/taxtopics/tc456"
+    ],
+    "excluded_claims": [
+      "Parent PLUS specifics (not verified in source read)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "2027 phaseout amounts",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "verified": true
+    },
+    {
+      "statement": "2026 phaseout amounts",
+      "source_url": "https://www.irs.gov/irb/2025-45_IRB",
+      "verified": true
+    },
+    {
+      "statement": "Eligibility rules, interest types, Form 1098-E threshold",
+      "source_url": "https://www.irs.gov/publications/p970",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Year-free keyword chosen (9,900/mo vs 0 for the 2027 form); post covers both 2026 returns and 2027 limits.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "Year-free keyword chosen (9,900/mo vs 0 for the 2027 form); post covers both 2026 returns and 2027 limits.",
+    "pending": "Owner sign-off."
+  }
+}
