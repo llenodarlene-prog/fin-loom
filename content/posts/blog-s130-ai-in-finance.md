@@ -10,7 +10,7 @@ tracker_id: Blog:S130
 primary_keyword: ai in finance
 secondary_keywords: ai in banking; artificial intelligence in finance; bank chatbots; ai credit decisions
 cluster: Fintech
-approved_internal_links: /fintech/dao-governance/; /money-banking/rogue-ai-agent-banking-liability/; /investing/crypto-vs-stocks/
+approved_internal_links: /fintech/dao-governance/; /money-banking/rogue-ai-agent-banking-liability/; /fintech/fintech-funding/
 research_record: content/research/blog-s130.json
 image: /assets/images/posts/ai-in-finance/analysts-reviewing-screens-1600.jpg
 image_alt: Two analysts studying screens in a trading or operations room with blurred data displays behind them
@@ -129,7 +129,7 @@ AI in finance shows up in many everyday interactions. A few checks keep control 
 
 ## AI and Investment Decisions
 
-AI tools that summarize markets or suggest trades are widely available. They can process large amounts of data, but they do not remove market risk, and they can repeat errors in the data they were trained on. How an asset has behaved over time is still the starting point, which the comparison of [crypto vs stocks](/investing/crypto-vs-stocks/) covers for two very different asset types. Structured, community-run approaches to decisions are a separate topic, explored in the guide to [DAO governance](/fintech/dao-governance/).
+AI tools that summarize markets or suggest trades are widely available. They can process large amounts of data, but they do not remove market risk, and they can repeat errors in the data they were trained on. How an asset has behaved over time is still the starting point, which comparisons of crypto and stocks cover for two very different asset types. Investor money behind these tools is tracked in the guide to [fintech funding](/fintech/fintech-funding/). Structured, community-run approaches to decisions are a separate topic, explored in the guide to [DAO governance](/fintech/dao-governance/).
 
 ## Frequently Asked Questions
 

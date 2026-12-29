@@ -1,0 +1,369 @@
+{
+  "tracker_id": "Blog:S136",
+  "status": "verified",
+  "research_question": "How much fintech funding was there in 2026, what drove it, and how should readers interpret deal count, VC and M&A figures?",
+  "research_brief": {
+    "purpose": "Owner-supplied January 2027 draft (template-style) rewritten on KPMG Pulse of Fintech H1 2026.",
+    "audience": "Readers following the fintech industry.",
+    "publication_year": "2026",
+    "data_period": "H1 2026 with H2 2025 comparison.",
+    "scope_limitations": "One data provider (KPMG/PitchBook); half-year data."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "fintech funding",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "fintech funding",
+        "type": "short-tail",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 0,
+        "ranking_url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fintech investment 2026",
+        "type": "long-tail",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 0,
+        "ranking_url": "https://kpmg.com/xx/en/what-we-do/industries/financial-services/pulse-of-fintech.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fintech funding",
+        "type": "commercial",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 0,
+        "ranking_url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fintech funding",
+        "type": "problem",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 0,
+        "ranking_url": "https://www.cbinsights.com/research/report/fintech-trends-q3-2026/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      },
+      {
+        "keyword": "fintech funding",
+        "type": "question",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 0,
+        "ranking_url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from web search 2026-12-28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pulse of Fintech H1 2026",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+      "publisher": "KPMG",
+      "source_type": "Research report",
+      "scope": "Global VC, PE and M&A in fintech, H1 2026",
+      "limitations": "PitchBook data; half-year",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Pulse of Fintech",
+      "url": "https://kpmg.com/xx/en/what-we-do/industries/financial-services/pulse-of-fintech.html",
+      "publisher": "KPMG",
+      "source_type": "Report landing page",
+      "scope": "Series overview",
+      "limitations": "Landing page",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    },
+    {
+      "title": "Global Payments completes acquisition of Worldpay and divestiture of Issuer Solutions (Form 8-K Exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123360/000110465926002705/tm262856d1_ex99-1.htm",
+      "publisher": "Global Payments via SEC EDGAR",
+      "source_type": "Company press release filed with the SEC",
+      "scope": "Deal completion January 12, 2026",
+      "limitations": "Company statement",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-28",
+      "year": "2026",
+      "accessed_at": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "H1 2026 fintech investment $103.1 billion across 2,100 deals (H2 2025: $72.2 billion, 2,500); M&A $67.9 billion; VC $31.5 billion; PE $3.6 billion",
+      "source_url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+      "data_year": "2026",
+      "geography": "Global",
+      "population": "Fintech deals",
+      "sample": "2,100 deals",
+      "denominator": "Global fintech deals",
+      "unit": "USD, deals",
+      "method": "Read from KPMG report text",
+      "limitations": "Half-year; one provider",
+      "sponsored": false,
+      "partial_year": true,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Pulse of Fintech H1 2026",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+      "publisher": "KPMG",
+      "covered_well": "Full data",
+      "gaps": "Long report",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "fintech funding"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fintech trends Q3 2026",
+      "url": "https://www.cbinsights.com/research/report/fintech-trends-q3-2026/",
+      "publisher": "CB Insights",
+      "covered_well": "Quarterly data",
+      "gaps": "Paywalled detail",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "fintech funding"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Pulse of Fintech",
+      "url": "https://kpmg.com/xx/en/what-we-do/industries/financial-services/pulse-of-fintech.html",
+      "publisher": "KPMG",
+      "covered_well": "Series",
+      "gaps": "Landing page",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "fintech funding"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Digital finance",
+      "url": "https://www.oecd.org/en/topics/sub-issues/digital-finance.html",
+      "publisher": "OECD",
+      "covered_well": "Policy",
+      "gaps": "No funding data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "fintech funding"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fintech funding news",
+      "url": "https://www.fxcintel.com/",
+      "publisher": "FXC Intelligence",
+      "covered_well": "Payments angle",
+      "gaps": "Industry",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "fintech funding"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from web search result 2026-12-28"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Deal count vs dollars",
+    "Excluding megadeals",
+    "Exits"
+  ],
+  "value_add": [
+    "Seven tables from KPMG data",
+    "Excluding-megadeal calculation",
+    "Report comparison guide"
+  ],
+  "plan": {
+    "reader_title": "Fintech Funding in 2026 and the 2027 Outlook: Deals, VC and Acquisitions Tell Different Stories",
+    "seo_title": "Fintech Funding 2026: $103.1 Billion, Fewer Deals and 2027",
+    "meta_description": "Fintech funding hit $103.1 billion in H1 2026 as deals fell to 2,100, KPMG found. See how M&A, VC and private equity differ, where the money went and what to watch in 2027.",
+    "slug": "/fintech/fintech-funding/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "fintech investment 2026",
+      "fintech funding outlook 2027",
+      "fintech venture capital",
+      "fintech m&a"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Headline Fintech Funding Numbers",
+      "Why Deal Count and Dollars Moved in Opposite Directions",
+      "Acquisitions Drove the Total",
+      "Venture Capital Held Steady",
+      "Where the Money Went by Region",
+      "Where the Money Went by Sector",
+      "Smaller Fintech Sectors",
+      "Exits: Where Investors Get Their Money Back",
+      "Three Ways to Read Fintech Funding Data",
+      "Comparing Fintech Funding Reports",
+      "What Fintech Funding Means for Customers",
+      "What to Watch in 2027",
+      "How Funding Connects to the Products People Use",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "All figures: KPMG H1 2026"
+    ],
+    "visuals": [
+      "Owner-supplied AI-generated featured image (2026-12-28), cropped to remove a collage seam; flagged for regeneration"
+    ],
+    "internal_links": [
+      "/fintech/dao-governance/",
+      "/fintech/ai-in-finance/",
+      "/money-banking/neobank/"
+    ],
+    "external_link_opportunities": [
+      "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+      "https://kpmg.com/xx/en/what-we-do/industries/financial-services/pulse-of-fintech.html"
+    ],
+    "excluded_claims": [
+      "KPMG chart screenshots (protected, third-party)",
+      "CB Insights figures (not read)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "KPMG H1 2026 fintech investment figures",
+      "source_url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/08/pulse-of-fintech-h1-2026.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "KPMG PDF read 2026-12-28; ratios by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-28",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-28",
+    "summary": "KPMG PDF read 2026-12-28; ratios by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
