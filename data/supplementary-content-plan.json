@@ -2716,6 +2716,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S146",
+      "working_title": "Savings Account Interest Rates: National Averages vs High-Yield APYs",
+      "primary_keyword": "savings account interest rates",
+      "secondary_keywords": "average savings account interest rate; national savings rate; fdic national rate; high yield savings rates",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/savings-account-interest-rates/",
+      "seo_title": "Savings Account Interest Rates: FDIC Averages and History",
+      "meta_description": "Savings account interest rates from the FDIC: 0.43% national average in December 2026, rates by account type, six years of history and why averages differ.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-17",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2919,7 +2941,8 @@
         "/money-banking/student-loan-interest-deduction/",
         "/money-banking/fsa-limits/",
         "/money-banking/earned-income-credit/",
-        "/money-banking/secured-vs-unsecured-credit-card/"
+        "/money-banking/secured-vs-unsecured-credit-card/",
+        "/money-banking/savings-account-interest-rates/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3636,7 +3659,7 @@
       "approved_outbound_targets": [
         "/money-banking/high-yield-savings-vs-money-market-account/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/savings-interest-calculator/"
+        "/money-banking/savings-account-interest-rates/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4777,6 +4800,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S146",
+      "url_slug": "/money-banking/savings-account-interest-rates/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/apy-vs-interest-rate/",
+        "/money-banking/cd-interest-calculator/",
+        "/money-banking/high-yield-savings-account-vs-cd/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }

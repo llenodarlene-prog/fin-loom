@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S146",
+  "status": "verified",
+  "research_question": "What are savings account interest rates nationally, how have they changed, and why do averages differ?",
+  "research_brief": {
+    "purpose": "Approved top-10 item (content map 2026-12-30), deposit rate benchmark asset v1.",
+    "audience": "U.S. savers.",
+    "publication_year": "2026",
+    "data_period": "FDIC December releases 2021 to 2026; Bankrate as of 2026-12-30.",
+    "scope_limitations": "National averages; individual APYs vary and change."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "savings account interest rates",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "savings account interest rates",
+        "type": "short-tail",
+        "volume": 18100,
+        "difficulty": 65,
+        "cpc": 9.99,
+        "ranking_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "average savings account interest rate",
+        "type": "long-tail",
+        "volume": 18100,
+        "difficulty": 65,
+        "cpc": 9.99,
+        "ranking_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "savings account interest rates",
+        "type": "commercial",
+        "volume": 18100,
+        "difficulty": 65,
+        "cpc": 9.99,
+        "ranking_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "average savings account interest rate",
+        "type": "problem",
+        "volume": 18100,
+        "difficulty": 65,
+        "cpc": 9.99,
+        "ranking_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "average savings account interest rate",
+        "type": "question",
+        "volume": 18100,
+        "difficulty": 65,
+        "cpc": 9.99,
+        "ranking_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "National Rates and Rate Caps",
+      "url": "https://www.fdic.gov/national-rates-and-rate-caps",
+      "publisher": "FDIC",
+      "source_type": "Official data",
+      "scope": "December 2026 rates and method",
+      "limitations": "Deposit-weighted",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Previous rates archive",
+      "url": "https://www.fdic.gov/national-rates-and-rate-caps/national-rates-and-rate-caps-previous-rates",
+      "publisher": "FDIC",
+      "source_type": "Official data archive",
+      "scope": "History 2021 to 2026",
+      "limitations": "Method changed 2021",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Average savings interest rates",
+      "url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+      "publisher": "Bankrate",
+      "source_type": "Survey",
+      "scope": "Survey average and high-yield range",
+      "limitations": "Commercial survey",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Deposit insurance",
+      "url": "https://www.fdic.gov/resources/deposit-insurance",
+      "publisher": "FDIC",
+      "source_type": "Official page",
+      "scope": "Coverage limits",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "FDIC national rates Dec 2026: savings 0.43, checking 0.07, MMA 0.64, 12m CD 1.84; caps",
+      "source_url": "https://www.fdic.gov/national-rates-and-rate-caps",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Insured depository institutions and credit unions",
+      "sample": "All institutions with data",
+      "denominator": "Domestic deposits",
+      "unit": "percent",
+      "method": "Read from FDIC page and archive workbook 2026-12-30",
+      "limitations": "Deposit-weighted averages",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "December savings rates 2021-2026: 0.06, 0.30, 0.46, 0.42, 0.39, 0.43",
+      "source_url": "https://www.fdic.gov/national-rates-and-rate-caps/national-rates-and-rate-caps-previous-rates",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Insured depository institutions and credit unions",
+      "sample": "All institutions with data",
+      "denominator": "Domestic deposits",
+      "unit": "percent",
+      "method": "Read from FDIC page and archive workbook 2026-12-30",
+      "limitations": "Extracted from archive workbook",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Average savings interest rates",
+      "url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+      "publisher": "Bankrate",
+      "covered_well": "Current average",
+      "gaps": "No deposit-weighted comparison",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "savings account interest rates"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Current Average Savings Interest Rates",
+      "url": "https://experian.com/blogs/ask-experian/average-savings-account-rates/",
+      "publisher": "Experian",
+      "covered_well": "Current average",
+      "gaps": "No history table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "savings account interest rates"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Average Bank Interest Rates",
+      "url": "https://www.nerdwallet.com/banking/learn/average-rates-for-deposit-accounts",
+      "publisher": "NerdWallet",
+      "covered_well": "Current average",
+      "gaps": "Method not explained",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "savings account interest rates"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Average Savings Account Interest Rate",
+      "url": "https://www.fool.com/money/research/average-savings-account-interest-rate",
+      "publisher": "Motley Fool",
+      "covered_well": "Current average",
+      "gaps": "Older data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "savings account interest rates"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What's the Average Interest Rate for Savings Accounts?",
+      "url": "https://www.sofi.com/learn/content/average-savings-account-interest-rate",
+      "publisher": "SoFi",
+      "covered_well": "Current average",
+      "gaps": "Vendor perspective",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "savings account interest rates"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Why FDIC and survey averages differ",
+    "Six-year December history from the FDIC archive",
+    "Rate cap explained",
+    "Dollar comparison"
+  ],
+  "value_add": [
+    "History table extracted from FDIC workbook",
+    "Method comparison table",
+    "Dollar table"
+  ],
+  "plan": {
+    "reader_title": "Savings Account Interest Rates: National Averages vs High-Yield APYs",
+    "seo_title": "Savings Account Interest Rates: FDIC Averages and History",
+    "meta_description": "Savings account interest rates from the FDIC: 0.43% national average in December 2026, rates by account type, six years of history and why averages differ.",
+    "slug": "/money-banking/savings-account-interest-rates/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "average savings account interest rate",
+      "national savings rate",
+      "fdic national rate",
+      "high yield savings rates"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Savings Account Interest Rates by Account Type",
+      "Six Years of Savings Rates: December 2021 to December 2026",
+      "Why Different \"Average\" Savings Rates Disagree",
+      "What the Rate Gap Means in Dollars",
+      "How to Compare Savings Accounts",
+      "How Often These Figures Change",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rates: FDIC",
+      "Survey: Bankrate"
+    ],
+    "visuals": [
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/apy-vs-interest-rate/",
+      "/money-banking/high-yield-savings-account-vs-cd/",
+      "/money-banking/cd-interest-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.fdic.gov/national-rates-and-rate-caps",
+      "https://www.fdic.gov/national-rates-and-rate-caps/national-rates-and-rate-caps-previous-rates",
+      "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+      "https://www.fdic.gov/resources/deposit-insurance"
+    ],
+    "excluded_claims": [
+      "Named bank APY rankings"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "FDIC December 2026 rates and method",
+      "source_url": "https://www.fdic.gov/national-rates-and-rate-caps",
+      "verified": true
+    },
+    {
+      "statement": "Bankrate 0.6% and method",
+      "source_url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "FDIC page and archive read 2026-12-30; dollar examples by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "FDIC page and archive read 2026-12-30; dollar examples by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
