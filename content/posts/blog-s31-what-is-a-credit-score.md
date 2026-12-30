@@ -8,7 +8,7 @@ schema: BlogPosting
 draft: false
 tracker_id: Blog:S31
 primary_keyword: what is a credit score
-secondary_keywords: credit score meaning; credit score factors; FICO score; credit score range
+secondary_keywords: credit score meaning; credit score factors; FICO score; credit score range; credit scores; credit score ranges; range of credit score
 cluster: Money & Banking
 approved_internal_links: /money-banking/auto-loan-calculator/; /money-banking/credit-utilization-calculator/; /money-banking/rogue-ai-agent-banking-liability/; /money-banking/saving-vs-investing/; /money-banking/buy-now-pay-later/
 research_record: content/research/blog-s31.json

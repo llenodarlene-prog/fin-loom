@@ -1,7 +1,7 @@
 ---
 title: High Yield Savings Account vs CD: Rates, Access and Penalties in 2026
 seo_title: High Yield Savings Account vs CD: 2026 Rate Data
-description: High yield savings account vs CD compared with FDIC rates from October 2026, Treasury yields, labeled rate-drop and penalty examples, and access.
+description: High yield savings account vs CD compared with FDIC rates from December 2026, Treasury yields, labeled rate-drop and penalty examples, and access.
 slug: /money-banking/high-yield-savings-account-vs-cd/
 type: blog
 schema: BlogPosting
@@ -20,22 +20,26 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-21
-modified: 2026-12-28
+modified: 2026-12-30
 ---
 
 # High Yield Savings Account vs CD: Rates, Access and Penalties in 2026
 
 A certificate of deposit can look appealing when interest rates may fall. A high-yield savings account can look better when money needs to stay within reach. The high yield savings account vs CD choice is rarely won by whichever rate is higher today.
 
-The real trade-off is rate certainty against flexibility. A typical fixed-rate CD pays a stated rate for a set term, while a savings account usually pays a variable rate the bank can change. This page compares the two using FDIC national rates published October 19, 2026, Treasury yields from FRED, and labeled examples of what happens when rates fall or a CD is broken early.
+The real trade-off is rate certainty against flexibility. A typical fixed-rate CD pays a stated rate for a set term, while a savings account usually pays a variable rate the bank can change. This page compares the two using FDIC national rates published Decober 19, 2026, Treasury yields from FRED, and labeled examples of what happens when rates fall or a CD is broken early.
 
 ## Key Takeaways
 
-- **National averages are low:** the FDIC's national rate for savings was 0.38% and for a 12-month CD was 1.76%, published October 19, 2026, from late-September data.
-- **Treasuries paid more than average CDs:** the 1-year Treasury yield was 4.54% on September 30, 2026, per FRED, far above the national 12-month CD average.
-- **Longer is not always higher:** the national 24-month CD rate of 1.55% sat below the 12-month rate of 1.76%.
+- **National averages are low:** the FDIC's national rate for savings was 0.43% and for a 12-month CD was 1.84%, published December 21, 2026.
+- **Treasuries paid more than average CDs:** the 1-year Treasury yield was 4.75% on December 28, 2026, per FRED, far above the national 12-month CD average.
+- **Longer is not always higher:** the national 24-month CD rate of 1.64% sat below the 12-month rate of 1.84%.
 - **Both can be insured:** the FDIC lists savings accounts and CDs as insured deposit products, up to $250,000 per depositor, per bank, per ownership category.
 - **Penalties change the math:** in a labeled example, a three-month interest penalty on $10,000 at 4% costs about $100.
+
+## What Is a High-Yield Savings Account?
+
+A high-yield savings account is a savings account that pays well above the national average rate. It works like any other savings account: money can usually be added or withdrawn at any time, the rate is variable, and deposits at an FDIC-insured bank are insured up to the standard limits. The difference is the rate. With the FDIC's national savings rate at 0.43% in December 2026, accounts marketed as high-yield pay several times that, often at online banks with lower costs. Because the rate is variable, the bank can lower it at any time, which is the main trade-off against a CD's fixed rate.
 
 ## How Do the Two Accounts Differ?
 
@@ -64,24 +68,24 @@ At an FDIC-insured bank, a savings account and a CD at the same bank under the s
 
 ## What Do the Latest Rate Figures Show?
 
-The FDIC publishes national average deposit rates each month. The table uses figures published October 19, 2026, which reflect rates on the last business day of September. Averages are weighted by each bank's share of domestic deposits.
+The FDIC publishes national average deposit rates each month. The table uses figures published December 21, 2026. Averages are weighted by each bank's share of domestic deposits.
 
 | Product | FDIC national rate |
 |---|---:|
-| Savings | 0.38% |
-| Money market deposit account | 0.63% |
-| 3-month CD | 1.14% |
-| 6-month CD | 1.39% |
-| 12-month CD | 1.76% |
-| 24-month CD | 1.55% |
-| 36-month CD | 1.39% |
-| 60-month CD | 1.41% |
+| Savings | 0.43% |
+| Money market deposit account | 0.64% |
+| 3-month CD | 1.13% |
+| 6-month CD | 1.40% |
+| 12-month CD | 1.84% |
+| 24-month CD | 1.64% |
+| 36-month CD | 1.47% |
+| 60-month CD | 1.49% |
 
-Source: [FDIC National Rates and Rate Caps, October 2026](https://www.fdic.gov/resources/bankers/national-rates/). Savings uses the $2,500 tier; CD rates average the $10,000 and $100,000 tiers.
+Source: [FDIC National Rates and Rate Caps, December 2026](https://www.fdic.gov/national-rates-and-rate-caps). Savings uses the $2,500 tier; CD rates average the $10,000 and $100,000 tiers.
 
 ### Reading the Averages
 
-The national averages are pulled down by large banks that pay little on standing balances. High-yield savings accounts, by definition, pay well above the 0.38% average. So the useful comparison is between specific offers, not between the averages in this table.
+The national averages are pulled down by large banks that pay little on standing balances. High-yield savings accounts, by definition, pay well above the 0.43% average. So the useful comparison is between specific offers, not between the averages in this table.
 
 ### An Inverted CD Curve
 
@@ -89,9 +93,9 @@ The 12-month CD led the table, and rates fell for 24- and 36-month terms. That p
 
 ## How Do Treasury Yields Compare?
 
-Bank rates often lag market rates. FRED data show the [1-year Treasury constant maturity yield](https://fred.stlouisfed.org/series/DGS1) at 4.54% on September 30, 2026, the same date the FDIC's averages describe. It stood at 4.56% on November 10, 2026.
+Bank rates often lag market rates. FRED data show the [1-year Treasury constant maturity yield](https://fred.stlouisfed.org/series/DGS1) at 4.64% on November 30, 2026, and 4.75% on December 28, 2026.
 
-That is well above the 1.76% national 12-month CD average. Treasury bills and notes are backed by the U.S. government but are securities, not deposits, so they are not FDIC insured. They also have their own purchase and sale mechanics.
+That is well above the 1.84% national 12-month CD average. Treasury bills and notes are backed by the U.S. government but are securities, not deposits, so they are not FDIC insured. They also have their own purchase and sale mechanics.
 
 ### Why the Gap Exists
 
@@ -219,7 +223,7 @@ Neither is always better. Savings accounts give flexible access at a variable ra
 
 ### What Was the Average 12-Month CD Rate in 2026?
 
-The FDIC national rate for a 12-month CD was 1.76%, published October 19, 2026, using late-September data. Many individual banks paid considerably more.
+The FDIC national rate for a 12-month CD was 1.84%, published December 21, 2026. Many individual banks paid considerably more.
 
 ### Can a CD Lose Money?
 
@@ -240,7 +244,7 @@ A high yield savings account keeps money available at a variable rate, while a C
 ## Resources
 
 - [FDIC: Deposit Insurance at a Glance](https://www.fdic.gov/sites/default/files/2024-05/deposit-insurance-at-a-glance-english.pdf)
-- [FDIC: National Rates and Rate Caps](https://www.fdic.gov/resources/bankers/national-rates/)
+- [FDIC: National Rates and Rate Caps](https://www.fdic.gov/national-rates-and-rate-caps)
 - [FRED: 1-Year Treasury Constant Maturity Rate (DGS1)](https://fred.stlouisfed.org/series/DGS1)
 
 *Rates and yields refer to the dates named and change often. Examples are hypothetical. This article is educational and is not financial advice.*
