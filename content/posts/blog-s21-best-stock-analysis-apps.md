@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-10-16
-modified: 2026-12-28
+modified: 2026-12-30
 ---
 
 # Choosing an App for Stock Analysis: Research Tools for Different Workflows
@@ -61,6 +61,8 @@ Short financial histories hide how a company behaved in a downturn. An app that 
 ### Whether It Works on a Phone
 
 Many investors check markets on a phone but research on a larger screen. An app for stock analysis is most useful when its mobile version keeps the same data and watchlists as the desktop version, so research continues across devices without rebuilding anything.
+
+![Stock Analysis mobile app home screen on a phone with index tiles, a stock search box and shortcuts for watchlist, stock screener, market movers and IPO calendar](/assets/images/screenshots/stockanalysis-mobile-app-sample.jpg "Stock Analysis mobile app home screen, supplied by the site owner on December 30, 2026. Sample screen; the market figures shown are illustrative and not quoted.")
 
 ## Stock Analysis Is the Low-Cost Fundamental Data Option
 
@@ -121,6 +123,8 @@ Paid plans are priced by the year. On the [Yahoo Finance plans page](https://fin
 ### Why Many Investors Start Here
 
 The free version puts quotes, news, statements, and watchlists in one familiar place. For an investor still learning which metrics to follow, that breadth is useful before committing to a specialist app for stock analysis with a narrower focus. The free version is often enough for months of everyday monitoring.
+
+![Yahoo Finance portfolio dashboard combining Fidelity and Charles Schwab accounts, with a holdings list and a Yahoo Scout assistant message, shown with sample data](/assets/images/screenshots/yahoo-finance-portfolio-sample.jpg "Yahoo Finance portfolio view with the Yahoo Scout assistant, supplied by the site owner on December 30, 2026. Sample data; balances and returns shown are illustrative and not quoted.")
 
 ### Where It Falls Short
 
