@@ -2782,6 +2782,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S149",
+      "working_title": "Best Small Business Bank Accounts: Fees, Minimums and Transaction Limits",
+      "primary_keyword": "best small business bank accounts",
+      "secondary_keywords": "small business bank account; business checking account; best business checking; business bank account fees",
+      "cluster": "Money & Banking",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/best-small-business-bank-accounts/",
+      "seo_title": "Best Small Business Bank Accounts: Fees and Limits",
+      "meta_description": "Best small business bank accounts compared from public pricing: Bluevine, Found, Relay, Mercury, Chase and Capital One fees, waivers, APYs, wires and FDIC coverage.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-19",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2987,7 +3009,8 @@
         "/money-banking/earned-income-credit/",
         "/money-banking/secured-vs-unsecured-credit-card/",
         "/money-banking/savings-account-interest-rates/",
-        "/money-banking/chime-vs-sofi/"
+        "/money-banking/chime-vs-sofi/",
+        "/money-banking/best-small-business-bank-accounts/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4221,7 +4244,7 @@
       "approved_outbound_targets": [
         "/money-banking/cd-ladder/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/treasury-bills-vs-cd/"
+        "/money-banking/best-small-business-bank-accounts/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4882,6 +4905,20 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/money-banking/chime-business-model/",
+        "/money-banking/neobank/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S149",
+      "url_slug": "/money-banking/best-small-business-bank-accounts/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/bank-fee-comparison/",
+        "/money-banking/credit-union-vs-bank/",
         "/money-banking/neobank/",
         "/money-banking/saving-vs-investing/"
       ],

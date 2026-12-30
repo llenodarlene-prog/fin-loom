@@ -4948,5 +4948,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.sofi.com/banking/savings-account/, captured 2026-12-30 by Fin Loom for editorial comparison",
     "alt_guidance": "SoFi online savings account page advertising up to 4.60% APY with a direct deposit boost and no account fees"
+  },
+  {
+    "path": "/assets/images/screenshots/bluevine-business-checking.jpg",
+    "title": "Bluevine business checking page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.bluevine.com/business-checking, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Bluevine business checking page advertising up to 3.3% APY, FDIC protection up to $3 million and no monthly fees"
+  },
+  {
+    "path": "/assets/images/screenshots/found-pricing.jpg",
+    "title": "Found pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://found.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Found pricing page comparing Found, Found Plus and Found Pro plans with monthly prices and APYs"
+  },
+  {
+    "path": "/assets/images/screenshots/relay-pricing.jpg",
+    "title": "Relay pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://relayfi.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Relay pricing page showing Starter, Grow and Scale plans at $0, $30 and $90 per month"
+  },
+  {
+    "path": "/assets/images/screenshots/mercury-pricing.jpg",
+    "title": "Mercury pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://mercury.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Mercury pricing page comparing Mercury, Mercury Plus and Mercury Pro plans with the fintech and partner bank disclosure"
+  },
+  {
+    "path": "/assets/images/screenshots/capital-one-business-checking.jpg",
+    "title": "Capital One business checking page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.capitalone.com/small-business-bank/checking-accounts/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Capital One small business checking page with an option to open an account and compare checking accounts"
   }
 ]

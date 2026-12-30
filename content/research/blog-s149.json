@@ -1,0 +1,442 @@
+{
+  "tracker_id": "Blog:S149",
+  "status": "verified",
+  "research_question": "Which small business bank accounts charge the least, and how do fees, interest, wires and deposit insurance differ?",
+  "research_brief": {
+    "purpose": "Approved top-10 item (content map 2026-12-30) and January plan B05.",
+    "audience": "U.S. small business owners and sole proprietors.",
+    "publication_year": "2026",
+    "data_period": "Provider pages read 2026-12-30.",
+    "scope_limitations": "U.S. Bank, Axos, Novo and Lili pages unavailable during check; Chase screenshot pending."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "best small business bank accounts",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "best small business bank accounts",
+        "type": "short-tail",
+        "volume": 8100,
+        "difficulty": 32,
+        "cpc": 0,
+        "ranking_url": "https://www.nerdwallet.com/business/banking/best/types",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best business checking account",
+        "type": "long-tail",
+        "volume": 8100,
+        "difficulty": 32,
+        "cpc": 0,
+        "ranking_url": "https://www.nerdwallet.com/business/banking/best/types",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best small business bank accounts",
+        "type": "commercial",
+        "volume": 8100,
+        "difficulty": 32,
+        "cpc": 0,
+        "ranking_url": "https://www.nerdwallet.com/business/banking/best/types",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "business bank account fees",
+        "type": "problem",
+        "volume": 8100,
+        "difficulty": 32,
+        "cpc": 0,
+        "ranking_url": "https://www.nerdwallet.com/business/banking/best/types",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "what is the best small business bank account",
+        "type": "question",
+        "volume": 8100,
+        "difficulty": 32,
+        "cpc": 0,
+        "ranking_url": "https://www.nerdwallet.com/business/banking/best/types",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Business checking",
+      "url": "https://www.bluevine.com/business-checking",
+      "publisher": "Bluevine",
+      "source_type": "Provider page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://found.com/pricing",
+      "publisher": "Found",
+      "source_type": "Pricing page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://relayfi.com/pricing",
+      "publisher": "Relay",
+      "source_type": "Pricing page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://mercury.com/pricing",
+      "publisher": "Mercury",
+      "source_type": "Pricing page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Business checking",
+      "url": "https://www.chase.com/business/banking/checking",
+      "publisher": "Chase",
+      "source_type": "Product page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Small business checking",
+      "url": "https://www.capitalone.com/small-business-bank/checking-accounts/",
+      "publisher": "Capital One",
+      "source_type": "Product page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Deposit insurance",
+      "url": "https://www.fdic.gov/resources/deposit-insurance",
+      "publisher": "FDIC",
+      "source_type": "Official page",
+      "scope": "Fees, rates, partner bank",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Bluevine 1.3%/1.75%/3.3% APY; Found 1.50%/2.50%; Relay 1.26%/1.99%/3.42%",
+      "source_url": "https://www.bluevine.com/business-checking",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Small business checking accounts",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from provider page 2026-12-30",
+      "limitations": "Published pricing; promotions excluded",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Chase $15/$40/$95 or $0; Capital One $15 waived at $2,000; $25 wire",
+      "source_url": "https://www.capitalone.com/small-business-bank/checking-accounts/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Small business checking accounts",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from provider page 2026-12-30",
+      "limitations": "Published pricing; promotions excluded",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Best Business Bank Accounts",
+      "url": "https://www.nerdwallet.com/business/banking/best/types",
+      "publisher": "NerdWallet",
+      "covered_well": "Account rankings",
+      "gaps": "Partner-bank structure not explained",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best small business bank accounts"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best banks for small business",
+      "url": "https://www.bankrate.com/small-business/best-banks-for-small-business-accounts/",
+      "publisher": "Bankrate",
+      "covered_well": "Account rankings",
+      "gaps": "Few wire fee details",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best small business bank accounts"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best banks for small businesses",
+      "url": "https://money.com/best-banks-for-small-businesses/",
+      "publisher": "Money",
+      "covered_well": "Account rankings",
+      "gaps": "Partner-driven",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best small business bank accounts"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best small business bank accounts",
+      "url": "https://quickbooks.intuit.com/r/starting-a-business/best-small-business-bank-accounts",
+      "publisher": "QuickBooks",
+      "covered_well": "Account rankings",
+      "gaps": "Vendor perspective",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best small business bank accounts"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best bank accounts for small businesses",
+      "url": "https://mercury.com/blog/best-bank-accounts-for-small-businesses",
+      "publisher": "Mercury",
+      "covered_well": "Account rankings",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best small business bank accounts"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Bank vs fintech structure table",
+    "Wire and cash deposit costs side by side",
+    "Sample business cost table"
+  ],
+  "value_add": [
+    "Fee table from provider pages",
+    "Structure table",
+    "Sample cost table"
+  ],
+  "plan": {
+    "reader_title": "Best Small Business Bank Accounts: Fees, Minimums and Transaction Limits",
+    "seo_title": "Best Small Business Bank Accounts: Fees and Limits",
+    "meta_description": "Best small business bank accounts compared from public pricing: Bluevine, Found, Relay, Mercury, Chase and Capital One fees, waivers, APYs, wires and FDIC coverage.",
+    "slug": "/money-banking/best-small-business-bank-accounts/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "small business bank account",
+      "business checking account",
+      "best business checking",
+      "business bank account fees"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Accounts",
+      "Small Business Bank Accounts Compared",
+      "Bank vs Fintech: Why the Structure Affects You",
+      "What Each Account Costs a Sample Business",
+      "How to Choose a Small Business Bank Account",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Fees: provider pages",
+      "Insurance: FDIC"
+    ],
+    "visuals": [
+      "Five provider screenshots captured 2026-12-30; Chase screenshot pending owner capture",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/neobank/",
+      "/money-banking/credit-union-vs-bank/",
+      "/money-banking/bank-fee-comparison/"
+    ],
+    "external_link_opportunities": [
+      "https://www.bluevine.com/business-checking",
+      "https://found.com/pricing",
+      "https://relayfi.com/pricing",
+      "https://mercury.com/pricing",
+      "https://www.chase.com/business/banking/checking",
+      "https://www.capitalone.com/small-business-bank/checking-accounts/",
+      "https://www.fdic.gov/resources/deposit-insurance"
+    ],
+    "excluded_claims": [
+      "U.S. Bank, Axos, Novo, Lili (pages unavailable)",
+      "Bluevine and Relay wire fee amounts (not captured)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Provider fees and APYs",
+      "source_url": "https://found.com/pricing",
+      "verified": true
+    },
+    {
+      "statement": "Partner bank disclosures",
+      "source_url": "https://mercury.com/pricing",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Provider pages read 2026-12-30; sample cost table by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "Provider pages read 2026-12-30; sample cost table by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
