@@ -94,7 +94,7 @@
       "verified": true
     },
     {
-      "url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "url": "https://www.fdic.gov/national-rates-and-rate-caps",
       "title": "National Rates and Rate Caps, October 2026",
       "publisher": "FDIC",
       "source_type": "Federal agency data",
@@ -122,8 +122,8 @@
   ],
   "statistics": [
     {
-      "claim": "FDIC national: savings 0.38, MMDA 0.63, 3m 1.14, 6m 1.39, 12m 1.76, 24m 1.55, 36m 1.39, 60m 1.41",
-      "source_url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "claim": "FDIC national (published Dec 21, 2026): savings 0.43, MMDA 0.64, 3m 1.13, 6m 1.40, 12m 1.84, 24m 1.64, 36m 1.47, 60m 1.49",
+      "source_url": "https://www.fdic.gov/national-rates-and-rate-caps",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -138,7 +138,7 @@
       "verified": true
     },
     {
-      "claim": "1-year Treasury 4.54% Sept 30, 2026; 4.56% Nov 10, 2026",
+      "claim": "1-year Treasury 4.64% Nov 30, 2026; 4.75% Dec 28, 2026",
       "source_url": "https://fred.stlouisfed.org/series/DGS1",
       "data_year": "2026",
       "geography": "United States",
@@ -238,7 +238,7 @@
     },
     {
       "title": "FDIC National Rates",
-      "url": "https://www.fdic.gov/resources/bankers/national-rates/",
+      "url": "https://www.fdic.gov/national-rates-and-rate-caps",
       "publisher": "Google SERP result",
       "format": "Ranking or explainer page",
       "updated_at": "not stated",
@@ -305,7 +305,7 @@
   "plan": {
     "reader_title": "High Yield Savings Account vs CD: Rates, Access and Penalties in 2026",
     "seo_title": "High Yield Savings Account vs CD: 2026 Rate Data",
-    "meta_description": "High yield savings account vs CD compared with FDIC rates from October 2026, Treasury yields, labeled rate-drop and penalty examples, and access.",
+    "meta_description": "High yield savings account vs CD compared with FDIC rates from December 2026, Treasury yields, labeled rate-drop and penalty examples, and access.",
     "slug": "/money-banking/high-yield-savings-account-vs-cd/",
     "search_intent": "Commercial",
     "secondary_keywords": [
@@ -347,7 +347,7 @@
     ],
     "external_link_opportunities": [
       "https://www.fdic.gov/sites/default/files/2024-05/deposit-insurance-at-a-glance-english.pdf",
-      "https://www.fdic.gov/resources/bankers/national-rates/",
+      "https://www.fdic.gov/national-rates-and-rate-caps",
       "https://fred.stlouisfed.org/series/DGS1"
     ],
     "excluded_claims": [
