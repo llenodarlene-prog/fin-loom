@@ -52,3 +52,27 @@ January 1 to 14 is full (28 posts, two per day). January 15 to 31 is open.
 ## Limits
 
 Ubersuggest SERP collections for several keywords were empty or global-only; full five-competitor maps are completed in each post's research record before drafting. Volumes are not AI prompt volume.
+
+## Schedule (owner chose "Jan 15 to 31 mixed", 2026-12-30)
+
+| Date | Posts |
+|---|---|
+| Jan 15 | secured vs unsecured credit card; margin call |
+| Jan 16 | roth conversion |
+| Jan 17 | savings account interest rates; best options trading platforms |
+| Jan 18 | chime vs sofi |
+| Jan 19 | best small business bank accounts; paypal vs stripe |
+| Jan 20 | coinbase vs kraken |
+| Jan 21 | best crypto wallets; stripe alternatives |
+| Jan 22 | best international money transfer apps |
+| Jan 23 | klarna alternatives |
+| Jan 24 | active vs passive etf |
+| Jan 25 | tradingview alternatives |
+| Jan 26 | best crypto tax software |
+| Jan 27 | plaid alternatives |
+| Jan 28 | options trading statistics |
+| Jan 29 | kyc software |
+| Jan 30 | best fraud detection software |
+| Jan 31 | best expense tracking software |
+
+Each post needs an owner-supplied featured image before it goes live; drafts use a placeholder from a related post until then.

@@ -4858,5 +4858,25 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
     "alt_guidance": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby"
+  },
+  {
+    "path": "/assets/images/screenshots/capital-one-platinum-secured.jpg",
+    "title": "Capital One Platinum Secured card page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s143-secured-vs-unsecured-credit-card.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public product page https://www.capitalone.com/credit-cards/platinum-secured/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Capital One Platinum Secured card page showing a $0 annual fee and a $49, $99 or $200 minimum refundable deposit"
+  },
+  {
+    "path": "/assets/images/screenshots/discover-it-secured.jpg",
+    "title": "Discover it Secured Cash Back card page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s143-secured-vs-unsecured-credit-card.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public product page https://www.discover.com/credit-cards/secured/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Discover it Secured Cash Back card page showing no credit score required to apply, a refundable deposit as low as $49 and no annual fee"
   }
 ]

@@ -2650,6 +2650,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S143",
+      "working_title": "Secured vs Unsecured Credit Card: Deposits, Costs and How to Switch",
+      "primary_keyword": "secured vs unsecured credit card",
+      "secondary_keywords": "secured credit card; unsecured credit card; secured card deposit; secured card graduation",
+      "cluster": "Money & Banking",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/secured-vs-unsecured-credit-card/",
+      "seo_title": "Secured vs Unsecured Credit Card: Deposits, Fees and APRs",
+      "meta_description": "Secured vs unsecured credit card compared: $49 to $200 minimum deposits, the 25% first-year fee cap, 2026 APR data and how to get your deposit back.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-15",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2851,7 +2873,8 @@
         "/money-banking/buy-now-pay-later/",
         "/money-banking/student-loan-interest-deduction/",
         "/money-banking/fsa-limits/",
-        "/money-banking/earned-income-credit/"
+        "/money-banking/earned-income-credit/",
+        "/money-banking/secured-vs-unsecured-credit-card/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -3795,7 +3818,8 @@
       "approved_outbound_targets": [
         "/money-banking/average-credit-card-debt-statistics/",
         "/money-banking/credit-card-payoff-calculator/",
-        "/money-banking/saving-vs-investing/"
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/secured-vs-unsecured-credit-card/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4662,6 +4686,19 @@
       "approved_outbound_targets": [
         "/investing/savers-match/",
         "/money-banking/federal-tax-brackets/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S143",
+      "url_slug": "/money-banking/secured-vs-unsecured-credit-card/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/average-credit-card-debt-statistics/",
+        "/money-banking/credit-utilization-calculator/",
         "/money-banking/saving-vs-investing/"
       ],
       "silo_role": "Supporting",

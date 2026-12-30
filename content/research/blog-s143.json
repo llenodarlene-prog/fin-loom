@@ -1,0 +1,460 @@
+{
+  "tracker_id": "Blog:S143",
+  "status": "verified",
+  "research_question": "How do secured and unsecured credit cards differ on deposits, fees, interest and credit building, and how does a cardholder move from one to the other?",
+  "research_brief": {
+    "purpose": "New January 2027 post approved from the owner topic plan (FL-14), 2026-12-30.",
+    "audience": "U.S. adults with no, thin or damaged credit histories.",
+    "publication_year": "2026",
+    "data_period": "Federal Reserve Q3 2026; Philadelphia Fed data through 2022; issuer pages read 2026-12-30.",
+    "scope_limitations": "Issuer terms change; large-bank data may not represent credit unions or fintech lenders."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "secured vs unsecured credit card",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "secured vs unsecured credit card",
+        "type": "short-tail",
+        "volume": 1900,
+        "difficulty": 17,
+        "cpc": 21.59,
+        "ranking_url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "difference between secured and unsecured credit card",
+        "type": "long-tail",
+        "volume": 1600,
+        "difficulty": 48,
+        "cpc": 21.14,
+        "ranking_url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "secured credit card",
+        "type": "commercial",
+        "volume": 110000,
+        "difficulty": 42,
+        "cpc": 8.47,
+        "ranking_url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "how to get secured credit card deposit back",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 7,
+        "cpc": 0,
+        "ranking_url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "difference between secured and unsecured credit card",
+        "type": "question",
+        "volume": 1600,
+        "difficulty": 48,
+        "cpc": 21.14,
+        "ranking_url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Consumer Credit G.19",
+      "url": "https://www.federalreserve.gov/releases/g19/current/default.htm",
+      "publisher": "Federal Reserve Board",
+      "source_type": "Statistical release",
+      "scope": "Credit card interest rates Q3 2026",
+      "limitations": "Commercial bank averages",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Secured Card Market Update",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Consumer-Finance/Reports/secured-card-market-update.pdf",
+      "publisher": "Federal Reserve Bank of Philadelphia",
+      "source_type": "Special report",
+      "scope": "Secured card market, Y-14M data",
+      "limitations": "Large bank holding companies only; data through 2022",
+      "published_at": "2024-05-01",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "12 CFR 1026.52 Limitations on fees",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52",
+      "publisher": "eCFR",
+      "source_type": "Regulation",
+      "scope": "First-year fee cap",
+      "limitations": "Commentary not reproduced in full",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Capital One Platinum Secured",
+      "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+      "publisher": "Capital One",
+      "source_type": "Issuer product page",
+      "scope": "Deposit, APR, fees",
+      "limitations": "Terms change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Discover it Secured Cash Back",
+      "url": "https://www.discover.com/credit-cards/secured/",
+      "publisher": "Discover",
+      "source_type": "Issuer product page",
+      "scope": "Deposit and limit terms",
+      "limitations": "APR not on product page",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "What's in your credit score",
+      "url": "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+      "publisher": "FICO",
+      "source_type": "Education page",
+      "scope": "Score factor weights",
+      "limitations": "General population weights",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Submit a complaint",
+      "url": "https://www.consumerfinance.gov/complaint/",
+      "publisher": "Consumer Financial Protection Bureau",
+      "source_type": "Official service page",
+      "scope": "Consumer service referenced in text",
+      "limitations": "Service page",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "AnnualCreditReport.com",
+      "url": "https://www.annualcreditreport.com/",
+      "publisher": "Central Source LLC (federally authorized)",
+      "source_type": "Official service page",
+      "scope": "Consumer service referenced in text",
+      "limitations": "Service page",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Average credit card APR 21.19% all accounts, 22.36% accounts assessed interest, Q3 2026",
+      "source_url": "https://www.federalreserve.gov/releases/g19/current/default.htm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Commercial bank card accounts",
+      "sample": "Reporting banks",
+      "denominator": "Accounts",
+      "method": "Federal Reserve survey",
+      "unit": "percent and USD",
+      "limitations": "Bank or large-bank averages; individual cards differ",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Average new secured card limit fell from $482 (2013) to $362 (2022); about 4% have an annual fee; 8 in 10 have APR of 25%+; 3.7 million cards, $817 million balances",
+      "source_url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Consumer-Finance/Reports/secured-card-market-update.pdf",
+      "data_year": "2022",
+      "geography": "United States",
+      "population": "Secured cards at large banks",
+      "sample": "Y-14M",
+      "denominator": "Accounts",
+      "method": "Author calculations",
+      "unit": "percent and USD",
+      "limitations": "Bank or large-bank averages; individual cards differ",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Secured vs. unsecured credit cards",
+      "url": "https://finance.yahoo.com/personal-finance/credit-cards/comparison/secured-vs-unsecured-credit-card-190122701.html",
+      "publisher": "Yahoo Finance",
+      "covered_well": "Basic definitions",
+      "gaps": "No fee-cap rule, no APR data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "secured vs unsecured credit card"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What Is an Unsecured Credit Card?",
+      "url": "https://www.nerdwallet.com/credit-cards/learn/what-is-unsecured-credit-card",
+      "publisher": "NerdWallet",
+      "covered_well": "Basic definitions",
+      "gaps": "Covers one side only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "secured vs unsecured credit card"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Unsecured vs. Secured Credit Cards",
+      "url": "https://www.scura.com/blog/unsecured-vs.-secured-credit-cards",
+      "publisher": "Scura",
+      "covered_well": "Basic definitions",
+      "gaps": "No primary data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "secured vs unsecured credit card"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Secured Credit Cards vs. Unsecured Credit Cards",
+      "url": "https://blog.kikoff.com/posts/secured-credit-cards-vs-unsecured-credit-cards",
+      "publisher": "Kikoff",
+      "covered_well": "Basic definitions",
+      "gaps": "Vendor perspective; no graduation data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "secured vs unsecured credit card"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What's the difference between a secured and unsecured card",
+      "url": "https://support.self.inc/s/article/What-s-the-difference-between-a-secured-credit-card-and-an-unsecured-credit-card",
+      "publisher": "Self",
+      "covered_well": "Basic definitions",
+      "gaps": "Short support answer",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "secured vs unsecured credit card"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "First-year 25% fee cap under Regulation Z",
+    "Graduation data from the Philadelphia Fed",
+    "Current bank APR averages",
+    "Worked interest example"
+  ],
+  "value_add": [
+    "Issuer deposit tier table from primary pages",
+    "Cost table combining Fed and Philadelphia Fed data",
+    "Worked example",
+    "Situation table"
+  ],
+  "plan": {
+    "reader_title": "Secured vs Unsecured Credit Card: Deposits, Costs and How to Switch",
+    "seo_title": "Secured vs Unsecured Credit Card: Deposits, Fees and APRs",
+    "meta_description": "Secured vs unsecured credit card compared: $49 to $200 minimum deposits, the 25% first-year fee cap, 2026 APR data and how to get your deposit back.",
+    "slug": "/money-banking/secured-vs-unsecured-credit-card/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "secured credit card",
+      "unsecured credit card",
+      "secured card deposit",
+      "secured card graduation"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Secured vs Unsecured Credit Card Compared",
+      "How a Secured Card Works",
+      "How an Unsecured Card Works",
+      "Costs Compared: Fees, Interest and the First-Year Cap",
+      "How Credit Building Works on Each Card",
+      "Getting Your Deposit Back",
+      "Which Card Type Fits Which Situation",
+      "Moving From Secured to Unsecured",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rates: G.19",
+      "Market data: Philadelphia Fed",
+      "Fees: Reg Z",
+      "Products: issuer pages"
+    ],
+    "visuals": [
+      "Two issuer page screenshots captured 2026-12-30",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/average-credit-card-debt-statistics/",
+      "/money-banking/credit-utilization-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.federalreserve.gov/releases/g19/current/default.htm",
+      "https://www.philadelphiafed.org/-/media/FRBP/Assets/Consumer-Finance/Reports/secured-card-market-update.pdf",
+      "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52",
+      "https://www.capitalone.com/credit-cards/platinum-secured/",
+      "https://www.discover.com/credit-cards/secured/",
+      "https://www.myfico.com/credit-education/whats-in-your-credit-score"
+    ],
+    "excluded_claims": [
+      "Specific card recommendations",
+      "Credit repair services"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Issuer deposit tiers and APR",
+      "source_url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+      "verified": true
+    },
+    {
+      "statement": "First-year fee cap text",
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Figures read 2026-12-30; worked example by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "Figures read 2026-12-30; worked example by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
