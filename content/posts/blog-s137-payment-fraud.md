@@ -12,8 +12,8 @@ secondary_keywords: authorized push payment scams; app scams; instant payment fr
 cluster: Payments
 approved_internal_links: /payments/paypal-statistics/; /payments/can-a-wire-transfer-be-reversed/; /payments/fednow-vs-rtp/
 research_record: content/research/blog-s137.json
-image: /assets/images/posts/payment-fraud/support-agent-headset-office-1600.jpg
-image_alt: A customer support agent wearing a headset and listening carefully at a desk in an office
+image: /assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg
+image_alt: A worried woman reading a warning alert on her phone beside a laptop showing a security shield
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

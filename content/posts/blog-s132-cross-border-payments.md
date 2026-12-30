@@ -12,8 +12,8 @@ secondary_keywords: cross border payments; g20 cross-border payments targets; re
 cluster: Payments
 approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/what-is-a-wire-transfer/
 research_record: content/research/blog-s132.json
-image: /assets/images/posts/cross-border-payments/money-transfer-counter-world-map-1600.jpg
-image_alt: A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map
+image: /assets/images/posts/cross-border-payments/small-business-world-map-transfers-1600.jpg
+image_alt: A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

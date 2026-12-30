@@ -53,10 +53,9 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 - 2026-12-30: Owner approved the remaining 12 MCP calculators; the MCP server now runs all 88 website calculators (server version 1.1.0).
 - 2026-12-30: FAQ accordion rolled out to every post with an FAQ section: batch 2 Markets & Stocks, batch 3 Investing, batch 4 Money & Banking, batch 5 Payments, Crypto and Fintech. New posts with an FAQ should be added to data/faq-accordion.json.
 - 2026-12-30: Owner supplied Yahoo Finance and Stock Analysis app showcase images; used in the stock analysis apps guide as illustrations captioned as sample data.
+- 2026-12-30: Owner supplied 13 replacement featured images; all January 2027 posts now have their own images (the cropped and borrowed ones were removed).
 - 2026-12-29: Third-party captures marked "not a publication licence" (ETFGI, OECD, Stripe, iShares, KPMG, Chime) are used only to check figures. ICE data via FRED is never republished without ICE's written permission.
 
 ## Open items waiting on the owner
 
-- Regenerated January featured images for sets 18, 19, 22, 23, 24, 27, 28, 29, 30 and 31 (each currently cropped below a collage seam).
-- New featured images for the three January slot-fill posts (2027 FSA limits, 2027 SIMPLE IRA contribution limits, earned income credit 2027), which reuse images 04, 02 and 01 for now.
 - In Search Console, request indexing for the bare URLs of /money-banking/inflation-rate-by-year/ and /markets-stocks/stock-market-return-by-year/ (still reported under www).

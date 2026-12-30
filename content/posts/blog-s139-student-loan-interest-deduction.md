@@ -12,8 +12,8 @@ secondary_keywords: 2027 student loan interest deduction; student loan interest 
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/federal-tax-brackets/; /investing/ira-contribution-limits/
 research_record: content/research/blog-s139.json
-image: /assets/images/posts/student-loan-interest-deduction/woman-reviewing-tax-form-kitchen-1600.jpg
-image_alt: A young woman at a kitchen table reading a printed tax form beside a laptop and a coffee mug
+image: /assets/images/posts/student-loan-interest-deduction/student-loan-paperwork-calculator-1600.jpg
+image_alt: A graduate at a desk reviewing paperwork with a calculator, beside a graduation cap and diploma
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

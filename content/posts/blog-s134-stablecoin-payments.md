@@ -12,8 +12,8 @@ secondary_keywords: accept stablecoin payments; stripe stablecoin payments; usdc
 cluster: Crypto
 approved_internal_links: /crypto/crypto-custody/; /crypto/stablecoin-statistics/; /crypto/usdc-vs-usdt/
 research_record: content/research/blog-s134.json
-image: /assets/images/posts/stablecoin-payments/shop-counter-card-payment-1600.jpg
-image_alt: A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal
+image: /assets/images/posts/stablecoin-payments/phone-payment-cafe-terminal-1600.jpg
+image_alt: A customer paying with a phone at a café counter terminal while a barista looks on
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

@@ -12,8 +12,8 @@ secondary_keywords: bitcoin etf flows; ishares bitcoin trust; ibit holdings; ibi
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/etf-statistics/; /investing/bitcoin-allocation/
 research_record: content/research/blog-s135.json
-image: /assets/images/posts/ibit/investor-watching-market-screens-1600.jpg
-image_alt: A man resting his chin on his hand while watching market data screens in a trading room
+image: /assets/images/posts/ibit/bitcoin-coin-desk-bull-1600.jpg
+image_alt: A gold bitcoin coin on a marble stand beside a bull figurine, a book and a monitor of charts
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
