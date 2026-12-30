@@ -21,6 +21,19 @@ fha-loan
 
 An FHA loan is a mortgage insured by the Federal Housing Administration, part of HUD. Because FHA insures the loan, [HUD explains](https://www.hud.gov/buying/loans) that lenders can offer easier credit qualifying, low closing costs and a down payment as low as 3.5% of the purchase price on 1 to 4 unit properties. You apply through an FHA-approved lender, not through HUD itself, and the insurance is paid for through the mortgage insurance premiums this calculator adds.
 
+## 2027 FHA Loan Limits
+
+FHA loans have a maximum loan amount that depends on the county and the number of units. HUD announced the [2027 FHA loan limits](https://hud.gov/news/hud-no-26-103) on December 4, 2026. They apply to FHA case numbers assigned on or after January 1, 2027.
+
+| Property type | 2027 floor (lower-cost areas) | 2027 ceiling (high-cost areas) |
+|---|---:|---:|
+| One unit | $556,010 | $1,283,100 |
+| Two units | $711,900 | $1,642,875 |
+| Three units | $860,525 | $1,985,850 |
+| Four units | $1,069,475 | $2,468,025 |
+
+HUD sets the floor for areas where 115% of the median home price is below the floor amount; areas above it are high-cost areas with higher limits, up to the ceiling. Your county's exact limit can fall anywhere between the two. HUD also raised the maximum claim amount for Home Equity Conversion Mortgages to $1,283,100 for 2027, up from $1,249,125 in 2026. A purchase price above your county's limit means borrowing the extra elsewhere or making a larger down payment.
+
 ## Upfront and Annual MIP
 
 HUD Mortgagee Letter 2023-05 sets the upfront mortgage insurance premium at 1.75% of the base loan amount for most FHA mortgages. For terms over 15 years, annual MIP is 50 basis points for base loans up to $726,200 at 95% loan-to-value or less, and 55 basis points above 95%. Larger loans pay 70 or 75 basis points.
