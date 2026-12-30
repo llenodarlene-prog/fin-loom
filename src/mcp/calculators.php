@@ -4,6 +4,25 @@
 // give the same numbers. Inputs: [min, max] plus optional flags.
 declare(strict_types=1);
 
+// CPI-U series for the inflation calculator, read from the website's own engine so both use one copy
+// of the data (src/scripts in the repo, dist/scripts on the server). Annual averages are rounded the
+// way BLS publishes them: one decimal before 2007, three from 2007.
+if (!function_exists('mcp_cpi')) {
+    function mcp_cpi(): array {
+        static $cpi = null;
+        if ($cpi !== null) return $cpi;
+        $js = (string) @file_get_contents(__DIR__ . '/../scripts/calc-inflation.js');
+        if (!preg_match("/const RAW = '([^']*)'/", $js, $m)) throw new RuntimeException('CPI data is unavailable');
+        $monthly = array_map(fn($v) => $v === '' ? null : (float) $v, explode(',', $m[1]));
+        $n = count($monthly); $lastYear = 1913 + intdiv($n - 1, 12); $annual = [];
+        for ($y = 1913; $y <= $lastYear; $y++) {
+            $vals = array_values(array_filter(array_slice($monthly, ($y - 1913) * 12, 12), fn($v) => $v !== null));
+            $scale = $y < 2007 ? 10 : 1000; $annual[$y] = round(array_sum($vals) / count($vals) * $scale) / $scale;
+        }
+        return $cpi = ['monthly' => $monthly, 'annual' => $annual, 'last' => [$lastYear, (($n - 1) % 12) + 1]];
+    }
+}
+
 // pmt: plain payment formula. pmt0: same, but 0 for a zero or negative balance. bal: balance after k payments.
 $pmt = fn(float $b, float $rate, float $n): float => ($i = $rate / 1200) == 0 ? $b / $n : $b * $i / (1 - (1 + $i) ** -$n);
 $pmt0 = fn(float $b, float $rate, float $n): float => $b <= 0 ? 0.0 : $pmt($b, $rate, $n);
@@ -798,6 +817,192 @@ return [
             $num = fn($s) => preg_replace_callback('/[A-Z]/', fn($m) => (string) (ord($m[0]) - 55), $s); $struct = (bool) preg_match('/^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$/', $iban);
             $rem = $struct ? $mod($num(substr($iban, 4) . substr($iban, 0, 4))) : null;
             return ['iban' => $iban, 'valid' => $struct && $rem === 1, 'remainder' => $rem, 'country' => substr($iban, 0, 2), 'checkDigits' => substr($iban, 2, 2), 'expected' => $struct ? str_pad((string) (98 - $mod($num(substr($iban, 4) . substr($iban, 0, 2) . '00'))), 2, '0', STR_PAD_LEFT) : null, 'bban' => substr($iban, 4), 'grouped' => trim(preg_replace('/(.{4})/', '$1 ', $iban))];
+        },
+    ],
+    // ---- Tax and planning calculators (ported from src/scripts/calc-*.js; tests compare both) ----
+    '401k-match' => [
+        'name' => '401(k) Match Calculator', 'url' => '/investing/401k-match-calculator/',
+        'summary' => 'employer 401(k) match on a contribution rate, with the 2026 deferral limit and any match left unclaimed',
+        'inputs' => ['salary' => [1, 10000000, 'annual salary $'], 'contrib' => [0, 100, 'your contribution % of salary'], 'match' => [0, 200, 'employer match rate %'], 'cap' => [0, 100, 'match applies up to this % of salary'],
+            'over50' => [0, 0, 'true if age 50 or older (adds the catch-up)', 'choices' => [true, false], 'default' => false]],
+        'run' => function (array $o): array {
+            $limit = 24500 + ($o['over50'] ? 8000 : 0);
+            $wanted = $o['salary'] * $o['contrib'] / 100; $yours = min($wanted, $limit);
+            $matchable = min($yours, $o['salary'] * $o['cap'] / 100); $employer = $matchable * $o['match'] / 100;
+            $fullMatch = $o['salary'] * $o['cap'] / 100 * $o['match'] / 100;
+            return ['limit' => $limit, 'wanted' => $wanted, 'yours' => $yours, 'capped' => $wanted > $limit, 'employer' => $employer, 'fullMatch' => $fullMatch,
+                'total' => $yours + $employer, 'missed' => max(0, $fullMatch - $employer), 'needPct' => $o['cap'], 'perPaycheck' => ($yours + $employer) / 26];
+        },
+    ],
+    'roth-traditional' => [
+        'name' => 'Roth vs Traditional IRA Calculator', 'url' => '/investing/roth-vs-traditional-ira-calculator/',
+        'summary' => 'after-tax value of yearly Roth versus traditional IRA contributions at a constant return and two tax rates',
+        'inputs' => ['amount' => [1, 1000000, 'yearly pre-tax contribution $'], 'years' => [1, 60, 'years', 'integer' => true], 'rate' => [-20, 30, 'annual return %'],
+            'nowTax' => [0, 60, 'tax rate now %'], 'retireTax' => [0, 60, 'tax rate in retirement %']],
+        'run' => function (array $o): array {
+            $r = $o['rate'] / 100; $factor = abs($r) < 1e-12 ? $o['years'] : ((1 + $r) ** $o['years'] - 1) / $r;
+            $tradBalance = $o['amount'] * $factor; $tradAfterTax = $tradBalance * (1 - $o['retireTax'] / 100);
+            $rothContribution = $o['amount'] * (1 - $o['nowTax'] / 100); $rothAfterTax = $rothContribution * $factor;
+            return ['factor' => $factor, 'tradBalance' => $tradBalance, 'tradAfterTax' => $tradAfterTax, 'rothContribution' => $rothContribution, 'rothAfterTax' => $rothAfterTax,
+                'diff' => $rothAfterTax - $tradAfterTax, 'tradTax' => $tradBalance - $tradAfterTax, 'overLimit' => $o['amount'] > 7500];
+        },
+    ],
+    'currency-converter' => [
+        'name' => 'Currency Converter', 'url' => '/payments/currency-converter/',
+        'summary' => 'converted amount at an exchange rate you supply, after a flat fee and a percentage markup',
+        'inputs' => ['amount' => [0.01, 1000000000, 'amount to convert'], 'rate' => [0.000001, 1000000, 'exchange rate (target units per 1 source unit)'], 'fee' => [0, 20, 'markup %', 'default' => 0], 'flat' => [0, 100000, 'flat fee in source currency', 'default' => 0]],
+        'run' => function (array $o): array {
+            $after = max($o['amount'] - $o['flat'], 0); $gross = $after * $o['rate']; $feeAmt = $gross * $o['fee'] / 100;
+            return ['gross' => $gross, 'feeAmt' => $feeAmt, 'net' => $gross - $feeAmt, 'effective' => $o['amount'] > 0 ? ($gross - $feeAmt) / $o['amount'] : 0];
+        },
+    ],
+    'eth-gas-fee' => [
+        'name' => 'Ethereum Gas Fee Calculator', 'url' => '/crypto/ethereum-gas-fee-calculator/',
+        'summary' => 'Ethereum transaction fee in ETH and dollars from gas used, base fee, priority fee and ETH price you supply',
+        'inputs' => ['gas' => [21000, 30000000, 'gas units used', 'integer' => true], 'basefee' => [0, 10000, 'base fee in gwei'], 'tip' => [0, 10000, 'priority fee in gwei'], 'price' => [0, 1000000, 'ETH price $']],
+        'run' => function (array $o): array { $gwei = $o['gas'] * ($o['basefee'] + $o['tip']); $eth = $gwei / 1e9; return ['gwei' => $gwei, 'eth' => $eth, 'usd' => $eth * $o['price']]; },
+    ],
+    'ss-benefits-tax' => [
+        'name' => 'Social Security Benefits Tax Calculator', 'url' => '/money-banking/social-security-benefits-tax-calculator/',
+        'summary' => 'taxable part of Social Security benefits under the IRS Publication 915 base amounts',
+        'inputs' => ['benefits' => [0, 1000000, 'yearly Social Security benefits $'], 'other' => [0, 100000000, 'other income $'], 'exempt' => [0, 100000000, 'tax-exempt interest $', 'default' => 0],
+            'status' => [0, 0, 'filing status', 'choices' => ['single', 'joint', 'separate'], 'default' => 'single']],
+        'run' => function (array $o): array {
+            $t = ['single' => [25000, 34000], 'joint' => [32000, 44000], 'separate' => [0, 0]]; [$base, $second] = $t[$o['status']];
+            $prov = $o['other'] + $o['exempt'] + 0.5 * $o['benefits']; $taxable = 0;
+            if ($prov > $base) $taxable = $prov <= $second ? min(0.5 * ($prov - $base), 0.5 * $o['benefits']) : min(0.85 * $o['benefits'], 0.85 * ($prov - $second) + min(0.5 * $o['benefits'], 0.5 * ($second - $base)));
+            return ['prov' => $prov, 'base' => $base, 'second' => $second, 'taxable' => $taxable, 'share' => $o['benefits'] > 0 ? $taxable / $o['benefits'] : 0];
+        },
+    ],
+    'take-home-pay' => [
+        'name' => 'Take-Home Pay Calculator', 'url' => '/money-banking/take-home-pay-calculator/',
+        'summary' => 'estimated take-home pay after 2026 federal income tax, Social Security, Medicare and a flat state rate',
+        'inputs' => ['salary' => [1000, 100000000, 'annual salary $'], 'pretax' => [0, 1000000, 'pre-tax deductions $', 'default' => 0], 'state' => [0, 15, 'flat state tax rate %', 'default' => 0],
+            'periods' => [1, 52, 'pay periods per year', 'integer' => true, 'default' => 26], 'status' => [0, 0, 'filing status', 'choices' => ['single', 'joint'], 'default' => 'single']],
+        'run' => function (array $o): array {
+            $br = ['single' => [16100, [12400, 50400, 105700, 201775, 256225, 640600]], 'joint' => [32200, [24800, 100800, 211400, 403550, 512450, 768700]]];
+            $st = $o['status'] === 'joint' ? 'joint' : 'single'; [$std, $cuts] = $br[$st]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
+            $taxable = max($o['salary'] - $o['pretax'] - $std, 0); $fed = 0; $prev = 0;
+            foreach ($rates as $i => $r) { $top = $cuts[$i] ?? INF; if ($taxable > $prev) $fed += (min($taxable, $top) - $prev) * $r; $prev = $top; }
+            $ss = min($o['salary'], 184500) * 0.062; $med = $o['salary'] * 0.0145 + max($o['salary'] - 200000, 0) * 0.009;
+            $stateTax = max($o['salary'] - $o['pretax'], 0) * $o['state'] / 100; $net = $o['salary'] - $o['pretax'] - $fed - $ss - $med - $stateTax;
+            return ['taxable' => $taxable, 'fed' => $fed, 'ss' => $ss, 'med' => $med, 'stateTax' => $stateTax, 'net' => $net, 'per' => $net / $o['periods'], 'eff' => $o['salary'] > 0 ? ($fed + $ss + $med + $stateTax) / $o['salary'] : 0];
+        },
+    ],
+    'rmd' => [
+        'name' => 'RMD Calculator', 'url' => '/investing/rmd-calculator/',
+        'summary' => 'required minimum distribution from the IRS Uniform Lifetime Table, and the projected balance after a number of years',
+        'inputs' => ['balance' => [0, 1000000000, 'prior year-end balance $'], 'age' => [72, 120, 'age this year', 'integer' => true], 'ret' => [-10, 15, 'annual return %', 'default' => 0], 'years' => [1, 30, 'years to project', 'integer' => true, 'default' => 1]],
+        'run' => function (array $o): array {
+            $table = [27.4, 26.5, 25.5, 24.6, 23.7, 22.9, 22.0, 21.1, 20.2, 19.4, 18.5, 17.7, 16.8, 16.0, 15.2, 14.4, 13.7, 12.9, 12.2, 11.5, 10.8, 10.1, 9.5, 8.9, 8.4, 7.8, 7.3, 6.8, 6.4, 6.0, 5.6, 5.2, 4.9, 4.6, 4.3, 4.1, 3.9, 3.7, 3.5, 3.4, 3.3, 3.1, 3.0, 2.9, 2.8, 2.7, 2.5, 2.3, 2.0];
+            $balance = $o['balance']; $first = null; $total = 0; $count = 0;
+            for ($i = 0; $i < $o['years'] && $o['age'] + $i <= 120; $i++) {
+                $p = $table[(int) min(max($o['age'] + $i, 72), 120) - 72]; $dist = $balance / $p;
+                if ($first === null) $first = ['rmd' => $dist, 'period' => $p, 'pct' => 1 / $p];
+                $total += $dist; $count++; $balance = ($balance - $dist) * (1 + $o['ret'] / 100);
+            }
+            return ['rmd' => $first['rmd'], 'period' => $first['period'], 'pct' => $first['pct'], 'totalRmd' => $total, 'endBalance' => $balance, 'years' => $count];
+        },
+    ],
+    'self-employment-tax' => [
+        'name' => 'Self-Employment Tax Calculator', 'url' => '/money-banking/self-employment-tax-calculator/',
+        'summary' => '2026 Schedule SE self-employment tax, the deductible half and Additional Medicare Tax on net self-employment earnings',
+        'inputs' => ['net' => [0, 1000000000, 'net self-employment earnings $'], 'wages' => [0, 1000000000, 'W-2 wages $', 'default' => 0],
+            'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
+        'run' => function (array $o): array {
+            $c = fn($v) => round($v * 100) / 100; $thr = ['single' => 200000, 'marriedJoint' => 250000, 'marriedSeparate' => 125000, 'headOfHousehold' => 200000];
+            $subject = max(0, $o['net']) * 0.9235; $owes = $subject >= 400; $room = max(0, 184500 - $o['wages']);
+            $socialBase = $owes ? min($subject, $room) : 0; $ss = $c($socialBase * 0.124); $med = $owes ? $c($subject * 0.029) : 0;
+            $threshold = max(0, $thr[$o['status']] - $o['wages']); $addBase = $owes ? max(0, $subject - $threshold) : 0; $add = $c($addBase * 0.009); $seTax = $ss + $med;
+            return ['subject' => $subject, 'owes' => $owes, 'room' => $room, 'socialBase' => $socialBase, 'socialSecurity' => $ss, 'medicare' => $med, 'additionalBase' => $addBase, 'additional' => $add,
+                'threshold' => $threshold, 'seTax' => $seTax, 'deductible' => $seTax / 2, 'effective' => $o['net'] > 0 ? $seTax / $o['net'] : 0, 'wageBaseReached' => $owes && $subject > $room];
+        },
+    ],
+    'tax-1099' => [
+        'name' => '1099 Tax Calculator', 'url' => '/money-banking/1099-tax-calculator/',
+        'summary' => '2026 federal income tax and self-employment tax to set aside on 1099 income, with a flat state rate',
+        'inputs' => ['income' => [0, 1000000000, '1099 income $'], 'expenses' => [0, 1000000000, 'business expenses $', 'default' => 0], 'wages' => [0, 1000000000, 'W-2 wages $', 'default' => 0], 'stateRate' => [0, 20, 'flat state tax rate %', 'default' => 0],
+            'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
+        'rule' => fn(array $o) => $o['expenses'] > $o['income'] ? 'expenses must not exceed 1099 income' : '',
+        'run' => function (array $o): array {
+            $rules = ['single' => [[12400, 50400, 105700, 201775, 256225, 640600], 16100, 200000], 'marriedJoint' => [[24800, 100800, 211400, 403550, 512450, 768700], 32200, 250000],
+                'marriedSeparate' => [[12400, 50400, 105700, 201775, 256225, 384350], 16100, 125000], 'headOfHousehold' => [[17700, 67450, 105700, 201750, 256200, 640600], 24150, 200000]];
+            [$br, $ded, $addThr] = $rules[$o['status']]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
+            $itax = function ($t) use ($br, $rates) { $lower = 0; $tax = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $tax += max(0, min($t, $upper) - $lower) * $r; $lower = $upper; } return $tax; };
+            $c = fn($v) => round($v * 100) / 100;
+            $net = max(0, $o['income'] - $o['expenses']); $subject = $net * 0.9235; $owes = $subject >= 400; $room = max(0, 184500 - $o['wages']);
+            $ss = $owes ? $c(min($subject, $room) * 0.124) : 0; $med = $owes ? $c($subject * 0.029) : 0; $add = $owes ? $c(max(0, $subject - max(0, $addThr - $o['wages'])) * 0.009) : 0; $seTax = $ss + $med;
+            $half = $seTax / 2; $before = max(0, $o['wages'] - $ded); $after = max(0, $o['wages'] + $net - $half - $ded); $inc = $itax($after) - $itax($before);
+            $federal = $seTax + $add + $inc; $state = $net * $o['stateRate'] / 100; $total = $federal + $state;
+            $mi = null; foreach ($br as $i => $edge) if ($after <= $edge) { $mi = $i; break; }
+            return ['net' => $net, 'seTax' => $seTax, 'additional' => $add, 'half' => $half, 'taxableBefore' => $before, 'taxableAfter' => $after, 'incomeTaxIncrease' => $inc, 'federal' => $federal,
+                'state' => $state, 'total' => $total, 'setAside' => $net > 0 ? $total / $net : 0, 'afterTax' => $net - $total, 'quarterly' => $total / 4, 'marginal' => $rates[$mi ?? count($rates) - 1]];
+        },
+    ],
+    'withdrawal-tax' => [
+        'name' => '401(k) Withdrawal Tax Calculator', 'url' => '/investing/401k-withdrawal-tax-calculator/',
+        'summary' => '2026 federal income tax, 10% early-withdrawal penalty and state tax on a 401(k) or IRA withdrawal',
+        'inputs' => ['income' => [0, 100000000, 'other taxable income $', 'default' => 0], 'amount' => [0.01, 100000000, 'withdrawal amount $'], 'age' => [18, 120, 'age at withdrawal'], 'stateRate' => [0, 20, 'flat state tax rate %', 'default' => 0],
+            'exception' => [0, 0, 'true if a penalty exception applies', 'choices' => [true, false], 'default' => false],
+            'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
+        'run' => function (array $o): array {
+            $br = ['single' => [12400, 50400, 105700, 201775, 256225, 640600], 'marriedJoint' => [24800, 100800, 211400, 403550, 512450, 768700], 'marriedSeparate' => [12400, 50400, 105700, 201775, 256225, 384350], 'headOfHousehold' => [17700, 67450, 105700, 201750, 256200, 640600]][$o['status']];
+            $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
+            $bands = function ($inc) use ($br, $rates) { $out = []; $lower = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $out[] = max(0, min($inc, $upper) - $lower); $lower = $upper; } return $out; };
+            $tax = fn($inc) => array_sum(array_map(fn($a, $r) => $a * $r, $bands($inc), $rates));
+            $before = $bands($o['income']); $after = $bands($o['income'] + $o['amount']); $marginal = $rates[0];
+            foreach ($after as $i => $a) if ($a - $before[$i] > 0.004) $marginal = $rates[$i];
+            $federal = $tax($o['income'] + $o['amount']) - $tax($o['income']); $early = $o['age'] < 59.5;
+            $penalty = $early && !$o['exception'] ? $o['amount'] * 0.10 : 0; $state = $o['amount'] * $o['stateRate'] / 100; $total = $federal + $penalty + $state;
+            return ['federal' => $federal, 'penalty' => $penalty, 'state' => $state, 'total' => $total, 'early' => $early, 'net' => $o['amount'] - $total,
+                'effective' => $o['amount'] > 0 ? $total / $o['amount'] : 0, 'withholding' => $o['amount'] * 0.20, 'marginal' => $marginal];
+        },
+    ],
+    'capital-gains' => [
+        'name' => 'Capital Gains Tax Calculator', 'url' => '/investing/capital-gains-tax-calculator/',
+        'summary' => '2026 federal tax on a stock or asset sale, using long-term 0/15/20% rates or ordinary rates for short-term gains',
+        'inputs' => ['income' => [0, 1000000000, 'ordinary taxable income $'], 'basis' => [0, 1000000000, 'cost basis $'], 'proceeds' => [0, 1000000000, 'sale proceeds $'], 'fees' => [0, 100000000, 'selling fees $', 'default' => 0],
+            'dividends' => [0, 1000000000, 'qualified dividends $', 'default' => 0], 'holding' => [0, 0, 'held long-term (over a year) or short-term', 'choices' => ['long', 'short'], 'default' => 'long'],
+            'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
+        'run' => function (array $o): array {
+            $rules = ['single' => [[12400, 50400, 105700, 201775, 256225, 640600], [49450, 545500], 200000], 'marriedJoint' => [[24800, 100800, 211400, 403550, 512450, 768700], [98900, 613700], 250000],
+                'marriedSeparate' => [[12400, 50400, 105700, 201775, 256225, 384350], [49450, 306850], 125000], 'headOfHousehold' => [[17700, 67450, 105700, 201750, 256200, 640600], [66200, 579600], 200000]];
+            [$br, [$zeroTop, $fifteenTop], $niit] = $rules[$o['status']]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
+            $ord = function ($inc) use ($br, $rates) { $out = []; $lower = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $out[] = [$r, max(0, min($inc, $upper) - $lower)]; $lower = $upper; } return $out; };
+            $cap = function ($ordinary, $pref) use ($zeroTop, $fifteenTop) { $top = $ordinary + $pref; $z = max(0, min($top, $zeroTop) - $ordinary); $f = max(0, min($top, $fifteenTop) - max($ordinary, $zeroTop)); return [[0, $z], [0.15, $f], [0.20, max(0, $pref - $z - $f)]]; };
+            $sum = fn($list) => array_sum(array_map(fn($b) => $b[0] * $b[1], $list));
+            $total = fn($ordinary, $pref) => $sum($ord($ordinary)) + $sum($cap($ordinary, $pref));
+            $gain = $o['proceeds'] - $o['basis'] - $o['fees']; $taxable = max(0, $gain); $long = $o['holding'] === 'long';
+            $base = $total($o['income'], $o['dividends']); $with = $long ? $total($o['income'], $o['dividends'] + $taxable) : $total($o['income'] + $taxable, $o['dividends']); $tax = $with - $base;
+            [$b4, $af] = $long ? [$cap($o['income'], $o['dividends']), $cap($o['income'], $o['dividends'] + $taxable)] : [$ord($o['income']), $ord($o['income'] + $taxable)];
+            $bandTax = 0; foreach ($af as $i => $band) { $amt = $band[1] - $b4[$i][1]; if ($amt > 0.004) $bandTax += $amt * $band[0]; }
+            $shift = $tax - $bandTax;
+            return ['gain' => $gain, 'taxable' => $taxable, 'longTerm' => $long, 'tax' => $tax, 'base' => $base, 'withGain' => $with, 'preferentialShift' => abs($shift) < 0.005 ? 0 : $shift,
+                'effective' => $taxable > 0 ? $tax / $taxable : 0, 'afterTax' => $o['proceeds'] - $o['fees'] - $tax, 'niitPossible' => $o['income'] + $o['dividends'] + $taxable > $niit];
+        },
+    ],
+    'inflation' => [
+        'name' => 'Inflation Calculator', 'url' => '/money-banking/inflation-calculator/',
+        'summary' => 'value of a dollar amount between two dates using the BLS CPI-U series from 1913 (month 0 means the annual average)',
+        'inputs' => ['amount' => [0.01, 1000000000, 'amount $'], 'startYear' => [1913, 2100, 'start year', 'integer' => true], 'startMonth' => [0, 12, 'start month 1 to 12, or 0 for the annual average', 'integer' => true, 'default' => 0],
+            'endYear' => [1913, 2100, 'end year', 'integer' => true], 'endMonth' => [0, 12, 'end month 1 to 12, or 0 for the annual average', 'integer' => true, 'default' => 0]],
+        'rule' => function (array $o): string {
+            $cpi = mcp_cpi(); $last = $cpi['last'];
+            foreach (['start', 'end'] as $k) {
+                $y = (int) $o[$k . 'Year']; $m = (int) $o[$k . 'Month'];
+                if ($y > $last[0]) return "{$k}Year must be from 1913 to {$last[0]}";
+                if ($m && $y === $last[0] && $m > $last[1]) return "the latest published month is $last[1]/$last[0]";
+                if ($m && $cpi['monthly'][($y - 1913) * 12 + $m - 1] === null) return 'BLS did not publish an index for that month';
+            }
+            return '';
+        },
+        'run' => function (array $o): array {
+            $cpi = mcp_cpi();
+            $at = fn($y, $m) => $m ? $cpi['monthly'][((int) $y - 1913) * 12 + (int) $m - 1] : $cpi['annual'][(int) $y];
+            $s = $at($o['startYear'], $o['startMonth']); $e = $at($o['endYear'], $o['endMonth']); $ratio = $e / $s;
+            $years = (($o['endYear'] - $o['startYear']) * 12 + (($o['endMonth'] ?: 6.5) - ($o['startMonth'] ?: 6.5))) / 12;
+            return ['startCpi' => $s, 'endCpi' => $e, 'value' => $o['amount'] * $ratio, 'cumulative' => $ratio - 1, 'purchasingPower' => $s / $e - 1,
+                'averageAnnual' => $years > 0 ? $ratio ** (1 / $years) - 1 : 0, 'years' => $years];
         },
     ],
 ];

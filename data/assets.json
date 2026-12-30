@@ -4560,106 +4560,6 @@
     "alt_guidance": "A golden egg in a nest beside stacked coins, an hourglass, a calculator and a laptop showing a rising chart"
   },
   {
-    "path": "/assets/images/posts/ai-in-finance/analysts-reviewing-screens-1600.jpg",
-    "title": "Two analysts studying screens in a trading or operations room with blurred data displays behind them",
-    "use": "Featured image for ai-in-finance",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Two analysts studying screens in a trading or operations room with blurred data displays behind them"
-  },
-  {
-    "path": "/assets/images/posts/ai-in-finance/analysts-reviewing-screens-800.jpg",
-    "title": "Two analysts studying screens in a trading or operations room with blurred data displays behind them",
-    "use": "Featured image for ai-in-finance",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Two analysts studying screens in a trading or operations room with blurred data displays behind them"
-  },
-  {
-    "path": "/assets/images/posts/neobank/commuter-using-banking-app-1600.jpg",
-    "title": "A commuter on a train platform checking a banking app on his phone",
-    "use": "Featured image for neobank",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A commuter on a train platform checking a banking app on his phone"
-  },
-  {
-    "path": "/assets/images/posts/neobank/commuter-using-banking-app-800.jpg",
-    "title": "A commuter on a train platform checking a banking app on his phone",
-    "use": "Featured image for neobank",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A commuter on a train platform checking a banking app on his phone"
-  },
-  {
-    "path": "/assets/images/posts/cross-border-payments/money-transfer-counter-world-map-1600.jpg",
-    "title": "A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map",
-    "use": "Featured image for cross-border-payments",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map"
-  },
-  {
-    "path": "/assets/images/posts/cross-border-payments/money-transfer-counter-world-map-800.jpg",
-    "title": "A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map",
-    "use": "Featured image for cross-border-payments",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A money transfer agent handing cash and a receipt to a customer at a counter in front of a world map"
-  },
-  {
-    "path": "/assets/images/posts/buy-now-pay-later/shopper-checking-payments-laptop-1600.jpg",
-    "title": "A woman with headphones around her neck checking payments on a laptop in a bright office",
-    "use": "Featured image for buy-now-pay-later",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A woman with headphones around her neck checking payments on a laptop in a bright office"
-  },
-  {
-    "path": "/assets/images/posts/buy-now-pay-later/shopper-checking-payments-laptop-800.jpg",
-    "title": "A woman with headphones around her neck checking payments on a laptop in a bright office",
-    "use": "Featured image for buy-now-pay-later",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A woman with headphones around her neck checking payments on a laptop in a bright office"
-  },
-  {
-    "path": "/assets/images/posts/stablecoin-payments/shop-counter-card-payment-1600.jpg",
-    "title": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal",
-    "use": "Featured image for stablecoin-payments",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal"
-  },
-  {
-    "path": "/assets/images/posts/stablecoin-payments/shop-counter-card-payment-800.jpg",
-    "title": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal",
-    "use": "Featured image for stablecoin-payments",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A shop assistant at a counter taking a payment from a customer holding a card near a payment terminal"
-  },
-  {
     "path": "/assets/images/screenshots/cfpb-bnpl-table2-usage.jpg",
     "title": "Screenshot: CFPB",
     "use": "Inline evidence screenshot in blog-s133-buy-now-pay-later.md",
@@ -4668,86 +4568,6 @@
     "rights_status": "approved",
     "rights_source": "Owner-supplied capture of the public official page https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf, captured 2026-12-28 (Asia/Manila); U.S. government work",
     "alt_guidance": "CFPB table of buy now pay later usage metrics comparing 2022 and 2023, including the number of consumers and average loans and dollars per consumer"
-  },
-  {
-    "path": "/assets/images/posts/ibit/investor-watching-market-screens-1600.jpg",
-    "title": "A man resting his chin on his hand while watching market data screens in a trading room",
-    "use": "Featured image for ibit",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A man resting his chin on his hand while watching market data screens in a trading room"
-  },
-  {
-    "path": "/assets/images/posts/ibit/investor-watching-market-screens-800.jpg",
-    "title": "A man resting his chin on his hand while watching market data screens in a trading room",
-    "use": "Featured image for ibit",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A man resting his chin on his hand while watching market data screens in a trading room"
-  },
-  {
-    "path": "/assets/images/posts/fintech-funding/team-meeting-glass-office-1600.jpg",
-    "title": "A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops",
-    "use": "Featured image for fintech-funding",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops"
-  },
-  {
-    "path": "/assets/images/posts/fintech-funding/team-meeting-glass-office-800.jpg",
-    "title": "A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops",
-    "use": "Featured image for fintech-funding",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops"
-  },
-  {
-    "path": "/assets/images/posts/payment-fraud/support-agent-headset-office-1600.jpg",
-    "title": "A customer support agent wearing a headset and listening carefully at a desk in an office",
-    "use": "Featured image for payment-fraud",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A customer support agent wearing a headset and listening carefully at a desk in an office"
-  },
-  {
-    "path": "/assets/images/posts/payment-fraud/support-agent-headset-office-800.jpg",
-    "title": "A customer support agent wearing a headset and listening carefully at a desk in an office",
-    "use": "Featured image for payment-fraud",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A customer support agent wearing a headset and listening carefully at a desk in an office"
-  },
-  {
-    "path": "/assets/images/posts/corporate-bond-spreads/warehouse-trucks-loading-docks-1600.jpg",
-    "title": "Delivery trucks parked at the loading docks of a large warehouse at dusk",
-    "use": "Featured image for corporate-bond-spreads",
-    "width": 1600,
-    "height": 900,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Delivery trucks parked at the loading docks of a large warehouse at dusk"
-  },
-  {
-    "path": "/assets/images/posts/corporate-bond-spreads/warehouse-trucks-loading-docks-800.jpg",
-    "title": "Delivery trucks parked at the loading docks of a large warehouse at dusk",
-    "use": "Featured image for corporate-bond-spreads",
-    "width": 800,
-    "height": 450,
-    "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Delivery trucks parked at the loading docks of a large warehouse at dusk"
   },
   {
     "path": "/assets/images/screenshots/ftc-2025-older-adult-payment-methods.jpg",
@@ -4760,83 +4580,283 @@
     "alt_guidance": "FTC chart of 2025 reported losses by payment method for adults aged 60 and over, showing bank transfers or payments and cryptocurrency with the largest losses"
   },
   {
-    "path": "/assets/images/posts/student-loan-interest-deduction/woman-reviewing-tax-form-kitchen-1600.jpg",
-    "title": "A young woman at a kitchen table reading a printed tax form beside a laptop and a coffee mug",
+    "path": "/assets/images/screenshots/yahoo-finance-portfolio-sample.jpg",
+    "title": "Yahoo Finance portfolio view with Yahoo Scout (sample data)",
+    "use": "Illustration in S21 best stock analysis apps",
+    "width": 1631,
+    "height": 1185,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Yahoo Finance product image, provided in chat on 2026-12-30; vendor sample data, figures not quoted",
+    "alt_guidance": "Yahoo Finance portfolio dashboard combining Fidelity and Charles Schwab accounts, with a holdings list and a Yahoo Scout assistant message, shown with sample data"
+  },
+  {
+    "path": "/assets/images/screenshots/stockanalysis-mobile-app-sample.jpg",
+    "title": "Stock Analysis mobile app home screen (sample)",
+    "use": "Illustration in S21 best stock analysis apps",
+    "width": 500,
+    "height": 992,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Stock Analysis app image, provided in chat on 2026-12-30; sample screen, figures not quoted",
+    "alt_guidance": "Stock Analysis mobile app home screen on a phone with index tiles, a stock search box and shortcuts for watchlist, stock screener, market movers and IPO calendar"
+  },
+  {
+    "path": "/assets/images/posts/ai-in-finance/analyst-ai-market-dashboard-1600.jpg",
+    "title": "An analyst at an office desk studying a monitor of market charts and a network graphic",
+    "use": "Featured image for ai-in-finance",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "An analyst at an office desk studying a monitor of market charts and a network graphic"
+  },
+  {
+    "path": "/assets/images/posts/ai-in-finance/analyst-ai-market-dashboard-800.jpg",
+    "title": "An analyst at an office desk studying a monitor of market charts and a network graphic",
+    "use": "Featured image for ai-in-finance",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "An analyst at an office desk studying a monitor of market charts and a network graphic"
+  },
+  {
+    "path": "/assets/images/posts/neobank/card-and-banking-app-cafe-1600.jpg",
+    "title": "A woman in a café holding a payment card while checking a banking app on her phone",
+    "use": "Featured image for neobank",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A woman in a café holding a payment card while checking a banking app on her phone"
+  },
+  {
+    "path": "/assets/images/posts/neobank/card-and-banking-app-cafe-800.jpg",
+    "title": "A woman in a café holding a payment card while checking a banking app on her phone",
+    "use": "Featured image for neobank",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A woman in a café holding a payment card while checking a banking app on her phone"
+  },
+  {
+    "path": "/assets/images/posts/cross-border-payments/small-business-world-map-transfers-1600.jpg",
+    "title": "A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes",
+    "use": "Featured image for cross-border-payments",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes"
+  },
+  {
+    "path": "/assets/images/posts/cross-border-payments/small-business-world-map-transfers-800.jpg",
+    "title": "A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes",
+    "use": "Featured image for cross-border-payments",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes"
+  },
+  {
+    "path": "/assets/images/posts/buy-now-pay-later/online-checkout-card-laptop-1600.jpg",
+    "title": "A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags",
+    "use": "Featured image for buy-now-pay-later",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags"
+  },
+  {
+    "path": "/assets/images/posts/buy-now-pay-later/online-checkout-card-laptop-800.jpg",
+    "title": "A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags",
+    "use": "Featured image for buy-now-pay-later",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-payments/phone-payment-cafe-terminal-1600.jpg",
+    "title": "A customer paying with a phone at a café counter terminal while a barista looks on",
+    "use": "Featured image for stablecoin-payments",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A customer paying with a phone at a café counter terminal while a barista looks on"
+  },
+  {
+    "path": "/assets/images/posts/stablecoin-payments/phone-payment-cafe-terminal-800.jpg",
+    "title": "A customer paying with a phone at a café counter terminal while a barista looks on",
+    "use": "Featured image for stablecoin-payments",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A customer paying with a phone at a café counter terminal while a barista looks on"
+  },
+  {
+    "path": "/assets/images/posts/ibit/bitcoin-coin-desk-bull-1600.jpg",
+    "title": "A gold bitcoin coin on a marble stand beside a bull figurine, a book and a monitor of charts",
+    "use": "Featured image for ibit",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A gold bitcoin coin on a marble stand beside a bull figurine, a book and a monitor of charts"
+  },
+  {
+    "path": "/assets/images/posts/ibit/bitcoin-coin-desk-bull-800.jpg",
+    "title": "A gold bitcoin coin on a marble stand beside a bull figurine, a book and a monitor of charts",
+    "use": "Featured image for ibit",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A gold bitcoin coin on a marble stand beside a bull figurine, a book and a monitor of charts"
+  },
+  {
+    "path": "/assets/images/posts/fintech-funding/fintech-boardroom-presentation-1600.jpg",
+    "title": "A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table",
+    "use": "Featured image for fintech-funding",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table"
+  },
+  {
+    "path": "/assets/images/posts/fintech-funding/fintech-boardroom-presentation-800.jpg",
+    "title": "A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table",
+    "use": "Featured image for fintech-funding",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table"
+  },
+  {
+    "path": "/assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg",
+    "title": "A worried woman reading a warning alert on her phone beside a laptop showing a security shield",
+    "use": "Featured image for payment-fraud",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A worried woman reading a warning alert on her phone beside a laptop showing a security shield"
+  },
+  {
+    "path": "/assets/images/posts/payment-fraud/fraud-alert-phone-worry-800.jpg",
+    "title": "A worried woman reading a warning alert on her phone beside a laptop showing a security shield",
+    "use": "Featured image for payment-fraud",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A worried woman reading a warning alert on her phone beside a laptop showing a security shield"
+  },
+  {
+    "path": "/assets/images/posts/corporate-bond-spreads/analyst-bond-charts-office-1600.jpg",
+    "title": "An analyst in an office studying a monitor of line charts and a table of figures beside printed charts",
+    "use": "Featured image for corporate-bond-spreads",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "An analyst in an office studying a monitor of line charts and a table of figures beside printed charts"
+  },
+  {
+    "path": "/assets/images/posts/corporate-bond-spreads/analyst-bond-charts-office-800.jpg",
+    "title": "An analyst in an office studying a monitor of line charts and a table of figures beside printed charts",
+    "use": "Featured image for corporate-bond-spreads",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "An analyst in an office studying a monitor of line charts and a table of figures beside printed charts"
+  },
+  {
+    "path": "/assets/images/posts/student-loan-interest-deduction/student-loan-paperwork-calculator-1600.jpg",
+    "title": "A graduate at a desk reviewing paperwork with a calculator, beside a graduation cap and diploma",
     "use": "Featured image for student-loan-interest-deduction",
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A young woman at a kitchen table reading a printed tax form beside a laptop and a coffee mug"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A graduate at a desk reviewing paperwork with a calculator, beside a graduation cap and diploma"
   },
   {
-    "path": "/assets/images/posts/student-loan-interest-deduction/woman-reviewing-tax-form-kitchen-800.jpg",
-    "title": "A young woman at a kitchen table reading a printed tax form beside a laptop and a coffee mug",
+    "path": "/assets/images/posts/student-loan-interest-deduction/student-loan-paperwork-calculator-800.jpg",
+    "title": "A graduate at a desk reviewing paperwork with a calculator, beside a graduation cap and diploma",
     "use": "Featured image for student-loan-interest-deduction",
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A young woman at a kitchen table reading a printed tax form beside a laptop and a coffee mug"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A graduate at a desk reviewing paperwork with a calculator, beside a graduation cap and diploma"
   },
   {
-    "path": "/assets/images/posts/fsa-limits/coin-jar-medical-shield-fsa-1600.jpg",
-    "title": "A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk",
+    "path": "/assets/images/posts/fsa-limits/medical-receipts-card-calculator-1600.jpg",
+    "title": "Medical supplies, receipts, a payment card, a calculator and glasses on a desk",
     "use": "Featured image for fsa-limits",
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "Medical supplies, receipts, a payment card, a calculator and glasses on a desk"
   },
   {
-    "path": "/assets/images/posts/fsa-limits/coin-jar-medical-shield-fsa-800.jpg",
-    "title": "A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk",
+    "path": "/assets/images/posts/fsa-limits/medical-receipts-card-calculator-800.jpg",
+    "title": "Medical supplies, receipts, a payment card, a calculator and glasses on a desk",
     "use": "Featured image for fsa-limits",
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "Medical supplies, receipts, a payment card, a calculator and glasses on a desk"
   },
   {
-    "path": "/assets/images/posts/simple-ira-contribution-limits/retirement-savings-small-business-1600.jpg",
-    "title": "Gold coins in a nest beside eggs representing retirement savings, with a calculator and paperwork on a desk",
+    "path": "/assets/images/posts/simple-ira-contribution-limits/small-business-owner-tablet-1600.jpg",
+    "title": "A small business owner in a workshop reviewing a tablet beside a calculator and paperwork",
     "use": "Featured image for simple-ira-contribution-limits",
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Gold coins in a nest beside eggs representing retirement savings, with a calculator and paperwork on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A small business owner in a workshop reviewing a tablet beside a calculator and paperwork"
   },
   {
-    "path": "/assets/images/posts/simple-ira-contribution-limits/retirement-savings-small-business-800.jpg",
-    "title": "Gold coins in a nest beside eggs representing retirement savings, with a calculator and paperwork on a desk",
+    "path": "/assets/images/posts/simple-ira-contribution-limits/small-business-owner-tablet-800.jpg",
+    "title": "A small business owner in a workshop reviewing a tablet beside a calculator and paperwork",
     "use": "Featured image for simple-ira-contribution-limits",
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "Gold coins in a nest beside eggs representing retirement savings, with a calculator and paperwork on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A small business owner in a workshop reviewing a tablet beside a calculator and paperwork"
   },
   {
-    "path": "/assets/images/posts/earned-income-credit/tax-table-clipboard-eitc-1600.jpg",
-    "title": "A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk",
+    "path": "/assets/images/posts/earned-income-credit/parent-tax-paperwork-kitchen-1600.jpg",
+    "title": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby",
     "use": "Featured image for earned-income-credit",
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby"
   },
   {
-    "path": "/assets/images/posts/earned-income-credit/tax-table-clipboard-eitc-800.jpg",
-    "title": "A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk",
+    "path": "/assets/images/posts/earned-income-credit/parent-tax-paperwork-kitchen-800.jpg",
+    "title": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby",
     "use": "Featured image for earned-income-credit",
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
-    "alt_guidance": "A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk"
+    "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
+    "alt_guidance": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby"
   }
 ]
