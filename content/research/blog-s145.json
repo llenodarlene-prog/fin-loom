@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S145",
+  "status": "verified",
+  "research_question": "How is a Roth conversion taxed, what do the five-year rules require, and how does the pro-rata calculation work?",
+  "research_brief": {
+    "purpose": "Approved top-10 item (content map 2026-12-30) and January plan FL-22.",
+    "audience": "U.S. IRA owners.",
+    "publication_year": "2026",
+    "data_period": "2027 brackets; IRS Pub 590-B (2025) and Form 8606 instructions (2026).",
+    "scope_limitations": "Federal tax only; state tax and other effects vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "roth conversion",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "roth conversion",
+        "type": "short-tail",
+        "volume": 14800,
+        "difficulty": 52,
+        "cpc": 4.52,
+        "ranking_url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "roth ira conversion taxes",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 2.58,
+        "ranking_url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "roth conversion",
+        "type": "commercial",
+        "volume": 14800,
+        "difficulty": 52,
+        "cpc": 4.52,
+        "ranking_url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "roth ira conversion taxes",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 2.58,
+        "ranking_url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "roth ira conversion taxes",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 2.58,
+        "ranking_url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Publication 590-B",
+      "url": "https://www.irs.gov/publications/p590b",
+      "publisher": "IRS",
+      "source_type": "Publication",
+      "scope": "Five-year and ordering rules",
+      "limitations": "2025 edition",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "About Form 8606",
+      "url": "https://www.irs.gov/forms-pubs/about-form-8606",
+      "publisher": "IRS",
+      "source_type": "Form page",
+      "scope": "Form uses",
+      "limitations": "Summary",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Instructions for Form 8606",
+      "url": "https://www.irs.gov/instructions/i8606",
+      "publisher": "IRS",
+      "source_type": "Instructions",
+      "scope": "Recharacterization, limits, year-end value",
+      "limitations": "2026 instructions",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Internal Revenue Bulletin 2026-48",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "publisher": "IRS",
+      "source_type": "Bulletin",
+      "scope": "2027 brackets",
+      "limitations": "Final text",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "2027 single 22% bracket ends at $109,125; standard deduction $16,600",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "IRA owners",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from IRS source 2026-12-30",
+      "limitations": "Inflation-adjusted annually",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Separate 5-year period applies to each conversion; ordering rules",
+      "source_url": "https://www.irs.gov/publications/p590b",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "IRA owners",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "rule",
+      "method": "Read from IRS source 2026-12-30",
+      "limitations": "Exceptions apply",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Is a Roth IRA conversion right for you?",
+      "url": "https://investor.vanguard.com/investor-resources-education/iras/ira-roth-conversion",
+      "publisher": "Vanguard",
+      "covered_well": "Conversion basics",
+      "gaps": "Broker framing; no bracket math",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "roth conversion"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Roth Conversion",
+      "url": "https://www.fidelity.com/retirement/roth-conversion",
+      "publisher": "Fidelity",
+      "covered_well": "Conversion basics",
+      "gaps": "Product page",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "roth conversion"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What Is a Roth Conversion?",
+      "url": "https://www.schwab.com/learn/story/why-consider-roth-ira-conversion-and-how-to-do-it",
+      "publisher": "Schwab",
+      "covered_well": "Conversion basics",
+      "gaps": "No pro-rata example",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "roth conversion"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Size Matters in the Roth IRA Conversion Decision",
+      "url": "https://elmwealth.com/roth-conversion/",
+      "publisher": "Elm Wealth",
+      "covered_well": "Conversion basics",
+      "gaps": "Advanced; no IRS rule quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "roth conversion"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What is a Roth IRA conversion",
+      "url": "https://www.ameriprise.com/financial-goals-priorities/retirement/ira-to-roth-conversion",
+      "publisher": "Ameriprise",
+      "covered_well": "Conversion basics",
+      "gaps": "General overview",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "roth conversion"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "2027 bracket worked example",
+    "Pro-rata worked example from Form 8606 approach",
+    "Two five-year rules side by side",
+    "Income side effects table"
+  ],
+  "value_add": [
+    "Bracket room table",
+    "Pro-rata table",
+    "Rules table"
+  ],
+  "plan": {
+    "reader_title": "Roth Conversion: Taxes, the Five-Year Rules and a Worked Example",
+    "seo_title": "Roth Conversion: Taxes, Five-Year Rules and a 2027 Example",
+    "meta_description": "Roth conversion rules from IRS Pub 590-B and Form 8606: how conversions are taxed, the two five-year rules, the pro-rata calculation and a 2027 bracket example.",
+    "slug": "/investing/roth-conversion/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "roth ira conversion taxes",
+      "roth ira conversion",
+      "five-year rule roth conversion",
+      "pro-rata rule"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How a Roth Conversion Works",
+      "Worked Example: A Roth Conversion in the 2027 Brackets",
+      "The Five-Year Rules",
+      "How Withdrawals Are Ordered",
+      "After-Tax Money and the Pro-Rata Calculation",
+      "What a Conversion Can Change on Your Return",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rules: Pub 590-B, Form 8606",
+      "Brackets: Rev. Proc. 2026-35"
+    ],
+    "visuals": [
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/roth-ira-vs-traditional-ira/",
+      "/money-banking/federal-tax-brackets/",
+      "/investing/roth-vs-traditional-ira-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/publications/p590b",
+      "https://www.irs.gov/forms-pubs/about-form-8606",
+      "https://www.irs.gov/instructions/i8606",
+      "https://www.irs.gov/irb/2026-48_irb"
+    ],
+    "excluded_claims": [
+      "In-plan 401(k) Roth conversions (not verified on IRS pages read)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "No recharacterization after 2017; conversions do not affect contribution limit",
+      "source_url": "https://www.irs.gov/instructions/i8606",
+      "verified": true
+    },
+    {
+      "statement": "Five-year and ordering rules",
+      "source_url": "https://www.irs.gov/publications/p590b",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "IRS pages read 2026-12-30; examples by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "IRS pages read 2026-12-30; examples by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}

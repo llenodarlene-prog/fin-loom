@@ -2694,6 +2694,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S145",
+      "working_title": "Roth Conversion: Taxes, the Five-Year Rules and a Worked Example",
+      "primary_keyword": "roth conversion",
+      "secondary_keywords": "roth ira conversion taxes; roth ira conversion; five-year rule roth conversion; pro-rata rule",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/roth-conversion/",
+      "seo_title": "Roth Conversion: Taxes, Five-Year Rules and a 2027 Example",
+      "meta_description": "Roth conversion rules from IRS Pub 590-B and Form 8606: how conversions are taxed, the two five-year rules, the pro-rata calculation and a 2027 bracket example.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-16",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2811,7 +2833,8 @@
         "/investing/capital-gains-tax-brackets/",
         "/investing/etf-statistics/",
         "/investing/ibit/",
-        "/investing/simple-ira-contribution-limits/"
+        "/investing/simple-ira-contribution-limits/",
+        "/investing/roth-conversion/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4405,8 +4428,8 @@
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
         "/investing/mega-backdoor-roth/",
-        "/investing/roth-ira-vs-traditional-ira/",
-        "/investing/roth-vs-traditional-ira-calculator/"
+        "/investing/roth-vs-traditional-ira-calculator/",
+        "/investing/roth-conversion/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4740,6 +4763,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S145",
+      "url_slug": "/investing/roth-conversion/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/roth-ira-vs-traditional-ira/",
+        "/investing/roth-vs-traditional-ira-calculator/",
+        "/money-banking/federal-tax-brackets/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
     }
   ]
 }
