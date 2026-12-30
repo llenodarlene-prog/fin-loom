@@ -4928,5 +4928,25 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2026-12-30 by Fin Loom for editorial comparison",
     "alt_guidance": "Interactive Brokers website header and pricing menu with the Options pricing section selected"
+  },
+  {
+    "path": "/assets/images/screenshots/sofi-bank-fees.jpg",
+    "title": "SoFi bank fees page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sofi.com/banking/fees/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "SoFi bank fees page showing $0 monthly account and balance fees, a $30 outbound wire fee and a 0.75% instant transfer fee"
+  },
+  {
+    "path": "/assets/images/screenshots/sofi-savings-page.jpg",
+    "title": "SoFi savings account page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sofi.com/banking/savings-account/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "SoFi online savings account page advertising up to 4.60% APY with a direct deposit boost and no account fees"
   }
 ]

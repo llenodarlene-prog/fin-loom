@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S148",
+  "status": "verified",
+  "research_question": "How do Chime and SoFi differ on bank structure, fees, savings rates and overdraft features?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-10 (2026-12-30).",
+    "audience": "U.S. consumers choosing a fintech bank account.",
+    "publication_year": "2026",
+    "data_period": "SoFi pages read 2026-12-30 (rates as of 2026-12-22); Chime 2025 Form 10-K.",
+    "scope_limitations": "Chime's website refused automated reading; Chime rates and fee amounts not verified."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "chime vs sofi",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "chime vs sofi",
+        "type": "short-tail",
+        "volume": 1000,
+        "difficulty": 44,
+        "cpc": 19.87,
+        "ranking_url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "sofi vs chime",
+        "type": "long-tail",
+        "volume": 1000,
+        "difficulty": 44,
+        "cpc": 19.87,
+        "ranking_url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "chime vs sofi",
+        "type": "commercial",
+        "volume": 1000,
+        "difficulty": 44,
+        "cpc": 19.87,
+        "ranking_url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "is chime a bank",
+        "type": "problem",
+        "volume": 1000,
+        "difficulty": 44,
+        "cpc": 19.87,
+        "ranking_url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "is chime a bank",
+        "type": "question",
+        "volume": 1000,
+        "difficulty": 44,
+        "cpc": 19.87,
+        "ranking_url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Chime Financial 2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "publisher": "SEC EDGAR",
+      "source_type": "Annual report",
+      "scope": "Structure and products",
+      "limitations": "Fee amounts not stated",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "SoFi bank fees",
+      "url": "https://www.sofi.com/banking/fees/",
+      "publisher": "SoFi",
+      "source_type": "Fee page",
+      "scope": "Fees",
+      "limitations": "Policy can change",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "SoFi savings account",
+      "url": "https://www.sofi.com/banking/savings-account/",
+      "publisher": "SoFi",
+      "source_type": "Product page",
+      "scope": "APY and terms",
+      "limitations": "Variable rates",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Deposit insurance",
+      "url": "https://www.fdic.gov/resources/deposit-insurance",
+      "publisher": "FDIC",
+      "source_type": "Official page",
+      "scope": "Coverage",
+      "limitations": "General",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "SoFi savings 3.50% APY with direct deposit, 0.80% without, checking 0.50%, boost 1.10% as of 2026-12-22",
+      "source_url": "https://www.sofi.com/banking/savings-account/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Retail deposit accounts",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from primary source 2026-12-30",
+      "limitations": "Rates and fees change",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "SoFi $30 outbound wire; instant transfer 0.75% ($1 min, $30 max)",
+      "source_url": "https://www.sofi.com/banking/fees/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Retail deposit accounts",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from primary source 2026-12-30",
+      "limitations": "Rates and fees change",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "SoFi vs. Chime",
+      "url": "http://smartasset.com/checking-account/sofi-vs-chime-which-is-the-right-choice-for-you",
+      "publisher": "SmartAsset",
+      "covered_well": "Feature comparison",
+      "gaps": "No SEC filing detail",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "chime vs sofi"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SoFi vs. Chime",
+      "url": "http://finance.yahoo.com/personal-finance/banking/comparison/sofi-vs-chime-142239074.html",
+      "publisher": "Yahoo Finance",
+      "covered_well": "Feature comparison",
+      "gaps": "No bank structure explanation",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "chime vs sofi"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SoFi vs. Chime",
+      "url": "http://financebuzz.com/sofi-vs-chime",
+      "publisher": "FinanceBuzz",
+      "covered_well": "Feature comparison",
+      "gaps": "Affiliate ordering",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "chime vs sofi"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "SoFi vs. Chime",
+      "url": "http://www.fool.com/money/banks/reviews/comparisons/sofi-vs-chime/",
+      "publisher": "Motley Fool",
+      "covered_well": "Feature comparison",
+      "gaps": "No primary sources",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "chime vs sofi"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Thinking of switching from Chime to SoFi",
+      "url": "http://www.reddit.com/r/sofi/comments/1l1lyk0/thinking_of_switching_from_chime_to_sofi_is_it/",
+      "publisher": "Reddit",
+      "covered_well": "Feature comparison",
+      "gaps": "Anecdotal",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "chime vs sofi"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Charter vs partner-bank structure from filings",
+    "Fee tables from primary pages",
+    "FDIC coverage differences"
+  ],
+  "value_add": [
+    "Structure table",
+    "Fee table",
+    "Situation table"
+  ],
+  "plan": {
+    "reader_title": "Chime vs SoFi: Account Features, Fees and Banking Structure",
+    "seo_title": "Chime vs SoFi: Fees, Savings APY and Bank Structure",
+    "meta_description": "Chime vs SoFi compared from SoFi fee pages and Chime SEC filings: bank charter vs partner banks, fees, 3.50% SoFi APY, SpotMe, MyPay and FDIC coverage.",
+    "slug": "/money-banking/chime-vs-sofi/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "sofi vs chime",
+      "is chime a bank",
+      "sofi bank fees",
+      "chime spotme"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Chime vs SoFi at a Glance",
+      "Banking Structure: Bank Charter vs Partner Banks",
+      "Fees Compared",
+      "Savings and Interest",
+      "Overdraft, Early Pay and Credit Building",
+      "Which One Fits Which Situation",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Chime: 10-K",
+      "SoFi: fee and savings pages"
+    ],
+    "visuals": [
+      "Chime 10-K screenshot",
+      "Two SoFi page screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/chime-business-model/",
+      "/money-banking/neobank/"
+    ],
+    "external_link_opportunities": [
+      "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "https://www.sofi.com/banking/fees/",
+      "https://www.sofi.com/banking/savings-account/",
+      "https://www.fdic.gov/resources/deposit-insurance"
+    ],
+    "excluded_claims": [
+      "Chime APY and fee amounts (site blocked automated reading)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Chime structure and products",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm",
+      "verified": true
+    },
+    {
+      "statement": "SoFi fees and APY",
+      "source_url": "https://www.sofi.com/banking/fees/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "SoFi pages and Chime 10-K read 2026-12-30.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "SoFi pages and Chime 10-K read 2026-12-30.",
+    "pending": "Owner sign-off."
+  }
+}

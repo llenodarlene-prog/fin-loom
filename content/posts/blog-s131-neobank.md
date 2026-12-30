@@ -10,7 +10,7 @@ tracker_id: Blog:S131
 primary_keyword: neobank
 secondary_keywords: neobank economics; how do neobanks make money; what is a neobank; neobank vs traditional bank; pass-through deposit insurance
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/chime-business-model/; /payments/ach-vs-wire-transfer/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/chime-business-model/; /money-banking/chime-vs-sofi/
 research_record: content/research/blog-s131.json
 image: /assets/images/posts/neobank/card-and-banking-app-cafe-1600.jpg
 image_alt: A woman in a café holding a payment card while checking a banking app on her phone
@@ -165,7 +165,7 @@ These risks do not mean a neobank is unsafe. They mean the details of the arrang
 
 ## Where Neobanks Fit in a Money Plan
 
-A neobank account is a tool for spending and short-term cash. Where longer-term money goes is a separate decision. For deciding how much to keep in cash versus investments, the guide to [saving vs investing](/money-banking/saving-vs-investing/) covers how to match money to the time you have, and the comparison of [ACH vs wire transfer](/payments/ach-vs-wire-transfer/) explains how money moves in and out of any account.
+A neobank account is a tool for spending and short-term cash. Where longer-term money goes is a separate decision. For deciding how much to keep in cash versus investments, the guide to [saving vs investing](/money-banking/saving-vs-investing/) covers how to match money to the time you have, and the [Chime vs SoFi](/money-banking/chime-vs-sofi/) comparison shows how a partner-bank fintech and a chartered bank differ on fees and savings.
 
 ## Frequently Asked Questions
 

@@ -2760,6 +2760,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S148",
+      "working_title": "Chime vs SoFi: Account Features, Fees and Banking Structure",
+      "primary_keyword": "chime vs sofi",
+      "secondary_keywords": "sofi vs chime; is chime a bank; sofi bank fees; chime spotme",
+      "cluster": "Money & Banking",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/chime-vs-sofi/",
+      "seo_title": "Chime vs SoFi: Fees, Savings APY and Bank Structure",
+      "meta_description": "Chime vs SoFi compared from SoFi fee pages and Chime SEC filings: bank charter vs partner banks, fees, 3.50% SoFi APY, SpotMe, MyPay and FDIC coverage.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-18",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2964,7 +2986,8 @@
         "/money-banking/fsa-limits/",
         "/money-banking/earned-income-credit/",
         "/money-banking/secured-vs-unsecured-credit-card/",
-        "/money-banking/savings-account-interest-rates/"
+        "/money-banking/savings-account-interest-rates/",
+        "/money-banking/chime-vs-sofi/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4635,7 +4658,7 @@
       "approved_outbound_targets": [
         "/money-banking/chime-business-model/",
         "/money-banking/saving-vs-investing/",
-        "/payments/ach-vs-wire-transfer/"
+        "/money-banking/chime-vs-sofi/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4851,6 +4874,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S148",
+      "url_slug": "/money-banking/chime-vs-sofi/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/chime-business-model/",
+        "/money-banking/neobank/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
