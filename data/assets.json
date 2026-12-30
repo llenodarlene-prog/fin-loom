@@ -4878,5 +4878,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public product page https://www.discover.com/credit-cards/secured/, captured 2026-12-30 by Fin Loom for editorial comparison",
     "alt_guidance": "Discover it Secured Cash Back card page showing no credit score required to apply, a refundable deposit as low as $49 and no annual fee"
+  },
+  {
+    "path": "/assets/images/screenshots/robinhood-options-page.jpg",
+    "title": "Robinhood options trading page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://robinhood.com/us/en/about/options/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Robinhood options trading page showing an options chain on a phone and commission-free trades on stock and ETF options"
+  },
+  {
+    "path": "/assets/images/screenshots/webull-fee-schedule.jpg",
+    "title": "Webull fee schedule page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 500,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.webull.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Webull fee schedule page explaining zero commission trades and revenue sources, with tabs for stocks, crypto, options and margin"
+  },
+  {
+    "path": "/assets/images/screenshots/public-options-page.jpg",
+    "title": "Public options trading page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://public.com/options, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Public options trading page advertising zero commissions and rebates, above a sample options hub screen"
+  },
+  {
+    "path": "/assets/images/screenshots/tastytrade-pricing.jpg",
+    "title": "tastytrade pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://tastytrade.com/pricing/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "tastytrade pricing page showing $0 stock commission, 1% crypto commission and a $1 opening commission per options contract"
+  },
+  {
+    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
+    "title": "Interactive Brokers options pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 330,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Interactive Brokers website header and pricing menu with the Options pricing section selected"
   }
 ]

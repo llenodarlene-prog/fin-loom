@@ -2738,6 +2738,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S147",
+      "working_title": "Best Options Trading Platforms: Fees, Approval and Risk Tools Compared",
+      "primary_keyword": "best options trading platforms",
+      "secondary_keywords": "options trading platforms; options trading fees; options approval levels; cheapest options broker",
+      "cluster": "Markets & Stocks",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/best-options-trading-platforms/",
+      "seo_title": "Best Options Trading Platforms: Fees and Tools Compared",
+      "meta_description": "Best options trading platforms compared on published fees: Robinhood, Webull, Public, tastytrade and Interactive Brokers, with approval levels and one-trade costs.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-17",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3076,7 +3098,8 @@
         "/markets-stocks/market-order-vs-limit-order/",
         "/markets-stocks/stock-market-forecast/",
         "/markets-stocks/corporate-bond-spreads/",
-        "/markets-stocks/margin-call/"
+        "/markets-stocks/margin-call/",
+        "/markets-stocks/best-options-trading-platforms/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -4782,7 +4805,7 @@
         "/markets-stocks/market-order-vs-limit-order/",
         "/markets-stocks/position-size-calculator/",
         "/markets-stocks/stock-analysis-fundamentals/",
-        "/markets-stocks/stop-loss-vs-stop-limit/"
+        "/markets-stocks/best-options-trading-platforms/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -4814,6 +4837,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S147",
+      "url_slug": "/markets-stocks/best-options-trading-platforms/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/investing/best-investment-apps/",
+        "/markets-stocks/margin-call/",
+        "/markets-stocks/options-profit-calculator/",
+        "/markets-stocks/stock-analysis-fundamentals/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
     }
   ]
 }

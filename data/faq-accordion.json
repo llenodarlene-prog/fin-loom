@@ -171,6 +171,17 @@
         "/fintech/dao-governance/",
         "/payments/can-a-wire-transfer-be-reversed/"
       ]
+    },
+    {
+      "batch": 6,
+      "date": "2026-12-30",
+      "slugs": [
+        "/money-banking/secured-vs-unsecured-credit-card/",
+        "/markets-stocks/margin-call/",
+        "/investing/roth-conversion/",
+        "/money-banking/savings-account-interest-rates/",
+        "/markets-stocks/best-options-trading-platforms/"
+      ]
     }
   ]
 }
