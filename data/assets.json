@@ -4838,5 +4838,25 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-28 (AI-generated editorial image, January 2027 set)",
     "alt_guidance": "A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk"
+  },
+  {
+    "path": "/assets/images/screenshots/yahoo-finance-portfolio-sample.jpg",
+    "title": "Yahoo Finance portfolio view with Yahoo Scout (sample data)",
+    "use": "Illustration in S21 best stock analysis apps",
+    "width": 1631,
+    "height": 1185,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Yahoo Finance product image, provided in chat on 2026-12-30; vendor sample data, figures not quoted",
+    "alt_guidance": "Yahoo Finance portfolio dashboard combining Fidelity and Charles Schwab accounts, with a holdings list and a Yahoo Scout assistant message, shown with sample data"
+  },
+  {
+    "path": "/assets/images/screenshots/stockanalysis-mobile-app-sample.jpg",
+    "title": "Stock Analysis mobile app home screen (sample)",
+    "use": "Illustration in S21 best stock analysis apps",
+    "width": 500,
+    "height": 992,
+    "rights_status": "approved",
+    "rights_source": "Owner-supplied Stock Analysis app image, provided in chat on 2026-12-30; sample screen, figures not quoted",
+    "alt_guidance": "Stock Analysis mobile app home screen on a phone with index tiles, a stock search box and shortcuts for watchlist, stock screener, market movers and IPO calendar"
   }
 ]
