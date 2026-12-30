@@ -12,8 +12,8 @@ secondary_keywords: fintech investment 2026; fintech funding outlook 2027; finte
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /fintech/ai-in-finance/; /money-banking/neobank/
 research_record: content/research/blog-s136.json
-image: /assets/images/posts/fintech-funding/team-meeting-glass-office-1600.jpg
-image_alt: A team meeting in a glass-walled office with one person standing and presenting to colleagues at laptops
+image: /assets/images/posts/fintech-funding/fintech-boardroom-presentation-1600.jpg
+image_alt: A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

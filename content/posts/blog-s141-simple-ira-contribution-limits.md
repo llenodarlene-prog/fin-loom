@@ -12,8 +12,8 @@ secondary_keywords: 2027 sep ira contribution limits; simple ira limit 2027; sep
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/401k-contribution-limits/; /investing/ira-contribution-limits/
 research_record: content/research/blog-s141.json
-image: /assets/images/posts/simple-ira-contribution-limits/retirement-savings-small-business-1600.jpg
-image_alt: Gold coins in a nest beside eggs representing retirement savings, with a calculator and paperwork on a desk
+image: /assets/images/posts/simple-ira-contribution-limits/small-business-owner-tablet-1600.jpg
+image_alt: A small business owner in a workshop reviewing a tablet beside a calculator and paperwork
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

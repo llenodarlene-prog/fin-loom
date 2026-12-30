@@ -12,8 +12,8 @@ secondary_keywords: bnpl; bnpl statistics; pay in four; buy now pay later credit
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/what-is-a-credit-score/; /money-banking/average-credit-card-debt-statistics/
 research_record: content/research/blog-s133.json
-image: /assets/images/posts/buy-now-pay-later/shopper-checking-payments-laptop-1600.jpg
-image_alt: A woman with headphones around her neck checking payments on a laptop in a bright office
+image: /assets/images/posts/buy-now-pay-later/online-checkout-card-laptop-1600.jpg
+image_alt: A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

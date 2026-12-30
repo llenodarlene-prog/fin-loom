@@ -12,8 +12,8 @@ secondary_keywords: fsa contribution limit 2027; 2027 health fsa limit; fsa carr
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/hsa-vs-fsa/; /money-banking/hsa-contribution-limits/
 research_record: content/research/blog-s140.json
-image: /assets/images/posts/fsa-limits/coin-jar-medical-shield-fsa-1600.jpg
-image_alt: A glass jar of coins with a medical shield, a stethoscope, a calculator and a first aid kit on a desk
+image: /assets/images/posts/fsa-limits/medical-receipts-card-calculator-1600.jpg
+image_alt: Medical supplies, receipts, a payment card, a calculator and glasses on a desk
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

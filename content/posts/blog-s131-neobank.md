@@ -12,8 +12,8 @@ secondary_keywords: neobank economics; how do neobanks make money; what is a neo
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/chime-business-model/; /payments/ach-vs-wire-transfer/
 research_record: content/research/blog-s131.json
-image: /assets/images/posts/neobank/commuter-using-banking-app-1600.jpg
-image_alt: A commuter on a train platform checking a banking app on his phone
+image: /assets/images/posts/neobank/card-and-banking-app-cafe-1600.jpg
+image_alt: A woman in a café holding a payment card while checking a banking app on her phone
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

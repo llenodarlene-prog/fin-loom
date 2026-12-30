@@ -12,8 +12,8 @@ secondary_keywords: corporate credit outlook 2027; credit spreads; high yield sp
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stock-market-forecast/; /money-banking/fed-interest-rate-forecast/
 research_record: content/research/blog-s138.json
-image: /assets/images/posts/corporate-bond-spreads/warehouse-trucks-loading-docks-1600.jpg
-image_alt: Delivery trucks parked at the loading docks of a large warehouse at dusk
+image: /assets/images/posts/corporate-bond-spreads/analyst-bond-charts-office-1600.jpg
+image_alt: An analyst in an office studying a monitor of line charts and a table of figures beside printed charts
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

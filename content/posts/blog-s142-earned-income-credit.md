@@ -12,8 +12,8 @@ secondary_keywords: eitc 2027; earned income tax credit 2027; eitc 2026; earned 
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/federal-tax-brackets/; /investing/savers-match/
 research_record: content/research/blog-s142.json
-image: /assets/images/posts/earned-income-credit/tax-table-clipboard-eitc-1600.jpg
-image_alt: A clipboard holding a tax table in front of the U.S. Capitol, with a calculator and pen on a desk
+image: /assets/images/posts/earned-income-credit/parent-tax-paperwork-kitchen-1600.jpg
+image_alt: A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

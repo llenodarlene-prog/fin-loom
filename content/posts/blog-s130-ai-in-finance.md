@@ -12,8 +12,8 @@ secondary_keywords: ai in banking; artificial intelligence in finance; bank chat
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /money-banking/rogue-ai-agent-banking-liability/; /fintech/fintech-funding/
 research_record: content/research/blog-s130.json
-image: /assets/images/posts/ai-in-finance/analysts-reviewing-screens-1600.jpg
-image_alt: Two analysts studying screens in a trading or operations room with blurred data displays behind them
+image: /assets/images/posts/ai-in-finance/analyst-ai-market-dashboard-1600.jpg
+image_alt: An analyst at an office desk studying a monitor of market charts and a network graphic
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
