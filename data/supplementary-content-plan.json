@@ -2672,6 +2672,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S144",
+      "working_title": "Margin Call: How It Works, the Math and What Brokers Can Do",
+      "primary_keyword": "margin call",
+      "secondary_keywords": "maintenance margin; house call; regulation t; how to meet a margin call",
+      "cluster": "Markets & Stocks",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/margin-call/",
+      "seo_title": "Margin Call: How It Works, the Math and How to Meet One",
+      "meta_description": "Margin call rules explained: FINRA 25% maintenance, Regulation T 50% initial margin, the trigger formula, worked examples and what brokers can sell without notice.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-15",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3007,7 +3029,8 @@
         "/markets-stocks/stop-loss-vs-stop-limit/",
         "/markets-stocks/market-order-vs-limit-order/",
         "/markets-stocks/stock-market-forecast/",
-        "/markets-stocks/corporate-bond-spreads/"
+        "/markets-stocks/corporate-bond-spreads/",
+        "/markets-stocks/margin-call/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -4309,8 +4332,8 @@
       "approved_outbound_targets": [
         "/markets-stocks/stock-analysis-fundamentals/",
         "/markets-stocks/stock-profit-calculator/",
-        "/markets-stocks/stock-screener-metrics-guide/",
-        "/markets-stocks/stop-loss-vs-stop-limit/"
+        "/markets-stocks/stop-loss-vs-stop-limit/",
+        "/markets-stocks/margin-call/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -4703,6 +4726,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S144",
+      "url_slug": "/markets-stocks/margin-call/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/market-order-vs-limit-order/",
+        "/markets-stocks/position-size-calculator/",
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/stop-loss-vs-stop-limit/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
     }
   ]
 }

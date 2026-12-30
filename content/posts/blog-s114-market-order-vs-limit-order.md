@@ -10,7 +10,7 @@ tracker_id: Blog:S114
 primary_keyword: market order vs limit order
 secondary_keywords: what is a limit order; what is a market order; limit order not filled; bid ask spread
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stop-loss-vs-stop-limit/; /markets-stocks/stock-screener-metrics-guide/; /markets-stocks/stock-profit-calculator/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/stop-loss-vs-stop-limit/; /markets-stocks/stock-profit-calculator/; /markets-stocks/margin-call/
 research_record: content/research/blog-s114.json
 image: /assets/images/posts/market-order-vs-limit-order/market-limit-order-book-1600.jpg
 image_alt: Illustration of an order book with bid and ask columns, a market order filling at the ask and a limit order resting on the bid side
@@ -90,7 +90,7 @@ A market buy order generally fills near the ask, and a market sell near the bid.
 
 ### Spreads and Liquidity
 
-Liquidity also shapes how far a fill can land from the quote. Investor.gov's [liquidity definition](https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability) says a stock's liquidity refers to how quickly shares can be bought or sold without substantially moving the price, and that low-liquidity stocks may be hard to sell. The [stock screener metrics guide](/markets-stocks/stock-screener-metrics-guide/) explains how volume and spreads show up when you screen for stocks.
+Liquidity also shapes how far a fill can land from the quote. Investor.gov's [liquidity definition](https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability) says a stock's liquidity refers to how quickly shares can be bought or sold without substantially moving the price, and that low-liquidity stocks may be hard to sell. The stock screener metrics guide explains how volume and spreads show up when you screen for stocks.
 
 ## A Worked Example With Illustrative Prices
 
@@ -172,7 +172,7 @@ Rebalancing often means selling one holding and buying another on the same day. 
 
 ## Where Order Types Fit in a Research Process
 
-An order type controls how a trade executes, not whether a stock is worth owning. The [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers the research that comes first. Once a position is open, exit orders work the same way, and the comparison of [stop loss vs stop limit](/markets-stocks/stop-loss-vs-stop-limit/) orders explains how a stop turns into a market or a limit order.
+An order type controls how a trade executes, not whether a stock is worth owning. The [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers the research that comes first. Once a position is open, exit orders work the same way, and the comparison of [stop loss vs stop limit](/markets-stocks/stop-loss-vs-stop-limit/) orders explains how a stop turns into a market or a limit order. In a margin account, a broker can also sell without an order from you, as the guide to a [margin call](/markets-stocks/margin-call/) explains.
 
 ## Frequently Asked Questions
 

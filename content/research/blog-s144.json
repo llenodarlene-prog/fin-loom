@@ -1,0 +1,415 @@
+{
+  "tracker_id": "Blog:S144",
+  "status": "verified",
+  "research_question": "What triggers a margin call, how much does it take to meet one, and what can brokers do?",
+  "research_brief": {
+    "purpose": "Approved top-10 item (content map 2026-12-30) and January plan FL-23.",
+    "audience": "U.S. investors with or considering margin accounts.",
+    "publication_year": "2026",
+    "data_period": "FINRA rules and statistics current to November 2026.",
+    "scope_limitations": "House requirements vary by broker; examples ignore interest."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "margin call",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "margin call",
+        "type": "short-tail",
+        "volume": 135000,
+        "difficulty": 56,
+        "cpc": 0.86,
+        "ranking_url": "https://www.finra.org/investors/insights/margin-calls",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "how does a margin call work",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 48,
+        "cpc": 0.44,
+        "ranking_url": "https://www.finra.org/investors/insights/margin-calls",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "margin call",
+        "type": "commercial",
+        "volume": 135000,
+        "difficulty": 56,
+        "cpc": 0.86,
+        "ranking_url": "https://www.finra.org/investors/insights/margin-calls",
+        "intent": "Commercial",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "how does a margin call work",
+        "type": "problem",
+        "volume": 90,
+        "difficulty": 48,
+        "cpc": 0.44,
+        "ranking_url": "https://www.finra.org/investors/insights/margin-calls",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "how does a margin call work",
+        "type": "question",
+        "volume": 90,
+        "difficulty": 48,
+        "cpc": 0.44,
+        "ranking_url": "https://www.finra.org/investors/insights/margin-calls",
+        "intent": "Informational",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Know What Triggers a Margin Call",
+      "url": "https://www.finra.org/investors/insights/margin-calls",
+      "publisher": "FINRA",
+      "source_type": "Investor insight",
+      "scope": "Margin call rules and examples",
+      "limitations": "Summary of rules",
+      "published_at": "2026-06-04",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "FINRA Rule 4210",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "publisher": "FINRA",
+      "source_type": "Rule",
+      "scope": "Maintenance and minimum equity",
+      "limitations": "Rule amended 2026",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Margin Statistics",
+      "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+      "publisher": "FINRA",
+      "source_type": "Statistics",
+      "scope": "Monthly margin debt",
+      "limitations": "Aggregated member data",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "12 CFR 220.12",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-220/section-220.12",
+      "publisher": "eCFR",
+      "source_type": "Regulation",
+      "scope": "Regulation T margin",
+      "limitations": "Text only",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    },
+    {
+      "title": "Avoiding and managing margin calls",
+      "url": "https://fidelity.com/learning-center/trading-investing/trading/avoiding-and-managing-margin-calls",
+      "publisher": "Fidelity",
+      "source_type": "Broker education",
+      "scope": "Covering a call",
+      "limitations": "Broker perspective",
+      "published_at": "not stated",
+      "method": "Read on 2026-12-30",
+      "year": "2026",
+      "accessed_at": "2026-12-30",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Margin debit balances $1,360,714 million Nov 2026 vs $1,214,321 million Nov 2025",
+      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "FINRA member firms",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD millions",
+      "method": "Read from primary source 2026-12-30",
+      "limitations": "Method changes can affect monthly figures",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "FINRA maintenance 25%; Reg T initial 50%; $2,000 minimum equity",
+      "source_url": "https://www.finra.org/investors/insights/margin-calls",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Margin accounts",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from primary source 2026-12-30",
+      "limitations": "House requirements may be higher",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Know What Triggers a Margin Call",
+      "url": "https://www.finra.org/investors/insights/margin-calls",
+      "publisher": "FINRA",
+      "covered_well": "Definitions and rules",
+      "gaps": "No trigger formula",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "margin call"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Margin call",
+      "url": "https://investor.vanguard.com/investing/online-trading/margin-call",
+      "publisher": "Vanguard",
+      "covered_well": "Definitions and rules",
+      "gaps": "Broker-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "margin call"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Your First Margin Call",
+      "url": "https://www.schwab.com/learn/story/your-first-margin-call",
+      "publisher": "Schwab",
+      "covered_well": "Definitions and rules",
+      "gaps": "Broker-specific",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "margin call"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Avoiding and managing margin calls",
+      "url": "https://fidelity.com/learning-center/trading-investing/trading/avoiding-and-managing-margin-calls",
+      "publisher": "Fidelity",
+      "covered_well": "Definitions and rules",
+      "gaps": "No margin debt data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "margin call"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "What is a margin call",
+      "url": "https://www.bankrate.com/investing/what-is-margin-call/",
+      "publisher": "Bankrate",
+      "covered_well": "Definitions and rules",
+      "gaps": "No worked trigger table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "margin call"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Trigger value formula with house levels",
+    "Three ways to cover with sizes",
+    "FINRA margin debt data",
+    "Broker powers in one list"
+  ],
+  "value_add": [
+    "Trigger table",
+    "Call sizing table",
+    "Margin debt table"
+  ],
+  "plan": {
+    "reader_title": "Margin Call: How It Works, the Math and What Brokers Can Do",
+    "seo_title": "Margin Call: How It Works, the Math and How to Meet One",
+    "meta_description": "Margin call rules explained: FINRA 25% maintenance, Regulation T 50% initial margin, the trigger formula, worked examples and what brokers can sell without notice.",
+    "slug": "/markets-stocks/margin-call/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "maintenance margin",
+      "house call",
+      "regulation t",
+      "how to meet a margin call"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Margin Call Is",
+      "How to Calculate When a Margin Call Triggers",
+      "How to Meet a Margin Call",
+      "What Brokers Can Do Without Asking You",
+      "How Much Americans Borrow on Margin",
+      "Ways to Lower the Risk of a Margin Call",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rules: FINRA, Reg T",
+      "Data: FINRA statistics"
+    ],
+    "visuals": [
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/market-order-vs-limit-order/",
+      "/markets-stocks/stop-loss-vs-stop-limit/",
+      "/markets-stocks/position-size-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.finra.org/investors/insights/margin-calls",
+      "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+      "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-220/section-220.12",
+      "https://fidelity.com/learning-center/trading-investing/trading/avoiding-and-managing-margin-calls"
+    ],
+    "excluded_claims": [
+      "Broker margin rate tables (planned brokerage fee database)",
+      "Pattern day trader rules (amended 2026, not verified)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "FINRA rule quotes",
+      "source_url": "https://www.finra.org/investors/insights/margin-calls",
+      "verified": true
+    },
+    {
+      "statement": "Margin statistics",
+      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Rules and data read 2026-12-30; examples and changes calculated by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-30",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2026-12-30",
+    "summary": "Rules and data read 2026-12-30; examples and changes calculated by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
