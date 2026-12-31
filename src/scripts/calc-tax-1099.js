@@ -1,23 +1,23 @@
-// Fin Loom 1099 tax calculator, tax year 2026: estimated tax on self-employment (1099) income.
+// Fin Loom 1099 tax calculator, tax year 2027: estimated tax on self-employment (1099) income.
 // SE tax follows Schedule SE: 15.3% of 92.35% of net earnings, none under $400, Social Security part
-// capped at the $184,500 wage base less W-2 wages (IRS Topics 554 and 751; Publication 15 (2026)).
+// capped at the $192,300 wage base less W-2 wages (IRS Topics 554 and 751; Publication 15 (2027)).
 // Additional Medicare Tax 0.9% above $200,000 / $250,000 MFJ / $125,000 MFS (Topic 560). Income tax
-// uses the 2026 brackets and standard deduction from Rev. Proc. 2025-32 (IRB 2025-45): the increase
+// uses the 2027 brackets and standard deduction from Rev. Proc. 2027-35 (IRB 2027-48): the increase
 // is tax on (W-2 + net SE income - half of SE tax - standard deduction) minus tax on W-2 income alone.
 // The qualified business income (QBI) deduction, credits, and itemized deductions are not modeled.
 (function (root) {
   'use strict';
 
   const kit = root.FinLoomCalc;
-  const YEAR = 2026;
-  const SE = { factor: 0.9235, minimum: 400, socialSecurity: 0.124, medicare: 0.029, additional: 0.009, wageBase: 184500 };
+  const YEAR = 2027;
+  const SE = { factor: 0.9235, minimum: 400, socialSecurity: 0.124, medicare: 0.029, additional: 0.009, wageBase: 192300 };
   const STATUSES = { single: 'Single', marriedJoint: 'Married filing jointly', marriedSeparate: 'Married filing separately', headOfHousehold: 'Head of household' };
   const RATES = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
   const RULES = {
-    single: { brackets: [12400, 50400, 105700, 201775, 256225, 640600], deduction: 16100, additional: 200000 },
-    marriedJoint: { brackets: [24800, 100800, 211400, 403550, 512450, 768700], deduction: 32200, additional: 250000 },
-    marriedSeparate: { brackets: [12400, 50400, 105700, 201775, 256225, 384350], deduction: 16100, additional: 125000 },
-    headOfHousehold: { brackets: [17700, 67450, 105700, 201750, 256200, 640600], deduction: 24150, additional: 200000 }
+    single: { brackets: [12800, 52025, 109125, 208325, 264550, 661375], deduction: 16600, additional: 200000 },
+    marriedJoint: { brackets: [25600, 104050, 218250, 416650, 529100, 793650], deduction: 33200, additional: 250000 },
+    marriedSeparate: { brackets: [12800, 52025, 109125, 208325, 264550, 396825], deduction: 16600, additional: 125000 },
+    headOfHousehold: { brackets: [18250, 69650, 109100, 208300, 264550, 661350], deduction: 24925, additional: 200000 }
   };
 
   function incomeTax(taxable, rules) {

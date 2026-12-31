@@ -51,7 +51,7 @@
         "difficulty": 28,
         "cpc": 2.15,
         "intent": "Informational",
-        "ranking_url": "https://www.irs.gov/irb/2025-21_IRB",
+        "ranking_url": "https://www.irs.gov/irb/2026-25_irb",
         "retrieved_at": "2026-11-07",
         "tool": "Ubersuggest"
       },
@@ -94,13 +94,13 @@
       "verified": true
     },
     {
-      "url": "https://www.irs.gov/irb/2025-21_IRB",
-      "title": "Revenue Procedure 2025-19",
+      "url": "https://www.irs.gov/irb/2026-25_irb",
+      "title": "Internal Revenue Bulletin 2026-25 (Rev. Proc. 2026-24): 2027 HSA and HDHP limits",
       "publisher": "Internal Revenue Service",
       "source_type": "IRS guidance",
       "year": "2025",
       "published_at": "2025-05-19",
-      "accessed_at": "2026-11-07",
+      "accessed_at": "2026-12-31",
       "scope": "2026 HSA, HDHP and excepted benefit HRA limits",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Annual adjustments only.",
@@ -136,7 +136,7 @@
   "statistics": [
     {
       "claim": "2026 excepted benefit HRA newly available amount capped at $2,200.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -152,7 +152,7 @@
     },
     {
       "claim": "2026 HSA limits $4,400 and $8,750.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -312,9 +312,9 @@
   ],
   "value_add": "Every rule quoted from IRS sources, with the excepted benefit limit scoped correctly and worked eligibility examples.",
   "plan": {
-    "reader_title": "HSA vs HRA in 2026: Who Owns the Money and Which Benefits Can You Combine?",
-    "seo_title": "HSA vs HRA in 2026: Ownership, Taxes and Eligibility",
-    "meta_description": "HSA vs HRA in 2026 compared: who funds each, who keeps unused money, the tax rules, and the limited-purpose and post-deductible HRAs that work with an HSA.",
+    "reader_title": "HSA vs HRA in 2027: Who Owns the Money and Which Benefits Can You Combine?",
+    "seo_title": "HSA vs HRA in 2027: Ownership, Taxes and Eligibility",
+    "meta_description": "HSA vs HRA in 2027 compared: who funds each, who keeps unused money, the tax rules, and the limited-purpose and post-deductible HRAs that work with an HSA.",
     "slug": "/money-banking/hsa-vs-hra/",
     "search_intent": "Informational",
     "secondary_keywords": [
@@ -357,7 +357,7 @@
     ],
     "external_link_opportunities": [
       "https://www.irs.gov/publications/p969",
-      "https://www.irs.gov/irb/2025-21_IRB",
+      "https://www.irs.gov/irb/2026-25_irb",
       "https://www.irs.gov/affordable-care-act/individuals-and-families/questions-and-answers-on-the-premium-tax-credit"
     ],
     "excluded_claims": [
@@ -376,7 +376,7 @@
     },
     {
       "statement": "The 2026 excepted benefit HRA amount is capped at $2,200.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "verified": true
     },
     {

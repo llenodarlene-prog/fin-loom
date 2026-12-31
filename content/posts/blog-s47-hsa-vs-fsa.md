@@ -1,7 +1,7 @@
 ---
-title: HSA vs FSA in 2026: Ownership, Eligibility, Rollover, and Tax Rules
-seo_title: HSA vs FSA in 2026: Limits, Rollover and Tax Rules
-description: HSA vs FSA in 2026 compared: who owns the money, the $4,400 and $3,400 limits, FSA carryover and grace periods, and when you can have both accounts.
+title: HSA vs FSA in 2027: Ownership, Eligibility, Rollover, and Tax Rules
+seo_title: HSA vs FSA in 2027: Limits, Rollover and Tax Rules
+description: HSA vs FSA in 2027 compared: who owns the money, the $4,500 and $3,500 limits, FSA carryover and grace periods, and when you can have both accounts.
 slug: /money-banking/hsa-vs-fsa/
 type: blog
 schema: BlogPosting
@@ -20,10 +20,10 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-12
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
-# HSA vs FSA in 2026: Ownership, Eligibility, Rollover, and Tax Rules
+# HSA vs FSA in 2027: Ownership, Eligibility, Rollover, and Tax Rules
 
 The HSA vs FSA question comes up every open enrollment, and the two accounts are easy to confuse. Both can lower the after-tax cost of medical bills, but they are not interchangeable. The biggest difference is what happens to the money at the end of the year or when you change jobs.
 
@@ -32,39 +32,39 @@ A health savings account (HSA) belongs to you and carries forward. A health flex
 ## Key Takeaways
 
 - An HSA is owned by you and stays with you after a job change, while an FSA runs through your employer's plan.
-- For 2026, the HSA limit is $4,400 for self-only and $8,750 for family coverage, and the FSA salary-reduction limit is $3,400.
-- An FSA can let up to $680 of unused 2026 money carry into the next plan year, or offer a grace period of up to 2½ months, but not both.
+- For 2027, the HSA limit is $4,500 for self-only and $9,000 for family coverage, and the FSA salary-reduction limit is $3,500.
+- An FSA can let up to $700 of unused 2027 money carry into the next plan year, or offer a grace period of up to 2½ months, but not both.
 - A health FSA must make your full yearly election available at any time during the coverage period.
 - A general-purpose FSA usually blocks HSA contributions, while limited-purpose and post-deductible FSAs can work alongside one.
 
 ## HSA vs FSA at a Glance
 
-The table puts the main HSA vs FSA differences side by side. Figures are the 2026 limits from IRS guidance, and individual plans can be stricter.
+The table puts the main HSA vs FSA differences side by side. Figures are the 2027 limits from IRS guidance, and individual plans can be stricter.
 
 | Feature | Health savings account (HSA) | General-purpose health FSA |
 |---|---|---|
 | Who sets it up | An eligible individual, often with employer help | An employer, through a cafeteria plan |
 | Who owns it | You | Your employer's plan |
-| 2026 limit | $4,400 self-only, $8,750 family, plus $1,000 at 55+ | $3,400 employee salary reduction |
+| 2027 limit | $4,500 self-only, $9,000 family, plus $1,000 at 55+ | $3,500 employee salary reduction |
 | Unused money at year-end | Stays in the account | Forfeited unless the plan offers a carryover or grace period |
-| 2026 carryover cap | Not applicable | Up to $680 if the plan allows it |
+| 2027 carryover cap | Not applicable | Up to $700 if the plan allows it |
 | Investing | Offered by many HSA providers | Not an investment account |
 | Changing jobs | The account stays with you | Depends on plan rules |
 | When money is available | As it is deposited | Full yearly election available during the coverage period |
 
-The limits come from [IRS Revenue Procedure 2025-19](https://www.irs.gov/irb/2025-21_IRB) for HSAs and the [2026 inflation adjustments in IRS Bulletin 2025-45](https://www.irs.gov/pub/irs-irbs/irb25-45.pdf) for FSAs. Employer plans can set lower carryover amounts or offer neither option.
+The limits come from [IRS Revenue Procedure 2026-24](https://www.irs.gov/irb/2026-25_irb) for HSAs and the [2027 inflation adjustments in IRS Bulletin 2026-48](https://www.irs.gov/irb/2026-48_irb) for FSAs. Employer plans can set lower carryover amounts or offer neither option.
 
 ## What Makes an HSA Different?
 
 An HSA can be opened by anyone who meets the eligibility rules. Contributions get federal tax advantages, qualified medical withdrawals are generally tax-free, and the balance can stay in cash or be invested for years. The account is portable, so a job change does not wipe out the balance.
 
-To contribute, you generally need coverage under a qualifying high-deductible health plan (HDHP), no disqualifying other health coverage, no Medicare enrollment, and no one able to claim you as a dependent. The 2026 HDHP thresholds are below.
+To contribute, you generally need coverage under a qualifying high-deductible health plan (HDHP), no disqualifying other health coverage, no Medicare enrollment, and no one able to claim you as a dependent. The 2027 HDHP thresholds are below.
 
-| 2026 HDHP rule | Self-only | Family |
+| 2027 HDHP rule | Self-only | Family |
 |---|---|---|
-| Minimum annual deductible | $1,700 | $3,400 |
-| Maximum out-of-pocket | $8,500 | $17,000 |
-| HSA contribution limit | $4,400 | $8,750 |
+| Minimum annual deductible | $1,750 | $3,500 |
+| Maximum out-of-pocket | $8,700 | $17,400 |
+| HSA contribution limit | $4,500 | $9,000 |
 
 IRS Publication 969 says an eligible person aged 55 or older at the end of the tax year can add $1,000. Employer deposits count toward the same limit, and the limit is reduced for months when you are not eligible.
 
@@ -74,7 +74,7 @@ A health FSA is usually offered through an employer's cafeteria plan. You choose
 
 One feature is especially useful for someone with a known upcoming expense. Publication 969 says you must be able to receive the maximum amount you elected at any time during the coverage period, regardless of how much you have contributed so far. An HSA, by contrast, can only pay out money already in the account.
 
-The 2026 employee salary-reduction limit for health FSAs is $3,400. That figure covers your own election. Employer contributions follow separate plan rules.
+The 2027 employee salary-reduction limit for health FSAs is $3,500. That figure covers your own election. Employer contributions follow separate plan rules.
 
 ## Which Balance Rolls Over?
 
@@ -82,7 +82,7 @@ An HSA has no use-it-or-lose-it deadline. Unspent money stays in the account, an
 
 ### The FSA Carryover Option
 
-For plans that allow it, up to $680 of unused 2026 money can be used for qualified expenses in the following plan year. An employer can set a lower cap. Any amount above the carryover cap is forfeited. A plan with a carryover cannot also offer a grace period for the same health FSA.
+For plans that allow it, up to $700 of unused 2027 money can be used for qualified expenses in the following plan year. An employer can set a lower cap. Any amount above the carryover cap is forfeited. A plan with a carryover cannot also offer a grace period for the same health FSA.
 
 ### The FSA Grace Period Option
 
@@ -122,7 +122,7 @@ An HSA can be more flexible over time because unused money carries forward, but 
 
 Now imagine someone with low, unpredictable health spending who wants a cushion for surprises. An HSA balance carries into future years and, depending on the provider, can be invested. That helps if the person is eligible and can live with market swings without selling at a bad time.
 
-A general-purpose FSA can still be valuable for predictable costs, especially when an employer contributes. But this person should elect only an amount they can reasonably spend under the plan's carryover or grace-period rules. Treating the full $3,400 limit as a target can create unnecessary forfeiture risk.
+A general-purpose FSA can still be valuable for predictable costs, especially when an employer contributes. But this person should elect only an amount they can reasonably spend under the plan's carryover or grace-period rules. Treating the full $3,500 limit as a target can create unnecessary forfeiture risk.
 
 ## HSA vs FSA at Different Life Stages
 
@@ -156,7 +156,7 @@ The guide to the best HSA accounts compares account fees, investment fees and ca
 
 The HSA vs FSA decision is easiest when you work through it in order. These steps keep the focus on facts you can confirm:
 
-1. **Confirm your health plan.** Check whether it is an HSA-eligible HDHP for 2026.
+1. **Confirm your health plan.** Check whether it is an HSA-eligible HDHP for 2027.
 2. **Identify the FSA type.** Ask whether it is general-purpose, limited-purpose or post-deductible.
 3. **Read the year-end rule.** Find out whether the plan offers a carryover, a grace period or neither.
 4. **Check employer money.** Note any employer HSA deposit or FSA contribution.
@@ -178,17 +178,17 @@ Before electing either account, let the plan documents do the work. Confirm whic
 
 Generally no. A general-purpose FSA usually blocks HSA contributions while it covers you. Limited-purpose or post-deductible FSAs can work alongside an HSA, depending on the plan's design.
 
-### What Is the 2026 HSA Contribution Limit?
+### What Is the 2027 HSA Contribution Limit?
 
-The IRS set $4,400 for self-only coverage and $8,750 for family coverage. Eligible people aged 55 or older at year-end can add $1,000, subject to the other HSA rules.
+The IRS set $4,500 for self-only coverage and $9,000 for family coverage. Eligible people aged 55 or older at year-end can add $1,000, subject to the other HSA rules.
 
-### What Is the 2026 Health FSA Limit?
+### What Is the 2027 Health FSA Limit?
 
-The employee salary-reduction limit for health FSAs is $3,400 for 2026. Employer contributions and the benefits available depend on the terms of your employer's specific cafeteria plan.
+The employee salary-reduction limit for health FSAs is $3,500 for 2027. Employer contributions and the benefits available depend on the terms of your employer's specific cafeteria plan.
 
 ### Does Unused FSA Money Always Disappear?
 
-No. A plan may allow up to $680 to carry into the next year, or offer a grace period of up to 2½ months, but some plans offer neither option.
+No. A plan may allow up to $700 to carry into the next year, or offer a grace period of up to 2½ months, but some plans offer neither option.
 
 ### Does an HSA Expire When I Change Jobs?
 
@@ -200,13 +200,13 @@ Usually yes. FSA elections are made each plan year during enrollment, and HSA el
 
 ### Does an FSA or HSA Roll Over?
 
-HSA money stays yours and rolls over every year. An FSA may let up to $680 of unused 2026 money carry over, or offer a grace period, but not both.
+HSA money stays yours and rolls over every year. An FSA may let up to $700 of unused 2027 money carry over, or offer a grace period, but not both.
 
 ## Resources
 
-- [IRS Revenue Procedure 2025-19: 2026 HSA limits](https://www.irs.gov/irb/2025-21_IRB)
-- [IRS Bulletin 2025-45: 2026 inflation adjustments, including health FSA limits](https://www.irs.gov/pub/irs-irbs/irb25-45.pdf)
+- [IRS Revenue Procedure 2026-24: 2027 HSA limits](https://www.irs.gov/irb/2026-25_irb)
+- [IRS Bulletin 2026-48: 2027 inflation adjustments, including health FSA limits](https://www.irs.gov/irb/2026-48_irb)
 - [IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969)
 - [IRS Publication 15-B: Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
 
-*This is educational information based on IRS guidance for 2026, not individual benefits or tax advice. Check your employer's plan documents before making a benefits election.*
+*This is educational information based on IRS guidance for 2027, not individual benefits or tax advice. Check your employer's plan documents before making a benefits election.*

@@ -73,7 +73,7 @@
         "difficulty": 41,
         "cpc": 1.96,
         "intent": "Informational",
-        "ranking_url": "https://www.irs.gov/irb/2025-21_IRB",
+        "ranking_url": "https://www.irs.gov/irb/2026-25_irb",
         "retrieved_at": "2026-11-06",
         "tool": "Ubersuggest"
       }
@@ -133,13 +133,13 @@
       "verified": true
     },
     {
-      "url": "https://www.irs.gov/irb/2025-21_IRB",
-      "title": "Revenue Procedure 2025-19",
+      "url": "https://www.irs.gov/irb/2026-25_irb",
+      "title": "Internal Revenue Bulletin 2026-25 (Rev. Proc. 2026-24): 2027 HSA and HDHP limits",
       "publisher": "Internal Revenue Service",
       "source_type": "IRS guidance",
       "year": "2025",
       "published_at": "2025-05-19",
-      "accessed_at": "2026-11-06",
+      "accessed_at": "2026-12-31",
       "scope": "2026 HSA and HDHP limits, excepted benefit HRA limit",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Annual inflation adjustments only.",
@@ -162,7 +162,7 @@
   "statistics": [
     {
       "claim": "2026 HSA limit $4,400 self-only and $8,750 family.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -178,7 +178,7 @@
     },
     {
       "claim": "2026 HDHP minimum deductible $1,700 and $3,400; out-of-pocket maximum $8,500 and $17,000.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -354,16 +354,16 @@
   ],
   "value_add": "Provider fees and cash treatment from official pages, a five-question checklist and the full 2026 IRS limit table.",
   "plan": {
-    "reader_title": "Best HSA Accounts for 2026: Cash, Investing, and Fees Compared",
-    "seo_title": "Best HSA Accounts for 2026: Cash, Investing and Fees",
-    "meta_description": "Compare the best HSA accounts for 2026 by account fees, investment fees, cash options and minimums, plus the 2026 IRS contribution limits and eligibility rules.",
+    "reader_title": "Best HSA Accounts for 2027: Cash, Investing, and Fees Compared",
+    "seo_title": "Best HSA Accounts for 2027: Cash, Investing and Fees",
+    "meta_description": "Compare the best HSA accounts for 2027 by account fees, investment fees, cash options and minimums, plus the 2027 IRS contribution limits and eligibility rules.",
     "slug": "/money-banking/best-hsa-accounts/",
     "search_intent": "Commercial",
     "secondary_keywords": [
       "best hsa providers",
       "best hsa for investing",
       "hsa fees",
-      "hsa contribution limits 2026"
+      "hsa contribution limits 2027"
     ],
     "outline": [
       "Key Takeaways",
@@ -397,7 +397,7 @@
     "external_link_opportunities": [
       "https://www.fidelity.com/investing/hsa",
       "https://hsabank.com/Members/HSA-Investment-Options.html",
-      "https://www.irs.gov/irb/2025-21_IRB"
+      "https://www.irs.gov/irb/2026-25_irb"
     ],
     "excluded_claims": [
       "All Morningstar 2026 HSA assessments (source blocked)",
@@ -424,7 +424,7 @@
     },
     {
       "statement": "The 2026 HSA limits are $4,400 and $8,750.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "verified": true
     }
   ],

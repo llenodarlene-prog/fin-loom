@@ -38,15 +38,15 @@ test('expense ratio: zero fees match the annuity formula and higher fees cost mo
   assert.equal(e.grow({ start: 0, monthly: 0, years: 1, rate: 5 }, 0, 0, 0).fundFees, 0);
 });
 
-test('401(k) match: formula, unclaimed match and 2026 limit', () => {
+test('401(k) match: formula, unclaimed match and 2027 limit', () => {
   const e = tools['401k-match'];
   const r = e.match({ salary: 75000, contrib: 4, match: 50, cap: 6, over50: false });
   near(r.yours, 3000); near(r.employer, 1500); near(r.fullMatch, 2250); near(r.missed, 750);
   const full = e.match({ salary: 75000, contrib: 10, match: 50, cap: 6, over50: false });
   near(full.employer, 2250); near(full.missed, 0);
   const high = e.match({ salary: 400000, contrib: 10, match: 100, cap: 3, over50: false });
-  assert.equal(high.capped, true); near(high.yours, 24500); near(high.employer, 12000);
-  near(e.match({ salary: 400000, contrib: 10, match: 0, cap: 0, over50: true }).yours, 32500);
+  assert.equal(high.capped, true); near(high.yours, 25500); near(high.employer, 12000);
+  near(e.match({ salary: 400000, contrib: 10, match: 0, cap: 0, over50: true }).yours, 34000);
 });
 
 test('roth vs traditional: equal tax rates give equal results', () => {

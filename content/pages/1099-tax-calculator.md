@@ -1,7 +1,7 @@
 ---
 title: 1099 Tax Calculator
-seo_title: 1099 Tax Calculator: How Much to Set Aside in 2026
-description: Free 1099 tax calculator for 2026. Estimate self-employment tax plus federal income tax on freelance income, the share to set aside, and a quarterly amount.
+seo_title: 1099 Tax Calculator: How Much to Set Aside in 2027
+description: Free 1099 tax calculator for 2027. Estimate self-employment tax plus federal income tax on freelance income, the share to set aside, and a quarterly amount.
 slug: /money-banking/1099-tax-calculator/
 type: page
 schema: WebPage
@@ -10,7 +10,7 @@ draft: false
 
 # 1099 Tax Calculator: How Much to Set Aside From Freelance Income
 
-This 1099 tax calculator estimates how much of your freelance, contract, or gig income could go to tax in 2026, and what share to set aside as you get paid. It combines self-employment tax with the extra federal income tax the work adds, and can include a flat state rate.
+This 1099 tax calculator estimates how much of your freelance, contract, or gig income could go to tax in 2027, and what share to set aside as you get paid. It combines self-employment tax with the extra federal income tax the work adds, and can include a flat state rate.
 
 ```calculator
 tax-1099
@@ -24,18 +24,18 @@ Two federal taxes apply. Self-employment tax covers Social Security and Medicare
 
 ## How the Estimate Works
 
-The calculator follows these steps for tax year 2026:
+The calculator follows these steps for tax year 2027:
 
 1. **Net Income:** 1099 income minus business expenses.
-2. **Self-Employment Tax:** 15.3% of 92.35% of net income, with the Social Security part capped at the $184,500 wage base. The [self-employment tax calculator](/money-banking/self-employment-tax-calculator/) walks through this step in detail.
+2. **Self-Employment Tax:** 15.3% of 92.35% of net income, with the Social Security part capped at the $192,300 wage base. The [self-employment tax calculator](/money-banking/self-employment-tax-calculator/) walks through this step in detail.
 3. **Income Tax Increase:** Federal income tax on your W-2 wages plus net 1099 income, minus half of the self-employment tax and the standard deduction, compared with the tax on your W-2 wages alone.
 4. **State Tax:** An optional flat rate on net 1099 income.
 
-The 2026 brackets and standard deductions come from [IRS Rev. Proc. 2025-32](https://www.irs.gov/irb/2025-45_IRB). The standard deduction is $16,100 for single filers, $32,200 for married couples filing jointly, and $24,150 for heads of household.
+The 2027 brackets and standard deductions come from [IRS Rev. Proc. 2027-35](https://www.irs.gov/irb/2027-48_irb). The standard deduction is $16,600 for single filers, $33,200 for married couples filing jointly, and $24,925 for heads of household.
 
 ## A Worked Example
 
-Take a single filer with $60,000 of 1099 income, $10,000 of expenses, and no other job. Net income is $50,000. Self-employment tax is $7,064.78, and half of it, $3,532.39, is deducted. Taxable income becomes $30,367.61, which produces $3,396.11 of federal income tax. The total is $10,460.89, about 20.9% of net income, or about $2,615.22 a quarter. These are Fin Loom calculations, and they assume no other income, credits, or deductions.
+Take a single filer with $60,000 of 1099 income, $10,000 of expenses, and no other job. Net income is $50,000. Self-employment tax is $7,064.78, and half of it, $3,532.39, is deducted. Taxable income becomes $29,867.61, which produces $3,328.11 of federal income tax. The total is $10,392.89, about 20.8% of net income, or about $2,598.22 a quarter. These are Fin Loom calculations, and they assume no other income, credits, or deductions.
 
 Add a W-2 job and the picture changes. The salary already uses the standard deduction and the lowest brackets, so each 1099 dollar is taxed at a higher income tax rate, and the share to set aside rises.
 

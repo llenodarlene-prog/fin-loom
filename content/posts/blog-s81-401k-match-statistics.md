@@ -1,7 +1,7 @@
 ---
 title: 401k Match Statistics: Employer Contributions, Limits and Growth
-seo_title: 401k Match Statistics: 2026 Limits and Examples
-description: 401k match explained with 2026 IRS limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.
+seo_title: 401k Match Statistics: 2027 Limits and Examples
+description: 401k match explained with 2027 IRS limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.
 slug: /investing/401k-match-statistics/
 type: blog
 schema: BlogPosting
@@ -20,20 +20,20 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-24
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
 # 401k Match Statistics: Employer Contributions, Limits and Growth
 
 An employer's 401k match can be one of the most valuable parts of a pay package. But a phrase like "50% match" does not say how much a worker will receive. The salary eligible for the match, the worker's own contribution rate, the vesting schedule and the timing of deposits all change the result.
 
-There is also a difference between a worked example and a statistic about what employers pay across the country. This page uses verified 2026 IRS limits and Vanguard plan data, and labels every match formula and salary table as illustrative rather than inventing a national average match.
+There is also a difference between a worked example and a statistic about what employers pay across the country. This page uses verified 2027 IRS limits and Vanguard plan data, and labels every match formula and salary table as illustrative rather than inventing a national average match.
 
 ## Key Takeaways
 
-- **Employee limit is $24,500:** the IRS set the 2026 401(k) elective deferral limit at $24,500, with an $8,000 catch-up for most participants aged 50 or older. The [2027 401k contribution limits](/investing/401k-contribution-limits/) rise to $25,500 and $8,500.
-- **Ages 60 to 63 get more:** a higher catch-up of $11,250 applies in 2026 for employees aged 60, 61, 62 or 63 in eligible plans.
-- **Total additions cap is $72,000:** employer and employee contributions together are limited to $72,000 in 2026, before catch-ups.
+- **Employee limit is $25,500:** the IRS set the 2027 401(k) elective deferral limit at $25,500, with an $8,500 catch-up for most participants aged 50 or older. The [2027 401k contribution limits](/investing/401k-contribution-limits/) guide covers every 2027 figure, including the Roth catch-up rule.
+- **Ages 60 to 63 get more:** a higher catch-up of $11,750 applies in 2027 for employees aged 60, 61, 62 or 63 in eligible plans.
+- **Total additions cap is $75,000:** employer and employee contributions together are limited to $75,000 in 2027, before catch-ups.
 - **Saving rates in practice:** Vanguard found 73% of eligible employees in its small-business plans participated, saving 11% of pay on average, combining employee and employer money.
 - **Formula decides value:** in a labeled example, 50% of the first 6% of pay is worth $1,800 on a $60,000 salary; 100% of the first 6% is worth $3,600.
 
@@ -95,28 +95,28 @@ A stretch formula may be designed to nudge workers toward saving more without ra
 
 Add the employer share from each tier separately, then compare the total with the worker's contribution rate. Using the 401k match calculator for each tier, or writing out the steps, helps avoid errors when a plan's formula has more than one part.
 
-## What Are the 2026 401(k) Contribution Limits?
+## What Are the 2027 401(k) Contribution Limits?
 
-The [IRS's 2026 contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) and its [cost-of-living announcement](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) set the following figures for 2026.
+The [IRS's 2027 contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) and its [cost-of-living announcement](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) set the following figures for 2027.
 
-| IRS limit | 2026 amount |
+| IRS limit | 2027 amount |
 |---|---:|
-| Employee elective deferrals | $24,500 |
-| Catch-up, age 50 or older, most plans | $8,000 |
-| Higher catch-up, ages 60 to 63 | $11,250 |
-| Total annual additions, excluding catch-ups | $72,000 |
-| Total annual additions, including age 50+ catch-up | $80,000 |
-| Total annual additions, including age 60 to 63 catch-up | $83,250 |
+| Employee elective deferrals | $25,500 |
+| Catch-up, age 50 or older, most plans | $8,500 |
+| Higher catch-up, ages 60 to 63 | $11,750 |
+| Total annual additions, excluding catch-ups | $75,000 |
+| Total annual additions, including age 50+ catch-up | $83,500 |
+| Total annual additions, including age 60 to 63 catch-up | $86,750 |
 
-Source: IRS, 2026 limits. Amounts are subject to plan terms and compensation.
+Source: IRS, 2027 limits. Amounts are subject to plan terms and compensation.
 
 ### Employee Limit Versus Total Limit
 
-The $24,500 limit applies to what the worker defers from pay. Employer matching contributions count toward the $72,000 total annual additions limit, not toward the worker's $24,500. So a generous match does not reduce how much the worker can defer.
+The $25,500 limit applies to what the worker defers from pay. Employer matching contributions count toward the $75,000 total annual additions limit, not toward the worker's $25,500. So a generous match does not reduce how much the worker can defer.
 
-### What Changed From 2025
+### What Changed From 2026
 
-The IRS raised the employee deferral limit from $23,500 in 2025 to $24,500 in 2026, and the age-50 catch-up from $7,500 to $8,000. The higher catch-up for ages 60 to 63 remains $11,250. Limits are adjusted for inflation, so it is worth checking the IRS figures each year before setting contributions.
+The IRS raised the employee deferral limit from $24,500 in 2026 to $25,500 in 2027, the age-50 catch-up from $8,000 to $8,500, and the higher catch-up for ages 60 to 63 from $11,250 to $11,750. The total annual additions limit rose from $72,000 to $75,000. Limits are adjusted for inflation, so it is worth checking the IRS figures each year before setting contributions.
 
 ## What Do Plan Data Show About Saving?
 
@@ -203,7 +203,7 @@ The return is not free of conditions. It only applies up to the cap, it may be s
 
 ### Compared With IRA Saving
 
-An IRA has no employer match, and its 2026 limit is $7,500, according to the IRS. A worker choosing between the two for the first dollars saved gets employer money only through the plan. After the match is captured, the choice depends on fund options, fees and tax treatment.
+An IRA has no employer match, and its 2027 limit is $7,500, according to the IRS. A worker choosing between the two for the first dollars saved gets employer money only through the plan. After the match is captured, the choice depends on fund options, fees and tax treatment.
 
 ### Compared With Paying Down Debt
 
@@ -215,7 +215,7 @@ The most common mistake is contributing less than the amount needed for the full
 
 ### Front-Loading Without a True-Up
 
-A worker who contributes heavily early in the year can reach the $24,500 limit before December. Without a true-up, the per-paycheck match stops when deferrals stop, and the worker can miss part of the annual match. Spreading contributions evenly across all pay periods avoids this when a plan has no true-up.
+A worker who contributes heavily early in the year can reach the $25,500 limit before December. Without a true-up, the per-paycheck match stops when deferrals stop, and the worker can miss part of the annual match. Spreading contributions evenly across all pay periods avoids this when a plan has no true-up.
 
 ### Ignoring Fees
 
@@ -227,9 +227,9 @@ A strong match can be partly offset by high fund fees over many years. Checking 
 
 No. A 50% match pays half of what you contribute, up to a stated share of salary. The cap in the formula sets the maximum the employer adds.
 
-### Does an Employer Match Count Toward the $24,500 Limit?
+### Does an Employer Match Count Toward the $25,500 Limit?
 
-No. Matching contributions count toward the $72,000 total annual additions limit for 2026, not the worker's $24,500 elective deferral limit.
+No. Matching contributions count toward the $75,000 total annual additions limit for 2027, not the worker's $25,500 elective deferral limit.
 
 ### Can I Lose My Employer Match If I Leave My Job?
 
@@ -239,14 +239,14 @@ You can lose unvested employer contributions. Your own deferrals generally stay 
 
 This page does not cite a national average. Vanguard's small-business data show 11% of pay saved on average, combining employee and employer money, which is not a match rate.
 
-### What Is the 2026 Catch-Up Contribution Limit?
+### What Is the 2027 Catch-Up Contribution Limit?
 
-For 2026, most participants aged 50 or older can add $8,000. Those aged 60 to 63 in eligible plans can add $11,250 instead, according to the IRS.
+For 2027, most participants aged 50 or older can add $8,500. Those aged 60 to 63 in eligible plans can add $11,750 instead, according to the IRS.
 
 ## Resources
 
 - [IRS: 401(k) and Profit-Sharing Plan Contribution Limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits)
-- [IRS: 401(k) Limit Increases to $24,500 for 2026](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500)
+- [IRS: 401(k) Limit Increases to $25,500 for 2027](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)
 - [Vanguard: How America Saves 2026, Small Business Edition](https://workplace.vanguard.com/insights-and-research/report/how-america-saves-small-business-edition-2026.html)
 
-*Match formulas, salary tables and growth figures are illustrative, not observed employer averages. Limits are for 2026. This article is educational and is not financial advice.*
+*Match formulas, salary tables and growth figures are illustrative, not observed employer averages. Limits are for 2027. This article is educational and is not financial advice.*

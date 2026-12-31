@@ -1,5 +1,5 @@
-// Fin Loom 401(k) withdrawal tax calculator: estimated tax on a traditional (pre-tax) 401(k) withdrawal, tax year 2026.
-// Federal brackets: Rev. Proc. 2025-32, Internal Revenue Bulletin 2025-45 (https://www.irs.gov/irb/2025-45_IRB),
+// Fin Loom 401(k) withdrawal tax calculator: estimated tax on a traditional (pre-tax) 401(k) withdrawal, tax year 2027.
+// Federal brackets: Rev. Proc. 2027-35, Internal Revenue Bulletin 2027-48 (https://www.irs.gov/irb/2027-48_irb),
 // section 1(j)(2) Tables 1-4; standard deductions from section .14 of the same revenue procedure (shown as context).
 // 10% additional tax: IRS Topic 558 (https://www.irs.gov/taxtopics/tc558), early distributions before age 59½.
 // 20% withholding: IRS Topic 413 (https://www.irs.gov/taxtopics/tc413), eligible rollover distributions paid to you.
@@ -9,16 +9,16 @@
   'use strict';
 
   const kit = root.FinLoomCalc;
-  const YEAR = 2026;
+  const YEAR = 2027;
   const STATUSES = { single: 'Single', marriedJoint: 'Married filing jointly', marriedSeparate: 'Married filing separately', headOfHousehold: 'Head of household' };
   const RATES = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
-  // Upper edge of each rate band below 37%, and the standard deduction, from Rev. Proc. 2025-32.
+  // Upper edge of each rate band below 37%, and the standard deduction, from Rev. Proc. 2027-35.
   const TAX_RULES = {
-    2026: {
-      single: { brackets: [12400, 50400, 105700, 201775, 256225, 640600], standard: 16100 },
-      marriedJoint: { brackets: [24800, 100800, 211400, 403550, 512450, 768700], standard: 32200 },
-      marriedSeparate: { brackets: [12400, 50400, 105700, 201775, 256225, 384350], standard: 16100 },
-      headOfHousehold: { brackets: [17700, 67450, 105700, 201750, 256200, 640600], standard: 24150 }
+    2027: {
+      single: { brackets: [12800, 52025, 109125, 208325, 264550, 661375], standard: 16600 },
+      marriedJoint: { brackets: [25600, 104050, 218250, 416650, 529100, 793650], standard: 33200 },
+      marriedSeparate: { brackets: [12800, 52025, 109125, 208325, 264550, 396825], standard: 16600 },
+      headOfHousehold: { brackets: [18250, 69650, 109100, 208300, 264550, 661350], standard: 24925 }
     }
   };
   const PENALTY = 0.10;

@@ -6,38 +6,38 @@ const e = tools['capital-gains'];
 const sale = o => e.estimate({ status: 'single', income: 40000, basis: 0, proceeds: 20000, fees: 0, dividends: 0, holding: 'long', ...o });
 const near = (a, b) => assert.ok(Math.abs(a - b) < 0.005, `${a} != ${b}`);
 
-test('2026 thresholds match Rev. Proc. 2025-32', () => {
-  const rules = e.TAX_RULES[2026];
-  assert.equal(rules.single.capital.join(), '49450,545500');
-  assert.equal(rules.marriedJoint.capital.join(), '98900,613700');
-  assert.equal(rules.marriedSeparate.capital.join(), '49450,306850');
-  assert.equal(rules.headOfHousehold.capital.join(), '66200,579600');
+test('2027 thresholds match Rev. Proc. 2026-35', () => {
+  const rules = e.TAX_RULES[2027];
+  assert.equal(rules.single.capital.join(), '51050,563200');
+  assert.equal(rules.marriedJoint.capital.join(), '102100,633600');
+  assert.equal(rules.marriedSeparate.capital.join(), '51050,316800');
+  assert.equal(rules.headOfHousehold.capital.join(), '68350,598400');
   // Table amounts at each bracket edge (Tables 1-4).
-  near(e.totalTax(50400, 0, rules.single), 5800);
-  near(e.totalTax(640600, 0, rules.single), 192979.25);
-  near(e.totalTax(100800, 0, rules.marriedJoint), 11600);
-  near(e.totalTax(768700, 0, rules.marriedJoint), 206583.5);
-  near(e.totalTax(384350, 0, rules.marriedSeparate), 103291.75);
-  near(e.totalTax(67450, 0, rules.headOfHousehold), 7740);
-  near(e.totalTax(640600, 0, rules.headOfHousehold), 191171);
+  near(e.totalTax(52025, 0, rules.single), 5987);
+  near(e.totalTax(661375, 0, rules.single), 199237.75);
+  near(e.totalTax(104050, 0, rules.marriedJoint), 11974);
+  near(e.totalTax(793650, 0, rules.marriedJoint), 213290.5);
+  near(e.totalTax(396825, 0, rules.marriedSeparate), 106645.25);
+  near(e.totalTax(69650, 0, rules.headOfHousehold), 7993);
+  near(e.totalTax(661350, 0, rules.headOfHousehold), 197360);
 });
 
 test('long-term gains stack on ordinary income in the 0/15/20 bands', () => {
   const r = sale({});
-  near(r.tax, 1582.5);
-  assert.equal(r.breakdown.map(b => `${b.rate}:${b.amount}`).join(), '0:9450,0.15:10550');
-  near(sale({ income: 0, proceeds: 49450 }).tax, 0);
+  near(r.tax, 1342.5);
+  assert.equal(r.breakdown.map(b => `${b.rate}:${b.amount}`).join(), '0:11050,0.15:8950');
+  near(sale({ income: 0, proceeds: 51050 }).tax, 0);
   near(sale({ income: 600000, proceeds: 10000 }).tax, 2000);
-  // Qualified dividends are stacked first: with $9,450 of them, the whole $20,000 gain is taxed at 15%.
-  near(sale({ dividends: 9450 }).tax, 3000);
+  // Qualified dividends are stacked first: with $11,050 of them, the whole $20,000 gain is taxed at 15%.
+  near(sale({ dividends: 11050 }).tax, 3000);
 });
 
 test('short-term gains are taxed at ordinary rates', () => {
-  near(sale({ holding: 'short' }).tax, 10400 * 0.12 + 9600 * 0.22);
-  near(e.estimate({ status: 'marriedJoint', income: 200000, basis: 5000, proceeds: 25000, fees: 0, dividends: 0, holding: 'short' }).tax, 11400 * 0.22 + 8600 * 0.24);
+  near(sale({ holding: 'short' }).tax, 12025 * 0.12 + 7975 * 0.22);
+  near(e.estimate({ status: 'marriedJoint', income: 200000, basis: 5000, proceeds: 25000, fees: 0, dividends: 0, holding: 'short' }).tax, 18250 * 0.22 + 1750 * 0.24);
   // A short-term gain that raises ordinary income also pushes qualified dividends out of the 0% band.
-  const r = sale({ holding: 'short', dividends: 5000, income: 40000, proceeds: 5000 });
-  near(r.tax, 5000 * 0.12 + 5000 * 0.15 - 4450 * 0.15);
+  const r = sale({ holding: 'short', dividends: 5000, income: 45000, proceeds: 5000 });
+  near(r.tax, 5000 * 0.12 + 3950 * 0.15);
 });
 
 test('losses, fees, and edge cases', () => {

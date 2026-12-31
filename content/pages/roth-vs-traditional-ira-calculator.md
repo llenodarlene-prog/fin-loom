@@ -26,11 +26,11 @@ Both balances grow at the same assumed return. At retirement, the traditional ba
 
 With the same return in both accounts, the comparison comes down to two numbers. If your tax rate in retirement is lower than today, the traditional IRA ends higher. If it is higher, the Roth ends higher. If the rates are equal, both end with the same after-tax value. Change the two rates to see the result flip.
 
-## 2026 IRA Limits
+## 2027 IRA Limits
 
-The [IRS announced](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) that the 2026 IRA contribution limit is $7,500, up from $7,000 for 2025, with a $1,100 catch-up for people aged 50 and over. The [IRS IRA contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) explains how the limit applies across all of your IRAs. The calculator warns you if the amount entered is above the limit.
+The [IRS announced](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) that the 2027 IRA contribution limit remains $7,500, the same as 2026, with a $1,100 catch-up for people aged 50 and over. The [IRS IRA contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) explains how the limit applies across all of your IRAs. The calculator warns you if the amount entered is above the limit.
 
-Income limits also apply. For 2026, the IRS says the Roth IRA phase-out range is $153,000 to $168,000 for single filers and heads of household, and $242,000 to $252,000 for married couples filing jointly. The calculator does not check eligibility.
+Income limits also apply. For 2027, the IRS says the Roth IRA phase-out range is $158,000 to $173,000 for single filers and heads of household, and $250,000 to $260,000 for married couples filing jointly. The calculator does not check eligibility.
 
 ## What the Calculator Leaves Out
 
@@ -46,9 +46,9 @@ This tool is part of Fin Loom's [financial calculators](/tools/). The [investmen
 
 It depends mostly on tax rates. If you expect a lower rate in retirement, a traditional IRA tends to come out ahead; if higher, a Roth tends to. Equal rates give equal results.
 
-### What Is the IRA Contribution Limit for 2026?
+### What Is the IRA Contribution Limit for 2027?
 
-The IRS set it at $7,500 for 2026, plus a $1,100 catch-up for people aged 50 and over. The limit applies across all of your traditional and Roth IRAs combined.
+The IRS set it at $7,500 for 2027, plus a $1,100 catch-up for people aged 50 and over. The limit applies across all of your traditional and Roth IRAs combined.
 
 ### Why Does the Roth Invest Less Each Year?
 
@@ -56,7 +56,7 @@ The comparison starts from the same pre-tax earnings. A Roth contribution is mad
 
 ### Is There an Extra IRA Contribution for People 50 and Older?
 
-Yes. The [IRS limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) for 2026 is $7,500, or $8,600 if you are 50 or older, across all your traditional and Roth IRAs combined.
+Yes. The [IRS limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) for 2027 is $7,500, or $8,600 if you are 50 or older, across all your traditional and Roth IRAs combined.
 
 ### Do Roth IRAs Have Required Minimum Distributions?
 

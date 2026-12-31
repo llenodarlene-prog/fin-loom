@@ -1,14 +1,14 @@
 ---
-title: Best HSA Accounts for 2026: Cash, Investing, and Fees Compared
-seo_title: Best HSA Accounts for 2026: Cash, Investing and Fees
-description: Compare the best HSA accounts for 2026 by account fees, investment fees, cash options and minimums, plus the 2026 IRS contribution limits and eligibility rules.
+title: Best HSA Accounts for 2027: Cash, Investing, and Fees Compared
+seo_title: Best HSA Accounts for 2027: Cash, Investing and Fees
+description: Compare the best HSA accounts for 2027 by account fees, investment fees, cash options and minimums, plus the 2027 IRS contribution limits and eligibility rules.
 slug: /money-banking/best-hsa-accounts/
 type: blog
 schema: BlogPosting
 draft: false
 tracker_id: Blog:S45
 primary_keyword: best hsa accounts
-secondary_keywords: best hsa providers; best hsa for investing; hsa fees; hsa contribution limits 2026
+secondary_keywords: best hsa providers; best hsa for investing; hsa fees; hsa contribution limits 2027
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/hsa-vs-fsa/; /money-banking/hsa-vs-hra/
 research_record: content/research/blog-s45.json
@@ -20,24 +20,24 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-12
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
-# Best HSA Accounts for 2026: Cash, Investing, and Fees Compared
+# Best HSA Accounts for 2027: Cash, Investing, and Fees Compared
 
 A health savings account can do two different jobs. Some people use it like a checking account for prescriptions, dental work and current medical bills. Others pay health costs from regular income and invest the HSA balance for later years. A provider that suits one job may not suit the other.
 
-That is why the best HSA accounts depend on how you plan to use the money. FinLoom compares three providers through those two lenses, using each provider's own fee and product pages checked on November 6, 2026, together with the IRS rules for 2026. Employer plans can carry different fees and investment menus, so your own account agreement still has the final word.
+That is why the best HSA accounts depend on how you plan to use the money. FinLoom compares three providers through those two lenses, using each provider's own fee and product pages checked on November 6, 2026, together with the IRS rules for 2027. Employer plans can carry different fees and investment menus, so your own account agreement still has the final word.
 
 ## Key Takeaways
 
 - Fidelity's HSA has no account fees and no minimums, and its default cash position is a money market fund rather than an insured bank deposit.
 - HSA Bank charges 0.10%, 0.25% or 0.35% a year on invested balances, waived in any quarter your average cash balance is $7,500 or more.
 - Lively is free for individuals and lets you invest from your first dollar through Schwab or a Devenir portfolio, with optional fees.
-- The 2026 HSA limits are $4,400 for self-only coverage and $8,750 for family coverage, plus $1,000 at age 55 or older.
+- The 2027 HSA limits are $4,500 for self-only coverage and $9,000 for family coverage, plus $1,000 at age 55 or older.
 - Non-medical withdrawals before 65 face income tax and usually an extra 20% tax.
 
-## 2026 HSA Providers at a Glance
+## 2027 HSA Providers at a Glance
 
 The table compares the three providers on account fees, investing and what to check before you open an account. Figures come from each provider's own pages, checked November 6, 2026.
 
@@ -110,7 +110,7 @@ Lively suits someone who mainly pays occasional medical bills and wants clear pr
 
 Employers pay differently. Lively's business pricing is listed per employee per month, subject to a $200 monthly minimum, so an employer-sponsored Lively account may come with terms set by your employer.
 
-## What Makes One of the Best HSA Accounts in 2026?
+## What Makes One of the Best HSA Accounts in 2027?
 
 A good HSA review answers five questions before you look at brand names:
 
@@ -122,17 +122,17 @@ A good HSA review answers five questions before you look at brand names:
 
 The best HSA accounts for you are the ones whose answers fit your plans for the year. A low investment fee helps little if you plan to spend most of the balance this year, and a great cash setup helps little if you plan to invest it all for decades.
 
-## 2026 HSA Limits and Eligibility
+## 2027 HSA Limits and Eligibility
 
-[IRS Revenue Procedure 2025-19](https://www.irs.gov/irb/2025-21_IRB) sets the 2026 HSA contribution limits at $4,400 for self-only coverage and $8,750 for family coverage. IRS Publication 969 explains that an eligible person aged 55 or older at year-end can add $1,000. Employer contributions count toward the same annual limit.
+[IRS Revenue Procedure 2026-24](https://www.irs.gov/irb/2026-25_irb) sets the 2027 HSA contribution limits at $4,500 for self-only coverage and $9,000 for family coverage. IRS Publication 969 explains that an eligible person aged 55 or older at year-end can add $1,000. Employer contributions count toward the same annual limit.
 
-The same revenue procedure defines a qualifying high-deductible health plan for 2026. Here are the thresholds, before any special adjustments.
+The same revenue procedure defines a qualifying high-deductible health plan for 2027. Here are the thresholds, before any special adjustments.
 
-| 2026 rule | Self-only coverage | Family coverage |
+| 2027 rule | Self-only coverage | Family coverage |
 |---|---|---|
-| HSA contribution limit | $4,400 | $8,750 |
-| Minimum annual deductible | $1,700 | $3,400 |
-| Maximum out-of-pocket | $8,500 | $17,000 |
+| HSA contribution limit | $4,500 | $9,000 |
+| Minimum annual deductible | $1,750 | $3,500 |
+| Maximum out-of-pocket | $8,700 | $17,400 |
 
 Eligibility also depends on having no disqualifying coverage. A general-purpose health FSA or HRA can block HSA contributions, while limited-purpose versions may not. FinLoom's comparisons of [HSA vs FSA](/money-banking/hsa-vs-fsa/) and [HSA vs HRA](/money-banking/hsa-vs-hra/) explain how each one interacts with an HSA.
 
@@ -190,9 +190,9 @@ Not always. Eligible people can usually open their own HSA, though employer cont
 
 No. Securities in an HSA investment account are not FDIC-insured deposits. Cash may or may not be insured, depending on whether it sits in a bank deposit or a fund.
 
-### What Are the HSA Contribution Limits for 2026?
+### What Are the HSA Contribution Limits for 2027?
 
-The IRS limits for 2026 are $4,400 for self-only coverage and $8,750 for family coverage. People aged 55 or older at year-end can usually contribute $1,000 more.
+The IRS limits for 2027 are $4,500 for self-only coverage and $9,000 for family coverage. People aged 55 or older at year-end can usually contribute $1,000 more.
 
 ### Where Can I Open an HSA?
 
@@ -204,7 +204,7 @@ You can open one at a bank, credit union or specialist provider if you have an e
 - [HSA Bank investment options](https://hsabank.com/Members/HSA-Investment-Options.html)
 - [Lively HSA](https://livelyme.com/hsa/)
 - [Lively pricing](https://livelyme.com/pricing/)
-- [IRS Revenue Procedure 2025-19: 2026 HSA limits](https://www.irs.gov/irb/2025-21_IRB)
+- [IRS Revenue Procedure 2026-24: 2027 HSA limits](https://www.irs.gov/irb/2026-25_irb)
 - [IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969)
 
 *This article is general U.S. tax and benefits education, not individual financial or tax advice. Fees, rates and plan terms can change, and employer plans may differ. FinLoom did not open accounts or test these services.*

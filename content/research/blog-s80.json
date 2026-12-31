@@ -94,13 +94,13 @@
       "verified": true
     },
     {
-      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
-      "title": "401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "title": "IRS: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500",
       "publisher": "IRS",
       "source_type": "Federal agency announcement",
       "year": "2026",
       "published_at": "not stated",
-      "accessed_at": "2026-11-13",
+      "accessed_at": "2026-12-31",
       "scope": "2026 IRA limit, catch-up, Roth phase-outs",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Page can change without notice.",
@@ -123,7 +123,7 @@
   "statistics": [
     {
       "claim": "2026 IRA limit $7,500; catch-up $1,100",
-      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -139,7 +139,7 @@
     },
     {
       "claim": "2026 Roth phase-out $153K-$168K single; $242K-$252K joint",
-      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -155,7 +155,7 @@
     },
     {
       "claim": "2026 401(k) deferral $24,500",
-      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -200,7 +200,7 @@
     },
     {
       "title": "IRS 2026 limits announcement",
-      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "publisher": "Google SERP result",
       "format": "Ranking or explainer page",
       "updated_at": "not stated",
@@ -319,16 +319,16 @@
     "Decision questions"
   ],
   "plan": {
-    "reader_title": "Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2026",
-    "seo_title": "Roth IRA vs Traditional IRA: 2026 Rules and Examples",
-    "meta_description": "Roth IRA vs traditional IRA compared with 2026 IRS limits and phase-outs, labeled tax examples, withdrawal rules and the questions that decide fit.",
+    "reader_title": "Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2027",
+    "seo_title": "Roth IRA vs Traditional IRA: 2027 Rules and Examples",
+    "meta_description": "Roth IRA vs traditional IRA compared with 2027 IRS limits and phase-outs, labeled tax examples, withdrawal rules and the questions that decide fit.",
     "slug": "/investing/roth-ira-vs-traditional-ira/",
     "search_intent": "Commercial",
     "secondary_keywords": [
       "roth vs traditional ira",
       "traditional ira vs roth ira",
-      "roth ira income limits 2026",
-      "ira contribution limit 2026"
+      "roth ira income limits 2027",
+      "ira contribution limit 2027"
     ],
     "outline": [
       "Key Takeaways",
@@ -363,7 +363,7 @@
     ],
     "external_link_opportunities": [
       "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
-      "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
     ],
     "excluded_claims": [
       "Specific five-year rule wording (not confirmed on fetched IRS page; referred to Pub 590-B)",

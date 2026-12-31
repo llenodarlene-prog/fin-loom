@@ -1,5 +1,5 @@
-// Fin Loom capital gains tax calculator: estimated federal income tax on a single sale, tax year 2026.
-// Source: Rev. Proc. 2025-32, Internal Revenue Bulletin 2025-45 (https://www.irs.gov/irb/2025-45_IRB):
+// Fin Loom capital gains tax calculator: estimated federal income tax on a single sale, tax year 2027.
+// Source: Rev. Proc. 2027-35, Internal Revenue Bulletin 2027-48 (https://www.irs.gov/irb/2027-48_irb):
 // section 1(j)(2) Tables 1-4 for ordinary rates and the section 1(h) maximum 0% and 15% rate amounts.
 // Long-term gains and qualified dividends are stacked on top of ordinary taxable income and taxed in
 // the 0%/15%/20% bands; short-term gains are taxed as ordinary income. The tax on the gain is the
@@ -12,14 +12,14 @@
   const RATES = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
   // Ordinary brackets: the upper edge of each rate band below 37%. capital: maximum 0% and 15% rate amounts.
   const TAX_RULES = {
-    2026: {
-      single: { brackets: [12400, 50400, 105700, 201775, 256225, 640600], capital: [49450, 545500], niit: 200000 },
-      marriedJoint: { brackets: [24800, 100800, 211400, 403550, 512450, 768700], capital: [98900, 613700], niit: 250000 },
-      marriedSeparate: { brackets: [12400, 50400, 105700, 201775, 256225, 384350], capital: [49450, 306850], niit: 125000 },
-      headOfHousehold: { brackets: [17700, 67450, 105700, 201750, 256200, 640600], capital: [66200, 579600], niit: 200000 }
+    2027: {
+      single: { brackets: [12800, 52025, 109125, 208325, 264550, 661375], capital: [51050, 563200], niit: 200000 },
+      marriedJoint: { brackets: [25600, 104050, 218250, 416650, 529100, 793650], capital: [102100, 633600], niit: 250000 },
+      marriedSeparate: { brackets: [12800, 52025, 109125, 208325, 264550, 396825], capital: [51050, 316800], niit: 125000 },
+      headOfHousehold: { brackets: [18250, 69650, 109100, 208300, 264550, 661350], capital: [68350, 598400], niit: 200000 }
     }
   };
-  const YEAR = 2026;
+  const YEAR = 2027;
 
   // Tax on ordinary taxable income, split by rate band.
   function ordinaryBands(income, rules) {

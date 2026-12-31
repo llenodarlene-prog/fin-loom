@@ -94,13 +94,13 @@
       "verified": true
     },
     {
-      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
-      "title": "401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "title": "IRS: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500",
       "publisher": "IRS",
       "source_type": "Federal agency announcement",
       "year": "2026",
       "published_at": "not stated",
-      "accessed_at": "2026-11-13",
+      "accessed_at": "2026-12-31",
       "scope": "2026 limits and 2025 comparisons",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Page can change without notice.",
@@ -123,7 +123,7 @@
   "statistics": [
     {
       "claim": "2026 deferral $24,500 (2025 $23,500); catch-up $8,000 (2025 $7,500); ages 60-63 $11,250",
-      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -200,7 +200,7 @@
     },
     {
       "title": "IRS 2026 limits announcement",
-      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "publisher": "Google SERP result",
       "format": "Ranking or explainer page",
       "updated_at": "not stated",
@@ -320,8 +320,8 @@
   ],
   "plan": {
     "reader_title": "401k Match Statistics: Employer Contributions, Limits and Growth",
-    "seo_title": "401k Match Statistics: 2026 Limits and Examples",
-    "meta_description": "401k match explained with 2026 IRS limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.",
+    "seo_title": "401k Match Statistics: 2027 Limits and Examples",
+    "meta_description": "401k match explained with 2027 IRS limits, Vanguard small-business plan data, labeled match formulas by salary, vesting and a 20-year growth example.",
     "slug": "/investing/401k-match-statistics/",
     "search_intent": "Informational",
     "secondary_keywords": [
@@ -363,7 +363,7 @@
     ],
     "external_link_opportunities": [
       "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
-      "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+      "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
       "https://workplace.vanguard.com/insights-and-research/report/how-america-saves-small-business-edition-2026.html"
     ],
     "excluded_claims": [

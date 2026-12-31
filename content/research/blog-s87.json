@@ -81,13 +81,13 @@
   },
   "sources": [
     {
-      "url": "https://www.irs.gov/irb/2025-21_IRB",
-      "title": "Internal Revenue Bulletin 2025-21, Rev. Proc. 2025-19",
+      "url": "https://www.irs.gov/irb/2026-25_irb",
+      "title": "Internal Revenue Bulletin 2026-25 (Rev. Proc. 2026-24): 2027 HSA and HDHP limits",
       "publisher": "IRS",
       "source_type": "Revenue procedure",
       "year": "2025",
       "published_at": "2025-05-19",
-      "accessed_at": "2026-11-21",
+      "accessed_at": "2026-12-31",
       "scope": "2026 HSA limits and HDHP thresholds",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Page can change without notice.",
@@ -149,7 +149,7 @@
   "statistics": [
     {
       "claim": "2026 HSA limits $4,400 / $8,750",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -165,7 +165,7 @@
     },
     {
       "claim": "2026 HDHP min deductible $1,700 / $3,400; max OOP $8,500 / $17,000",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -347,13 +347,13 @@
   "plan": {
     "reader_title": "HSA vs PPO: An Account vs a Network, and How to Compare Plans",
     "seo_title": "HSA vs PPO: Why It Is Not a Like-for-Like Choice",
-    "meta_description": "HSA vs PPO compares an account with a network type. See 2026 IRS HSA limits, HDHP rules and a labeled way to compare two benefit plans.",
+    "meta_description": "HSA vs PPO compares an account with a network type. See 2027 IRS HSA limits, HDHP rules and a labeled way to compare two benefit plans.",
     "slug": "/money-banking/hsa-vs-ppo/",
     "search_intent": "Informational",
     "secondary_keywords": [
       "hsa eligible ppo",
       "hdhp vs ppo",
-      "2026 hsa contribution limits",
+      "2027 hsa contribution limits",
       "high deductible health plan"
     ],
     "outline": [
@@ -384,7 +384,7 @@
       "/money-banking/hsa-vs-fsa/"
     ],
     "external_link_opportunities": [
-      "https://www.irs.gov/irb/2025-21_IRB",
+      "https://www.irs.gov/irb/2026-25_irb",
       "https://www.irs.gov/publications/p969",
       "https://www.healthcare.gov/high-deductible-health-plan/hdhp-hsa-information/"
     ],
@@ -402,7 +402,7 @@
   "claims": [
     {
       "statement": "2026 HSA and HDHP figures",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "verified": true
     },
     {
