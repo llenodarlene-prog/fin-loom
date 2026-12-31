@@ -1,7 +1,7 @@
 ---
-title: HSA vs HRA in 2026: Who Owns the Money and Which Benefits Can You Combine?
-seo_title: HSA vs HRA in 2026: Ownership, Taxes and Eligibility
-description: HSA vs HRA in 2026 compared: who funds each, who keeps unused money, the tax rules, and the limited-purpose and post-deductible HRAs that work with an HSA.
+title: HSA vs HRA in 2027: Who Owns the Money and Which Benefits Can You Combine?
+seo_title: HSA vs HRA in 2027: Ownership, Taxes and Eligibility
+description: HSA vs HRA in 2027 compared: who funds each, who keeps unused money, the tax rules, and the limited-purpose and post-deductible HRAs that work with an HSA.
 slug: /money-banking/hsa-vs-hra/
 type: blog
 schema: BlogPosting
@@ -21,10 +21,10 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2026-11-13
 publish_time: 15:00
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
-# HSA vs HRA in 2026: Who Owns the Money and Which Benefits Can You Combine?
+# HSA vs HRA in 2027: Who Owns the Money and Which Benefits Can You Combine?
 
 Two benefit plans can both help pay medical bills while giving you very different rights to the money. That is the core of the HSA vs HRA comparison. You own a health savings account (HSA) and can generally keep it when you change jobs. A health reimbursement arrangement (HRA) is an employer plan, and what happens to unused money depends on the plan's terms.
 
@@ -35,8 +35,8 @@ The two can also affect each other. A general-purpose HRA can make you ineligibl
 - You own an HSA, and you, your employer or others can contribute within the yearly limits.
 - An HRA is funded only by your employer and reimburses medical costs under the plan's rules.
 - A general-purpose HRA usually blocks HSA contributions, while limited-purpose and post-deductible HRAs can be exceptions.
-- The 2026 HSA limits are $4,400 for self-only coverage and $8,750 for family coverage.
-- The $2,200 figure for 2026 applies only to an excepted benefit HRA, not to every HRA.
+- The 2027 HSA limits are $4,500 for self-only coverage and $9,000 for family coverage.
+- The $2,250 figure for 2027 applies only to an excepted benefit HRA, not to every HRA.
 
 ## HSA vs HRA Comparison
 
@@ -61,15 +61,15 @@ An HSA is a tax-advantaged account linked to qualifying health coverage. To cont
 
 You own the account even when your employer contributes. The money can pay qualified medical costs for you and, under IRS rules, for your spouse and dependents. Unused money stays in the account from year to year, which makes an HSA very different from a reimbursement budget your employer sets.
 
-### 2026 HSA Contribution and Coverage Limits
+### 2027 HSA Contribution and Coverage Limits
 
-The IRS sets the yearly limits and the HDHP thresholds that decide whether your plan qualifies. These are the 2026 figures from [IRS Revenue Procedure 2025-19](https://www.irs.gov/irb/2025-21_IRB), before any special adjustments.
+The IRS sets the yearly limits and the HDHP thresholds that decide whether your plan qualifies. These are the 2027 figures from [IRS Revenue Procedure 2026-24](https://www.irs.gov/irb/2026-25_irb), before any special adjustments.
 
-| 2026 rule | Self-only HDHP | Family HDHP |
+| 2027 rule | Self-only HDHP | Family HDHP |
 |---|---|---|
-| HSA contribution limit | $4,400 | $8,750 |
-| Minimum annual deductible | $1,700 | $3,400 |
-| Maximum out-of-pocket | $8,500 | $17,000 |
+| HSA contribution limit | $4,500 | $9,000 |
+| Minimum annual deductible | $1,750 | $3,500 |
+| Maximum out-of-pocket | $8,700 | $17,400 |
 
 Publication 969 says eligible owners aged 55 or older at year-end can add $1,000. Your limit can also depend on how many months you were eligible and on employer contributions, which count toward the same yearly limit rather than adding to it.
 
@@ -89,9 +89,9 @@ Publication 969 also lists the tax benefits. Employer contributions can be exclu
 
 There is no single yearly federal limit that covers every HRA. Publication 969 says there is no limit on the amount of money your employer can contribute to an HRA. Specific types of HRA can still carry their own limits or restrictions set by other rules.
 
-### The $2,200 Excepted Benefit HRA Limit
+### The $2,250 Excepted Benefit HRA Limit
 
-For plan years beginning in 2026, Revenue Procedure 2025-19 caps the amount that can be newly made available under an excepted benefit HRA at $2,200. That figure applies only to that specific type of HRA. It should not be quoted as a general HRA limit, because most HRAs are not excepted benefit HRAs.
+For plan years beginning in 2027, Revenue Procedure 2026-24 caps the amount that can be newly made available under an excepted benefit HRA at $2,250. That figure applies only to that specific type of HRA. It should not be quoted as a general HRA limit, because most HRAs are not excepted benefit HRAs.
 
 ## Can You Have an HSA and an HRA Together?
 
@@ -153,7 +153,7 @@ Enrolling in Medicare ends your eligibility to make new HSA contributions, thoug
 
 ## Comparing HSAs With FSAs Too
 
-Many employers offer a flexible spending account as well as, or instead of, an HRA. An FSA is funded by your own salary reductions, has its own 2026 limit, and follows carryover and grace period rules that differ from both HSAs and HRAs.
+Many employers offer a flexible spending account as well as, or instead of, an HRA. An FSA is funded by your own salary reductions, has its own 2027 limit, and follows carryover and grace period rules that differ from both HSAs and HRAs.
 
 FinLoom's comparison of [HSA vs FSA](/money-banking/hsa-vs-fsa/) covers those rules in detail, including how a general-purpose FSA can also block HSA contributions.
 
@@ -167,7 +167,7 @@ Deciding how much of an HSA to invest is a version of a wider money question. Fi
 
 The HSA vs HRA choice is clearer when you ask the right questions before enrolling. These cover the points that most often decide eligibility and value:
 
-1. **Is the health plan an HSA-eligible HDHP?** Check it against the 2026 thresholds.
+1. **Is the health plan an HSA-eligible HDHP?** Check it against the 2027 thresholds.
 2. **What type of HRA is offered?** Ask whether it is general-purpose, limited-purpose, post-deductible or an ICHRA.
 3. **Does the HRA affect HSA eligibility?** Get the answer in writing from your benefits administrator.
 4. **How much does the employer provide?** Confirm the yearly HRA amount and which costs qualify.
@@ -203,9 +203,9 @@ Generally no. IRS Publication 969 says employer HRA contributions can be exclude
 
 No. An HRA is an employer-funded reimbursement allowance, not an account you own and invest. Many HSA providers, by contrast, let you invest your balance once you meet their requirements.
 
-### Is the 2026 HRA Limit $2,200?
+### Is the 2027 HRA Limit $2,250?
 
-Only for excepted benefit HRAs, for plan years beginning in 2026. Most other HRAs have no general federal limit on employer contributions, so that figure does not apply.
+Only for excepted benefit HRAs, for plan years beginning in 2027. Most other HRAs have no general federal limit on employer contributions, so that figure does not apply.
 
 ### Can You Have an HRA and an HSA at the Same Time?
 
@@ -214,7 +214,7 @@ Only with certain HRA designs. A limited-purpose HRA or a post-deductible HRA ca
 ## Resources
 
 - [IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969)
-- [IRS Revenue Procedure 2025-19: 2026 limits](https://www.irs.gov/irb/2025-21_IRB)
+- [IRS Revenue Procedure 2026-24: 2027 limits](https://www.irs.gov/irb/2026-25_irb)
 - [IRS: Questions and answers on the premium tax credit](https://www.irs.gov/affordable-care-act/individuals-and-families/questions-and-answers-on-the-premium-tax-credit)
 - [IRS Publication 15-B: Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
 

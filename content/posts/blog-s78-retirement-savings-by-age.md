@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-23
-modified: 2026-11-23
+modified: 2027-01-01
 ---
 
 # Retirement Savings by Age: What U.S. Account Balances Reveal in 2025
@@ -128,7 +128,7 @@ Employer contributions are part of the 11% combined saving rate. FinLoom's [401(
 
 ### Limits Are Not Targets
 
-The [IRS's 2026 limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) set the standard 401(k) employee deferral at $24,500, with an $8,000 catch-up for most participants aged 50 or older. A legal maximum is not a realistic savings goal for every household, and few workers contribute the full amount.
+The [IRS's 2027 limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) set the standard 401(k) employee deferral at $25,500, with an $8,500 catch-up for most participants aged 50 or older. A legal maximum is not a realistic savings goal for every household, and few workers contribute the full amount.
 
 ## Why Do Balances Rise With Age?
 

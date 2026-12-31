@@ -822,11 +822,11 @@ return [
     // ---- Tax and planning calculators (ported from src/scripts/calc-*.js; tests compare both) ----
     '401k-match' => [
         'name' => '401(k) Match Calculator', 'url' => '/investing/401k-match-calculator/',
-        'summary' => 'employer 401(k) match on a contribution rate, with the 2026 deferral limit and any match left unclaimed',
+        'summary' => 'employer 401(k) match on a contribution rate, with the 2027 deferral limit and any match left unclaimed',
         'inputs' => ['salary' => [1, 10000000, 'annual salary $'], 'contrib' => [0, 100, 'your contribution % of salary'], 'match' => [0, 200, 'employer match rate %'], 'cap' => [0, 100, 'match applies up to this % of salary'],
             'over50' => [0, 0, 'true if age 50 or older (adds the catch-up)', 'choices' => [true, false], 'default' => false]],
         'run' => function (array $o): array {
-            $limit = 24500 + ($o['over50'] ? 8000 : 0);
+            $limit = 25500 + ($o['over50'] ? 8500 : 0);
             $wanted = $o['salary'] * $o['contrib'] / 100; $yours = min($wanted, $limit);
             $matchable = min($yours, $o['salary'] * $o['cap'] / 100); $employer = $matchable * $o['match'] / 100;
             $fullMatch = $o['salary'] * $o['cap'] / 100 * $o['match'] / 100;
@@ -876,15 +876,15 @@ return [
     ],
     'take-home-pay' => [
         'name' => 'Take-Home Pay Calculator', 'url' => '/money-banking/take-home-pay-calculator/',
-        'summary' => 'estimated take-home pay after 2026 federal income tax, Social Security, Medicare and a flat state rate',
+        'summary' => 'estimated take-home pay after 2027 federal income tax, Social Security, Medicare and a flat state rate',
         'inputs' => ['salary' => [1000, 100000000, 'annual salary $'], 'pretax' => [0, 1000000, 'pre-tax deductions $', 'default' => 0], 'state' => [0, 15, 'flat state tax rate %', 'default' => 0],
             'periods' => [1, 52, 'pay periods per year', 'integer' => true, 'default' => 26], 'status' => [0, 0, 'filing status', 'choices' => ['single', 'joint'], 'default' => 'single']],
         'run' => function (array $o): array {
-            $br = ['single' => [16100, [12400, 50400, 105700, 201775, 256225, 640600]], 'joint' => [32200, [24800, 100800, 211400, 403550, 512450, 768700]]];
+            $br = ['single' => [16600, [12800, 52025, 109125, 208325, 264550, 661375]], 'joint' => [33200, [25600, 104050, 218250, 416650, 529100, 793650]]];
             $st = $o['status'] === 'joint' ? 'joint' : 'single'; [$std, $cuts] = $br[$st]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
             $taxable = max($o['salary'] - $o['pretax'] - $std, 0); $fed = 0; $prev = 0;
             foreach ($rates as $i => $r) { $top = $cuts[$i] ?? INF; if ($taxable > $prev) $fed += (min($taxable, $top) - $prev) * $r; $prev = $top; }
-            $ss = min($o['salary'], 184500) * 0.062; $med = $o['salary'] * 0.0145 + max($o['salary'] - 200000, 0) * 0.009;
+            $ss = min($o['salary'], 192300) * 0.062; $med = $o['salary'] * 0.0145 + max($o['salary'] - 200000, 0) * 0.009;
             $stateTax = max($o['salary'] - $o['pretax'], 0) * $o['state'] / 100; $net = $o['salary'] - $o['pretax'] - $fed - $ss - $med - $stateTax;
             return ['taxable' => $taxable, 'fed' => $fed, 'ss' => $ss, 'med' => $med, 'stateTax' => $stateTax, 'net' => $net, 'per' => $net / $o['periods'], 'eff' => $o['salary'] > 0 ? ($fed + $ss + $med + $stateTax) / $o['salary'] : 0];
         },
@@ -906,12 +906,12 @@ return [
     ],
     'self-employment-tax' => [
         'name' => 'Self-Employment Tax Calculator', 'url' => '/money-banking/self-employment-tax-calculator/',
-        'summary' => '2026 Schedule SE self-employment tax, the deductible half and Additional Medicare Tax on net self-employment earnings',
+        'summary' => '2027 Schedule SE self-employment tax, the deductible half and Additional Medicare Tax on net self-employment earnings',
         'inputs' => ['net' => [0, 1000000000, 'net self-employment earnings $'], 'wages' => [0, 1000000000, 'W-2 wages $', 'default' => 0],
             'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
         'run' => function (array $o): array {
             $c = fn($v) => round($v * 100) / 100; $thr = ['single' => 200000, 'marriedJoint' => 250000, 'marriedSeparate' => 125000, 'headOfHousehold' => 200000];
-            $subject = max(0, $o['net']) * 0.9235; $owes = $subject >= 400; $room = max(0, 184500 - $o['wages']);
+            $subject = max(0, $o['net']) * 0.9235; $owes = $subject >= 400; $room = max(0, 192300 - $o['wages']);
             $socialBase = $owes ? min($subject, $room) : 0; $ss = $c($socialBase * 0.124); $med = $owes ? $c($subject * 0.029) : 0;
             $threshold = max(0, $thr[$o['status']] - $o['wages']); $addBase = $owes ? max(0, $subject - $threshold) : 0; $add = $c($addBase * 0.009); $seTax = $ss + $med;
             return ['subject' => $subject, 'owes' => $owes, 'room' => $room, 'socialBase' => $socialBase, 'socialSecurity' => $ss, 'medicare' => $med, 'additionalBase' => $addBase, 'additional' => $add,
@@ -920,17 +920,17 @@ return [
     ],
     'tax-1099' => [
         'name' => '1099 Tax Calculator', 'url' => '/money-banking/1099-tax-calculator/',
-        'summary' => '2026 federal income tax and self-employment tax to set aside on 1099 income, with a flat state rate',
+        'summary' => '2027 federal income tax and self-employment tax to set aside on 1099 income, with a flat state rate',
         'inputs' => ['income' => [0, 1000000000, '1099 income $'], 'expenses' => [0, 1000000000, 'business expenses $', 'default' => 0], 'wages' => [0, 1000000000, 'W-2 wages $', 'default' => 0], 'stateRate' => [0, 20, 'flat state tax rate %', 'default' => 0],
             'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
         'rule' => fn(array $o) => $o['expenses'] > $o['income'] ? 'expenses must not exceed 1099 income' : '',
         'run' => function (array $o): array {
-            $rules = ['single' => [[12400, 50400, 105700, 201775, 256225, 640600], 16100, 200000], 'marriedJoint' => [[24800, 100800, 211400, 403550, 512450, 768700], 32200, 250000],
-                'marriedSeparate' => [[12400, 50400, 105700, 201775, 256225, 384350], 16100, 125000], 'headOfHousehold' => [[17700, 67450, 105700, 201750, 256200, 640600], 24150, 200000]];
+            $rules = ['single' => [[12800, 52025, 109125, 208325, 264550, 661375], 16600, 200000], 'marriedJoint' => [[25600, 104050, 218250, 416650, 529100, 793650], 33200, 250000],
+                'marriedSeparate' => [[12800, 52025, 109125, 208325, 264550, 396825], 16600, 125000], 'headOfHousehold' => [[18250, 69650, 109100, 208300, 264550, 661350], 24925, 200000]];
             [$br, $ded, $addThr] = $rules[$o['status']]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
             $itax = function ($t) use ($br, $rates) { $lower = 0; $tax = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $tax += max(0, min($t, $upper) - $lower) * $r; $lower = $upper; } return $tax; };
             $c = fn($v) => round($v * 100) / 100;
-            $net = max(0, $o['income'] - $o['expenses']); $subject = $net * 0.9235; $owes = $subject >= 400; $room = max(0, 184500 - $o['wages']);
+            $net = max(0, $o['income'] - $o['expenses']); $subject = $net * 0.9235; $owes = $subject >= 400; $room = max(0, 192300 - $o['wages']);
             $ss = $owes ? $c(min($subject, $room) * 0.124) : 0; $med = $owes ? $c($subject * 0.029) : 0; $add = $owes ? $c(max(0, $subject - max(0, $addThr - $o['wages'])) * 0.009) : 0; $seTax = $ss + $med;
             $half = $seTax / 2; $before = max(0, $o['wages'] - $ded); $after = max(0, $o['wages'] + $net - $half - $ded); $inc = $itax($after) - $itax($before);
             $federal = $seTax + $add + $inc; $state = $net * $o['stateRate'] / 100; $total = $federal + $state;
@@ -941,12 +941,12 @@ return [
     ],
     'withdrawal-tax' => [
         'name' => '401(k) Withdrawal Tax Calculator', 'url' => '/investing/401k-withdrawal-tax-calculator/',
-        'summary' => '2026 federal income tax, 10% early-withdrawal penalty and state tax on a 401(k) or IRA withdrawal',
+        'summary' => '2027 federal income tax, 10% early-withdrawal penalty and state tax on a 401(k) or IRA withdrawal',
         'inputs' => ['income' => [0, 100000000, 'other taxable income $', 'default' => 0], 'amount' => [0.01, 100000000, 'withdrawal amount $'], 'age' => [18, 120, 'age at withdrawal'], 'stateRate' => [0, 20, 'flat state tax rate %', 'default' => 0],
             'exception' => [0, 0, 'true if a penalty exception applies', 'choices' => [true, false], 'default' => false],
             'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
         'run' => function (array $o): array {
-            $br = ['single' => [12400, 50400, 105700, 201775, 256225, 640600], 'marriedJoint' => [24800, 100800, 211400, 403550, 512450, 768700], 'marriedSeparate' => [12400, 50400, 105700, 201775, 256225, 384350], 'headOfHousehold' => [17700, 67450, 105700, 201750, 256200, 640600]][$o['status']];
+            $br = ['single' => [12800, 52025, 109125, 208325, 264550, 661375], 'marriedJoint' => [25600, 104050, 218250, 416650, 529100, 793650], 'marriedSeparate' => [12800, 52025, 109125, 208325, 264550, 396825], 'headOfHousehold' => [18250, 69650, 109100, 208300, 264550, 661350]][$o['status']];
             $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
             $bands = function ($inc) use ($br, $rates) { $out = []; $lower = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $out[] = max(0, min($inc, $upper) - $lower); $lower = $upper; } return $out; };
             $tax = fn($inc) => array_sum(array_map(fn($a, $r) => $a * $r, $bands($inc), $rates));
@@ -960,13 +960,13 @@ return [
     ],
     'capital-gains' => [
         'name' => 'Capital Gains Tax Calculator', 'url' => '/investing/capital-gains-tax-calculator/',
-        'summary' => '2026 federal tax on a stock or asset sale, using long-term 0/15/20% rates or ordinary rates for short-term gains',
+        'summary' => '2027 federal tax on a stock or asset sale, using long-term 0/15/20% rates or ordinary rates for short-term gains',
         'inputs' => ['income' => [0, 1000000000, 'ordinary taxable income $'], 'basis' => [0, 1000000000, 'cost basis $'], 'proceeds' => [0, 1000000000, 'sale proceeds $'], 'fees' => [0, 100000000, 'selling fees $', 'default' => 0],
             'dividends' => [0, 1000000000, 'qualified dividends $', 'default' => 0], 'holding' => [0, 0, 'held long-term (over a year) or short-term', 'choices' => ['long', 'short'], 'default' => 'long'],
             'status' => [0, 0, 'filing status', 'choices' => ['single', 'marriedJoint', 'marriedSeparate', 'headOfHousehold'], 'default' => 'single']],
         'run' => function (array $o): array {
-            $rules = ['single' => [[12400, 50400, 105700, 201775, 256225, 640600], [49450, 545500], 200000], 'marriedJoint' => [[24800, 100800, 211400, 403550, 512450, 768700], [98900, 613700], 250000],
-                'marriedSeparate' => [[12400, 50400, 105700, 201775, 256225, 384350], [49450, 306850], 125000], 'headOfHousehold' => [[17700, 67450, 105700, 201750, 256200, 640600], [66200, 579600], 200000]];
+            $rules = ['single' => [[12800, 52025, 109125, 208325, 264550, 661375], [51050, 563200], 200000], 'marriedJoint' => [[25600, 104050, 218250, 416650, 529100, 793650], [102100, 633600], 250000],
+                'marriedSeparate' => [[12800, 52025, 109125, 208325, 264550, 396825], [51050, 316800], 125000], 'headOfHousehold' => [[18250, 69650, 109100, 208300, 264550, 661350], [68350, 598400], 200000]];
             [$br, [$zeroTop, $fifteenTop], $niit] = $rules[$o['status']]; $rates = [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37];
             $ord = function ($inc) use ($br, $rates) { $out = []; $lower = 0; foreach ($rates as $i => $r) { $upper = $br[$i] ?? INF; $out[] = [$r, max(0, min($inc, $upper) - $lower)]; $lower = $upper; } return $out; };
             $cap = function ($ordinary, $pref) use ($zeroTop, $fifteenTop) { $top = $ordinary + $pref; $z = max(0, min($top, $zeroTop) - $ordinary); $f = max(0, min($top, $fifteenTop) - max($ordinary, $zeroTop)); return [[0, $z], [0.15, $f], [0.20, max(0, $pref - $z - $f)]]; };

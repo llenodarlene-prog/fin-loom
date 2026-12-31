@@ -1,7 +1,7 @@
 ---
 title: 401(k) Match Calculator
-seo_title: 401(k) Match Calculator: Employer Match and 2026 Limits
-description: Free 401(k) match calculator. Enter salary, contribution rate and match formula to see the match you earn, any match left unclaimed and your 2026 limit.
+seo_title: 401(k) Match Calculator: Employer Match and 2027 Limits
+description: Free 401(k) match calculator. Enter salary, contribution rate and match formula to see the match you earn, any match left unclaimed and your 2027 limit.
 slug: /investing/401k-match-calculator/
 type: page
 schema: WebPage
@@ -10,7 +10,7 @@ draft: false
 
 # 401(k) Match Calculator: How Much Your Employer Adds
 
-This 401(k) match calculator shows how much your employer could add to your plan this year. Enter your salary, the percentage you contribute and your employer's match formula, and it returns the match you earn, the maximum available, any match left unclaimed and your 2026 contribution limit.
+This 401(k) match calculator shows how much your employer could add to your plan this year. Enter your salary, the percentage you contribute and your employer's match formula, and it returns the match you earn, the maximum available, any match left unclaimed and your 2027 contribution limit.
 
 ```calculator
 401k-match
@@ -22,11 +22,11 @@ Most match formulas have two parts: a match rate and a cap. A common example is 
 
 With the defaults, a $75,000 salary and a 4% contribution, you put in $3,000. The employer matches 50% of that, $1,500. Contributing 6% would earn the full $2,250 match, so $750 a year is left unclaimed. These are Fin Loom calculations from the inputs shown.
 
-## The 2026 Contribution Limits
+## The 2027 Contribution Limits
 
-The [IRS announced](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) that the 2026 limit on employee contributions to 401(k), 403(b) and most 457 plans is $24,500, up from $23,500 for 2025. Employees aged 50 and over can add a catch-up contribution of $8,000. The calculator caps your contribution at those amounts.
+The [IRS announced](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) that the 2027 limit on employee contributions to 401(k), 403(b) and most 457 plans is $25,500, up from $24,500 for 2026. Employees aged 50 and over can add a catch-up contribution of $8,000. The calculator caps your contribution at those amounts.
 
-The [IRS also sets an overall limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) on total contributions from you and your employer: the lesser of 100% of pay or $72,000 in 2026, before catch-up contributions. That limit rarely applies to typical salaries and is not modeled.
+The [IRS also sets an overall limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) on total contributions from you and your employer: the lesser of 100% of pay or $75,000 in 2027, before catch-up contributions. That limit rarely applies to typical salaries and is not modeled.
 
 ## Why the Match Is Worth Checking
 
@@ -46,21 +46,21 @@ This tool is part of Fin Loom's [financial calculators](/tools/). The [401(k) wi
 
 Your employer adds money based on what you contribute, using a match rate and a cap. A 50% match up to 6% of salary adds 50 cents per dollar on the first 6%.
 
-### What Is the 401(k) Limit for 2026?
+### What Is the 401(k) Limit for 2027?
 
-The IRS set the 2026 employee contribution limit at $24,500. Employees aged 50 and over can add an $8,000 catch-up contribution, for $32,500 in total.
+The IRS set the 2027 employee contribution limit at $25,500. Employees aged 50 and over can add an $8,500 catch-up contribution, for $34,000 in total, or $11,750 at ages 60 to 63.
 
 ### Do Employer Matches Count Toward My Limit?
 
-No. Employer matches do not count toward your $24,500 employee limit, but they do count toward the overall limit on total contributions, which is $72,000 in 2026.
+No. Employer matches do not count toward your $25,500 employee limit, but they do count toward the overall limit on total contributions, which is $75,000 in 2027.
 
 ### Is There a Limit on How Much My Employer Can Match?
 
-Your plan sets the match formula, but the [IRS caps](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) combined employee and employer contributions at $72,000 for 2026, not counting catch-up contributions.
+Your plan sets the match formula, but the [IRS caps](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) combined employee and employer contributions at $75,000 for 2027, not counting catch-up contributions.
 
-### Does the Employer Match Reduce My $24,500 Limit?
+### Does the Employer Match Reduce My $25,500 Limit?
 
-No. The [IRS elective deferral limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) of $24,500 for 2026 applies to your own contributions. Employer matching counts only toward the separate combined limit.
+No. The [IRS elective deferral limit](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) of $25,500 for 2027 applies to your own contributions. Employer matching counts only toward the separate combined limit.
 
 ### Do Catch-Up Contributions Get Matched?
 

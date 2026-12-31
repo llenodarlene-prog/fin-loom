@@ -1,14 +1,14 @@
 ---
-title: Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2026
-seo_title: Roth IRA vs Traditional IRA: 2026 Rules and Examples
-description: Roth IRA vs traditional IRA compared with 2026 IRS limits and phase-outs, labeled tax examples, withdrawal rules and the questions that decide fit.
+title: Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2027
+seo_title: Roth IRA vs Traditional IRA: 2027 Rules and Examples
+description: Roth IRA vs traditional IRA compared with 2027 IRS limits and phase-outs, labeled tax examples, withdrawal rules and the questions that decide fit.
 slug: /investing/roth-ira-vs-traditional-ira/
 type: blog
 schema: BlogPosting
 draft: false
 tracker_id: Blog:S80
 primary_keyword: roth ira vs traditional ira
-secondary_keywords: roth vs traditional ira; traditional ira vs roth ira; roth ira income limits 2026; ira contribution limit 2026
+secondary_keywords: roth vs traditional ira; traditional ira vs roth ira; roth ira income limits 2027; ira contribution limit 2027
 cluster: Investing
 approved_internal_links: /investing/401k-match-statistics/; /investing/crypto-vs-stocks/; /investing/rmd-calculator/; /investing/roth-vs-traditional-ira-calculator/; /money-banking/federal-tax-brackets/
 research_record: content/research/blog-s80.json
@@ -20,19 +20,19 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-24
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
-# Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2026
+# Roth IRA vs Traditional IRA: Tax Rules, Limits and Examples for 2027
 
 Two retirement accounts can hold the same investments and still leave a saver with different amounts after tax. The main difference in the Roth IRA vs traditional IRA choice is not what you can buy inside them. It is when the tax is paid.
 
-A traditional IRA may give a deduction now, with tax due on withdrawals later. A Roth IRA gives no deduction now, but qualified withdrawals can be tax-free. Income limits, workplace plan coverage and withdrawal rules all change the picture. This page sets out the 2026 IRS rules, works through labeled examples, and explains why the answer depends on tax rates more than on age.
+A traditional IRA may give a deduction now, with tax due on withdrawals later. A Roth IRA gives no deduction now, but qualified withdrawals can be tax-free. Income limits, workplace plan coverage and withdrawal rules all change the picture. This page sets out the 2027 IRS rules, works through labeled examples, and explains why the answer depends on tax rates more than on age.
 
 ## Key Takeaways
 
-- **One shared limit:** the IRS set the 2026 IRA contribution limit at $7,500, plus a $1,100 catch-up for people 50 and older, across all traditional and Roth IRAs combined.
-- **Roth income limits apply:** for 2026, the Roth contribution phase-out range is $153,000 to $168,000 for single filers and $242,000 to $252,000 for married couples filing jointly.
+- **One shared limit:** the IRS set the 2027 IRA contribution limit at $7,500, plus a $1,100 catch-up for people 50 and older, across all traditional and Roth IRAs combined.
+- **Roth income limits apply:** for 2027, the Roth contribution phase-out range is $158,000 to $173,000 for single filers and $250,000 to $260,000 for married couples filing jointly.
 - **Tax timing is the key difference:** traditional contributions may be deductible with taxable withdrawals; Roth contributions are not deductible, and qualified distributions are tax-free.
 - **Required distributions differ:** traditional IRAs carry required minimum distributions; the IRS says Roth IRAs do not require them for the original owner.
 - **Equal tax rates, equal results:** in a simple model with the same tax rate now and later, both accounts leave the same after-tax amount.
@@ -45,13 +45,13 @@ The [IRS comparison of traditional and Roth IRAs](https://www.irs.gov/retirement
 |---|---|---|
 | Deduction for contributions | Yes, if eligible | No |
 | Tax on qualified withdrawals | Deductible contributions and earnings taxed | None |
-| 2026 contribution limit | $7,500 combined across IRAs | Same combined limit |
-| 2026 catch-up, age 50+ | $1,100 | Same combined catch-up |
+| 2027 contribution limit | $7,500 combined across IRAs | Same combined limit |
+| 2027 catch-up, age 50+ | $1,100 | Same combined catch-up |
 | Income limit on contributing | No, but deduction may phase out | Yes, contributions phase out |
 | Required minimum distributions | Yes | Not for the original owner |
 | Early withdrawal before 59½ | May owe 10% additional tax | May owe tax and 10% on earnings unless qualified |
 
-Source: IRS, Traditional and Roth IRAs; IRS 2026 limit announcement.
+Source: IRS, Traditional and Roth IRAs; IRS 2027 limit announcement.
 
 ### Same Investments, Different Wrapper
 
@@ -61,18 +61,18 @@ Both accounts are tax wrappers, not investments. Either can hold stock funds, bo
 
 Either account requires taxable compensation, such as wages, for the saver or a spouse filing jointly. The IRS says a traditional IRA has no age limit for contributions since 2020, and Roth contributions can be made at any age if income is below the limits.
 
-## What Are the 2026 Contribution Limits?
+## What Are the 2027 Contribution Limits?
 
-The [IRS's 2026 cost-of-living announcement](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) raised the IRA limit to $7,500 and the catch-up for those 50 and older to $1,100. The limit covers all traditional and Roth IRAs together, not each one separately.
+The [IRS's 2027 cost-of-living announcement](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) kept the IRA limit at $7,500 and the catch-up for those 50 and older at $1,100. The limit covers all traditional and Roth IRAs together, not each one separately.
 
-| 2026 IRA rule | Amount |
+| 2027 IRA rule | Amount |
 |---|---:|
 | Combined contribution limit | $7,500 |
 | Additional catch-up, age 50+ | $1,100 |
-| Roth phase-out, single filers | $153,000 to $168,000 |
-| Roth phase-out, married filing jointly | $242,000 to $252,000 |
+| Roth phase-out, single filers | $158,000 to $173,000 |
+| Roth phase-out, married filing jointly | $250,000 to $260,000 |
 
-Source: IRS, 2026 retirement plan limits announcement.
+Source: IRS, 2027 retirement plan limits announcement.
 
 ### What the Phase-Out Means
 
@@ -167,7 +167,7 @@ Traditional IRA owners must begin taking [required minimum distributions](/inves
 
 Many workers also have a 401(k) or similar plan. Capturing an employer match is often treated as a first step before deciding how to split extra savings between account types. FinLoom's [401(k) match statistics](/investing/401k-match-statistics/) explain how match formulas work.
 
-Some workplace plans offer a Roth option too. The same tax-rate logic applies: a Roth 401(k) taxes money now, a traditional 401(k) taxes it later. Workplace plans have much higher limits than IRAs: the IRS set the 2026 employee deferral limit for 401(k) plans at $24,500, more than three times the $7,500 IRA limit. A saver who wants to put away more than the IRA allows will usually need a workplace plan, a taxable account or both, and the same tax-timing question applies inside each one.
+Some workplace plans offer a Roth option too. The same tax-rate logic applies: a Roth 401(k) taxes money now, a traditional 401(k) taxes it later. Workplace plans have much higher limits than IRAs: the IRS set the 2027 employee deferral limit for 401(k) plans at $25,500, more than three times the $7,500 IRA limit. A saver who wants to put away more than the IRA allows will usually need a workplace plan, a taxable account or both, and the same tax-timing question applies inside each one.
 
 ### Spreading Tax Risk
 
@@ -175,7 +175,7 @@ Holding both Roth and traditional money gives flexibility later. In retirement, 
 
 ### Where Balances Stand
 
-FinLoom's retirement savings by age page shows Federal Reserve data on account balances. Combined with the 2026 limits, it gives a sense of how much room most savers have to add to IRAs each year, since few households reach the annual limit.
+FinLoom's retirement savings by age page shows Federal Reserve data on account balances. Combined with the 2027 limits, it gives a sense of how much room most savers have to add to IRAs each year, since few households reach the annual limit.
 
 ## How Do These Accounts Fit an Investment Plan?
 
@@ -209,15 +209,15 @@ The examples on this page ignore state income tax. A saver who plans to move fro
 
 ### Can I Have Both a Roth and a Traditional IRA?
 
-Yes. You can hold both, but contributions to all your IRAs share one annual limit, which is $7,500 in 2026, plus a $1,100 catch-up at age 50 or older.
+Yes. You can hold both, but contributions to all your IRAs share one annual limit, which is $7,500 in 2027, plus a $1,100 catch-up at age 50 or older.
 
 ### Is a Roth Always Better for Younger Investors?
 
 No. Age affects the time horizon, but current and future tax rates, deduction eligibility and income limits decide which account leaves more after tax.
 
-### What Are the 2026 Roth IRA Income Limits?
+### What Are the 2027 Roth IRA Income Limits?
 
-The IRS set the 2026 phase-out range at $153,000 to $168,000 for single filers and $242,000 to $252,000 for married couples filing jointly.
+The IRS set the 2027 phase-out range at $158,000 to $173,000 for single filers and $250,000 to $260,000 for married couples filing jointly.
 
 ### Are Roth IRA Withdrawals Always Tax-Free?
 
@@ -230,7 +230,7 @@ The IRS says Roth IRAs do not require minimum distributions for the original own
 ## Resources
 
 - [IRS: Traditional and Roth IRAs](https://www.irs.gov/retirement-plans/traditional-and-roth-iras)
-- [IRS: 401(k) Limit Increases to $24,500 for 2026, IRA Limit Increases to $7,500](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500)
+- [IRS: 401(k) Limit Increases to $25,500 for 2027, IRA Limit Remains $7,500](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)
 - [IRS: Roth IRAs](https://www.irs.gov/retirement-plans/roth-iras)
 
-*Tax examples are hypothetical, ignore state taxes and are not tax advice. Limits are for 2026. This article is educational and is not financial advice.*
+*Tax examples are hypothetical, ignore state taxes and are not tax advice. Limits are for 2027. This article is educational and is not financial advice.*
