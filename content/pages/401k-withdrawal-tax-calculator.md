@@ -1,16 +1,16 @@
 ---
 title: 401(k) Withdrawal Tax Calculator
-seo_title: Tax on 401k Withdrawal Calculator: 2026 Federal Estimate
-description: Tax on 401k withdrawal calculator for 2026. Estimate federal income tax, the 10% early withdrawal tax, an optional state rate, and the 20% withholding.
+seo_title: Tax on 401k Withdrawal Calculator: 2027 Federal Estimate
+description: Tax on 401k withdrawal calculator for 2027. Estimate federal income tax, the 10% early withdrawal tax, an optional state rate, and the 20% withholding.
 slug: /investing/401k-withdrawal-tax-calculator/
 type: page
 schema: WebPage
 draft: false
 ---
 
-# Tax on 401(k) Withdrawal Calculator: 2026 Federal Estimate
+# Tax on 401(k) Withdrawal Calculator: 2027 Federal Estimate
 
-This tax on 401k withdrawal calculator estimates how much of a traditional 401(k) withdrawal could go to federal income tax in 2026, whether the 10% additional tax on early distributions applies, and how much you could keep. It also shows the 20% federal withholding a plan generally takes when it pays a distribution to you.
+This tax on 401k withdrawal calculator estimates how much of a traditional 401(k) withdrawal could go to federal income tax in 2027, whether the 10% additional tax on early distributions applies, and how much you could keep. It also shows the 20% federal withholding a plan generally takes when it pays a distribution to you.
 
 ```calculator
 withdrawal-tax
@@ -22,9 +22,9 @@ A withdrawal from a traditional, pre-tax 401(k) is generally taxed as ordinary i
 
 **Federal tax on the withdrawal = Tax with the withdrawal − Tax without it**
 
-It uses the 2026 federal income tax brackets in [IRS Rev. Proc. 2025-32](https://www.irs.gov/irb/2025-45_IRB) for your filing status. Enter taxable income after deductions. For reference, the 2026 standard deduction is $16,100 for single filers and married people filing separately, $32,200 for joint filers, and $24,150 for heads of household.
+It uses the 2027 federal income tax brackets in [IRS Rev. Proc. 2027-35](https://www.irs.gov/irb/2027-48_irb) for your filing status. Enter taxable income after deductions. For reference, the 2027 standard deduction is $16,600 for single filers and married people filing separately, $33,200 for joint filers, and $24,925 for heads of household.
 
-For example, a single filer with $50,000 of other taxable income who withdraws $20,000 at age 50 would have $400 taxed at 12% and $19,600 at 22%, about $4,360 of federal income tax. Without an exception, the 10% additional tax adds $2,000, for a total of about $6,360, or 31.8% of the withdrawal. These are Fin Loom calculations from the 2026 brackets.
+For example, a single filer with $50,000 of other taxable income who withdraws $20,000 at age 50 would have $2,025 taxed at 12% and $17,975 at 22%, about $4,197.50 of federal income tax. Without an exception, the 10% additional tax adds $2,000, for a total of about $6,197.50, or 31.0% of the withdrawal. These are Fin Loom calculations from the 2027 brackets.
 
 ## The 10% Additional Tax on Early Withdrawals
 

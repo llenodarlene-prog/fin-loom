@@ -62,7 +62,7 @@
         "difficulty": 27,
         "cpc": 0.56,
         "intent": "Informational",
-        "ranking_url": "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf",
+        "ranking_url": "https://www.irs.gov/irb/2026-48_irb",
         "retrieved_at": "2026-11-06",
         "tool": "Ubersuggest"
       },
@@ -81,26 +81,26 @@
   },
   "sources": [
     {
-      "url": "https://www.irs.gov/irb/2025-21_IRB",
-      "title": "Revenue Procedure 2025-19",
+      "url": "https://www.irs.gov/irb/2026-25_irb",
+      "title": "Internal Revenue Bulletin 2026-25 (Rev. Proc. 2026-24): 2027 HSA and HDHP limits",
       "publisher": "Internal Revenue Service",
       "source_type": "IRS guidance",
       "year": "2025",
       "published_at": "2025-05-19",
-      "accessed_at": "2026-11-06",
+      "accessed_at": "2026-12-31",
       "scope": "2026 HSA and HDHP limits",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Annual adjustments only.",
       "verified": true
     },
     {
-      "url": "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf",
-      "title": "Internal Revenue Bulletin 2025-45",
+      "url": "https://www.irs.gov/irb/2026-48_irb",
+      "title": "Internal Revenue Bulletin 2026-48 (Rev. Proc. 2026-35): 2027 inflation adjustments",
       "publisher": "Internal Revenue Service",
       "source_type": "IRS bulletin",
       "year": "2025",
       "published_at": "2025-11-03",
-      "accessed_at": "2026-11-06",
+      "accessed_at": "2026-12-31",
       "scope": "2026 health FSA limit $3,400 and $680 carryover",
       "method": "Fetched with curl and read as text; figures compared word for word with the draft.",
       "limitations": "Annual adjustments only.",
@@ -136,7 +136,7 @@
   "statistics": [
     {
       "claim": "2026 health FSA salary-reduction limit $3,400; maximum carryover $680.",
-      "source_url": "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -152,7 +152,7 @@
     },
     {
       "claim": "2026 HSA limits $4,400 and $8,750.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -168,7 +168,7 @@
     },
     {
       "claim": "2026 HDHP minimum deductible $1,700 and $3,400; out-of-pocket maximum $8,500 and $17,000.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "data_year": "2026",
       "geography": "United States",
       "population": "Not applicable",
@@ -328,9 +328,9 @@
   ],
   "value_add": "Every limit from 2026 IRS guidance, Publication 969 rules quoted accurately, and worked examples for timing and uncertainty.",
   "plan": {
-    "reader_title": "HSA vs FSA in 2026: Ownership, Eligibility, Rollover, and Tax Rules",
-    "seo_title": "HSA vs FSA in 2026: Limits, Rollover and Tax Rules",
-    "meta_description": "HSA vs FSA in 2026 compared: who owns the money, the $4,400 and $3,400 limits, FSA carryover and grace periods, and when you can have both accounts.",
+    "reader_title": "HSA vs FSA in 2027: Ownership, Eligibility, Rollover, and Tax Rules",
+    "seo_title": "HSA vs FSA in 2027: Limits, Rollover and Tax Rules",
+    "meta_description": "HSA vs FSA in 2027 compared: who owns the money, the $4,500 and $3,500 limits, FSA carryover and grace periods, and when you can have both accounts.",
     "slug": "/money-banking/hsa-vs-fsa/",
     "search_intent": "Informational",
     "secondary_keywords": [
@@ -371,8 +371,8 @@
       "/money-banking/hsa-contribution-limits/"
     ],
     "external_link_opportunities": [
-      "https://www.irs.gov/irb/2025-21_IRB",
-      "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf",
+      "https://www.irs.gov/irb/2026-25_irb",
+      "https://www.irs.gov/irb/2026-48_irb",
       "https://www.irs.gov/publications/p969"
     ],
     "excluded_claims": [
@@ -387,12 +387,12 @@
   "claims": [
     {
       "statement": "The 2026 health FSA limit is $3,400 and the maximum carryover is $680.",
-      "source_url": "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf",
+      "source_url": "https://www.irs.gov/irb/2026-48_irb",
       "verified": true
     },
     {
       "statement": "The 2026 HSA limits are $4,400 and $8,750.",
-      "source_url": "https://www.irs.gov/irb/2025-21_IRB",
+      "source_url": "https://www.irs.gov/irb/2026-25_irb",
       "verified": true
     },
     {

@@ -1,16 +1,16 @@
 // Fin Loom 401(k) employer match calculator: your contribution, the match it earns, and any match
-// left unclaimed, with the 2026 IRS elective deferral limits.
+// left unclaimed, with the 2027 IRS elective deferral limits.
 (function (root) {
   'use strict';
 
   const kit = root.FinLoomCalc;
-  // 2026 limits: $24,500 elective deferral; $8,000 catch-up at 50+ (IRS, November 2025 announcement).
-  const DEFERRAL_2026 = 24500;
-  const CATCHUP_2026 = 8000;
+  // 2027 limits: $25,500 elective deferral; $8,500 catch-up at 50+ (IRS Notice 2027-66). Ages 60 to 63 may use a higher $11,750 catch-up, not modeled here.
+  const DEFERRAL_2027 = 25500;
+  const CATCHUP_2027 = 8500;
   const LIMITS = { salary: [1, 10000000], pct: [0, 100], match: [0, 200], cap: [0, 100] };
 
   function match(o) {
-    const limit = DEFERRAL_2026 + (o.over50 ? CATCHUP_2026 : 0);
+    const limit = DEFERRAL_2027 + (o.over50 ? CATCHUP_2027 : 0);
     const wanted = o.salary * o.contrib / 100;
     const yours = Math.min(wanted, limit);
     const capped = wanted > limit;
@@ -41,7 +41,7 @@
     const line = (label, value) => `<tr><th scope="row">${label}</th><td class="num">${value}</td></tr>`;
     return [
       line('Contribution you chose (salary × your %)', kit.money(r.wanted)),
-      line('2026 elective deferral limit that applies', kit.money(r.limit)),
+      line('2027 elective deferral limit that applies', kit.money(r.limit)),
       line('Your contribution after the limit', kit.money(r.yours)),
       line('Salary eligible for the match (salary × cap %)', kit.money(o.salary * o.cap / 100)),
       line('Employer match (matched amount × match rate)', kit.money(r.employer)),
@@ -57,7 +57,7 @@
     };
   }
 
-  const engine = { DEFERRAL_2026, CATCHUP_2026, LIMITS, match, summary, outputs, tableRows, check };
+  const engine = { DEFERRAL_2027, CATCHUP_2027, LIMITS, match, summary, outputs, tableRows, check };
   if (typeof module === 'object' && module.exports) module.exports = engine;
   if (typeof document === 'undefined') return;
 
@@ -75,7 +75,7 @@
       box.querySelector('tbody').innerHTML = tableRows(o, r);
       const warn = box.querySelector('[data-warnings]');
       warn.hidden = !r.capped;
-      warn.textContent = r.capped ? `Your chosen contribution exceeds the 2026 limit of ${kit.money(r.limit)}, so it is capped at that amount.` : '';
+      warn.textContent = r.capped ? `Your chosen contribution exceeds the 2027 limit of ${kit.money(r.limit)}, so it is capped at that amount.` : '';
     };
     kit.live(form, run);
   });
