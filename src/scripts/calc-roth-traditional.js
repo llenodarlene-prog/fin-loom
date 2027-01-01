@@ -4,8 +4,8 @@
   'use strict';
 
   const kit = root.FinLoomCalc;
-  // 2026 IRA contribution limit: $7,500, plus $1,100 catch-up at 50+ (IRS, November 2025 announcement).
-  const IRA_2026 = 7500;
+  // 2027 IRA contribution limit: $7,500, plus $1,100 catch-up at 50+ (IRS Notice 2027-66).
+  const IRA_2027 = 7500;
   const LIMITS = { amount: [1, 1000000], years: [1, 60], rate: [-20, 30], tax: [0, 60] };
 
   // Year-end contributions for `years` years at a constant return. factor = future value of $1 a year.
@@ -23,7 +23,7 @@
     return {
       factor, tradBalance, tradAfterTax, rothContribution, rothAfterTax,
       diff: rothAfterTax - tradAfterTax, tradTax: tradBalance - tradAfterTax,
-      overLimit: o.amount > IRA_2026
+      overLimit: o.amount > IRA_2027
     };
   }
 
@@ -59,7 +59,7 @@
     };
   }
 
-  const engine = { IRA_2026, LIMITS, fvFactor, compare, summary, outputs, tableRows, check };
+  const engine = { IRA_2027, LIMITS, fvFactor, compare, summary, outputs, tableRows, check };
   if (typeof module === 'object' && module.exports) module.exports = engine;
   if (typeof document === 'undefined') return;
 
@@ -78,7 +78,7 @@
       box.querySelector('tbody').innerHTML = tableRows(o, r);
       const warn = box.querySelector('[data-warnings]');
       warn.hidden = !r.overLimit;
-      warn.textContent = r.overLimit ? `This is above the 2026 IRA limit of ${kit.money(IRA_2026)} (${kit.money(IRA_2026 + 1100)} at age 50 or older). The comparison still runs, but you could not contribute this much to an IRA.` : '';
+      warn.textContent = r.overLimit ? `This is above the 2027 IRA limit of ${kit.money(IRA_2027)} (${kit.money(IRA_2027 + 1100)} at age 50 or older). The comparison still runs, but you could not contribute this much to an IRA.` : '';
     };
     kit.live(form, run);
   });

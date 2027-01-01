@@ -1,16 +1,16 @@
 ---
 title: Self-Employment Tax Calculator
-seo_title: Self-Employment Tax Calculator: 2026 Schedule SE Estimate
-description: Free self-employment tax calculator for 2026. Estimate Social Security and Medicare tax on net earnings, the $184,500 wage base, and the deductible half.
+seo_title: Self-Employment Tax Calculator: 2027 Schedule SE Estimate
+description: Free self-employment tax calculator for 2027. Estimate Social Security and Medicare tax on net earnings, the $192,300 wage base, and the deductible half.
 slug: /money-banking/self-employment-tax-calculator/
 type: page
 schema: WebPage
 draft: false
 ---
 
-# Self-Employment Tax Calculator: Estimate Your 2026 SE Tax
+# Self-Employment Tax Calculator: Estimate Your 2027 SE Tax
 
-This self-employment tax calculator estimates the Social Security and Medicare tax that freelancers, contractors, and sole proprietors pay on their own earnings for tax year 2026. Enter your net self-employment earnings, and it follows the Schedule SE steps to show the tax, how it splits between Social Security and Medicare, and the half you can deduct.
+This self-employment tax calculator estimates the Social Security and Medicare tax that freelancers, contractors, and sole proprietors pay on their own earnings for tax year 2027. Enter your net self-employment earnings, and it follows the Schedule SE steps to show the tax, how it splits between Social Security and Medicare, and the half you can deduct.
 
 ```calculator
 self-employment-tax
@@ -27,13 +27,13 @@ The tax does not apply to every dollar of profit. According to [IRS Topic 554](h
 - **Social Security Part:** 12.4% of the taxable base, up to the wage base.
 - **Medicare Part:** 2.9% of the whole taxable base, with no cap.
 
-With $50,000 of net earnings, the taxable base is $46,175. Social Security tax is $5,725.70, Medicare tax is $1,339.08, and the total self-employment tax is $7,064.78, an effective rate of about 14.1% of net earnings. These are Fin Loom calculations from the 2026 rates.
+With $50,000 of net earnings, the taxable base is $46,175. Social Security tax is $5,725.70, Medicare tax is $1,339.08, and the total self-employment tax is $7,064.78, an effective rate of about 14.1% of net earnings. These are Fin Loom calculations from the 2027 rates.
 
-## The 2026 Social Security Wage Base
+## The 2027 Social Security Wage Base
 
-Social Security tax stops once combined wages and self-employment earnings reach the annual wage base. For 2026, [IRS Topic 751](https://www.irs.gov/taxtopics/tc751) puts that limit at $184,500. Medicare tax has no limit.
+Social Security tax stops once combined wages and self-employment earnings reach the annual wage base. For 2027, the [Social Security Administration](https://www.ssa.gov/oact/COLA/cbb.html) puts that limit at $192,300. Medicare tax has no limit.
 
-If you also have a job, the W-2 wages already taxed for Social Security use up part of that $184,500. The calculator subtracts them before applying the 12.4% rate, so a person with $150,000 in wages has only $34,500 of room left for self-employment earnings.
+If you also have a job, the W-2 wages already taxed for Social Security use up part of that $192,300. The calculator subtracts them before applying the 12.4% rate, so a person with $150,000 in wages has only $42,300 of room left for self-employment earnings.
 
 ## Additional Medicare Tax
 
@@ -53,9 +53,9 @@ This tool is part of Fin Loom's set of [financial calculators and reference tool
 
 ## Frequently Asked Questions
 
-### What Is the Self-Employment Tax Rate for 2026?
+### What Is the Self-Employment Tax Rate for 2027?
 
-The rate is 15.3%: 12.4% for Social Security on earnings up to $184,500 and 2.9% for Medicare on all earnings, applied to 92.35% of net earnings.
+The rate is 15.3%: 12.4% for Social Security on earnings up to $192,300 and 2.9% for Medicare on all earnings, applied to 92.35% of net earnings.
 
 ### Do I Pay Self-Employment Tax on Small Side Income?
 

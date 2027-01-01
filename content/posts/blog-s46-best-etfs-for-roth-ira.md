@@ -1,14 +1,14 @@
 ---
-title: Best ETFs for Roth IRA Accounts in 2026: Six Funds for Different Portfolio Roles
-seo_title: Best ETFs for Roth IRA Portfolios in 2026: Six Funds
-description: The best ETFs for Roth IRA portfolios in 2026, compared by role, expense ratio and holdings: VTI, VOO, VXUS, VT, BND and BNDX, plus 2026 IRA rules.
+title: Best ETFs for Roth IRA Accounts in 2027: Six Funds for Different Portfolio Roles
+seo_title: Best ETFs for Roth IRA Portfolios in 2027: Six Funds
+description: The best ETFs for Roth IRA portfolios in 2027, compared by role, expense ratio and holdings: VTI, VOO, VXUS, VT, BND and BNDX, plus 2027 IRA rules.
 slug: /investing/best-etfs-for-roth-ira/
 type: blog
 schema: BlogPosting
 draft: false
 tracker_id: Blog:S46
 primary_keyword: best etfs for roth ira
-secondary_keywords: best etf for roth ira; roth ira etfs; vti vs voo roth ira; roth ira contribution limit 2026
+secondary_keywords: best etf for roth ira; roth ira etfs; vti vs voo roth ira; roth ira contribution limit 2027
 cluster: Investing
 approved_internal_links: /investing/best-sp500-index-funds/; /investing/crypto-vs-stocks/; /investing/dividend-vs-dividend-yield/; /investing/portfolio-rebalancing-calculator/
 research_record: content/research/blog-s46.json
@@ -20,10 +20,10 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-12-28
+modified: 2027-01-01
 ---
 
-# Best ETFs for Roth IRA Accounts in 2026: Six Funds for Different Portfolio Roles
+# Best ETFs for Roth IRA Accounts in 2027: Six Funds for Different Portfolio Roles
 
 A Roth IRA is a tax-advantaged account, not an investment. Inside it, you can hold diversified stock and bond ETFs, subject to your broker's lineup and the IRS rules. So the useful question is not which ETF will perform best, but which mix of funds belongs in the account given your age, time horizon and tolerance for losses.
 
@@ -35,7 +35,7 @@ The best ETFs for Roth IRA portfolios are the ones that each do a clear job. The
 - VXUS adds stocks outside the United States, and VT already combines U.S. and foreign stocks in one fund.
 - BND and BNDX add bond exposure, which can soften stock swings but does not remove the risk of loss.
 - All six list expense ratios between 0.03% and 0.07%, so overlap and allocation count for more than cost.
-- The 2026 IRA limit is $7,500, or $8,600 at age 50 or older, and Roth eligibility phases out at higher incomes.
+- The 2027 IRA limit is $7,500, or $8,600 at age 50 or older, and Roth eligibility phases out at higher incomes.
 
 ## Six ETF Choices Compared
 
@@ -138,9 +138,9 @@ Roth accounts suit assets with long growth horizons, because qualified withdrawa
 
 Some investors also like dividend-paying funds inside a Roth because dividends are not taxed each year in the account. FinLoom's explainer on [dividend and dividend yield](/investing/dividend-vs-dividend-yield/) shows how yield is calculated and why a high yield alone says little about a fund's total return.
 
-## Roth IRA Rules Worth Knowing in 2026
+## Roth IRA Rules Worth Knowing in 2027
 
-The [IRS IRA contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) says that for 2026, total contributions to all your traditional and Roth IRAs cannot exceed $7,500, or $8,600 if you are 50 or older, or your taxable compensation if that is less. Roth eligibility also phases out at higher incomes, so the limit is not guaranteed for everyone.
+The [IRS IRA contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) says that for 2027, total contributions to all your traditional and Roth IRAs cannot exceed $7,500, or $8,600 if you are 50 or older, or your taxable compensation if that is less. Roth eligibility also phases out at higher incomes, so the limit is not guaranteed for everyone.
 
 [The IRS notes](https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option) that Roth contributions are made with after-tax money and are not deductible, qualified distributions are tax-free, and there is no required minimum distribution for the account owner. Withdrawals of contributions and earnings follow different ordering and qualification rules, so check them before you take money out.
 
@@ -190,9 +190,9 @@ Usually not. VT already holds U.S. stocks, which made up 62.4% of its stock port
 
 They can be. Bond funds are used to manage portfolio risk and cash needs, but rising interest rates can reduce bond fund values, even inside a tax-advantaged retirement account.
 
-### What Is the Roth IRA Contribution Limit in 2026?
+### What Is the Roth IRA Contribution Limit in 2027?
 
-The total IRA limit for 2026 is $7,500, or $8,600 at age 50 or older, capped at taxable compensation. Roth eligibility also phases out at higher income levels each year.
+The total IRA limit for 2027 is $7,500, or $8,600 at age 50 or older, capped at taxable compensation. Roth eligibility also phases out at higher income levels each year.
 
 ### What Are the Best ETFs for Roth IRA Beginners?
 

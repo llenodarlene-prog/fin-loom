@@ -1,16 +1,16 @@
 ---
 title: Capital Gains Tax Calculator
-seo_title: Capital Gains Tax Calculator: 2026 Federal Rates
-description: Estimate 2026 federal capital gains tax on a stock or asset sale. Compare short-term and long-term rates using IRS Rev. Proc. 2025-32 brackets.
+seo_title: Capital Gains Tax Calculator: 2027 Federal Rates
+description: Estimate 2027 federal capital gains tax on a stock or asset sale. Compare short-term and long-term rates using IRS Rev. Proc. 2027-35 brackets.
 slug: /investing/capital-gains-tax-calculator/
 type: page
 schema: WebPage
 draft: false
 ---
 
-# Capital Gains Tax Calculator: 2026 Federal Rates
+# Capital Gains Tax Calculator: 2027 Federal Rates
 
-This capital gains tax calculator estimates the federal income tax on one sale for tax year 2026. Enter your filing status, your taxable income before the sale, and the sale details, and it shows the tax the gain could add, the effective rate on the gain, and what remains after that tax.
+This capital gains tax calculator estimates the federal income tax on one sale for tax year 2027. Enter your filing status, your taxable income before the sale, and the sale details, and it shows the tax the gain could add, the effective rate on the gain, and what remains after that tax.
 
 ```calculator
 capital-gains
@@ -27,11 +27,11 @@ The gain is **sale proceeds minus cost basis minus selling fees and adjustments*
 
 Qualified dividends share the 0%, 15%, and 20% bands with long-term gains, so the calculator stacks them before the gain when you enter them. [Qualified dividends](/investing/qualified-dividends/) explains which dividends qualify and the holding-period rules behind them.
 
-## The 2026 Thresholds Used
+## The 2027 Thresholds Used
 
-The rates and income thresholds come from IRS Revenue Procedure 2025-32, published in [Internal Revenue Bulletin 2025-45](https://www.irs.gov/irb/2025-45_IRB). For long-term gains and qualified dividends, the 0% rate applies to taxable income up to $49,450 for single filers and married individuals filing separately, $98,900 for married couples filing jointly, and $66,200 for heads of household. The 20% rate begins above $545,500 (single), $613,700 (married filing jointly), $306,850 (married filing separately), and $579,600 (head of household).
+The rates and income thresholds come from IRS Revenue Procedure 2027-35, published in [Internal Revenue Bulletin 2027-48](https://www.irs.gov/irb/2027-48_irb). For long-term gains and qualified dividends, the 0% rate applies to taxable income up to $51,050 for single filers and married individuals filing separately, $102,100 for married couples filing jointly, and $68,350 for heads of household. The 20% rate begins above $563,200 (single), $633,600 (married filing jointly), $316,800 (married filing separately), and $598,400 (head of household).
 
-As an example, a single filer with $40,000 of other taxable income and a $20,000 long-term gain has $9,450 of the gain in the 0% band and $10,550 in the 15% band. The estimated federal tax on the gain is $1,582.50, a Fin Loom calculation from those thresholds.
+As an example, a single filer with $40,000 of other taxable income and a $20,000 long-term gain has $11,050 of the gain in the 0% band and $8,950 in the 15% band. The estimated federal tax on the gain is $1,342.50, a Fin Loom calculation from those thresholds.
 
 ## What the Calculator Leaves Out
 
@@ -56,17 +56,17 @@ This tool is part of Fin Loom's set of [financial calculators and reference tool
 
 Assets held one year or less produce short-term gains taxed at ordinary rates. Assets held more than one year produce long-term gains taxed at 0%, 15%, or 20%.
 
-### Does the Calculator Use 2026 Tax Brackets?
+### Does the Calculator Use 2027 Tax Brackets?
 
-Yes. It uses the 2026 ordinary brackets and capital gains thresholds from IRS Rev. Proc. 2025-32, published in Internal Revenue Bulletin 2025-45.
+Yes. It uses the 2027 ordinary brackets and capital gains thresholds from IRS Rev. Proc. 2027-35, published in Internal Revenue Bulletin 2027-48.
 
 ### Does the Estimate Include State Tax or the 3.8% NIIT?
 
 No. State taxes are excluded, and the 3.8% Net Investment Income Tax is flagged when your income may reach its threshold but is not added.
 
-### What Are the 2026 Capital Gains Tax Brackets?
+### What Are the 2027 Capital Gains Tax Brackets?
 
-For long-term gains, the 0% rate applies to taxable income up to $49,450 for single filers and $98,900 for married couples filing jointly, per [IRS Rev. Proc. 2025-32](https://www.irs.gov/irb/2025-45_IRB). The 20% rate starts above $545,500 single and $613,700 joint.
+For long-term gains, the 0% rate applies to taxable income up to $51,050 for single filers and $102,100 for married couples filing jointly, per [IRS Rev. Proc. 2027-35](https://www.irs.gov/irb/2027-48_irb). The 20% rate starts above $563,200 single and $633,600 joint.
 
 ### How Is Capital Gains Tax Calculated on a Sale?
 

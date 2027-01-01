@@ -1,14 +1,14 @@
 ---
 title: "HSA vs PPO: An Account vs a Network, and How to Compare Plans"
 seo_title: "HSA vs PPO: Why It Is Not a Like-for-Like Choice"
-description: "HSA vs PPO compares an account with a network type. See 2026 IRS HSA limits, HDHP rules and a labeled way to compare two benefit plans."
+description: "HSA vs PPO compares an account with a network type. See 2027 IRS HSA limits, HDHP rules and a labeled way to compare two benefit plans."
 slug: /money-banking/hsa-vs-ppo/
 type: blog
 schema: BlogPosting
 draft: false
 tracker_id: Blog:S87
 primary_keyword: hsa vs ppo
-secondary_keywords: hsa eligible ppo; hdhp vs ppo; 2026 hsa contribution limits; high deductible health plan
+secondary_keywords: hsa eligible ppo; hdhp vs ppo; 2027 hsa contribution limits; high deductible health plan
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/hsa-investment-options/; /money-banking/hsa-vs-fsa/
 research_record: content/research/blog-s87.json
@@ -20,7 +20,7 @@ ai_exceptions:
 ai_exception_reason: 
 author: Darlene Aberin
 published: 2026-11-27
-modified: 2026-11-27
+modified: 2027-01-01
 ---
 
 # HSA vs PPO: An Account vs a Network, and How to Compare Plans
@@ -33,8 +33,8 @@ A health savings account (HSA) is a tax-advantaged account for qualified medical
 
 - **Different categories:** an HSA is an account, while a PPO is a health plan network design.
 - **Eligibility follows the plan:** you need coverage under a qualifying HDHP, among other rules, to contribute to an HSA.
-- **2026 limits:** the IRS sets HSA contribution limits of $4,400 for self-only and $8,750 for family coverage.
-- **2026 HDHP thresholds:** minimum deductibles are $1,700 and $3,400, with out-of-pocket maximums of $8,500 and $17,000.
+- **2027 limits:** the IRS sets HSA contribution limits of $4,500 for self-only and $9,000 for family coverage.
+- **2027 HDHP thresholds:** minimum deductibles are $1,750 and $3,500, with out-of-pocket maximums of $8,700 and $17,400.
 - **HSAs stay with you:** IRS Publication 969 says an HSA is portable and balances carry over from year to year.
 - **Compare whole plans:** premiums, deductibles, employer contributions, networks and expected care decide the real cost.
 
@@ -83,23 +83,23 @@ Yes, if it meets the HDHP rules. HealthCare.gov's guide to [HSA-eligible plans](
 
 The page adds that a qualifying plan generally cannot cover most non-preventive services until the deductible is met, while preventive care is still covered before the deductible. When in doubt, ask the employer or insurer for written confirmation that a specific plan is HSA-eligible rather than relying on its name.
 
-## The 2026 HSA and HDHP Numbers
+## The 2027 HSA and HDHP Numbers
 
-The IRS sets HSA and HDHP figures each year. For 2026, they come from [Revenue Procedure 2025-19](https://www.irs.gov/irb/2025-21_IRB), published in Internal Revenue Bulletin 2025-21. The table below lists the 2026 values exactly as the revenue procedure states them.
+The IRS sets HSA and HDHP figures each year. For 2027, they come from [Revenue Procedure 2026-24](https://www.irs.gov/irb/2026-25_irb), published in Internal Revenue Bulletin 2026-25. The table below lists the 2027 values exactly as the revenue procedure states them.
 
-| 2026 Figure | Self-Only Coverage | Family Coverage |
+| 2027 Figure | Self-Only Coverage | Family Coverage |
 |---|---|---|
-| HSA contribution limit | $4,400 | $8,750 |
-| HDHP minimum annual deductible | $1,700 | $3,400 |
-| HDHP maximum out-of-pocket expenses | $8,500 | $17,000 |
+| HSA contribution limit | $4,500 | $9,000 |
+| HDHP minimum annual deductible | $1,750 | $3,500 |
+| HDHP maximum out-of-pocket expenses | $8,700 | $17,400 |
 
-These three lines decide whether a plan in any HSA vs PPO decision can be paired with an HSA in 2026.
+These three lines decide whether a plan in any HSA vs PPO decision can be paired with an HSA in 2027.
 
 ### What the Thresholds Mean
 
-The deductible floor is the main test. A plan with a deductible below $1,700 for self-only coverage, or $3,400 for family coverage, does not meet the 2026 HDHP definition. The out-of-pocket cap works the other way: a plan whose out-of-pocket expenses can exceed $8,500 or $17,000 also fails the test.
+The deductible floor is the main test. A plan with a deductible below $1,750 for self-only coverage, or $3,500 for family coverage, does not meet the 2027 HDHP definition. The out-of-pocket cap works the other way: a plan whose out-of-pocket expenses can exceed $8,700 or $17,400 also fails the test.
 
-Revenue Procedure 2025-19 says out-of-pocket expenses for this purpose include deductibles, copayments and other amounts, but not premiums. That matches Publication 969's description of an HDHP as having a higher deductible than typical plans and a maximum limit on the sum of the deductible and out-of-pocket expenses for covered care.
+Revenue Procedure 2026-24 says out-of-pocket expenses for this purpose include deductibles, copayments and other amounts, but not premiums. That matches Publication 969's description of an HDHP as having a higher deductible than typical plans and a maximum limit on the sum of the deductible and out-of-pocket expenses for covered care.
 
 ### Catch-Up Contributions
 
@@ -123,7 +123,7 @@ The rule has a catch. You must remain eligible during a testing period that runs
 
 Contributing too much has a cost. Publication 969 says you generally must pay a 6% excise tax on excess contributions, and the tax applies for each year the excess stays in the account. Contributions from you, your employer and anyone else all count toward the annual limit.
 
-This counts in an HSA vs PPO decision because employer money is part of the limit. If your employer adds $600 to your HSA, you have $600 less room under the cap. Checking payroll contributions against the 2026 limits before year end helps avoid an excise tax that is easy to miss.
+This counts in an HSA vs PPO decision because employer money is part of the limit. If your employer adds $600 to your HSA, you have $600 less room under the cap. Checking payroll contributions against the 2027 limits before year end helps avoid an excise tax that is easy to miss.
 
 ## What an HSA Offers Beyond the Plan Year
 
@@ -190,7 +190,7 @@ Health coverage also connects to wider money decisions. Choosing whether to keep
 
 ## The Bottom Line
 
-The HSA vs PPO question compares an account with a network type. What decides HSA eligibility is whether the plan is a qualifying HDHP, and a PPO can be one. For 2026, the IRS sets HSA limits of $4,400 and $8,750 and HDHP deductible floors of $1,700 and $3,400. Compare whole plans, including premiums, employer money, networks and a high-cost year, before choosing.
+The HSA vs PPO question compares an account with a network type. What decides HSA eligibility is whether the plan is a qualifying HDHP, and a PPO can be one. For 2027, the IRS sets HSA limits of $4,500 and $9,000 and HDHP deductible floors of $1,750 and $3,500. Compare whole plans, including premiums, employer money, networks and a high-cost year, before choosing.
 
 ## Frequently Asked Questions
 
@@ -200,11 +200,11 @@ No. An HSA is a tax-advantaged savings account for qualified medical expenses. Y
 
 ### Can a PPO Plan Be HSA-Eligible?
 
-Yes. A PPO can qualify if it meets the IRS high deductible health plan rules. For 2026, that means a deductible of at least $1,700 self-only or $3,400 family.
+Yes. A PPO can qualify if it meets the IRS high deductible health plan rules. For 2027, that means a deductible of at least $1,750 self-only or $3,500 family.
 
-### What Are the 2026 HSA Contribution Limits?
+### What Are the 2027 HSA Contribution Limits?
 
-Revenue Procedure 2025-19 sets the 2026 limits at $4,400 for self-only coverage and $8,750 for family coverage. People 55 or older can add $1,000.
+Revenue Procedure 2026-24 sets the 2027 limits at $4,500 for self-only coverage and $9,000 for family coverage. People 55 or older can add $1,000.
 
 ### Can I Use HSA Money to Pay Premiums?
 
@@ -216,7 +216,7 @@ Yes. IRS Publication 969 says an HSA is portable and stays with you if you chang
 
 ## Resources
 
-- [IRS Internal Revenue Bulletin 2025-21, Revenue Procedure 2025-19](https://www.irs.gov/irb/2025-21_IRB)
+- [IRS Internal Revenue Bulletin 2026-25, Revenue Procedure 2026-24](https://www.irs.gov/irb/2026-25_irb)
 - [IRS Publication 969, Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969)
 - [HealthCare.gov: HSA-Eligible Plans](https://www.healthcare.gov/high-deductible-health-plan/hdhp-hsa-information/)
 - [HealthCare.gov: Preferred Provider Organization (PPO)](https://www.healthcare.gov/glossary/preferred-provider-organization-ppo/)

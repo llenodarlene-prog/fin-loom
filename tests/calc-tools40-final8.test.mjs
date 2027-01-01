@@ -4,11 +4,11 @@ import { tools } from '../scripts/lib/calculators.mjs';
 
 const near = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) < tol, `${a} != ${b}`);
 
-test('take-home pay: 2026 federal brackets and payroll taxes', () => {
+test('take-home pay: 2027 federal brackets and payroll taxes', () => {
   const e = tools['take-home-pay'];
   const r = e.calc({ salary: 75000, pretax: 5000, state: 4, periods: 26, status: 'single' });
-  near(r.taxable, 53900); near(r.fed, 1240 + 4560 + 770); near(r.ss, 4650); near(r.med, 1087.5);
-  near(e.calc({ salary: 300000, pretax: 0, state: 0, periods: 12, status: 'joint' }).ss, 184500 * 0.062);
+  near(r.taxable, 53400); near(r.fed, 1280 + 4707 + 302.5); near(r.ss, 4650); near(r.med, 1087.5);
+  near(e.calc({ salary: 300000, pretax: 0, state: 0, periods: 12, status: 'joint' }).ss, 192300 * 0.062);
   near(e.calc({ salary: 300000, pretax: 0, state: 0, periods: 12, status: 'joint' }).med, 300000 * 0.0145 + 100000 * 0.009);
 });
 
