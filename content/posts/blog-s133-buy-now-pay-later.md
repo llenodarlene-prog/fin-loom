@@ -10,7 +10,7 @@ tracker_id: Blog:S133
 primary_keyword: buy now pay later
 secondary_keywords: bnpl; bnpl statistics; pay in four; buy now pay later credit score; loan stacking
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/what-is-a-credit-score/; /money-banking/average-credit-card-debt-statistics/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/what-is-a-credit-score/; /money-banking/klarna-alternatives/
 research_record: content/research/blog-s133.json
 image: /assets/images/posts/buy-now-pay-later/online-checkout-card-laptop-1600.jpg
 image_alt: A shopper holding a card while looking at an online checkout page on a laptop beside shopping bags
@@ -148,7 +148,7 @@ The main differences are easiest to see side by side.
 | Purchase protection | Varies by lender and merchant | Dispute rights under federal rules |
 | Spending limit | Set per purchase | Revolving credit line |
 
-A credit card that is paid in full each month costs nothing in interest, while a balance carried over can cost far more than a pay-in-four loan. For card balances, the figures on [average credit card debt](/money-banking/average-credit-card-debt-statistics/) show typical rates and balances. Which option costs less depends on how reliably each is repaid.
+A credit card that is paid in full each month costs nothing in interest, while a balance carried over can cost far more than a pay-in-four loan. Shoppers comparing providers can review fees and schedules in the guide to [Klarna alternatives](/money-banking/klarna-alternatives/). Which option costs less depends on how reliably each is repaid.
 
 ## Returns, Refunds and Disputes
 

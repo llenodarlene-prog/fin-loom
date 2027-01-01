@@ -5228,5 +5228,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.moneygram.com/mgo/us/en/, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "MoneyGram send money page stating more than 50 million customers and 480,000 locations worldwide"
+  },
+  {
+    "path": "/assets/images/screenshots/klarna-pay-in-4.jpg",
+    "title": "Klarna Pay in 4 page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.klarna.com/us/pay-in-4/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Klarna Pay in 4 page stating purchases split into four interest-free payments"
+  },
+  {
+    "path": "/assets/images/screenshots/afterpay-how-it-works.jpg",
+    "title": "Afterpay how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.afterpay.com/en-US/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Afterpay how it works page describing Pay in 4 and Pay Monthly options"
+  },
+  {
+    "path": "/assets/images/screenshots/affirm-how-it-works.jpg",
+    "title": "Affirm how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 810,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.affirm.com/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Affirm how it works page inviting shoppers to sign up and check personalized plans"
+  },
+  {
+    "path": "/assets/images/screenshots/zip-how-it-works.jpg",
+    "title": "Zip how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 690,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://zip.co/us/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Zip how it works page showing how to pay with Zip online or in store"
+  },
+  {
+    "path": "/assets/images/screenshots/sezzle-how-it-works.jpg",
+    "title": "Sezzle how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sezzle.com/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sezzle how it works page describing Pay in 4, Pay in 5 and Pay Monthly options"
   }
 ]

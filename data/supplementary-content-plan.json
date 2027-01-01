@@ -2892,6 +2892,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S154",
+      "working_title": "Klarna Alternatives: Pay-in-4 Terms, Fees and Longer Plans Compared",
+      "primary_keyword": "klarna alternatives",
+      "secondary_keywords": "apps like klarna; buy now pay later apps; afterpay vs klarna; affirm pay in 4",
+      "cluster": "Money & Banking",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/klarna-alternatives/",
+      "seo_title": "Klarna Alternatives: Afterpay, Affirm, Zip and Sezzle",
+      "meta_description": "Klarna alternatives compared from each provider's page: Afterpay, Affirm, Zip and Sezzle pay-in-4 schedules, fees, APRs up to 36% and longer monthly plans.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-23",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3101,7 +3123,8 @@
         "/money-banking/secured-vs-unsecured-credit-card/",
         "/money-banking/savings-account-interest-rates/",
         "/money-banking/chime-vs-sofi/",
-        "/money-banking/best-small-business-bank-accounts/"
+        "/money-banking/best-small-business-bank-accounts/",
+        "/money-banking/klarna-alternatives/"
       ],
       "silo_role": "Hub",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4798,9 +4821,9 @@
       "url_slug": "/money-banking/buy-now-pay-later/",
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
-        "/money-banking/average-credit-card-debt-statistics/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/what-is-a-credit-score/"
+        "/money-banking/what-is-a-credit-score/",
+        "/money-banking/klarna-alternatives/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -5074,6 +5097,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S154",
+      "url_slug": "/money-banking/klarna-alternatives/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/buy-now-pay-later/",
+        "/money-banking/saving-vs-investing/",
+        "/money-banking/what-is-a-credit-score/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }
