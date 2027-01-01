@@ -10,7 +10,7 @@ tracker_id: Blog:S93
 primary_keyword: qqq vs qqqm
 secondary_keywords: qqqm vs qqq; qqqm expense ratio; nasdaq 100 etf; qqq expense ratio
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/schd-vs-vym/; /investing/expense-ratio-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/schd-vs-vym/; /investing/expense-ratio-calculator/; /investing/active-vs-passive-etf/
 research_record: content/research/blog-s93.json
 image: /assets/images/posts/qqq-vs-qqqm/qqq-qqqm-panels-1600.jpg
 image_alt: Two panels labeled QQQ and QQQM with rising charts and a magnifying glass over a fee comparison
@@ -31,7 +31,7 @@ A lower fee does not settle the question on its own. Trading costs, how often yo
 
 ## Key Takeaways
 
-- **Same index, same issuer:** both funds track the Nasdaq-100 and are managed by Invesco.
+- **Same index, same issuer:** both funds track the Nasdaq-100 and are managed by Invesco. Both are index funds; the [active vs passive ETF](/investing/active-vs-passive-etf/) guide explains how they differ from managed ETFs.
 - **Fees differ by 0.03 percentage points:** Invesco lists QQQ at 0.18% and QQQM at 0.15%.
 - **QQQ is far older and larger:** QQQ launched March 10, 1999, and had $443.71 billion in market value on November 25, 2026, against $103.16 billion for QQQM, launched October 13, 2020.
 - **The fee gap is $3 a year per $10,000:** that assumes a constant balance, before trading costs and taxes.

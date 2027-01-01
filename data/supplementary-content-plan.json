@@ -2914,6 +2914,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S155",
+      "working_title": "Active vs Passive ETF: Costs, Growth and How Each Works",
+      "primary_keyword": "active vs passive etf",
+      "secondary_keywords": "active etf vs passive etf; actively managed etf; index etf; active etf growth",
+      "cluster": "Investing",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/investing/active-vs-passive-etf/",
+      "seo_title": "Active vs Passive ETF: Costs, Growth and Disclosure Rules",
+      "meta_description": "Active vs passive ETF compared with ICI data: $1.42 trillion in active ETFs at year-end 2025, fund counts, net issuance, fees, daily disclosure rules and a fee example.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-24",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3035,7 +3057,8 @@
         "/investing/etf-statistics/",
         "/investing/ibit/",
         "/investing/simple-ira-contribution-limits/",
-        "/investing/roth-conversion/"
+        "/investing/roth-conversion/",
+        "/investing/active-vs-passive-etf/"
       ],
       "silo_role": "Hub",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -4277,7 +4300,8 @@
       "approved_outbound_targets": [
         "/investing/crypto-vs-stocks/",
         "/investing/expense-ratio-calculator/",
-        "/investing/schd-vs-vym/"
+        "/investing/schd-vs-vym/",
+        "/investing/active-vs-passive-etf/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -5110,6 +5134,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S155",
+      "url_slug": "/investing/active-vs-passive-etf/",
+      "primary_silo_hub": "/investing/",
+      "approved_outbound_targets": [
+        "/investing/crypto-vs-stocks/",
+        "/investing/etf-statistics/",
+        "/investing/etf-vs-index-fund/",
+        "/investing/expense-ratio-calculator/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/investing/crypto-vs-stocks/"
     }
   ]
 }

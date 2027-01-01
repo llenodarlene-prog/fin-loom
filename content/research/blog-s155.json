@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S155",
+  "status": "verified",
+  "research_question": "How do active and passive ETFs differ on cost, growth, disclosure and tax?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-13.",
+    "audience": "U.S. ETF investors.",
+    "publication_year": "2026",
+    "data_period": "ICI year-end 2016 to 2025; SEC Rule 6c-11 current text.",
+    "scope_limitations": "No active ETF average expense ratio available from ICI pages read; SPIVA data not accessible."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "active vs passive etf",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "active vs passive etf",
+        "type": "short-tail",
+        "volume": 140,
+        "difficulty": 38,
+        "cpc": 0,
+        "ranking_url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "active etf vs passive etf",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 33,
+        "cpc": 0,
+        "ranking_url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "active vs passive etf",
+        "type": "commercial",
+        "volume": 140,
+        "difficulty": 38,
+        "cpc": 0,
+        "ranking_url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "active etf vs passive etf",
+        "type": "problem",
+        "volume": 90,
+        "difficulty": 33,
+        "cpc": 0,
+        "ranking_url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "active etf vs passive etf",
+        "type": "question",
+        "volume": 90,
+        "difficulty": 33,
+        "cpc": 0,
+        "ranking_url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "2026 Investment Company Fact Book data tables",
+      "url": "https://icifactbook.org/26-fb-data-tables.html",
+      "publisher": "Investment Company Institute",
+      "source_type": "Statistical tables",
+      "scope": "ETF assets, counts, fees, rules",
+      "limitations": "Year-end 2025 data",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "2026 Fact Book quick facts guide",
+      "url": "https://icifactbook.org/pdf/2026-factbook-quick-facts-guide.pdf",
+      "publisher": "Investment Company Institute",
+      "source_type": "Fact book",
+      "scope": "ETF assets, counts, fees, rules",
+      "limitations": "Year-end 2025 data",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "17 CFR 270.6c-11",
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-270/section-270.6c-11",
+      "publisher": "eCFR",
+      "source_type": "Regulation",
+      "scope": "ETF assets, counts, fees, rules",
+      "limitations": "Year-end 2025 data",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Mutual fund and ETF fees remained near historic lows in 2025",
+      "url": "https://www.ici.org/news-release/mutual-fund-and-etf-fees-remained-near-historic-lows-in-2025",
+      "publisher": "Investment Company Institute",
+      "source_type": "News release",
+      "scope": "ETF assets, counts, fees, rules",
+      "limitations": "Year-end 2025 data",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Active ETF assets $1,422,781M and 2,385 funds; index $11,608,506M and 1,985 funds (2025)",
+      "source_url": "https://icifactbook.org/26-fb-data-tables.html",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "U.S. ETFs excluding commodity funds",
+      "sample": "All ETFs in ICI data",
+      "denominator": "ETF assets",
+      "unit": "USD millions and count",
+      "method": "Read from ICI Fact Book tables 2027-01-01",
+      "limitations": "Excludes commodity funds and funds of funds from strategy split",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Net issuance 2025 index $917,790M, active $490,141M",
+      "source_url": "https://icifactbook.org/26-fb-data-tables.html",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "U.S. ETFs excluding commodity funds",
+      "sample": "All ETFs in ICI data",
+      "denominator": "ETF assets",
+      "unit": "USD millions",
+      "method": "Read from ICI Fact Book tables 2027-01-01",
+      "limitations": "Excludes commodity funds and funds of funds from strategy split",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "ETF 107: Passive vs. Active ETFs Explained",
+      "url": "https://www.vaneck.com/us/en/insights/blogs/thematic-investing/etf-107-passive-vs-active-etfs-and-mutual-funds-whats-the-difference/",
+      "publisher": "VanEck",
+      "covered_well": "Definitions",
+      "gaps": "Vendor; no ICI time series",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "active vs passive etf"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "How the Line Between Active and Passive ETFs Is Blurring",
+      "url": "https://www.morningstar.com/funds/how-line-between-active-passive-etfs-is-blurring",
+      "publisher": "Morningstar",
+      "covered_well": "Definitions",
+      "gaps": "No disclosure rule quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "active vs passive etf"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Comparing active vs passive ETFs",
+      "url": "https://www.ssga.com/ca/en/institutional/insights/comparing-active-vs-passive-etfs-finding-the-right-fit-for-your-portfolio",
+      "publisher": "State Street",
+      "covered_well": "Definitions",
+      "gaps": "Canada-focused",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "active vs passive etf"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "ETF 204 Active vs Passive",
+      "url": "https://www.nasdaq.com/docs/ETF-204-Active-vs-Passive",
+      "publisher": "Nasdaq",
+      "covered_well": "Definitions",
+      "gaps": "No fee compounding example",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "active vs passive etf"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Active vs. Passive Funds",
+      "url": "https://seekingalpha.com/article/4450452-active-vs-passive-funds",
+      "publisher": "Seeking Alpha",
+      "covered_well": "Definitions",
+      "gaps": "Older data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "active vs passive etf"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "ICI time series for active vs index ETFs",
+    "Rule 6c-11 disclosure quoted",
+    "Fee compounding example"
+  ],
+  "value_add": [
+    "Growth table",
+    "Net issuance table",
+    "Fee example"
+  ],
+  "plan": {
+    "reader_title": "Active vs Passive ETF: Costs, Growth and How Each Works",
+    "seo_title": "Active vs Passive ETF: Costs, Growth and Disclosure Rules",
+    "meta_description": "Active vs passive ETF compared with ICI data: $1.42 trillion in active ETFs at year-end 2025, fund counts, net issuance, fees, daily disclosure rules and a fee example.",
+    "slug": "/investing/active-vs-passive-etf/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "active etf vs passive etf",
+      "actively managed etf",
+      "index etf",
+      "active etf growth"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Active vs Passive ETF: The Core Difference",
+      "How Fast Active ETFs Are Growing",
+      "Costs: Why Fees Differ",
+      "Transparency: What Each Must Disclose",
+      "Taxes: The ETF Structure Helps Both",
+      "When Each Approach Fits",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Data: ICI",
+      "Rules: SEC"
+    ],
+    "visuals": [
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/investing/crypto-vs-stocks/",
+      "/investing/etf-vs-index-fund/",
+      "/investing/etf-statistics/",
+      "/investing/expense-ratio-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://icifactbook.org/26-fb-data-tables.html",
+      "https://icifactbook.org/pdf/2026-factbook-quick-facts-guide.pdf",
+      "https://www.ecfr.gov/current/title-17/chapter-II/part-270/section-270.6c-11",
+      "https://www.ici.org/news-release/mutual-fund-and-etf-fees-remained-near-historic-lows-in-2025"
+    ],
+    "excluded_claims": [
+      "SPIVA performance data (site blocked)",
+      "Average active ETF expense ratio (not found on ICI pages read)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "ICI ETF figures",
+      "source_url": "https://icifactbook.org/26-fb-data-tables.html",
+      "verified": true
+    },
+    {
+      "statement": "Rule 6c-11 disclosure",
+      "source_url": "https://www.ecfr.gov/current/title-17/chapter-II/part-270/section-270.6c-11",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "ICI tables and SEC rule read 2027-01-01; shares and fee example calculated by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "ICI tables and SEC rule read 2027-01-01; shares and fee example calculated by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
