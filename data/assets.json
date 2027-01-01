@@ -5028,5 +5028,85 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.kraken.com/proof-of-reserves, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Kraken proof of reserves page showing reserve ratios for BTC, ETH, SOL, XRP, ADA, USDC, USDT and USDG"
+  },
+  {
+    "path": "/assets/images/screenshots/ledger-wallet-comparison.jpg",
+    "title": "Ledger hardware wallet comparison page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://shop.ledger.com/pages/hardware-wallets-comparison, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Ledger hardware wallet comparison page showing Stax, Flex, Nano Gen5, Nano X and Nano S Plus with prices from $399 to $69"
+  },
+  {
+    "path": "/assets/images/screenshots/trezor-compare.jpg",
+    "title": "Trezor comparison page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 220,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trezor.io/compare, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Trezor comparison page showing Safe 7, Safe 5 and Safe 3 hardware wallets with prices and display sizes"
+  },
+  {
+    "path": "/assets/images/screenshots/bitbox02-product.jpg",
+    "title": "BitBox02 product page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://bitbox.swiss/bitbox02/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "BitBox02 hardware wallet product page describing a Swiss-made, open-source hardware wallet"
+  },
+  {
+    "path": "/assets/images/screenshots/metamask-home.jpg",
+    "title": "MetaMask homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://metamask.io/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MetaMask homepage describing a self-custodial crypto app for trading, sending and spending"
+  },
+  {
+    "path": "/assets/images/screenshots/trust-wallet-home.jpg",
+    "title": "Trust Wallet homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trustwallet.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Trust Wallet homepage describing a self-custody wallet for more than 80 blockchains"
+  },
+  {
+    "path": "/assets/images/screenshots/phantom-home.jpg",
+    "title": "Phantom homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://phantom.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Phantom homepage describing a self-custodial wallet for trading crypto"
+  },
+  {
+    "path": "/assets/images/screenshots/coinbase-wallet-page.jpg",
+    "title": "Coinbase Wallet page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.coinbase.com/wallet, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Coinbase Wallet page describing a self-custodial wallet where you hold the keys"
+  },
+  {
+    "path": "/assets/images/screenshots/exodus-home.jpg",
+    "title": "Exodus homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.exodus.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Exodus homepage describing a crypto wallet with payments and card features"
   }
 ]

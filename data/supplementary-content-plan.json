@@ -2826,6 +2826,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S151",
+      "working_title": "Best Crypto Wallets: Custody, Recovery and Security Features Compared",
+      "primary_keyword": "best crypto wallets",
+      "secondary_keywords": "best crypto wallet; hardware wallet; self-custody wallet; ledger vs trezor",
+      "cluster": "Crypto",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/crypto/best-crypto-wallets/",
+      "seo_title": "Best Crypto Wallets: Hardware and Software Compared",
+      "meta_description": "Best crypto wallets compared from each maker's own pages: Ledger, Trezor, BitBox02, MetaMask, Trust Wallet, Phantom, Coinbase Wallet and Exodus prices and features.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-21",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2862,6 +2884,7 @@
       "url_slug": "/investing/bitcoin-allocation/",
       "primary_silo_hub": "/investing/",
       "approved_outbound_targets": [
+        "/crypto/best-crypto-wallets/",
         "/crypto/crypto-allocation-calculator/",
         "/crypto/crypto-custody/",
         "/investing/crypto-vs-stocks/",
@@ -2882,7 +2905,8 @@
         "/crypto/tokenized-treasury-funds/",
         "/crypto/usdc-vs-usdt/",
         "/crypto/stablecoin-payments/",
-        "/crypto/coinbase-vs-kraken/"
+        "/crypto/coinbase-vs-kraken/",
+        "/crypto/best-crypto-wallets/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -4958,6 +4982,20 @@
         "/crypto/crypto-profit-calculator/",
         "/crypto/usdc-vs-usdt/",
         "/investing/crypto-vs-stocks/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S151",
+      "url_slug": "/crypto/best-crypto-wallets/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/coinbase-vs-kraken/",
+        "/crypto/crypto-airdrop-risk/",
+        "/crypto/crypto-custody/",
+        "/crypto/ethereum-gas-fee-calculator/"
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
