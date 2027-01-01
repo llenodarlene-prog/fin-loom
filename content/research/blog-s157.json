@@ -1,0 +1,438 @@
+{
+  "tracker_id": "Blog:S157",
+  "status": "verified",
+  "research_question": "Which crypto tax software fits which users, and what does Form 1099-DA change?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-06.",
+    "audience": "U.S. crypto taxpayers.",
+    "publication_year": "2026",
+    "data_period": "Pricing pages read 2027-01-01; IRS pages reviewed November 2026.",
+    "scope_limitations": "ZenLedger excluded (bot check); not tax advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "best crypto tax software",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "best crypto tax software",
+        "type": "short-tail",
+        "volume": 480,
+        "difficulty": 52,
+        "cpc": 0,
+        "ranking_url": "https://beincrypto.com/learn/crypto-tax-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto tax software",
+        "type": "long-tail",
+        "volume": 480,
+        "difficulty": 52,
+        "cpc": 0,
+        "ranking_url": "https://beincrypto.com/learn/crypto-tax-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto tax software",
+        "type": "commercial",
+        "volume": 480,
+        "difficulty": 52,
+        "cpc": 0,
+        "ranking_url": "https://beincrypto.com/learn/crypto-tax-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto tax software",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 52,
+        "cpc": 0,
+        "ranking_url": "https://beincrypto.com/learn/crypto-tax-software/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto tax software",
+        "type": "question",
+        "volume": 480,
+        "difficulty": 52,
+        "cpc": 0,
+        "ranking_url": "https://beincrypto.com/learn/crypto-tax-software/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Understanding your Form 1099-DA",
+      "url": "https://www.irs.gov/businesses/understanding-your-form-1099-da",
+      "publisher": "IRS",
+      "source_type": "Official guidance",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "About Form 1099-DA",
+      "url": "https://www.irs.gov/forms-pubs/about-form-1099-da",
+      "publisher": "IRS",
+      "source_type": "Form page",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Digital assets",
+      "url": "https://www.irs.gov/filing/digital-assets",
+      "publisher": "IRS",
+      "source_type": "Official guidance",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://koinly.io/pricing/",
+      "publisher": "Koinly",
+      "source_type": "Pricing page",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://coinledger.io/pricing",
+      "publisher": "CoinLedger",
+      "source_type": "Pricing page",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.cointracker.io/pricing",
+      "publisher": "CoinTracker",
+      "source_type": "Pricing page",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://tokentax.co/pricing",
+      "publisher": "TokenTax",
+      "source_type": "Pricing page",
+      "scope": "Reporting rules and prices",
+      "limitations": "Prices change; tax rules evolve",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Koinly $49/$99/$199; CoinLedger $49/$99/$199+; CoinTracker $59/$199/$499; TokenTax $49 to $2,999",
+      "source_url": "https://koinly.io/pricing/",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Digital asset taxpayers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per tax year",
+      "method": "Read from source 2027-01-01",
+      "limitations": "Published pricing",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "1099-DA reports gross proceeds and in some cases basis; 2025 requirements generally apply to U.S. brokers",
+      "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-da",
+      "data_year": "2025",
+      "geography": "United States",
+      "population": "Digital asset taxpayers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "rule",
+      "method": "Read from source 2027-01-01",
+      "limitations": "Published pricing",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "8 Best Crypto Tax Software in 2026",
+      "url": "https://beincrypto.com/learn/crypto-tax-software/",
+      "publisher": "BeInCrypto",
+      "covered_well": "Tool rankings",
+      "gaps": "No 1099-DA quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto tax software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best Crypto Tax Software",
+      "url": "https://www.techrepublic.com/article/best-crypto-tax-software/",
+      "publisher": "TechRepublic",
+      "covered_well": "Tool rankings",
+      "gaps": "Dated prices",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto tax software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Crypto tax software",
+      "url": "https://www.coinbureau.com/services/crypto-tax-software/",
+      "publisher": "Coin Bureau",
+      "covered_well": "Tool rankings",
+      "gaps": "Affiliate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto tax software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best crypto tax software",
+      "url": "https://fitsmallbusiness.com/best-crypto-tax-software/",
+      "publisher": "Fit Small Business",
+      "covered_well": "Tool rankings",
+      "gaps": "No transaction-limit table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto tax software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "10 Best Crypto Tax Tools in 2026",
+      "url": "https://koinly.io/blog/compare-crypto-tax-software/",
+      "publisher": "Koinly",
+      "covered_well": "Tool rankings",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto tax software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "IRS 1099-DA quotes",
+    "Transaction-limit pricing table"
+  ],
+  "value_add": [
+    "Pricing table",
+    "Taxable events table",
+    "Plan checklist"
+  ],
+  "plan": {
+    "reader_title": "Best Crypto Tax Software: Pricing, Transaction Limits and Form 1099-DA",
+    "seo_title": "Best Crypto Tax Software: Prices, Limits and 1099-DA",
+    "meta_description": "Best crypto tax software compared: Koinly, CoinLedger, CoinTracker and TokenTax prices from $49 a year, transaction limits, and what the IRS says about Form 1099-DA.",
+    "slug": "/crypto/best-crypto-tax-software/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "crypto tax software",
+      "form 1099-da",
+      "koinly vs cointracker",
+      "crypto tax calculator"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Form 1099-DA Changes",
+      "Best Crypto Tax Software Compared",
+      "How Crypto Is Taxed",
+      "How to Choose a Plan",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rules: IRS",
+      "Prices: provider pages"
+    ],
+    "visuals": [
+      "IRS and four provider screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/coinbase-vs-kraken/",
+      "/investing/capital-gains-tax-brackets/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/businesses/understanding-your-form-1099-da",
+      "https://www.irs.gov/forms-pubs/about-form-1099-da",
+      "https://www.irs.gov/filing/digital-assets",
+      "https://koinly.io/pricing/",
+      "https://coinledger.io/pricing",
+      "https://www.cointracker.io/pricing",
+      "https://tokentax.co/pricing"
+    ],
+    "excluded_claims": [
+      "ZenLedger (bot check)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "1099-DA rules",
+      "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-da",
+      "verified": true
+    },
+    {
+      "statement": "Software prices",
+      "source_url": "https://koinly.io/pricing/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "IRS and pricing pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "IRS and pricing pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

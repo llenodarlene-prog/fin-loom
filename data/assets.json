@@ -5338,5 +5338,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://ninjatrader.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "NinjaTrader pricing page describing low commissions, free simulated trading and market data"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-understanding-1099-da.jpg",
+    "title": "IRS Understanding your Form 1099-DA page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.irs.gov/businesses/understanding-your-form-1099-da, captured 2027-01-01 by Fin Loom; U.S. government work",
+    "alt_guidance": "IRS page Understanding your Form 1099-DA explaining who sends the form and what brokers report"
+  },
+  {
+    "path": "/assets/images/screenshots/koinly-pricing.jpg",
+    "title": "Koinly pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 560,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://koinly.io/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Koinly pricing page comparing Free, Newbie, Hodler and Trader plans by transaction limit"
+  },
+  {
+    "path": "/assets/images/screenshots/coinledger-pricing.jpg",
+    "title": "CoinLedger pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://coinledger.io/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "CoinLedger pricing page showing Portfolio Tracking, Hobbyist, Investor and Pro plans"
+  },
+  {
+    "path": "/assets/images/screenshots/cointracker-pricing.jpg",
+    "title": "CoinTracker pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.cointracker.io/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "CoinTracker pricing page showing Free, Base, Prime and Ultra plans with yearly prices"
+  },
+  {
+    "path": "/assets/images/screenshots/tokentax-pricing.jpg",
+    "title": "TokenTax pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://tokentax.co/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TokenTax plans and pricing page showing Basic, Premium, Pro and VIP plans"
   }
 ]

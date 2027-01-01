@@ -2958,6 +2958,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S157",
+      "working_title": "Best Crypto Tax Software: Pricing, Transaction Limits and Form 1099-DA",
+      "primary_keyword": "best crypto tax software",
+      "secondary_keywords": "crypto tax software; form 1099-da; koinly vs cointracker; crypto tax calculator",
+      "cluster": "Crypto",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/crypto/best-crypto-tax-software/",
+      "seo_title": "Best Crypto Tax Software: Prices, Limits and 1099-DA",
+      "meta_description": "Best crypto tax software compared: Koinly, CoinLedger, CoinTracker and TokenTax prices from $49 a year, transaction limits, and what the IRS says about Form 1099-DA.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-26",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3016,7 +3038,8 @@
         "/crypto/usdc-vs-usdt/",
         "/crypto/stablecoin-payments/",
         "/crypto/coinbase-vs-kraken/",
-        "/crypto/best-crypto-wallets/"
+        "/crypto/best-crypto-wallets/",
+        "/crypto/best-crypto-tax-software/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -4191,7 +4214,8 @@
       "approved_outbound_targets": [
         "/investing/capital-gains-tax-calculator/",
         "/investing/crypto-vs-stocks/",
-        "/investing/short-term-vs-long-term-capital-gains/"
+        "/investing/short-term-vs-long-term-capital-gains/",
+        "/crypto/best-crypto-tax-software/"
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -5186,6 +5210,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S157",
+      "url_slug": "/crypto/best-crypto-tax-software/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/coinbase-vs-kraken/",
+        "/crypto/crypto-custody/",
+        "/investing/capital-gains-tax-brackets/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
     }
   ]
 }
