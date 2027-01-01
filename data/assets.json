@@ -5178,5 +5178,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.checkout.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Checkout.com pricing page stating that pricing is tailored to each business"
+  },
+  {
+    "path": "/assets/images/screenshots/wise-send-money-pricing.jpg",
+    "title": "Wise send money pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://wise.com/us/pricing/send-money, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Wise send money pricing page with a quote to send $30,000 to euros showing total fees of $88.83"
+  },
+  {
+    "path": "/assets/images/screenshots/remitly-mexico-pricing.jpg",
+    "title": "Remitly Mexico pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 580,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.remitly.com/us/en/mexico/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Remitly Mexico pricing page showing a $3.99 cash pickup fee and a $1.99 bank or debit card deposit fee"
+  },
+  {
+    "path": "/assets/images/screenshots/xe-send-money.jpg",
+    "title": "Xe send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 340,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.xe.com/send-money/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Xe send money page showing a $0 send fee on transfers of $1,000 or more"
+  },
+  {
+    "path": "/assets/images/screenshots/western-union-send-money.jpg",
+    "title": "Western Union send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 760,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.westernunion.com/us/en/send-money/app/price-estimator, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Western Union send money online page listing frequently selected destinations such as Mexico, Guatemala and the Philippines"
+  },
+  {
+    "path": "/assets/images/screenshots/moneygram-send-money.jpg",
+    "title": "MoneyGram send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.moneygram.com/mgo/us/en/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MoneyGram send money page stating more than 50 million customers and 480,000 locations worldwide"
   }
 ]

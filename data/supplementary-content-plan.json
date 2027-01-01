@@ -2870,6 +2870,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S153",
+      "working_title": "Best International Money Transfer Apps: Fees, Exchange Rates and Rights Compared",
+      "primary_keyword": "best international money transfer apps",
+      "secondary_keywords": "international money transfer fees; send money abroad; remittance apps; cheapest way to send money internationally",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/best-international-money-transfer-apps/",
+      "seo_title": "Best International Money Transfer Apps: Fees and Rates",
+      "meta_description": "Best international money transfer apps compared: Wise, Remitly, Xe, Western Union and MoneyGram fees, exchange-rate markups, the 5.05% U.S. average cost and your rights.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-22",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3116,7 +3138,8 @@
         "/payments/what-is-a-wire-transfer/",
         "/payments/cross-border-payments/",
         "/payments/payment-fraud/",
-        "/payments/stripe-alternatives/"
+        "/payments/stripe-alternatives/",
+        "/payments/best-international-money-transfer-apps/"
       ],
       "silo_role": "Hub",
       "pillar": "/payments/paypal-statistics/"
@@ -4764,7 +4787,7 @@
       "approved_outbound_targets": [
         "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/",
-        "/payments/what-is-a-wire-transfer/"
+        "/payments/best-international-money-transfer-apps/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -5034,6 +5057,20 @@
         "/payments/paypal-statistics/",
         "/payments/stripe-vs-square-fee-calculator/",
         "/payments/stripe-vs-square/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S153",
+      "url_slug": "/payments/best-international-money-transfer-apps/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/cross-border-payments/",
+        "/payments/currency-converter/",
+        "/payments/paypal-statistics/",
+        "/payments/what-is-a-wire-transfer/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"

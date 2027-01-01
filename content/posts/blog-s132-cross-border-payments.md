@@ -10,7 +10,7 @@ tracker_id: Blog:S132
 primary_keyword: cross-border payments
 secondary_keywords: cross border payments; g20 cross-border payments targets; remittance costs 2026; international money transfer cost
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/what-is-a-wire-transfer/
+approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/best-international-money-transfer-apps/
 research_record: content/research/blog-s132.json
 image: /assets/images/posts/cross-border-payments/small-business-world-map-transfers-1600.jpg
 image_alt: A small business owner at a laptop with a world map, a globe, a passport and U.S. and euro banknotes
@@ -120,7 +120,7 @@ How FedNow and the private RTP network differ is covered in the guide to [FedNow
 
 ## Wire Transfers Remain the Default for Large Amounts
 
-For large international payments, bank wire transfers remain common. Wires are fast compared with checks, but international wires can still pass through intermediary banks, each of which may deduct a fee. The guide to [what a wire transfer is](/payments/what-is-a-wire-transfer/) explains how wires move and why the amount received can be lower than the amount sent.
+For large international payments, bank wire transfers remain common. Wires are fast compared with checks, but international wires can still pass through intermediary banks, each of which may deduct a fee. For consumers, the guide to the [best international money transfer apps](/payments/best-international-money-transfer-apps/) compares published fees and explains the exchange-rate markup.
 
 Wire transfers are also hard to reverse once sent. Checking the recipient's details carefully before sending is the main protection against misdirected payments.
 
