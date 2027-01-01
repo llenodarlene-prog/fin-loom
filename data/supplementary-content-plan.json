@@ -2936,6 +2936,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S156",
+      "working_title": "TradingView Alternatives: Charting Platforms, Prices and Features Compared",
+      "primary_keyword": "tradingview alternatives",
+      "secondary_keywords": "tradingview alternative; charting software; stock charting platforms; trendspider vs tradingview",
+      "cluster": "Markets & Stocks",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/tradingview-alternatives/",
+      "seo_title": "TradingView Alternatives: Charting Platforms and Prices",
+      "meta_description": "TradingView alternatives compared from each platform's own pricing page: TrendSpider, TC2000, Finviz Elite, Koyfin and NinjaTrader plans, prices and main uses.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-25",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3084,7 +3106,8 @@
       "approved_outbound_targets": [
         "/investing/bitcoin-allocation/",
         "/investing/crypto-vs-stocks/",
-        "/markets-stocks/position-size-calculator/"
+        "/markets-stocks/position-size-calculator/",
+        "/markets-stocks/tradingview-alternatives/"
       ],
       "silo_role": "Bridge",
       "pillar": "/investing/crypto-vs-stocks/"
@@ -3284,7 +3307,8 @@
         "/markets-stocks/stock-market-forecast/",
         "/markets-stocks/corporate-bond-spreads/",
         "/markets-stocks/margin-call/",
-        "/markets-stocks/best-options-trading-platforms/"
+        "/markets-stocks/best-options-trading-platforms/",
+        "/markets-stocks/tradingview-alternatives/"
       ],
       "silo_role": "Hub",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -5148,6 +5172,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/investing/crypto-vs-stocks/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S156",
+      "url_slug": "/markets-stocks/tradingview-alternatives/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/best-stock-analysis-websites/",
+        "/markets-stocks/position-size-calculator/",
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/technical-analysis-for-stocks/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
     }
   ]
 }

@@ -5278,5 +5278,65 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://sezzle.com/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Sezzle how it works page describing Pay in 4, Pay in 5 and Pay Monthly options"
+  },
+  {
+    "path": "/assets/images/screenshots/tradingview-pricing.jpg",
+    "title": "TradingView pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.tradingview.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TradingView pricing page showing Essential, Plus, Premium and Ultimate plans at special annual prices"
+  },
+  {
+    "path": "/assets/images/screenshots/trendspider-pricing.jpg",
+    "title": "TrendSpider pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trendspider.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TrendSpider pricing page showing Advanced, Enhanced, Premium and Standard plans with first-year discounts"
+  },
+  {
+    "path": "/assets/images/screenshots/tc2000-pricing.jpg",
+    "title": "TC2000 pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.tc2000.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TC2000 pricing page comparing Basic, Premium and Premium Plus plans with annual billing"
+  },
+  {
+    "path": "/assets/images/screenshots/finviz-elite.jpg",
+    "title": "Finviz Elite page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://finviz.com/elite, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Finviz Elite page showing real-time charts and a free trial offer"
+  },
+  {
+    "path": "/assets/images/screenshots/koyfin-pricing.jpg",
+    "title": "Koyfin pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.koyfin.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Koyfin pricing page listing Free, Plus, Premium, Advisor Core and Advisor Pro plans"
+  },
+  {
+    "path": "/assets/images/screenshots/ninjatrader-pricing.jpg",
+    "title": "NinjaTrader pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://ninjatrader.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "NinjaTrader pricing page describing low commissions, free simulated trading and market data"
   }
 ]
