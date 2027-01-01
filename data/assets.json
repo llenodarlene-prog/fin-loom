@@ -4998,5 +4998,35 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.capitalone.com/small-business-bank/checking-accounts/, captured 2026-12-30 by Fin Loom for editorial comparison",
     "alt_guidance": "Capital One small business checking page with an option to open an account and compare checking accounts"
+  },
+  {
+    "path": "/assets/images/screenshots/coinbase-fees-disclosure.jpg",
+    "title": "Coinbase pricing and fees disclosures, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Coinbase help center article on pricing and fees disclosures for crypto, covering primary balance, network fees and cash transfers"
+  },
+  {
+    "path": "/assets/images/screenshots/kraken-pro-fees.jpg",
+    "title": "Kraken Pro fees page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.kraken.com/pro/fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Kraken Pro fees page showing spot and futures maker and taker fees by tier"
+  },
+  {
+    "path": "/assets/images/screenshots/kraken-proof-of-reserves.jpg",
+    "title": "Kraken proof of reserves page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.kraken.com/proof-of-reserves, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Kraken proof of reserves page showing reserve ratios for BTC, ETH, SOL, XRP, ADA, USDC, USDT and USDG"
   }
 ]

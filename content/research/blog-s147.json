@@ -28,7 +28,7 @@
         "volume": 2400,
         "difficulty": 12,
         "cpc": 16.63,
-        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
         "intent": "Commercial",
         "retrieved_at": "2026-12-30",
         "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
@@ -39,7 +39,7 @@
         "volume": 2400,
         "difficulty": 12,
         "cpc": 16.63,
-        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
         "intent": "Commercial",
         "retrieved_at": "2026-12-30",
         "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
@@ -50,7 +50,7 @@
         "volume": 2400,
         "difficulty": 12,
         "cpc": 16.63,
-        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
         "intent": "Commercial",
         "retrieved_at": "2026-12-30",
         "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
@@ -61,7 +61,7 @@
         "volume": 2400,
         "difficulty": 12,
         "cpc": 16.63,
-        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
         "intent": "Commercial",
         "retrieved_at": "2026-12-30",
         "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
@@ -72,7 +72,7 @@
         "volume": 2400,
         "difficulty": 12,
         "cpc": 16.63,
-        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+        "ranking_url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
         "intent": "Commercial",
         "retrieved_at": "2026-12-30",
         "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
@@ -195,8 +195,8 @@
   ],
   "competitors": [
     {
-      "title": "Best Options Trading Platforms",
-      "url": "https://www.nerdwallet.com/best/investing/options-trading-platforms",
+      "title": "Best Brokers for Options Trading: 2026 Top Picks",
+      "url": "https://www.nerdwallet.com/best/investing/options-trading-brokers",
       "publisher": "NerdWallet",
       "covered_well": "Broker rankings",
       "gaps": "Affiliate ordering; no round-trip cost table",
@@ -222,36 +222,9 @@
       ]
     },
     {
-      "title": "Best Brokers for Options Trading",
-      "url": "https://www.investopedia.com/best-online-brokers-for-options-trading-4587874",
-      "publisher": "Investopedia",
-      "covered_well": "Broker rankings",
-      "gaps": "No per-trade math",
-      "format": "Explainer",
-      "updated_at": "not stated",
-      "headings": [
-        "Overview"
-      ],
-      "coverage": [
-        "best options trading platforms"
-      ],
-      "sources": [
-        "Agency source"
-      ],
-      "data_assets": [
-        "Figures"
-      ],
-      "link_patterns": [
-        "Mapped from Ubersuggest SERP 2026-12-30"
-      ],
-      "trust_signals": [
-        "Brand"
-      ]
-    },
-    {
-      "title": "Best options trading platforms",
-      "url": "https://www.bankrate.com/investing/best-options-trading-platforms/",
-      "publisher": "Bankrate",
+      "title": "Options trading platforms",
+      "url": "https://www.finder.com/stock-trading/options-trading-platforms",
+      "publisher": "Finder",
       "covered_well": "Broker rankings",
       "gaps": "No rebate detail",
       "format": "Explainer",
@@ -276,9 +249,36 @@
       ]
     },
     {
+      "title": "Options trading guide",
+      "url": "https://www.stockbrokers.com/guides/optionstrading",
+      "publisher": "StockBrokers.com",
+      "covered_well": "Broker rankings",
+      "gaps": "No approval-level explainer",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best options trading platforms"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2026-12-30"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
       "title": "Best Options Trading Platforms",
-      "url": "https://www.forbes.com/advisor/investing/best-options-trading-platforms/",
-      "publisher": "Forbes Advisor",
+      "url": "https://www.gobankingrates.com/investing/stocks/best-options-trading-platforms/",
+      "publisher": "GoBankingRates",
       "covered_well": "Broker rankings",
       "gaps": "No index fee comparison",
       "format": "Explainer",
@@ -303,11 +303,11 @@
       ]
     },
     {
-      "title": "Best Brokers for Options Trading",
-      "url": "https://www.stockbrokers.com/guides/options-trading",
-      "publisher": "StockBrokers.com",
+      "title": "Best options trading platforms",
+      "url": "https://www.wallstreetzen.com/blog/best-options-trading-platforms",
+      "publisher": "WallStreetZen",
       "covered_well": "Broker rankings",
-      "gaps": "No approval-level explainer",
+      "gaps": "No per-trade math",
       "format": "Explainer",
       "updated_at": "not stated",
       "headings": [

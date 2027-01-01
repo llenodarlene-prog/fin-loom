@@ -2804,6 +2804,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S150",
+      "working_title": "Coinbase vs Kraken: Trading Fees, Custody and Transparency Compared",
+      "primary_keyword": "coinbase vs kraken",
+      "secondary_keywords": "kraken vs coinbase; coinbase fees; kraken fees; kraken pro fees",
+      "cluster": "Crypto",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/crypto/coinbase-vs-kraken/",
+      "seo_title": "Coinbase vs Kraken: Fees, Pro Tiers and Proof of Reserves",
+      "meta_description": "Coinbase vs Kraken compared from each exchange's own pages: simple trade fees and spreads, Kraken Pro tiers, subscriptions, proof of reserves and SEC filings.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-20",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -2859,7 +2881,8 @@
         "/crypto/stablecoin-statistics/",
         "/crypto/tokenized-treasury-funds/",
         "/crypto/usdc-vs-usdt/",
-        "/crypto/stablecoin-payments/"
+        "/crypto/stablecoin-payments/",
+        "/crypto/coinbase-vs-kraken/"
       ],
       "silo_role": "Hub",
       "pillar": "/crypto/crypto-custody/"
@@ -4311,10 +4334,10 @@
       "url_slug": "/crypto/usdc-vs-usdt/",
       "primary_silo_hub": "/crypto/",
       "approved_outbound_targets": [
-        "/crypto/crypto-airdrop-risk/",
         "/crypto/crypto-custody/",
         "/crypto/stablecoin-statistics/",
-        "/crypto/usdt-redemption-fee-calculator/"
+        "/crypto/usdt-redemption-fee-calculator/",
+        "/crypto/coinbase-vs-kraken/"
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
@@ -4924,6 +4947,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S150",
+      "url_slug": "/crypto/coinbase-vs-kraken/",
+      "primary_silo_hub": "/crypto/",
+      "approved_outbound_targets": [
+        "/crypto/crypto-custody/",
+        "/crypto/crypto-profit-calculator/",
+        "/crypto/usdc-vs-usdt/",
+        "/investing/crypto-vs-stocks/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/crypto/crypto-custody/"
     }
   ]
 }

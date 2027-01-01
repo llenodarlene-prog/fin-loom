@@ -10,7 +10,7 @@ tracker_id: Blog:S4
 primary_keyword: crypto custody
 secondary_keywords: institutional crypto custody; crypto custody services; self custody crypto; bank crypto custody
 cluster: Crypto & Digital Assets
-approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/; /crypto/tokenized-treasury-funds/; /crypto/stablecoin-payments/
+approved_internal_links: /crypto/crypto-airdrop-risk/; /crypto/crypto-analytics-tools/; /crypto/usdc-vs-usdt/; /crypto/stablecoin-statistics/; /crypto/tokenized-treasury-funds/; /crypto/stablecoin-payments/; /crypto/coinbase-vs-kraken/
 research_record: content/research/blog-s4.json
 image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
 image_alt: A hardware wallet and a handwritten seed backup card beside a laptop showing a sample account overview
@@ -82,7 +82,7 @@ Human factors count as much as technical ones. Poor backups, a mistyped address,
 
 ## Exchange Custody
 
-Many users hold crypto on centralized exchanges. This is operationally simple.
+Many users hold crypto on centralized exchanges. This is operationally simple, and the [Coinbase vs Kraken](/crypto/coinbase-vs-kraken/) comparison shows how two large exchanges disclose fees and reserves.
 
 The platform manages wallets and keys while the user accesses an account through credentials and authentication controls. The user therefore has an account claim against the platform’s system rather than direct day-to-day control of blockchain keys. Important questions include:
 
