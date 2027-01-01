@@ -5108,5 +5108,75 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.exodus.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Exodus homepage describing a crypto wallet with payments and card features"
+  },
+  {
+    "path": "/assets/images/screenshots/square-fees.jpg",
+    "title": "Square processing fees page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://squareup.com/us/en/payments/our-fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Square fee page comparing processing fees for Square Free, Square Plus and Square Premium"
+  },
+  {
+    "path": "/assets/images/screenshots/shopify-pricing.jpg",
+    "title": "Shopify pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.shopify.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Shopify pricing page showing Basic, Grow, Advanced and Plus plans with card rates"
+  },
+  {
+    "path": "/assets/images/screenshots/adyen-pricing.jpg",
+    "title": "Adyen pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.adyen.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Adyen pricing page showing a $0.13 processing fee plus a payment method fee defined by the card used"
+  },
+  {
+    "path": "/assets/images/screenshots/helcim-pricing.jpg",
+    "title": "Helcim pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.helcim.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Helcim pricing page showing interchange plus pricing with an example effective rate of 1.79% plus 8 cents"
+  },
+  {
+    "path": "/assets/images/screenshots/clover-pricing.jpg",
+    "title": "Clover pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.clover.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Clover pricing page stating rates as little as 2.3% plus 10 cents per transaction"
+  },
+  {
+    "path": "/assets/images/screenshots/authorize-net-pricing.jpg",
+    "title": "Authorize.net pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.authorize.net/sign-up/pricing.html, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Authorize.net pricing page showing all-in-one, gateway only and gateway plus eCheck options"
+  },
+  {
+    "path": "/assets/images/screenshots/checkout-com-pricing.jpg",
+    "title": "Checkout.com pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.checkout.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Checkout.com pricing page stating that pricing is tailored to each business"
   }
 ]

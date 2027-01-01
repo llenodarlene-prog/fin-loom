@@ -2848,6 +2848,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S152",
+      "working_title": "Stripe Alternatives: Processing Fees, Pricing Models and Fit Compared",
+      "primary_keyword": "stripe alternatives",
+      "secondary_keywords": "stripe alternative; payment processors; interchange plus pricing; best payment gateways",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/stripe-alternatives/",
+      "seo_title": "Stripe Alternatives: Fees and Pricing Models Compared",
+      "meta_description": "Stripe alternatives compared from each provider's pricing page: Square, Shopify Payments, Adyen, Helcim, Clover, Authorize.net and Checkout.com rates and monthly fees.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-21",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3093,7 +3115,8 @@
         "/payments/venmo-vs-zelle/",
         "/payments/what-is-a-wire-transfer/",
         "/payments/cross-border-payments/",
-        "/payments/payment-fraud/"
+        "/payments/payment-fraud/",
+        "/payments/stripe-alternatives/"
       ],
       "silo_role": "Hub",
       "pillar": "/payments/paypal-statistics/"
@@ -4344,10 +4367,10 @@
       "url_slug": "/payments/stripe-vs-square/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/ach-vs-wire-transfer/",
         "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/",
-        "/payments/stripe-vs-square-fee-calculator/"
+        "/payments/stripe-vs-square-fee-calculator/",
+        "/payments/stripe-alternatives/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -4999,6 +5022,21 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S152",
+      "url_slug": "/payments/stripe-alternatives/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/payment-processing-fee-calculator/",
+        "/payments/payment-processing-statistics/",
+        "/payments/paypal-statistics/",
+        "/payments/stripe-vs-square-fee-calculator/",
+        "/payments/stripe-vs-square/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
     }
   ]
 }
