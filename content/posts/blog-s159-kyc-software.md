@@ -80,7 +80,9 @@ Each provider's section below explains its offer with a screenshot where one cou
 
 ### Sumsub
 
-[Sumsub's pricing page](https://sumsub.com/pricing/) lists a Basic plan at **$1.35 per verification** with a **$149 minimum monthly commitment**, and a Compliance plan at **$1.85 per verification** with a **$299 minimum**. AML screening costs "$0.08 (per initial check and, subsequently, per each checked match)," with ongoing monitoring at "+$0.04 per applicant." Sumsub's published rates make it easy to estimate costs at low volumes. A cookie consent screen covered its pricing page during capture, so no screenshot is shown.
+[Sumsub's pricing page](https://sumsub.com/pricing/) lists a Basic plan at **$1.35 per verification** with a **$149 minimum monthly commitment**, and a Compliance plan at **$1.85 per verification** with a **$299 minimum**. AML screening costs "$0.08 (per initial check and, subsequently, per each checked match)," with ongoing monitoring at "+$0.04 per applicant." Sumsub's published rates make it easy to estimate costs at low volumes.
+
+![Sumsub pricing page showing Basic at $1.35 and Compliance at $1.85 per verification](/assets/images/screenshots/sumsub-pricing.jpg "Sumsub pricing page, User Verification view at 500 checks, owner-supplied capture, January 2, 2027.")
 
 ### Veriff
 

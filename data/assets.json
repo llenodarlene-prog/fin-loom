@@ -4920,16 +4920,6 @@
     "alt_guidance": "tastytrade pricing page showing $0 stock commission, 1% crypto commission and a $1 opening commission per options contract"
   },
   {
-    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
-    "title": "Interactive Brokers options pricing page, captured 2026-12-30",
-    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
-    "width": 1440,
-    "height": 330,
-    "rights_status": "approved",
-    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2026-12-30 by Fin Loom for editorial comparison",
-    "alt_guidance": "Interactive Brokers website header and pricing menu with the Options pricing section selected"
-  },
-  {
     "path": "/assets/images/screenshots/sofi-bank-fees.jpg",
     "title": "SoFi bank fees page, captured 2026-12-30",
     "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
@@ -5978,5 +5968,75 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
     "alt_guidance": "Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone"
+  },
+  {
+    "path": "/assets/images/screenshots/schwab-options-pricing.jpg",
+    "title": "Charles Schwab pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.schwab.com/pricing, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Schwab trading fees table showing $0 online base commission plus $0.65 per contract for options"
+  },
+  {
+    "path": "/assets/images/screenshots/fidelity-options-pricing.jpg",
+    "title": "Fidelity commissions page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.fidelity.com/trading/commissions-margin, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Fidelity commissions table showing $0 online options trades with option contract fees applying"
+  },
+  {
+    "path": "/assets/images/screenshots/etrade-pricing.jpg",
+    "title": "E*TRADE pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1760,
+    "height": 1106,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://us.etrade.com/what-we-offer/pricing-and-rates, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "E*TRADE pricing page showing options contracts at $0.65, or 50 cents with 30 or more trades per quarter"
+  },
+  {
+    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
+    "title": "Interactive Brokers U.S. options commissions table, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Interactive Brokers U.S. options commissions table for IBKR Pro and IBKR Lite"
+  },
+  {
+    "path": "/assets/images/screenshots/chase-business-checking.jpg",
+    "title": "Chase business checking page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s149",
+    "width": 1348,
+    "height": 950,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.chase.com/business/banking/checking, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Chase business checking comparison of Business Complete, Performance and Platinum accounts with monthly service fees"
+  },
+  {
+    "path": "/assets/images/screenshots/sumsub-pricing.jpg",
+    "title": "Sumsub pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s159",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sumsub.com/pricing/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Sumsub pricing page showing Basic at $1.35 and Compliance at $1.85 per verification"
+  },
+  {
+    "path": "/assets/images/screenshots/seon-pricing.jpg",
+    "title": "SEON pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s160",
+    "width": 1760,
+    "height": 912,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://seon.io/pricing/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "SEON pricing page showing the Starter plan at $699 per month and custom Premium pricing"
   }
 ]

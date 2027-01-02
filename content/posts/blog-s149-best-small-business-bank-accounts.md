@@ -97,6 +97,8 @@ Mercury is popular with startups and venture-backed companies. Its page says "Me
 
 Chase's page shows how to avoid each fee. Its accounts are provided by "JPMorgan Chase Bank, N.A. Member FDIC," a bank with a large branch network, which suits businesses that deposit cash often.
 
+![Chase business checking comparison of Business Complete, Performance and Platinum accounts with monthly service fees](/assets/images/screenshots/chase-business-checking.jpg "Chase business checking page, owner-supplied capture, January 2, 2027. Fee waivers depend on conditions.")
+
 ### Capital One
 
 [Capital One business checking](https://www.capitalone.com/small-business-bank/checking-accounts/) lists three accounts. Basic Checking has a $15 monthly fee "waived with $2,000 minimum balance," with $25 outgoing domestic wires and $40 outgoing international wires. The next tier costs $35, waived with a $25,000 minimum balance, and includes the first five outgoing domestic wires each month free. The top tier costs $99, waived with a $100,000 minimum balance.

@@ -157,6 +157,45 @@
       "year": "2026",
       "accessed_at": "2026-12-30",
       "verified": true
+    },
+    {
+      "title": "Charles Schwab pricing page",
+      "url": "https://www.schwab.com/pricing",
+      "publisher": "Charles Schwab",
+      "source_type": "Provider page",
+      "scope": "Pricing",
+      "limitations": "Owner-supplied screenshot; prices change",
+      "published_at": "not stated",
+      "method": "Owner-supplied capture 2027-01-02",
+      "year": "2027",
+      "accessed_at": "2027-01-02",
+      "verified": true
+    },
+    {
+      "title": "Fidelity commissions page",
+      "url": "https://www.fidelity.com/trading/commissions-margin",
+      "publisher": "Fidelity",
+      "source_type": "Provider page",
+      "scope": "Pricing",
+      "limitations": "Owner-supplied screenshot; prices change",
+      "published_at": "not stated",
+      "method": "Owner-supplied capture 2027-01-02",
+      "year": "2027",
+      "accessed_at": "2027-01-02",
+      "verified": true
+    },
+    {
+      "title": "E*TRADE pricing page",
+      "url": "https://us.etrade.com/what-we-offer/pricing-and-rates",
+      "publisher": "E*TRADE",
+      "source_type": "Provider page",
+      "scope": "Pricing",
+      "limitations": "Owner-supplied screenshot; prices change",
+      "published_at": "not stated",
+      "method": "Owner-supplied capture 2027-01-02",
+      "year": "2027",
+      "accessed_at": "2027-01-02",
+      "verified": true
     }
   ],
   "statistics": [
