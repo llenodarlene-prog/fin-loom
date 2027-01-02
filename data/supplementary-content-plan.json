@@ -3002,6 +3002,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S159",
+      "working_title": "KYC Software: Identity Verification Tools, Pricing and CIP Rules Compared",
+      "primary_keyword": "kyc software",
+      "secondary_keywords": "kyc verification software; identity verification software; customer identification program; aml screening",
+      "cluster": "Fintech",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/fintech/kyc-software/",
+      "seo_title": "KYC Software: Identity Verification Tools and CIP Rules",
+      "meta_description": "KYC software compared: Sumsub, Veriff, Jumio, Socure and Alloy pricing and capabilities, plus what the federal Customer Identification Program rule requires.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-29",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3076,7 +3098,8 @@
         "/crypto/usdc-vs-usdt/",
         "/fintech/ai-in-finance/",
         "/fintech/fintech-funding/",
-        "/fintech/plaid-alternatives/"
+        "/fintech/plaid-alternatives/",
+        "/fintech/kyc-software/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -4878,8 +4901,8 @@
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
         "/fintech/dao-governance/",
-        "/money-banking/rogue-ai-agent-banking-liability/",
-        "/fintech/fintech-funding/"
+        "/fintech/fintech-funding/",
+        "/fintech/kyc-software/"
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
@@ -5256,6 +5279,19 @@
         "/fintech/dao-governance/",
         "/money-banking/embedded-finance-vs-baas/",
         "/payments/plaid-business-model/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/fintech/dao-governance/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S159",
+      "url_slug": "/fintech/kyc-software/",
+      "primary_silo_hub": "/fintech/",
+      "approved_outbound_targets": [
+        "/fintech/dao-governance/",
+        "/fintech/plaid-alternatives/",
+        "/payments/payment-fraud/"
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"

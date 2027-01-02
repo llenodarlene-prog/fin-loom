@@ -10,7 +10,7 @@ tracker_id: Blog:S130
 primary_keyword: ai in finance
 secondary_keywords: ai in banking; artificial intelligence in finance; bank chatbots; ai credit decisions
 cluster: Fintech
-approved_internal_links: /fintech/dao-governance/; /money-banking/rogue-ai-agent-banking-liability/; /fintech/fintech-funding/
+approved_internal_links: /fintech/dao-governance/; /fintech/fintech-funding/; /fintech/kyc-software/
 research_record: content/research/blog-s130.json
 image: /assets/images/posts/ai-in-finance/analyst-ai-market-dashboard-1600.jpg
 image_alt: An analyst at an office desk studying a monitor of market charts and a network graphic
@@ -96,7 +96,7 @@ The NIST [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-managem
 
 A newer category of AI in finance is the agent: software that does not just answer questions but takes actions, such as moving money or paying bills. That raises a question existing rules were not written for: who is responsible when an agent makes a mistake or is tricked into sending money.
 
-The analysis of [who is liable when a rogue AI agent moves your money](/money-banking/rogue-ai-agent-banking-liability/) walks through how existing payment and error-resolution rules may apply. The short version is that protections depend heavily on how the payment was authorized and which payment system was used.
+Identity checks are one of the most common AI uses in onboarding, and the guide to [KYC software](/fintech/kyc-software/) compares the main providers and the rules they serve. The short version is that protections depend heavily on how the payment was authorized and which payment system was used.
 
 ## How AI in Finance Data Should Be Read
 

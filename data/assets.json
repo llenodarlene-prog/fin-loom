@@ -5448,5 +5448,45 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://stripe.com/financial-connections, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Stripe Financial Connections page describing open banking for fast, reliable money movement"
+  },
+  {
+    "path": "/assets/images/screenshots/veriff-pricing.jpg",
+    "title": "Veriff pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 790,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.veriff.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Veriff pricing page showing Enterprise custom pricing for more than 5,000 verifications a month"
+  },
+  {
+    "path": "/assets/images/screenshots/jumio-home.jpg",
+    "title": "Jumio homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 600,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.jumio.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Jumio homepage describing identity verification for global compliance"
+  },
+  {
+    "path": "/assets/images/screenshots/socure-home.jpg",
+    "title": "Socure homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 880,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.socure.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Socure homepage describing trust infrastructure with an example of age verification"
+  },
+  {
+    "path": "/assets/images/screenshots/alloy-home.jpg",
+    "title": "Alloy homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 850,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.alloy.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Alloy homepage describing full-lifecycle identity and fraud intelligence"
   }
 ]
