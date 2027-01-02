@@ -131,6 +131,19 @@
       "year": "2026",
       "accessed_at": "2026-12-30",
       "verified": true
+    },
+    {
+      "title": "Chime Savings",
+      "url": "https://www.chime.com/savings/",
+      "publisher": "Chime",
+      "source_type": "Provider page",
+      "scope": "Savings APY tiers",
+      "limitations": "Owner-supplied screenshot; variable rates",
+      "published_at": "2026-10-06",
+      "method": "Owner-supplied capture 2027-01-02",
+      "year": "2026",
+      "accessed_at": "2027-01-02",
+      "verified": true
     }
   ],
   "statistics": [

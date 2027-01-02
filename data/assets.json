@@ -6038,5 +6038,25 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://seon.io/pricing/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
     "alt_guidance": "SEON pricing page showing the Starter plan at $699 per month and custom Premium pricing"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-savings-apy.jpg",
+    "title": "Chime savings page FAQ, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s148",
+    "width": 1348,
+    "height": 506,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.chime.com/savings/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Chime savings FAQ listing 1.00% standard APY, 3.00% with Chime Plus and 4.00% with Chime Prime"
+  },
+  {
+    "path": "/assets/images/screenshots/paypal-pay-in-4.jpg",
+    "title": "PayPal Pay in 4 help page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s154",
+    "width": 1348,
+    "height": 586,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.paypal.com/us/cshelp/article/what-is-pay-in-4-help463, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "PayPal help page explaining Pay in 4, eligible cart values of $10 to $2,000 and loan terms"
   }
 ]

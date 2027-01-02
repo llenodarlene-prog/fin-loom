@@ -27,7 +27,7 @@ modified: 2027-01-18
 
 Chime vs SoFi starts with a structural difference. **SoFi** runs its checking and savings accounts through its own national bank, SoFi Bank, N.A., which is FDIC-insured. **Chime** is a financial technology company, not a bank, and its accounts are provided by two partner banks, The Bancorp Bank, N.A. and Stride Bank, N.A. Both offer accounts with no monthly maintenance fees and no minimum balance requirements, and both pay interest on savings.
 
-In a Chime vs SoFi decision, they differ in rates, extras and who they are built for. SoFi listed a savings APY of 3.50% with eligible direct deposit as of December 22, 2026, plus a temporary boost for new members. Chime focuses on everyday banking for people earning up to $100,000 a year, with fee-free overdraft through SpotMe and early pay access through MyPay. This guide compares structure, fees, savings, overdraft and credit-building features from each company's own documents. It is general information, not a recommendation of either account.
+In a Chime vs SoFi decision, they differ in rates, extras and who they are built for. SoFi listed a savings APY of 3.50% with eligible direct deposit as of December 22, 2026, and Chime lists 1.00% to 4.00% APY depending on direct deposits. Chime focuses on everyday banking for people earning up to $100,000 a year, with fee-free overdraft through SpotMe and early pay access through MyPay. This guide compares structure, fees, savings, overdraft and credit-building features from each company's own documents. It is general information, not a recommendation of either account.
 
 ## Key Takeaways
 
@@ -48,7 +48,7 @@ The table compares the two on the features that most often decide the choice. So
 | Who holds deposits | The Bancorp Bank, N.A. or Stride Bank, N.A. | SoFi Bank, N.A. |
 | Monthly fee | None, per 10-K | $0 |
 | Minimum balance | None, per 10-K | No minimum balance fees |
-| Savings rate | High-yield savings; rate not verified on Chime's site | 3.50% APY with eligible direct deposit; 0.80% without |
+| Savings rate | 1.00% APY standard; 3.00% with Chime Plus; 4.00% with Chime Prime | 3.50% APY with eligible direct deposit; 0.80% without |
 | Checking interest | Not described in the 10-K | 0.50% APY |
 | Overdraft | SpotMe: fee-free within eligible limit | No overdraft fees |
 | Early pay | Get Paid Early; MyPay earned wage access | Paycheck up to 2 days early with direct deposit |
@@ -97,7 +97,7 @@ SoFi's fee page notes that it does "not charge any account, service, or maintena
 
 ## Savings and Interest
 
-For savings, the Chime vs SoFi comparison is lopsided on disclosure. SoFi publishes its rates on its [savings account page](https://www.sofi.com/banking/savings-account/). As of December 22, 2026, it listed:
+For savings, the Chime vs SoFi comparison turns on direct deposit at both. SoFi publishes its rates on its [savings account page](https://www.sofi.com/banking/savings-account/). As of December 22, 2026, it listed:
 
 | SoFi account | APY | Condition |
 |---|---:|---|
@@ -108,11 +108,23 @@ For savings, the Chime vs SoFi comparison is lopsided on disclosure. SoFi publis
 
 SoFi says new members can "earn up to 4.60% APY" with the boost. Rates are variable and can change. SoFi also says it does not "currently offer a standalone savings account," because opening savings opens a checking account too.
 
-Chime's 10-K says it offers "all members access to a high yield savings account through our bank partners," with "no minimum balances, no monthly fees, and no maximums on earned interest." It adds that Chime+ members, available with a qualifying direct deposit, receive "a higher savings APY." The rate itself is shown in the Chime app and on its website, which we could not read.
+Chime's 10-K says it offers "all members access to a high yield savings account through our bank partners," with "no minimum balances, no monthly fees, and no maximums on earned interest." It adds that Chime+ members, available with a qualifying direct deposit, receive "a higher savings APY."
+
+Chime's [savings page](https://www.chime.com/savings/) lists tiered rates, with APY disclosures effective October 6, 2026:
+
+| Chime savings tier | APY | Condition |
+|---|---:|---|
+| Standard | 1.00% | All members |
+| Chime Plus | 3.00% | Qualifying direct deposits of $400+, or a single monthly direct deposit of $200+, within the preceding 34 days |
+| Chime Prime | 4.00% | $3,000 or more in monthly qualifying direct deposits |
+
+Chime says interest "is calculated daily on balances of $0.01 or more," and the savings account has "no monthly fees and no minimum balance requirements." Rates are variable.
+
+![Chime savings FAQ listing 1.00% standard APY, 3.00% with Chime Plus and 4.00% with Chime Prime](/assets/images/screenshots/chime-savings-apy.jpg "Chime savings page FAQ, owner-supplied capture, January 2, 2027. APY disclosures effective October 6, 2026.")
 
 ![SoFi online savings account page advertising up to 4.60% APY with a direct deposit boost and no account fees](/assets/images/screenshots/sofi-savings-page.jpg "SoFi savings account page, captured December 30, 2026. Promotional rates change; check the current APY.")
 
-**How those rates compare.** The FDIC national savings rate was 0.43% in December 2026. SoFi's 3.50% direct-deposit APY is well above that, while its 0.80% rate without qualifying deposits is closer to the average. Fin Loom's guide to savings account interest rates shows the FDIC figures by account type and why survey averages differ.
+**How those rates compare.** The FDIC national savings rate was 0.43% in December 2026. SoFi's 3.50% direct-deposit APY and Chime's 3.00% and 4.00% tiers are well above that, while SoFi's 0.80% and Chime's 1.00% rates without qualifying deposits are closer to the average. Fin Loom's guide to savings account interest rates shows the FDIC figures by account type and why survey averages differ.
 
 ## Overdraft, Early Pay and Credit Building
 
@@ -137,7 +149,8 @@ The Chime vs SoFi choice depends on how you bank, not on which brand is better. 
 
 | Situation | Often fits | Why |
 |---|---|---|
-| Want a high, published savings APY | SoFi | 3.50% APY with eligible direct deposit, published on its site |
+| Want the highest savings APY and deposit $3,000+ a month | Chime | 4.00% APY with Chime Prime |
+| Want a high APY with a smaller direct deposit | Either | SoFi 3.50% with eligible direct deposit; Chime Plus 3.00% from $200 a month |
 | Want fee-free overdraft help for small shortfalls | Chime | SpotMe within an eligible limit |
 | Need earned wage access before payday | Chime | MyPay, free within 24 hours or instant for a fee |
 | Large balances above $250,000 | SoFi | Up to $3 million of additional coverage through partner banks |
@@ -162,7 +175,7 @@ Deposits are FDIC-insured at both, through different banks. SoFi deposits are he
 
 ### Which Has Higher Savings Rates, Chime or SoFi?
 
-We could verify only SoFi's rate. As of December 22, 2026, SoFi listed 3.50% APY with eligible direct deposit or qualifying deposits, 0.80% without, and a temporary 1.10% boost for new members. Chime's 10-K says it offers a high-yield savings account and a higher APY for Chime+ members, but its rate page refused automated reading, so check the Chime app for the current rate.
+It depends on your direct deposits. SoFi listed 3.50% APY with eligible direct deposit or qualifying deposits, 0.80% without, and a temporary 1.10% boost for new members, as of December 22, 2026. Chime lists 1.00% APY standard, 3.00% with Chime Plus and 4.00% with Chime Prime, which requires $3,000 or more in monthly qualifying direct deposits. All rates are variable.
 
 ### Does SoFi Charge Monthly Fees?
 

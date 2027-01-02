@@ -144,6 +144,19 @@
       "year": "2026",
       "accessed_at": "2027-01-01",
       "verified": true
+    },
+    {
+      "title": "What is Pay in 4?",
+      "url": "https://www.paypal.com/us/cshelp/article/what-is-pay-in-4-help463",
+      "publisher": "PayPal",
+      "source_type": "Provider help page",
+      "scope": "Pay in 4 terms",
+      "limitations": "Public summary, not a loan agreement; owner-supplied screenshot",
+      "published_at": "not stated",
+      "method": "Owner-supplied capture 2027-01-02",
+      "year": "2027",
+      "accessed_at": "2027-01-02",
+      "verified": true
     }
   ],
   "statistics": [

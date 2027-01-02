@@ -40,7 +40,7 @@ This guide compares the Klarna alternatives on payment schedules, interest, fees
 
 ## How We Compared the Alternatives
 
-To compare Klarna alternatives fairly, we read each provider's consumer "how it works" or product page on January 1, 2027, and recorded the payment schedule, interest terms, fees and longer-term options. We included U.S. buy now, pay later providers that publish these terms. PayPal's Pay in 4 is a common alternative, but PayPal's site refused automated reading during our check, so it is not included.
+To compare Klarna alternatives fairly, we read each provider's consumer "how it works" or product page on January 1, 2027, and recorded the payment schedule, interest terms, fees and longer-term options. We included U.S. buy now, pay later providers that publish these terms. PayPal Pay in 4 terms come from PayPal's public help page, captured January 2, 2027.
 
 Terms vary by merchant, purchase amount and eligibility, and providers change offers often. Check the terms shown at checkout before agreeing to any plan.
 
@@ -55,6 +55,7 @@ The table compares each provider's main short-term plan and its longer option.
 | Affirm | Pay in 4 every 2 weeks | 0% APR | Not stated on page read | Monthly plans, 0% to 36% APR |
 | Zip | 4 or 8 installments every 2 weeks | Fee-based | Origination fee, late fees may apply | 2-payment and other examples on its page |
 | Sezzle | 4 payments over 6 weeks, or 5 over 8 weeks | Not stated on page read | Not stated on page read | 3 to 48 months, subject to approval |
+| PayPal Pay in 4 | 4 payments, first at purchase, then every 2 weeks | Interest-free | No sign-up, application, late or NSF fees from PayPal | Not covered on the page read |
 
 Each provider's section below explains its terms with a screenshot of its page.
 
@@ -92,6 +93,12 @@ A second example splits a $1,100 purchase into two payments of $553.75 with a $7
 
 ![Sezzle how it works page describing Pay in 4, Pay in 5 and Pay Monthly options](/assets/images/screenshots/sezzle-how-it-works.jpg "Sezzle how it works page, captured January 1, 2027. Sample screen; balance shown is illustrative.")
 
+## PayPal Pay in 4
+
+[PayPal's Pay in 4 help page](https://www.paypal.com/us/cshelp/article/what-is-pay-in-4-help463) describes "an interest-free instalment product that lets you split your purchase into 4 payments, with the first payment due at the time of purchase and 3 subsequent repayments made every 2 weeks thereafter." It appears "for shopping cart values between $10 and $2,000," and you must be at least 18. PayPal "does not charge any sign-up, application, late, or non-sufficient funds (NSF) fees," though your bank may charge one if a repayment is returned.
+
+![PayPal help page explaining Pay in 4, eligible cart values of $10 to $2,000 and loan terms](/assets/images/screenshots/paypal-pay-in-4.jpg "PayPal Pay in 4 help page, owner-supplied capture, January 2, 2027. A public summary, not a loan agreement.")
+
 ## What a $400 Purchase Costs
 
 This table uses the providers' own published examples or terms for a $400 purchase. It assumes on-time payments.
@@ -101,6 +108,7 @@ This table uses the providers' own published examples or terms for a $400 purcha
 | Klarna Pay in 4, on time | 4 × $100 | $400.00 | $0 |
 | Afterpay Pay in 4, on time, partner brand | 4 × $100 | $400.00 | $0 |
 | Affirm Pay in 4 | 4 × $100 | $400.00 | $0 |
+| PayPal Pay in 4 | 4 × $100 | $400.00 | $0 |
 | Affirm 12-month example, 15% APR | $80 + 12 × $28.88 | $426.56 | $26.56 |
 | Zip 4-payment example | 4 × $102 | $408.00 | $8.00 |
 
@@ -137,7 +145,7 @@ These are common situations, not recommendations:
 
 | If you want | Look at |
 |---|---|
-| Interest-free pay-in-4 at many stores | Afterpay, Affirm or Sezzle |
+| Interest-free pay-in-4 at many stores | Afterpay, Affirm, Sezzle or PayPal |
 | A slightly longer short-term schedule | Sezzle's 5 payments over 8 weeks |
 | Longer monthly plans with interest shown upfront | Affirm or Afterpay Pay Monthly |
 | A clear dollar fee instead of interest | Zip, whose examples state the fee and APR |
@@ -148,7 +156,7 @@ The [saving vs investing](/money-banking/saving-vs-investing/) guide covers buil
 
 ### What Are the Best Klarna Alternatives?
 
-The main U.S. Klarna alternatives are Afterpay, Affirm, Zip and Sezzle. Each offers a four-payment plan over about six weeks, and most make it interest-free when you pay on time. They differ on fees and longer plans: Affirm's monthly loans run 0% to 36% APR, Zip charges an origination fee, and Sezzle offers a five-payment plan over eight weeks.
+The main U.S. Klarna alternatives are Afterpay, Affirm, Zip, Sezzle and PayPal Pay in 4. Each offers a four-payment plan over about six weeks, and most make it interest-free when you pay on time. They differ on fees and longer plans: Affirm's monthly loans run 0% to 36% APR, Zip charges an origination fee, and Sezzle offers a five-payment plan over eight weeks.
 
 ### Is Afterpay Better Than Klarna?
 
@@ -174,10 +182,9 @@ It depends on the provider and plan. Affirm says checking for personalized plans
 
 Pay-in-4 plans from Klarna, Afterpay and Affirm are interest-free when you pay on time, according to their pages. Zip uses fees instead of interest. Monthly plans often carry interest, and missing payments can bring late fees. Comparing the total repaid with the purchase price shows the true cost.
 
-### Why Is PayPal Pay in 4 Not Included?
+### Does PayPal Pay in 4 Charge Fees?
 
-PayPal's Pay in 4 is a well-known Klarna alternative, but PayPal's site refused automated reading during our check on January 1, 2027, so we could not verify and capture its current terms. Fin Loom only publishes terms read on the provider's own page. We plan to add it once its page can be read.
-
+PayPal says it does not charge sign-up, application, late or non-sufficient funds fees for Pay in 4. Your own bank may still charge a fee if a repayment is returned. The plan lasts a little over six weeks, with a down payment at purchase and three repayments by autopay every two weeks. It is offered on carts from $10 to $2,000.
 ### Can I Use Buy Now, Pay Later In Store?
 
 Often, yes. Klarna offers cards for use where Visa is accepted, Affirm offers an everyday card, Afterpay offers an in-store card through its app, and Zip can be used online or in store for U.S. purchases. Sezzle also works online or in store at partner merchants. Check each app for participating stores.
