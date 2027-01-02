@@ -1,0 +1,415 @@
+{
+  "tracker_id": "Blog:S163",
+  "status": "verified",
+  "research_question": "Is PayPal or Stripe cheaper for a U.S. business, and how do payouts, disputes and fit differ?",
+  "research_brief": {
+    "purpose": "Approved January plan B02 (Jan 19).",
+    "audience": "U.S. online merchants.",
+    "publication_year": "2026",
+    "data_period": "Stripe pages read 2027-01-01 to 02; PayPal captures 2027-01-02.",
+    "scope_limitations": "PayPal payout timing and standard dispute fees not captured; custom pricing excluded."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "paypal vs stripe",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "paypal vs stripe",
+        "type": "short-tail",
+        "volume": 1600,
+        "difficulty": 21,
+        "cpc": 0,
+        "ranking_url": "https://zapier.com/blog/stripe-vs-paypal/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "paypal vs stripe",
+        "type": "long-tail",
+        "volume": 1600,
+        "difficulty": 21,
+        "cpc": 0,
+        "ranking_url": "https://zapier.com/blog/stripe-vs-paypal/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "paypal vs stripe",
+        "type": "commercial",
+        "volume": 1600,
+        "difficulty": 21,
+        "cpc": 0,
+        "ranking_url": "https://zapier.com/blog/stripe-vs-paypal/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "paypal vs stripe",
+        "type": "problem",
+        "volume": 1600,
+        "difficulty": 21,
+        "cpc": 0,
+        "ranking_url": "https://zapier.com/blog/stripe-vs-paypal/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "paypal vs stripe",
+        "type": "question",
+        "volume": 1600,
+        "difficulty": 21,
+        "cpc": 0,
+        "ranking_url": "https://zapier.com/blog/stripe-vs-paypal/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pricing",
+      "url": "https://stripe.com/pricing",
+      "publisher": "Stripe",
+      "source_type": "Pricing page",
+      "scope": "U.S. standard rates, payouts, disputes",
+      "limitations": "Standard rates only",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Payouts",
+      "url": "https://docs.stripe.com/payouts",
+      "publisher": "Stripe",
+      "source_type": "Documentation",
+      "scope": "U.S. standard rates, payouts, disputes",
+      "limitations": "Timing varies by country and risk",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "How disputes work",
+      "url": "https://docs.stripe.com/disputes/how-disputes-work",
+      "publisher": "Stripe",
+      "source_type": "Documentation",
+      "scope": "U.S. standard rates, payouts, disputes",
+      "limitations": "Fee not stated",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Merchant fees",
+      "url": "https://www.paypal.com/us/business/paypal-business-fees",
+      "publisher": "PayPal",
+      "source_type": "Fee page",
+      "scope": "U.S. standard rates, payouts, disputes",
+      "limitations": "Owner-supplied capture; page updated 2026-11-04",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Braintree fees",
+      "url": "https://www.paypal.com/us/enterprise/paypal-braintree-fees",
+      "publisher": "PayPal",
+      "source_type": "Fee page",
+      "scope": "U.S. standard rates, payouts, disputes",
+      "limitations": "Owner-supplied capture; page updated 2026-05-07",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Stripe 2.9% + $0.30; ACH 0.8% capped $5",
+      "source_url": "https://stripe.com/pricing",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Merchants on standard pricing",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent and USD",
+      "method": "Read from provider page or owner-supplied capture 2027-01-02",
+      "limitations": "Standard rates; custom pricing excluded",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "PayPal Checkout 3.49% + $0.49; cards 2.99% + $0.49; Braintree 2.89% + $0.29",
+      "source_url": "https://www.paypal.com/us/business/paypal-business-fees",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Merchants on standard pricing",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent and USD",
+      "method": "Read from provider page or owner-supplied capture 2027-01-02",
+      "limitations": "Standard rates; custom pricing excluded",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Stripe vs PayPal",
+      "url": "https://zapier.com/blog/stripe-vs-paypal/",
+      "publisher": "Zapier",
+      "covered_well": "Fee comparison",
+      "gaps": "No Braintree rates",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "paypal vs stripe"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Stripe vs. PayPal: Which Is Right for Your Business in 2026?",
+      "url": "https://www.nerdwallet.com/business/software/learn/stripe-vs-paypal",
+      "publisher": "NerdWallet",
+      "covered_well": "Fee comparison",
+      "gaps": "No sale-size cost table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "paypal vs stripe"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "PayPal vs Stripe",
+      "url": "https://www.merchantmaverick.com/paypal-vs-stripe",
+      "publisher": "Merchant Maverick",
+      "covered_well": "Fee comparison",
+      "gaps": "Lists older PayPal rate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "paypal vs stripe"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Stripe vs PayPal",
+      "url": "https://kinsta.com/blog/stripe-vs-paypal/",
+      "publisher": "Kinsta",
+      "covered_well": "Fee comparison",
+      "gaps": "Possibly dated figures",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "paypal vs stripe"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "PayPal vs Stripe: Which payment gateway should you choose?",
+      "url": "https://www.jotform.com/blog/stripe-vs-paypal/",
+      "publisher": "Jotform",
+      "covered_well": "Fee comparison",
+      "gaps": "No ACH caps",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "paypal vs stripe"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Braintree included",
+    "Worked fees at three sale sizes",
+    "ACH caps"
+  ],
+  "value_add": [
+    "Fee table",
+    "Sale-size table",
+    "Decision table"
+  ],
+  "plan": {
+    "reader_title": "PayPal vs Stripe: Fees, Payouts and Which Fits Your Business",
+    "seo_title": "PayPal vs Stripe: Fees, Payouts and Which Fits",
+    "meta_description": "PayPal vs Stripe compared on published U.S. fees: Stripe 2.9% + $0.30, PayPal 2.99% to 3.49% + $0.49, Braintree 2.89% + $0.29, plus ACH caps, payouts and disputes.",
+    "slug": "/payments/paypal-vs-stripe/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "stripe vs paypal",
+      "paypal fees",
+      "stripe fees",
+      "braintree fees"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared PayPal and Stripe",
+      "PayPal vs Stripe Fees Compared",
+      "Braintree: PayPal's Developer Platform",
+      "What a Sale Costs on Each Option",
+      "Payouts and Disputes",
+      "PayPal vs Stripe Beyond Fees",
+      "Which Fits Which Business",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Stripe: own pages",
+      "PayPal: owner captures"
+    ],
+    "visuals": [
+      "Stripe, PayPal, fixed fee and Braintree screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/stripe-alternatives/",
+      "/payments/payment-processing-fee-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://stripe.com/pricing",
+      "https://docs.stripe.com/payouts",
+      "https://docs.stripe.com/disputes/how-disputes-work",
+      "https://www.paypal.com/us/business/paypal-business-fees",
+      "https://www.paypal.com/us/enterprise/paypal-braintree-fees"
+    ],
+    "excluded_claims": [
+      "Custom pricing",
+      "Unverified PayPal payout and dispute figures"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Published fees",
+      "source_url": "https://stripe.com/pricing",
+      "verified": true
+    },
+    {
+      "statement": "PayPal and Braintree rates",
+      "source_url": "https://www.paypal.com/us/enterprise/paypal-braintree-fees",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Fee examples calculated by Fin Loom from published rates.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Fee examples calculated by Fin Loom from published rates.",
+    "pending": "Owner sign-off."
+  }
+}

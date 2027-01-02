@@ -3090,6 +3090,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S163",
+      "working_title": "PayPal vs Stripe: Fees, Payouts and Which Fits Your Business",
+      "primary_keyword": "paypal vs stripe",
+      "secondary_keywords": "stripe vs paypal; paypal fees; stripe fees; braintree fees",
+      "cluster": "Payments",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/payments/paypal-vs-stripe/",
+      "seo_title": "PayPal vs Stripe: Fees, Payouts and Which Fits",
+      "meta_description": "PayPal vs Stripe compared on published U.S. fees: Stripe 2.9% + $0.30, PayPal 2.99% to 3.49% + $0.49, Braintree 2.89% + $0.29, plus ACH caps, payouts and disputes.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-19",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3344,7 +3366,8 @@
         "/payments/cross-border-payments/",
         "/payments/payment-fraud/",
         "/payments/stripe-alternatives/",
-        "/payments/best-international-money-transfer-apps/"
+        "/payments/best-international-money-transfer-apps/",
+        "/payments/paypal-vs-stripe/"
       ],
       "silo_role": "Hub",
       "pillar": "/payments/paypal-statistics/"
@@ -4599,10 +4622,10 @@
       "url_slug": "/payments/stripe-vs-square/",
       "primary_silo_hub": "/payments/",
       "approved_outbound_targets": [
-        "/payments/fednow-vs-rtp/",
         "/payments/paypal-statistics/",
         "/payments/stripe-vs-square-fee-calculator/",
-        "/payments/stripe-alternatives/"
+        "/payments/stripe-alternatives/",
+        "/payments/paypal-vs-stripe/"
       ],
       "silo_role": "Supporting",
       "pillar": "/payments/paypal-statistics/"
@@ -5403,6 +5426,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S163",
+      "url_slug": "/payments/paypal-vs-stripe/",
+      "primary_silo_hub": "/payments/",
+      "approved_outbound_targets": [
+        "/payments/payment-processing-fee-calculator/",
+        "/payments/paypal-statistics/",
+        "/payments/stripe-alternatives/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/payments/paypal-statistics/"
     }
   ]
 }

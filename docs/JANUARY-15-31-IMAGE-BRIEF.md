@@ -13,6 +13,7 @@ Same style as the January 1 to 14 set: a realistic editorial photo, 16:9, at lea
 | Jan 17 | best-options-trading-platforms | A trader's desk with two monitors showing an options chain and a profit curve (no tickers readable) |
 | Jan 18 | chime-vs-sofi | Two phones side by side on a café table, each showing a generic banking app screen |
 | Jan 19 | best-small-business-bank-accounts | A small shop owner at a counter with a laptop, card reader and deposit slip |
+| Jan 19 | paypal-vs-stripe | An online seller at a laptop checkout page with two generic payment buttons, a card reader and packed orders nearby |
 | Jan 20 | coinbase-vs-kraken | A laptop showing a generic crypto exchange order book, with a gold coin token on the desk |
 | Jan 21 | best-crypto-wallets | A hardware wallet device next to a phone wallet app and a handwritten seed card turned face down |
 | Jan 21 | stripe-alternatives | An online store checkout on a laptop with a card terminal and packaged orders nearby |
@@ -43,3 +44,16 @@ These pages blocked automated capture or were covered by a notice I will not cli
 | Chime vs SoFi (optional) | Chime savings APY and fee pages | Chime's site is behind a bot check; the post uses Chime's SEC filing instead |
 
 For any screenshot you send, tell me the capture date so the caption is accurate.
+
+## Status update, January 2, 2027
+
+All requested screenshots except E*TRADE's full options page are now in (E*TRADE came from the owner's pasted capture). Featured images still needing work:
+
+| Post | Date | Issue |
+|---|---|---|
+| paypal-vs-stripe | Jan 19 | New post; uses a borrowed placeholder |
+| best-crypto-wallets | Jan 21 | REVISE: stylized illustration instead of a hardware-wallet photo |
+| options-trading-statistics | Jan 28 | REVISE: generic analytics scene |
+| kyc-software | Jan 29 | REPLACE: no ID scan or face match; close to the Plaid image |
+| best-fraud-detection-software | Jan 30 | REVISE: no security-operations network graph |
+| best-expense-tracking-software | Jan 31 | REPLACE: no receipt scanning or expense dashboard |
