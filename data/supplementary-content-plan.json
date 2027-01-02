@@ -2980,6 +2980,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S158",
+      "working_title": "Plaid Alternatives: Bank Data APIs, Coverage and Pricing Compared",
+      "primary_keyword": "plaid alternatives",
+      "secondary_keywords": "plaid alternative; plaid competitors; open banking api; bank data aggregation",
+      "cluster": "Fintech",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/fintech/plaid-alternatives/",
+      "seo_title": "Plaid Alternatives: Bank Data APIs and Pricing Compared",
+      "meta_description": "Plaid alternatives compared from each provider's own page: MX, Yodlee, Akoya, Teller and Stripe Financial Connections coverage, connection methods, pricing and 1033 status.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-27",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3053,7 +3075,8 @@
         "/crypto/crypto-custody/",
         "/crypto/usdc-vs-usdt/",
         "/fintech/ai-in-finance/",
-        "/fintech/fintech-funding/"
+        "/fintech/fintech-funding/",
+        "/fintech/plaid-alternatives/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -4934,7 +4957,7 @@
       "approved_outbound_targets": [
         "/fintech/ai-in-finance/",
         "/fintech/dao-governance/",
-        "/money-banking/neobank/"
+        "/fintech/plaid-alternatives/"
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
@@ -5223,6 +5246,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/crypto/crypto-custody/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S158",
+      "url_slug": "/fintech/plaid-alternatives/",
+      "primary_silo_hub": "/fintech/",
+      "approved_outbound_targets": [
+        "/fintech/dao-governance/",
+        "/money-banking/embedded-finance-vs-baas/",
+        "/payments/plaid-business-model/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/fintech/dao-governance/"
     }
   ]
 }

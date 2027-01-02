@@ -10,7 +10,7 @@ tracker_id: Blog:S136
 primary_keyword: fintech funding
 secondary_keywords: fintech investment 2026; fintech funding outlook 2027; fintech venture capital; fintech m&a
 cluster: Fintech
-approved_internal_links: /fintech/dao-governance/; /fintech/ai-in-finance/; /money-banking/neobank/
+approved_internal_links: /fintech/dao-governance/; /fintech/ai-in-finance/; /fintech/plaid-alternatives/
 research_record: content/research/blog-s136.json
 image: /assets/images/posts/fintech-funding/fintech-boardroom-presentation-1600.jpg
 image_alt: A presenter in a boardroom pointing to a screen of fintech growth charts for colleagues at a table
@@ -184,7 +184,7 @@ The H1 2026 figures point to a few things worth tracking through 2027. None of t
 
 ## How Funding Connects to the Products People Use
 
-Funding decisions shape which fintech products survive. Payments companies, the largest sector by investment, sit behind many everyday transactions. App-based banks are another funded category, and the guide to what a [neobank](/money-banking/neobank/) is explains how they make money. Decentralized models raise money and make decisions differently again, as the guide to [DAO governance](/fintech/dao-governance/) describes.
+Funding decisions shape which fintech products survive. Payments companies, the largest sector by investment, sit behind many everyday transactions. Data infrastructure is another funded category, and the guide to [Plaid alternatives](/fintech/plaid-alternatives/) compares the providers that connect apps to bank accounts. Decentralized models raise money and make decisions differently again, as the guide to [DAO governance](/fintech/dao-governance/) describes.
 
 ## Frequently Asked Questions
 

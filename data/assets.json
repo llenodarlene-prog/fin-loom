@@ -5388,5 +5388,65 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://tokentax.co/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "TokenTax plans and pricing page showing Basic, Premium, Pro and VIP plans"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-pricing.jpg",
+    "title": "Plaid pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://plaid.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Plaid pricing page showing Pay as You Go, Growth and Custom plans"
+  },
+  {
+    "path": "/assets/images/screenshots/mx-account-aggregation.jpg",
+    "title": "MX account aggregation page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 470,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.mx.com/products/platform-api/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MX account aggregation page describing growth through account aggregation for deposits, loans and cards"
+  },
+  {
+    "path": "/assets/images/screenshots/yodlee-home.jpg",
+    "title": "Yodlee homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 740,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.yodlee.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Yodlee homepage describing connected data and insights for financial institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/akoya-home.jpg",
+    "title": "Akoya homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://akoya.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Akoya homepage describing an open finance network built on consumer permission"
+  },
+  {
+    "path": "/assets/images/screenshots/teller-home.jpg",
+    "title": "Teller homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://teller.io/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Teller homepage stating it instantly connects apps to thousands of financial institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-financial-connections.jpg",
+    "title": "Stripe Financial Connections page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://stripe.com/financial-connections, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Stripe Financial Connections page describing open banking for fast, reliable money movement"
   }
 ]
