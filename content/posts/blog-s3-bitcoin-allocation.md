@@ -10,7 +10,7 @@ tracker_id: Blog:S3
 primary_keyword: bitcoin allocation
 secondary_keywords: bitcoin portfolio allocation; bitcoin diversification; bitcoin in a portfolio; crypto allocation
 cluster: Investing
-approved_internal_links: /crypto/crypto-allocation-calculator/; /crypto/crypto-custody/; /investing/crypto-vs-stocks/; /investing/portfolio-rebalancing-calculator/
+approved_internal_links: /crypto/crypto-allocation-calculator/; /crypto/crypto-custody/; /investing/crypto-vs-stocks/; /investing/portfolio-rebalancing-calculator/; /crypto/best-crypto-wallets/
 research_record: content/research/blog-s3.json
 image: /assets/images/posts/bitcoin-allocation/portfolio-allocation-report-1600.jpg
 image_alt: A laptop and printed report showing a sample portfolio allocation pie chart, with a gold coin beside them
@@ -148,7 +148,7 @@ If Bitcoin is 1% of a portfolio and falls 70%, the direct capital effect is abou
 
 Bitcoin is one of the most liquid crypto assets, with deep global markets and regulated investment vehicles in several jurisdictions. Portfolio liquidity still involves more than trading availability.
 
-An investor using an ETF faces market-hour, spread, tax, and brokerage considerations. A self-custody holder faces transfer, exchange, custody, and operational considerations, which [crypto custody](/crypto/crypto-custody/) compares across self-custody, exchanges, and institutional arrangements. A fund may face mandate, custodian, compliance, and redemption constraints.
+An investor using an ETF faces market-hour, spread, tax, and brokerage considerations. A self-custody holder faces transfer, exchange, custody, and operational considerations, which [crypto custody](/crypto/crypto-custody/) compares across self-custody, exchanges, and institutional arrangements. A fund may face mandate, custodian, compliance, and redemption constraints. The guide to the [best crypto wallets](/crypto/best-crypto-wallets/) compares hardware and software wallets for self-custody.
 
 Institutional investors also need to consider whether their governance and operational infrastructure can support the exposure. CoinShares’ May 2026 survey found that institutional constraints and regulation remained important barriers to larger digital-asset allocations. That suggests the investment thesis can be stronger than the organization’s ability to implement it.
 

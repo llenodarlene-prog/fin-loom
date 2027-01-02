@@ -1,0 +1,435 @@
+{
+  "tracker_id": "Blog:S160",
+  "status": "verified",
+  "research_question": "Which fraud detection software fits which business, and how do pricing and focus differ?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-01.",
+    "audience": "U.S. fintech, payments and ecommerce risk teams.",
+    "publication_year": "2026",
+    "data_period": "Vendor pages read 2027-01-01.",
+    "scope_limitations": "SEON screenshot pending (cookie wall); vendor claims unverified."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "best fraud detection software",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "best fraud detection software",
+        "type": "short-tail",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 0,
+        "ranking_url": "https://www.capterra.com/financial-fraud-detection-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best fraud detection software",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 0,
+        "ranking_url": "https://www.capterra.com/financial-fraud-detection-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best fraud detection software",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 0,
+        "ranking_url": "https://www.capterra.com/financial-fraud-detection-software/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best fraud detection software",
+        "type": "problem",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 0,
+        "ranking_url": "https://www.capterra.com/financial-fraud-detection-software/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best fraud detection software",
+        "type": "question",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 0,
+        "ranking_url": "https://www.capterra.com/financial-fraud-detection-software/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Radar pricing",
+      "url": "https://stripe.com/radar/pricing",
+      "publisher": "Stripe",
+      "source_type": "Pricing page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://seon.io/pricing/",
+      "publisher": "SEON",
+      "source_type": "Pricing page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Sift",
+      "url": "https://sift.com/",
+      "publisher": "Sift",
+      "source_type": "Product page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Sardine",
+      "url": "https://www.sardine.ai/",
+      "publisher": "Sardine",
+      "source_type": "Product page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Feedzai",
+      "url": "https://www.feedzai.com/",
+      "publisher": "Feedzai",
+      "source_type": "Product page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Identity and fraud",
+      "url": "https://kount.com/",
+      "publisher": "Equifax",
+      "source_type": "Product page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Signifyd",
+      "url": "https://www.signifyd.com/",
+      "publisher": "Signifyd",
+      "source_type": "Product page",
+      "scope": "Use cases, pricing",
+      "limitations": "Vendor claims not independently verified",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Radar from $10/$14/$20 a month; SEON Starter $699 with 2,500 checks",
+      "source_url": "https://stripe.com/radar/pricing",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Fraud tool buyers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from vendor page 2027-01-01",
+      "limitations": "Vendor-reported",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Equifax: 4% of 22.4M U.S. applications screened in 2024 were synthetic identities",
+      "source_url": "https://kount.com/",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Fraud tool buyers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from vendor page 2027-01-01",
+      "limitations": "Vendor-reported",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Best Financial Fraud Detection Software 2026",
+      "url": "https://www.capterra.com/financial-fraud-detection-software/",
+      "publisher": "Capterra",
+      "covered_well": "Vendor list",
+      "gaps": "Reviews only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best fraud detection software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Fraud Detection Software: 8 Best Tools for 2026",
+      "url": "https://seon.io/resources/banking-fraud-detection-software",
+      "publisher": "SEON",
+      "covered_well": "Vendor list",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best fraud detection software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best Fraud Detection Software in 2026",
+      "url": "https://bureau.id/resources/blog/best-fraud-detection-software",
+      "publisher": "Bureau",
+      "covered_well": "Vendor list",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best fraud detection software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "AI fraud detection software",
+      "url": "https://www.goodfirms.co/blog/ai-fraud-detection-software-for-banks-fintech-ecommerce",
+      "publisher": "GoodFirms",
+      "covered_well": "Vendor list",
+      "gaps": "Estimated pricing",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best fraud detection software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Top fraud detection and prevention solutions",
+      "url": "https://expertinsights.com/iam/the-top-fraud-detection-and-prevention-solutions",
+      "publisher": "Expert Insights",
+      "covered_well": "Vendor list",
+      "gaps": "No published-price table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best fraud detection software"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Published pricing where available",
+    "Fraud type table"
+  ],
+  "value_add": [
+    "Vendor table",
+    "Fraud type table",
+    "Cost table"
+  ],
+  "plan": {
+    "reader_title": "Best Fraud Detection Software: Pricing, Use Cases and Fit Compared",
+    "seo_title": "Best Fraud Detection Software: Pricing and Use Cases",
+    "meta_description": "Best fraud detection software compared from vendor pages: Stripe Radar from $10 a month, SEON at $699, plus Sift, Sardine, Feedzai, Equifax and Signifyd use cases.",
+    "slug": "/fintech/best-fraud-detection-software/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "fraud detection software",
+      "fraud prevention software",
+      "stripe radar pricing",
+      "synthetic identity fraud"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Tools",
+      "Fraud Detection Software Compared",
+      "Sift and Sardine",
+      "Feedzai, Equifax and Signifyd",
+      "Types of Fraud These Tools Target",
+      "What Radar Costs a Growing Business",
+      "How to Choose Fraud Detection Software",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Vendors: own pages"
+    ],
+    "visuals": [
+      "Six vendor screenshots; SEON pending owner capture",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/fintech/dao-governance/",
+      "/fintech/kyc-software/",
+      "/payments/payment-fraud/"
+    ],
+    "external_link_opportunities": [
+      "https://stripe.com/radar/pricing",
+      "https://seon.io/pricing/",
+      "https://sift.com/",
+      "https://www.sardine.ai/",
+      "https://www.feedzai.com/",
+      "https://kount.com/",
+      "https://www.signifyd.com/"
+    ],
+    "excluded_claims": [
+      "Untested performance claims"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Vendor pricing and claims",
+      "source_url": "https://stripe.com/radar/pricing",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Vendor pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Vendor pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

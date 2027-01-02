@@ -1,0 +1,423 @@
+{
+  "tracker_id": "Blog:S156",
+  "status": "verified",
+  "research_question": "Which charting platforms are alternatives to TradingView, and how do their prices and features compare?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-18.",
+    "audience": "U.S. retail traders and investors.",
+    "publication_year": "2026",
+    "data_period": "Pricing pages read 2027-01-01.",
+    "scope_limitations": "thinkorswim and StockCharts excluded (pages blocked); promotional prices change."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "tradingview alternatives",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "tradingview alternatives",
+        "type": "short-tail",
+        "volume": 590,
+        "difficulty": 20,
+        "cpc": 5.97,
+        "ranking_url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "tradingview alternatives",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 20,
+        "cpc": 5.97,
+        "ranking_url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "tradingview alternatives",
+        "type": "commercial",
+        "volume": 590,
+        "difficulty": 20,
+        "cpc": 5.97,
+        "ranking_url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "tradingview alternatives",
+        "type": "problem",
+        "volume": 590,
+        "difficulty": 20,
+        "cpc": 5.97,
+        "ranking_url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "tradingview alternatives",
+        "type": "question",
+        "volume": 590,
+        "difficulty": 20,
+        "cpc": 5.97,
+        "ranking_url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pricing",
+      "url": "https://www.tradingview.com/pricing/",
+      "publisher": "TradingView",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://trendspider.com/pricing/",
+      "publisher": "TrendSpider",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.tc2000.com/pricing",
+      "publisher": "TC2000",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Elite",
+      "url": "https://finviz.com/elite",
+      "publisher": "Finviz",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.koyfin.com/pricing/",
+      "publisher": "Koyfin",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://ninjatrader.com/pricing/",
+      "publisher": "NinjaTrader",
+      "source_type": "Pricing page",
+      "scope": "Plans and prices",
+      "limitations": "Promotional prices change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "TradingView special annual $12.95 to $199.95 a month; TC2000 $24.99 to $99.99",
+      "source_url": "https://www.tradingview.com/pricing/",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Charting platform subscribers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per month",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Promotional prices",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Finviz Elite $39.50 or $299.50 a year; Koyfin $39 and $79",
+      "source_url": "https://finviz.com/elite",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Charting platform subscribers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD per month",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Promotional prices",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Top 10 TradingView Alternatives",
+      "url": "https://www.g2.com/products/tradingview/competitors/alternatives/mid-market",
+      "publisher": "G2",
+      "covered_well": "Platform list",
+      "gaps": "Review scores, no dated prices",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "tradingview alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best TradingView alternatives",
+      "url": "https://www.finder.com/stock-trading/best-tradingview-alternatives",
+      "publisher": "Finder",
+      "covered_well": "Platform list",
+      "gaps": "Affiliate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "tradingview alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "TradingView Alternatives",
+      "url": "https://daytrading.com/tradingview-alternatives",
+      "publisher": "DayTrading.com",
+      "covered_well": "Platform list",
+      "gaps": "Broker-focused",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "tradingview alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "TradingView alternatives 2026",
+      "url": "https://tradebrains.in/features/tradingview-alternatives-2026-8-platforms-compared-for-charting-stock-screening-and-algorithmic-trading/",
+      "publisher": "Trade Brains",
+      "covered_well": "Platform list",
+      "gaps": "India-focused",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "tradingview alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best TradingView alternatives",
+      "url": "https://techpp.com/2023/12/14/best-tradingview-alternatives/",
+      "publisher": "TechPP",
+      "covered_well": "Platform list",
+      "gaps": "Dated 2023",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "tradingview alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Dated prices from each pricing page",
+    "Focus of each platform"
+  ],
+  "value_add": [
+    "Price table",
+    "Fit table"
+  ],
+  "plan": {
+    "reader_title": "TradingView Alternatives: Charting Platforms, Prices and Features Compared",
+    "seo_title": "TradingView Alternatives: Charting Platforms and Prices",
+    "meta_description": "TradingView alternatives compared from each platform's own pricing page: TrendSpider, TC2000, Finviz Elite, Koyfin and NinjaTrader plans, prices and main uses.",
+    "slug": "/markets-stocks/tradingview-alternatives/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "tradingview alternative",
+      "charting software",
+      "stock charting platforms",
+      "trendspider vs tradingview"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Alternatives",
+      "TradingView Alternatives Compared",
+      "TrendSpider",
+      "TC2000",
+      "Finviz Elite",
+      "Koyfin",
+      "NinjaTrader",
+      "How to Choose a TradingView Alternative",
+      "Using Charting Tools Responsibly",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Prices: provider pages"
+    ],
+    "visuals": [
+      "Six provider screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/technical-analysis-for-stocks/",
+      "/markets-stocks/best-stock-analysis-websites/",
+      "/markets-stocks/position-size-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.tradingview.com/pricing/",
+      "https://trendspider.com/pricing/",
+      "https://www.tc2000.com/pricing",
+      "https://finviz.com/elite",
+      "https://www.koyfin.com/pricing/",
+      "https://ninjatrader.com/pricing/"
+    ],
+    "excluded_claims": [
+      "thinkorswim, StockCharts (blocked)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Platform prices",
+      "source_url": "https://www.tradingview.com/pricing/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Pricing pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Pricing pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

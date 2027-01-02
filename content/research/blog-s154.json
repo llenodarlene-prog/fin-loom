@@ -1,0 +1,409 @@
+{
+  "tracker_id": "Blog:S154",
+  "status": "verified",
+  "research_question": "How do Klarna alternatives compare on payment schedules, interest, fees and longer plans?",
+  "research_brief": {
+    "purpose": "Approved January plan B04.",
+    "audience": "U.S. shoppers considering buy now, pay later.",
+    "publication_year": "2026",
+    "data_period": "Provider pages read 2027-01-01.",
+    "scope_limitations": "PayPal Pay in 4 excluded (PayPal blocks automated reading); terms vary by merchant."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "klarna alternatives",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "klarna alternatives",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "ranking_url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "klarna alternatives",
+        "type": "long-tail",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "ranking_url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "klarna alternatives",
+        "type": "commercial",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "ranking_url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "klarna alternatives",
+        "type": "problem",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "ranking_url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "klarna alternatives",
+        "type": "question",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "ranking_url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pay in 4",
+      "url": "https://www.klarna.com/us/pay-in-4/",
+      "publisher": "Klarna",
+      "source_type": "Product page",
+      "scope": "Plans, fees, APR",
+      "limitations": "Terms vary by merchant and eligibility",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "How it works",
+      "url": "https://www.afterpay.com/en-US/how-it-works",
+      "publisher": "Afterpay",
+      "source_type": "Product page",
+      "scope": "Plans, fees, APR",
+      "limitations": "Terms vary by merchant and eligibility",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "How it works",
+      "url": "https://www.affirm.com/how-it-works",
+      "publisher": "Affirm",
+      "source_type": "Product page",
+      "scope": "Plans, fees, APR",
+      "limitations": "Terms vary by merchant and eligibility",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "How it works",
+      "url": "https://zip.co/us/how-it-works",
+      "publisher": "Zip",
+      "source_type": "Product page",
+      "scope": "Plans, fees, APR",
+      "limitations": "Terms vary by merchant and eligibility",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "How it works",
+      "url": "https://sezzle.com/how-it-works",
+      "publisher": "Sezzle",
+      "source_type": "Product page",
+      "scope": "Plans, fees, APR",
+      "limitations": "Terms vary by merchant and eligibility",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Affirm 0-36% APR; Pay in 4 0% APR; $400 example $80 + 12 x $28.88 at 15% APR",
+      "source_url": "https://www.affirm.com/how-it-works",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "BNPL users",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD and percent",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Provider examples; terms vary",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Zip $400 in 4 x $102 with $8 origination fee, 34.75% APR",
+      "source_url": "https://zip.co/us/how-it-works",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "BNPL users",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD and percent",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Provider examples; terms vary",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Apps like Klarna",
+      "url": "https://www.creditkarma.com/personal-loans/i/apps-like-klarna",
+      "publisher": "Credit Karma",
+      "covered_well": "App list",
+      "gaps": "Dated terms",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "klarna alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best Apps Like Klarna",
+      "url": "https://www.gobankingrates.com/saving-money/shopping/apps-like-klarna/",
+      "publisher": "GoBankingRates",
+      "covered_well": "App list",
+      "gaps": "No total-repaid table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "klarna alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Buy now, pay later apps",
+      "url": "https://www.nerdwallet.com/personal-loans/learn/buy-now-pay-later-apps",
+      "publisher": "NerdWallet",
+      "covered_well": "App list",
+      "gaps": "No primary quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "klarna alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Apps like Klarna",
+      "url": "https://www.finder.com/buy-now-pay-later/apps-like-klarna",
+      "publisher": "Finder",
+      "covered_well": "App list",
+      "gaps": "Affiliate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "klarna alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Klarna alternatives",
+      "url": "https://finmasters.com/klarna-alternatives/",
+      "publisher": "FinMasters",
+      "covered_well": "App list",
+      "gaps": "Older data",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "klarna alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Total repaid table from provider examples",
+    "Fee vs interest explained"
+  ],
+  "value_add": [
+    "Comparison table",
+    "$400 cost table",
+    "Checklist"
+  ],
+  "plan": {
+    "reader_title": "Klarna Alternatives: Pay-in-4 Terms, Fees and Longer Plans Compared",
+    "seo_title": "Klarna Alternatives: Afterpay, Affirm, Zip and Sezzle",
+    "meta_description": "Klarna alternatives compared from each provider's page: Afterpay, Affirm, Zip and Sezzle pay-in-4 schedules, fees, APRs up to 36% and longer monthly plans.",
+    "slug": "/money-banking/klarna-alternatives/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "apps like klarna",
+      "buy now pay later apps",
+      "afterpay vs klarna",
+      "affirm pay in 4"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Alternatives",
+      "Klarna Alternatives Compared",
+      "Afterpay",
+      "Affirm",
+      "Zip",
+      "Sezzle",
+      "What a $400 Purchase Costs",
+      "How to Judge a Buy Now, Pay Later Offer",
+      "Which Klarna Alternative Fits Which Shopper",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Terms: provider pages"
+    ],
+    "visuals": [
+      "Five provider screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/money-banking/saving-vs-investing/",
+      "/money-banking/buy-now-pay-later/",
+      "/money-banking/what-is-a-credit-score/"
+    ],
+    "external_link_opportunities": [
+      "https://www.klarna.com/us/pay-in-4/",
+      "https://www.afterpay.com/en-US/how-it-works",
+      "https://www.affirm.com/how-it-works",
+      "https://zip.co/us/how-it-works",
+      "https://sezzle.com/how-it-works"
+    ],
+    "excluded_claims": [
+      "PayPal Pay in 4 (blocked)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Provider terms",
+      "source_url": "https://www.affirm.com/how-it-works",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Provider pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Provider pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

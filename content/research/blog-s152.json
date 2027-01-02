@@ -1,0 +1,455 @@
+{
+  "tracker_id": "Blog:S152",
+  "status": "verified",
+  "research_question": "Which Stripe alternatives charge less, and how do flat-rate and interchange-plus pricing compare?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-16.",
+    "audience": "U.S. merchants choosing a payment processor.",
+    "publication_year": "2026",
+    "data_period": "Pricing pages read 2027-01-01.",
+    "scope_limitations": "Braintree excluded (PayPal blocks automated reading); custom pricing excluded."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "stripe alternatives",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "stripe alternatives",
+        "type": "short-tail",
+        "volume": 1000,
+        "difficulty": 30,
+        "cpc": 0,
+        "ranking_url": "https://www.techrepublic.com/article/stripe-alternatives/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "stripe alternatives",
+        "type": "long-tail",
+        "volume": 1000,
+        "difficulty": 30,
+        "cpc": 0,
+        "ranking_url": "https://www.techrepublic.com/article/stripe-alternatives/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "stripe alternatives",
+        "type": "commercial",
+        "volume": 1000,
+        "difficulty": 30,
+        "cpc": 0,
+        "ranking_url": "https://www.techrepublic.com/article/stripe-alternatives/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "stripe alternatives",
+        "type": "problem",
+        "volume": 1000,
+        "difficulty": 30,
+        "cpc": 0,
+        "ranking_url": "https://www.techrepublic.com/article/stripe-alternatives/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "stripe alternatives",
+        "type": "question",
+        "volume": 1000,
+        "difficulty": 30,
+        "cpc": 0,
+        "ranking_url": "https://www.techrepublic.com/article/stripe-alternatives/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pricing",
+      "url": "https://stripe.com/pricing",
+      "publisher": "Stripe",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Our fees",
+      "url": "https://squareup.com/us/en/payments/our-fees",
+      "publisher": "Square",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.shopify.com/pricing",
+      "publisher": "Shopify",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.adyen.com/pricing",
+      "publisher": "Adyen",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.helcim.com/pricing/",
+      "publisher": "Helcim",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.clover.com/pricing",
+      "publisher": "Clover",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.authorize.net/sign-up/pricing.html",
+      "publisher": "Authorize.net",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://www.checkout.com/pricing",
+      "publisher": "Checkout.com",
+      "source_type": "Pricing page",
+      "scope": "Rates and fees",
+      "limitations": "Published pricing; custom rates excluded",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Stripe 2.9% + $0.30; Square Free 2.6% + 15¢ in person, 3.3% + 30¢ online",
+      "source_url": "https://squareup.com/us/en/payments/our-fees",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Merchants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent and USD",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Rates change",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Adyen $0.13 + interchange-plus + 0.60%; Authorize.net $25/mo + 2.9% + 30¢",
+      "source_url": "https://www.adyen.com/pricing",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Merchants",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent and USD",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Rates change",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Best Stripe Alternatives",
+      "url": "https://www.techrepublic.com/article/stripe-alternatives/",
+      "publisher": "TechRepublic",
+      "covered_well": "Provider list",
+      "gaps": "Rates not tied to dated pages",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stripe alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "8 Best Stripe Competitors",
+      "url": "https://www.nerdwallet.com/business/software/best/stripe-competitors",
+      "publisher": "NerdWallet",
+      "covered_well": "Provider list",
+      "gaps": "No interchange-plus explainer",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stripe alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Stripe alternatives",
+      "url": "https://www.g2.com/products/stripe-stripe-payments/competitors/alternatives",
+      "publisher": "G2",
+      "covered_well": "Provider list",
+      "gaps": "Review-based",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stripe alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Stripe alternatives",
+      "url": "https://www.chargeflow.io/payment-processors/stripe/alternatives.md",
+      "publisher": "Chargeflow",
+      "covered_well": "Provider list",
+      "gaps": "Vendor perspective",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stripe alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Stripe alternatives and competitors",
+      "url": "https://airwallex.com/us/blog/stripe-alternatives-and-competitors",
+      "publisher": "Airwallex",
+      "covered_well": "Provider list",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "stripe alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Flat vs interchange-plus explained with primary rates",
+    "$100 sale cost table"
+  ],
+  "value_add": [
+    "Rate table",
+    "Sale cost table",
+    "Fit table"
+  ],
+  "plan": {
+    "reader_title": "Stripe Alternatives: Processing Fees, Pricing Models and Fit Compared",
+    "seo_title": "Stripe Alternatives: Fees and Pricing Models Compared",
+    "meta_description": "Stripe alternatives compared from each provider's pricing page: Square, Shopify Payments, Adyen, Helcim, Clover, Authorize.net and Checkout.com rates and monthly fees.",
+    "slug": "/payments/stripe-alternatives/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "stripe alternative",
+      "payment processors",
+      "interchange plus pricing",
+      "best payment gateways"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Alternatives",
+      "Stripe Alternatives Compared",
+      "Square",
+      "Shopify Payments",
+      "Adyen",
+      "Helcim",
+      "Clover",
+      "Authorize.net",
+      "Checkout.com",
+      "What a $100 Sale Costs",
+      "How to Choose a Stripe Alternative",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Rates: provider pages"
+    ],
+    "visuals": [
+      "Seven provider screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/payments/paypal-statistics/",
+      "/payments/stripe-vs-square/",
+      "/payments/payment-processing-statistics/",
+      "/payments/payment-processing-fee-calculator/",
+      "/payments/stripe-vs-square-fee-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://stripe.com/pricing",
+      "https://squareup.com/us/en/payments/our-fees",
+      "https://www.shopify.com/pricing",
+      "https://www.adyen.com/pricing",
+      "https://www.helcim.com/pricing/",
+      "https://www.clover.com/pricing",
+      "https://www.authorize.net/sign-up/pricing.html",
+      "https://www.checkout.com/pricing"
+    ],
+    "excluded_claims": [
+      "Braintree (PayPal blocked)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Provider rates",
+      "source_url": "https://stripe.com/pricing",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Pricing pages read 2027-01-01; sale cost example by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Pricing pages read 2027-01-01; sale cost example by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}

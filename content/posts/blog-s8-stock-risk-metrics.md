@@ -10,7 +10,7 @@ tracker_id: Blog:S8
 primary_keyword: stock risk metrics
 secondary_keywords: 
 cluster: Investing
-approved_internal_links: /investing/bitcoin-allocation/; /investing/crypto-vs-stocks/; /markets-stocks/position-size-calculator/
+approved_internal_links: /investing/bitcoin-allocation/; /investing/crypto-vs-stocks/; /markets-stocks/position-size-calculator/; /markets-stocks/tradingview-alternatives/
 research_record: content/research/blog-s8.json
 image: /assets/images/posts/stock-risk-metrics/financial-newspaper-and-charts-1600.jpg
 image_alt: A financial newspaper, reading glasses, and printed charts beside a laptop showing a price chart
@@ -196,7 +196,7 @@ A stock can be excellent and still create a dangerous portfolio if the position 
 
 If that company falls 50%, the direct portfolio impact is roughly 20% before considering movement in other holdings. [Position size](/markets-stocks/position-size-calculator/) converts stock risk into portfolio risk.
 
-This is why portfolio risk analysis should combine individual stock metrics with sector exposure, correlation, and allocation size. A stock's volatility tells only part of the story; the weight determines how much that volatility is important. The same position-size logic drives [bitcoin allocation](/investing/bitcoin-allocation/), where a small weight can carry a large share of portfolio risk, and it is part of the portfolio comparison in [crypto vs stocks](/investing/crypto-vs-stocks/).
+This is why portfolio risk analysis should combine individual stock metrics with sector exposure, correlation, and allocation size. A stock's volatility tells only part of the story; the weight determines how much that volatility is important. The same position-size logic drives [bitcoin allocation](/investing/bitcoin-allocation/), where a small weight can carry a large share of portfolio risk, and it is part of the portfolio comparison in [crypto vs stocks](/investing/crypto-vs-stocks/). Charting platforms that plot these measures are compared in the guide to [TradingView alternatives](/markets-stocks/tradingview-alternatives/).
 
 ## Correlation Determines Whether Diversification Works
 

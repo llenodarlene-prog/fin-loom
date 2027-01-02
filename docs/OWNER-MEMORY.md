@@ -38,6 +38,9 @@ How to add a memory: tell Claude "remember this" (or similar) and it adds a date
 
 ## Decisions log
 
+- 2026-12-30: Content mapping and gap analysis follow the owner's 2027 research authority SOP, saved as the `content-mapping` skill (`.claude/skills/content-mapping/SKILL.md`). Every new topic needs a full research brief (overlap check, five competitor reviews, information gaps, claim ledger, 12+ FAQs), and the plan and titles go to the owner for review before drafting.
+
+- 2026-12-30: Owner approved the Fin Loom 2027 content map as proposed: top 10 (fintech fee index and transfer apps, processing cost benchmarks, savings rate benchmark, Roth IRA ETFs refresh, margin call, small business bank accounts, Roth conversion, inflation pair, Big Tech SEC dataset, wire cluster), eight research assets and the January to March roadmap. The plan and tracker hold Search Console data, so they stay outside the repo.
 - 2026-12-21: No separate stock-data-discrepancies page. Website-wide FAQ accordion rolls out in batches.
 - 2026-12-26: FAQ pages built to at least 12 sourced questions per topic.
 - 2026-12-28: Fee report switched from Wise vs Revolut to Wise vs Remitly. Exchange rates change, so the report compares published fees, uses owner-supplied app images as illustrations, and tells readers to check the live rate in each app.

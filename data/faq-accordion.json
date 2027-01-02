@@ -171,6 +171,31 @@
         "/fintech/dao-governance/",
         "/payments/can-a-wire-transfer-be-reversed/"
       ]
+    },
+    {
+      "batch": 6,
+      "date": "2026-12-30",
+      "slugs": [
+        "/money-banking/secured-vs-unsecured-credit-card/",
+        "/markets-stocks/margin-call/",
+        "/investing/roth-conversion/",
+        "/money-banking/savings-account-interest-rates/",
+        "/markets-stocks/best-options-trading-platforms/",
+        "/money-banking/chime-vs-sofi/",
+        "/money-banking/best-small-business-bank-accounts/",
+        "/crypto/coinbase-vs-kraken/",
+        "/crypto/best-crypto-wallets/",
+        "/payments/stripe-alternatives/",
+        "/payments/best-international-money-transfer-apps/",
+        "/money-banking/klarna-alternatives/",
+        "/investing/active-vs-passive-etf/",
+        "/markets-stocks/tradingview-alternatives/",
+        "/crypto/best-crypto-tax-software/",
+        "/fintech/plaid-alternatives/",
+        "/fintech/kyc-software/",
+        "/fintech/best-fraud-detection-software/",
+        "/money-banking/best-expense-tracking-software/"
+      ]
     }
   ]
 }

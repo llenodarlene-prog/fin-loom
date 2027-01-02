@@ -10,7 +10,7 @@ tracker_id: Blog:S59
 primary_keyword: money market vs cd
 secondary_keywords: cd vs money market; money market or cd; money market account vs cd; cd vs money market account rates
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/high-yield-savings-vs-money-market-account/; /money-banking/savings-interest-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/high-yield-savings-vs-money-market-account/; /money-banking/savings-account-interest-rates/
 research_record: content/research/blog-s59.json
 image: /assets/images/posts/money-market-vs-cd/coin-jar-sealed-certificate-calendar-1600.jpg
 image_alt: A glass jar of coins beside a navy certificate folder sealed with a gold padlock emblem, with a desk calendar behind
@@ -28,7 +28,7 @@ modified: 2026-12-28
 
 Money you plan to use in a year or two needs a safe place that still earns something. Two common choices are a money market account and a certificate of deposit. The money market vs CD decision comes down to one trade-off: flexible access with a rate that can change, or a rate set for a fixed term with a penalty for leaving early.
 
-Both are deposit accounts at banks and credit unions, and both are insured within federal limits. This guide compares them with CFPB definitions and FDIC national average rates, then shows how to match each one to a timeline.
+Both are deposit accounts at banks and credit unions, and both are insured within federal limits. This guide compares them with CFPB definitions and FDIC national average rates, then shows how to match each one to a timeline. The latest FDIC figures and six years of history are in the guide to [savings account interest rates](/money-banking/savings-account-interest-rates/).
 
 ## Key Takeaways
 
@@ -73,7 +73,7 @@ On average, CDs paid more in the FDIC's October 19, 2026 figures: 1.76% for a 12
 
 ### What the Gap Looks Like in Dollars
 
-On $10,000 for one year, the national averages would earn about $176 in a 12-month CD and about $63 in a money market account, before compounding and assuming the money market rate stays the same. These are illustrative calculations. FinLoom's [savings interest calculator](/money-banking/savings-interest-calculator/) lets you test your own balance and rate.
+On $10,000 for one year, the national averages would earn about $176 in a 12-month CD and about $63 in a money market account, before compounding and assuming the money market rate stays the same. These are illustrative calculations. FinLoom's savings interest calculator lets you test your own balance and rate.
 
 ### Why Fixed and Variable Rates Differ
 

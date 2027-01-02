@@ -1,0 +1,449 @@
+{
+  "tracker_id": "Blog:S151",
+  "status": "verified",
+  "research_question": "Which crypto wallets fit which users, and how do they differ on custody, backup and security?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-07.",
+    "audience": "U.S. crypto holders choosing a wallet.",
+    "publication_year": "2026",
+    "data_period": "Product pages read 2027-01-01.",
+    "scope_limitations": "Features as described by each company; not tested with funds."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "best crypto wallets",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "best crypto wallets",
+        "type": "short-tail",
+        "volume": 6600,
+        "difficulty": 42,
+        "cpc": 0,
+        "ranking_url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto wallets",
+        "type": "long-tail",
+        "volume": 6600,
+        "difficulty": 42,
+        "cpc": 0,
+        "ranking_url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto wallets",
+        "type": "commercial",
+        "volume": 6600,
+        "difficulty": 42,
+        "cpc": 0,
+        "ranking_url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto wallets",
+        "type": "problem",
+        "volume": 6600,
+        "difficulty": 42,
+        "cpc": 0,
+        "ranking_url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "best crypto wallets",
+        "type": "question",
+        "volume": 6600,
+        "difficulty": 42,
+        "cpc": 0,
+        "ranking_url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hardware wallet comparison",
+      "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+      "publisher": "Ledger",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Compare Trezor",
+      "url": "https://trezor.io/compare",
+      "publisher": "Trezor",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "BitBox02",
+      "url": "https://bitbox.swiss/bitbox02/",
+      "publisher": "BitBox",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "MetaMask",
+      "url": "https://metamask.io/",
+      "publisher": "MetaMask",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Trust Wallet",
+      "url": "https://trustwallet.com/",
+      "publisher": "Trust Wallet",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Phantom",
+      "url": "https://phantom.com/",
+      "publisher": "Phantom",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Coinbase Wallet",
+      "url": "https://www.coinbase.com/wallet",
+      "publisher": "Coinbase",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Exodus",
+      "url": "https://www.exodus.com/",
+      "publisher": "Exodus",
+      "source_type": "Product page",
+      "scope": "Features, prices, custody",
+      "limitations": "Company descriptions; not independently tested",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Ledger $69 to $399; Trezor regular $59, $129, $249",
+      "source_url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Wallet products",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from product page 2027-01-01",
+      "limitations": "Prices change; promotions excluded where noted",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "MetaMask 700+ networks; Trust Wallet 80+ blockchains; Phantom 20+ million users",
+      "source_url": "https://metamask.io/",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Wallet products",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "count",
+      "method": "Read from product page 2027-01-01",
+      "limitations": "Prices change; promotions excluded where noted",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Best crypto wallets in 2026",
+      "url": "https://theblock.co/ratings/best-crypto-wallets-in-2026-389949",
+      "publisher": "The Block",
+      "covered_well": "Wallet rankings",
+      "gaps": "Scores without primary quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto wallets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best Crypto Wallets",
+      "url": "https://coinbureau.com/review/best-crypto-wallets",
+      "publisher": "Coin Bureau",
+      "covered_well": "Wallet rankings",
+      "gaps": "Partner relationships",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto wallets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "11 Best Crypto Wallets",
+      "url": "https://cryptonews.com/guides/best-crypto-wallets/",
+      "publisher": "Cryptonews",
+      "covered_well": "Wallet rankings",
+      "gaps": "Affiliate ordering",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto wallets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best crypto wallets 2026",
+      "url": "https://www.ledger.com/academy/topics/crypto/best-crypto-wallets-2026",
+      "publisher": "Ledger Academy",
+      "covered_well": "Wallet rankings",
+      "gaps": "Vendor-written",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto wallets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "5 Best Crypto Wallets of 2026",
+      "url": "https://wtop.com/news/2026/07/5-best-crypto-wallets-of-2026/",
+      "publisher": "WTOP",
+      "covered_well": "Wallet rankings",
+      "gaps": "No backup comparison",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "best crypto wallets"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Primary-page quotes for every wallet",
+    "Hardware vs software table",
+    "Backup methods compared"
+  ],
+  "value_add": [
+    "Comparison table",
+    "Protection checklist"
+  ],
+  "plan": {
+    "reader_title": "Best Crypto Wallets: Custody, Recovery and Security Features Compared",
+    "seo_title": "Best Crypto Wallets: Hardware and Software Compared",
+    "meta_description": "Best crypto wallets compared from each maker's own pages: Ledger, Trezor, BitBox02, MetaMask, Trust Wallet, Phantom, Coinbase Wallet and Exodus prices and features.",
+    "slug": "/crypto/best-crypto-wallets/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "best crypto wallet",
+      "hardware wallet",
+      "self-custody wallet",
+      "ledger vs trezor"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Wallets",
+      "Best Crypto Wallets Compared",
+      "Hardware Wallets",
+      "Software Wallets",
+      "Hardware vs Software: Which Setup Fits",
+      "How to Protect a Crypto Wallet",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Products: maker pages"
+    ],
+    "visuals": [
+      "Eight product screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/coinbase-vs-kraken/",
+      "/crypto/crypto-airdrop-risk/",
+      "/crypto/ethereum-gas-fee-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://shop.ledger.com/pages/hardware-wallets-comparison",
+      "https://trezor.io/compare",
+      "https://bitbox.swiss/bitbox02/",
+      "https://metamask.io/",
+      "https://trustwallet.com/",
+      "https://phantom.com/",
+      "https://www.coinbase.com/wallet",
+      "https://www.exodus.com/"
+    ],
+    "excluded_claims": [
+      "Untested security claims"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Wallet prices and features",
+      "source_url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Product pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Product pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

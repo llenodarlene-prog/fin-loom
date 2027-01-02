@@ -4858,5 +4858,745 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2026-12-30 (AI-generated editorial image, January 2027 replacement set)",
     "alt_guidance": "A parent at a kitchen table reviewing tax paperwork on a laptop while a child does homework nearby"
+  },
+  {
+    "path": "/assets/images/screenshots/capital-one-platinum-secured.jpg",
+    "title": "Capital One Platinum Secured card page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s143-secured-vs-unsecured-credit-card.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public product page https://www.capitalone.com/credit-cards/platinum-secured/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Capital One Platinum Secured card page showing a $0 annual fee and a $49, $99 or $200 minimum refundable deposit"
+  },
+  {
+    "path": "/assets/images/screenshots/discover-it-secured.jpg",
+    "title": "Discover it Secured Cash Back card page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s143-secured-vs-unsecured-credit-card.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public product page https://www.discover.com/credit-cards/secured/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Discover it Secured Cash Back card page showing no credit score required to apply, a refundable deposit as low as $49 and no annual fee"
+  },
+  {
+    "path": "/assets/images/screenshots/robinhood-options-page.jpg",
+    "title": "Robinhood options trading page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://robinhood.com/us/en/about/options/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Robinhood options trading page showing an options chain on a phone and commission-free trades on stock and ETF options"
+  },
+  {
+    "path": "/assets/images/screenshots/webull-fee-schedule.jpg",
+    "title": "Webull fee schedule page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 500,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.webull.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Webull fee schedule page explaining zero commission trades and revenue sources, with tabs for stocks, crypto, options and margin"
+  },
+  {
+    "path": "/assets/images/screenshots/public-options-page.jpg",
+    "title": "Public options trading page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://public.com/options, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Public options trading page advertising zero commissions and rebates, above a sample options hub screen"
+  },
+  {
+    "path": "/assets/images/screenshots/tastytrade-pricing.jpg",
+    "title": "tastytrade pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://tastytrade.com/pricing/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "tastytrade pricing page showing $0 stock commission, 1% crypto commission and a $1 opening commission per options contract"
+  },
+  {
+    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
+    "title": "Interactive Brokers options pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
+    "width": 1440,
+    "height": 330,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Interactive Brokers website header and pricing menu with the Options pricing section selected"
+  },
+  {
+    "path": "/assets/images/screenshots/sofi-bank-fees.jpg",
+    "title": "SoFi bank fees page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sofi.com/banking/fees/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "SoFi bank fees page showing $0 monthly account and balance fees, a $30 outbound wire fee and a 0.75% instant transfer fee"
+  },
+  {
+    "path": "/assets/images/screenshots/sofi-savings-page.jpg",
+    "title": "SoFi savings account page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sofi.com/banking/savings-account/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "SoFi online savings account page advertising up to 4.60% APY with a direct deposit boost and no account fees"
+  },
+  {
+    "path": "/assets/images/screenshots/bluevine-business-checking.jpg",
+    "title": "Bluevine business checking page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.bluevine.com/business-checking, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Bluevine business checking page advertising up to 3.3% APY, FDIC protection up to $3 million and no monthly fees"
+  },
+  {
+    "path": "/assets/images/screenshots/found-pricing.jpg",
+    "title": "Found pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://found.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Found pricing page comparing Found, Found Plus and Found Pro plans with monthly prices and APYs"
+  },
+  {
+    "path": "/assets/images/screenshots/relay-pricing.jpg",
+    "title": "Relay pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://relayfi.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Relay pricing page showing Starter, Grow and Scale plans at $0, $30 and $90 per month"
+  },
+  {
+    "path": "/assets/images/screenshots/mercury-pricing.jpg",
+    "title": "Mercury pricing page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://mercury.com/pricing, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Mercury pricing page comparing Mercury, Mercury Plus and Mercury Pro plans with the fintech and partner bank disclosure"
+  },
+  {
+    "path": "/assets/images/screenshots/capital-one-business-checking.jpg",
+    "title": "Capital One business checking page, captured 2026-12-30",
+    "use": "Inline product screenshot in blog-s149-best-small-business-bank-accounts.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.capitalone.com/small-business-bank/checking-accounts/, captured 2026-12-30 by Fin Loom for editorial comparison",
+    "alt_guidance": "Capital One small business checking page with an option to open an account and compare checking accounts"
+  },
+  {
+    "path": "/assets/images/screenshots/coinbase-fees-disclosure.jpg",
+    "title": "Coinbase pricing and fees disclosures, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Coinbase help center article on pricing and fees disclosures for crypto, covering primary balance, network fees and cash transfers"
+  },
+  {
+    "path": "/assets/images/screenshots/kraken-pro-fees.jpg",
+    "title": "Kraken Pro fees page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.kraken.com/pro/fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Kraken Pro fees page showing spot and futures maker and taker fees by tier"
+  },
+  {
+    "path": "/assets/images/screenshots/kraken-proof-of-reserves.jpg",
+    "title": "Kraken proof of reserves page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s150-coinbase-vs-kraken.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.kraken.com/proof-of-reserves, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Kraken proof of reserves page showing reserve ratios for BTC, ETH, SOL, XRP, ADA, USDC, USDT and USDG"
+  },
+  {
+    "path": "/assets/images/screenshots/ledger-wallet-comparison.jpg",
+    "title": "Ledger hardware wallet comparison page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://shop.ledger.com/pages/hardware-wallets-comparison, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Ledger hardware wallet comparison page showing Stax, Flex, Nano Gen5, Nano X and Nano S Plus with prices from $399 to $69"
+  },
+  {
+    "path": "/assets/images/screenshots/trezor-compare.jpg",
+    "title": "Trezor comparison page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 220,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trezor.io/compare, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Trezor comparison page showing Safe 7, Safe 5 and Safe 3 hardware wallets with prices and display sizes"
+  },
+  {
+    "path": "/assets/images/screenshots/bitbox02-product.jpg",
+    "title": "BitBox02 product page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://bitbox.swiss/bitbox02/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "BitBox02 hardware wallet product page describing a Swiss-made, open-source hardware wallet"
+  },
+  {
+    "path": "/assets/images/screenshots/metamask-home.jpg",
+    "title": "MetaMask homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://metamask.io/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MetaMask homepage describing a self-custodial crypto app for trading, sending and spending"
+  },
+  {
+    "path": "/assets/images/screenshots/trust-wallet-home.jpg",
+    "title": "Trust Wallet homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trustwallet.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Trust Wallet homepage describing a self-custody wallet for more than 80 blockchains"
+  },
+  {
+    "path": "/assets/images/screenshots/phantom-home.jpg",
+    "title": "Phantom homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://phantom.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Phantom homepage describing a self-custodial wallet for trading crypto"
+  },
+  {
+    "path": "/assets/images/screenshots/coinbase-wallet-page.jpg",
+    "title": "Coinbase Wallet page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.coinbase.com/wallet, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Coinbase Wallet page describing a self-custodial wallet where you hold the keys"
+  },
+  {
+    "path": "/assets/images/screenshots/exodus-home.jpg",
+    "title": "Exodus homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s151-best-crypto-wallets.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.exodus.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Exodus homepage describing a crypto wallet with payments and card features"
+  },
+  {
+    "path": "/assets/images/screenshots/square-fees.jpg",
+    "title": "Square processing fees page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://squareup.com/us/en/payments/our-fees, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Square fee page comparing processing fees for Square Free, Square Plus and Square Premium"
+  },
+  {
+    "path": "/assets/images/screenshots/shopify-pricing.jpg",
+    "title": "Shopify pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.shopify.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Shopify pricing page showing Basic, Grow, Advanced and Plus plans with card rates"
+  },
+  {
+    "path": "/assets/images/screenshots/adyen-pricing.jpg",
+    "title": "Adyen pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.adyen.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Adyen pricing page showing a $0.13 processing fee plus a payment method fee defined by the card used"
+  },
+  {
+    "path": "/assets/images/screenshots/helcim-pricing.jpg",
+    "title": "Helcim pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.helcim.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Helcim pricing page showing interchange plus pricing with an example effective rate of 1.79% plus 8 cents"
+  },
+  {
+    "path": "/assets/images/screenshots/clover-pricing.jpg",
+    "title": "Clover pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.clover.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Clover pricing page stating rates as little as 2.3% plus 10 cents per transaction"
+  },
+  {
+    "path": "/assets/images/screenshots/authorize-net-pricing.jpg",
+    "title": "Authorize.net pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.authorize.net/sign-up/pricing.html, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Authorize.net pricing page showing all-in-one, gateway only and gateway plus eCheck options"
+  },
+  {
+    "path": "/assets/images/screenshots/checkout-com-pricing.jpg",
+    "title": "Checkout.com pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s152-stripe-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.checkout.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Checkout.com pricing page stating that pricing is tailored to each business"
+  },
+  {
+    "path": "/assets/images/screenshots/wise-send-money-pricing.jpg",
+    "title": "Wise send money pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://wise.com/us/pricing/send-money, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Wise send money pricing page with a quote to send $30,000 to euros showing total fees of $88.83"
+  },
+  {
+    "path": "/assets/images/screenshots/remitly-mexico-pricing.jpg",
+    "title": "Remitly Mexico pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 580,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.remitly.com/us/en/mexico/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Remitly Mexico pricing page showing a $3.99 cash pickup fee and a $1.99 bank or debit card deposit fee"
+  },
+  {
+    "path": "/assets/images/screenshots/xe-send-money.jpg",
+    "title": "Xe send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 340,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.xe.com/send-money/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Xe send money page showing a $0 send fee on transfers of $1,000 or more"
+  },
+  {
+    "path": "/assets/images/screenshots/western-union-send-money.jpg",
+    "title": "Western Union send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 760,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.westernunion.com/us/en/send-money/app/price-estimator, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Western Union send money online page listing frequently selected destinations such as Mexico, Guatemala and the Philippines"
+  },
+  {
+    "path": "/assets/images/screenshots/moneygram-send-money.jpg",
+    "title": "MoneyGram send money page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s153-best-international-money-transfer-apps.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.moneygram.com/mgo/us/en/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MoneyGram send money page stating more than 50 million customers and 480,000 locations worldwide"
+  },
+  {
+    "path": "/assets/images/screenshots/klarna-pay-in-4.jpg",
+    "title": "Klarna Pay in 4 page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.klarna.com/us/pay-in-4/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Klarna Pay in 4 page stating purchases split into four interest-free payments"
+  },
+  {
+    "path": "/assets/images/screenshots/afterpay-how-it-works.jpg",
+    "title": "Afterpay how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.afterpay.com/en-US/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Afterpay how it works page describing Pay in 4 and Pay Monthly options"
+  },
+  {
+    "path": "/assets/images/screenshots/affirm-how-it-works.jpg",
+    "title": "Affirm how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 810,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.affirm.com/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Affirm how it works page inviting shoppers to sign up and check personalized plans"
+  },
+  {
+    "path": "/assets/images/screenshots/zip-how-it-works.jpg",
+    "title": "Zip how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 690,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://zip.co/us/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Zip how it works page showing how to pay with Zip online or in store"
+  },
+  {
+    "path": "/assets/images/screenshots/sezzle-how-it-works.jpg",
+    "title": "Sezzle how it works page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s154-klarna-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sezzle.com/how-it-works, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sezzle how it works page describing Pay in 4, Pay in 5 and Pay Monthly options"
+  },
+  {
+    "path": "/assets/images/screenshots/tradingview-pricing.jpg",
+    "title": "TradingView pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.tradingview.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TradingView pricing page showing Essential, Plus, Premium and Ultimate plans at special annual prices"
+  },
+  {
+    "path": "/assets/images/screenshots/trendspider-pricing.jpg",
+    "title": "TrendSpider pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://trendspider.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TrendSpider pricing page showing Advanced, Enhanced, Premium and Standard plans with first-year discounts"
+  },
+  {
+    "path": "/assets/images/screenshots/tc2000-pricing.jpg",
+    "title": "TC2000 pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.tc2000.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TC2000 pricing page comparing Basic, Premium and Premium Plus plans with annual billing"
+  },
+  {
+    "path": "/assets/images/screenshots/finviz-elite.jpg",
+    "title": "Finviz Elite page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://finviz.com/elite, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Finviz Elite page showing real-time charts and a free trial offer"
+  },
+  {
+    "path": "/assets/images/screenshots/koyfin-pricing.jpg",
+    "title": "Koyfin pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.koyfin.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Koyfin pricing page listing Free, Plus, Premium, Advisor Core and Advisor Pro plans"
+  },
+  {
+    "path": "/assets/images/screenshots/ninjatrader-pricing.jpg",
+    "title": "NinjaTrader pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s156-tradingview-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://ninjatrader.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "NinjaTrader pricing page describing low commissions, free simulated trading and market data"
+  },
+  {
+    "path": "/assets/images/screenshots/irs-understanding-1099-da.jpg",
+    "title": "IRS Understanding your Form 1099-DA page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.irs.gov/businesses/understanding-your-form-1099-da, captured 2027-01-01 by Fin Loom; U.S. government work",
+    "alt_guidance": "IRS page Understanding your Form 1099-DA explaining who sends the form and what brokers report"
+  },
+  {
+    "path": "/assets/images/screenshots/koinly-pricing.jpg",
+    "title": "Koinly pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 560,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://koinly.io/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Koinly pricing page comparing Free, Newbie, Hodler and Trader plans by transaction limit"
+  },
+  {
+    "path": "/assets/images/screenshots/coinledger-pricing.jpg",
+    "title": "CoinLedger pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://coinledger.io/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "CoinLedger pricing page showing Portfolio Tracking, Hobbyist, Investor and Pro plans"
+  },
+  {
+    "path": "/assets/images/screenshots/cointracker-pricing.jpg",
+    "title": "CoinTracker pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.cointracker.io/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "CoinTracker pricing page showing Free, Base, Prime and Ultra plans with yearly prices"
+  },
+  {
+    "path": "/assets/images/screenshots/tokentax-pricing.jpg",
+    "title": "TokenTax pricing page, captured 2027-01-01",
+    "use": "Inline screenshot in blog-s157-best-crypto-tax-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://tokentax.co/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "TokenTax plans and pricing page showing Basic, Premium, Pro and VIP plans"
+  },
+  {
+    "path": "/assets/images/screenshots/plaid-pricing.jpg",
+    "title": "Plaid pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://plaid.com/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Plaid pricing page showing Pay as You Go, Growth and Custom plans"
+  },
+  {
+    "path": "/assets/images/screenshots/mx-account-aggregation.jpg",
+    "title": "MX account aggregation page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 470,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.mx.com/products/platform-api/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "MX account aggregation page describing growth through account aggregation for deposits, loans and cards"
+  },
+  {
+    "path": "/assets/images/screenshots/yodlee-home.jpg",
+    "title": "Yodlee homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 740,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.yodlee.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Yodlee homepage describing connected data and insights for financial institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/akoya-home.jpg",
+    "title": "Akoya homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://akoya.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Akoya homepage describing an open finance network built on consumer permission"
+  },
+  {
+    "path": "/assets/images/screenshots/teller-home.jpg",
+    "title": "Teller homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://teller.io/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Teller homepage stating it instantly connects apps to thousands of financial institutions"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-financial-connections.jpg",
+    "title": "Stripe Financial Connections page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s158-plaid-alternatives.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://stripe.com/financial-connections, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Stripe Financial Connections page describing open banking for fast, reliable money movement"
+  },
+  {
+    "path": "/assets/images/screenshots/veriff-pricing.jpg",
+    "title": "Veriff pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 790,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.veriff.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Veriff pricing page showing Enterprise custom pricing for more than 5,000 verifications a month"
+  },
+  {
+    "path": "/assets/images/screenshots/jumio-home.jpg",
+    "title": "Jumio homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 600,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.jumio.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Jumio homepage describing identity verification for global compliance"
+  },
+  {
+    "path": "/assets/images/screenshots/socure-home.jpg",
+    "title": "Socure homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 880,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.socure.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Socure homepage describing trust infrastructure with an example of age verification"
+  },
+  {
+    "path": "/assets/images/screenshots/alloy-home.jpg",
+    "title": "Alloy homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s159-kyc-software.md",
+    "width": 1440,
+    "height": 850,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.alloy.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Alloy homepage describing full-lifecycle identity and fraud intelligence"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-radar-pricing.jpg",
+    "title": "Stripe Radar pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://stripe.com/radar/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Stripe Radar pricing page showing Radar Standard, Radar Plus and Radar Pro plans with starting monthly prices"
+  },
+  {
+    "path": "/assets/images/screenshots/sift-home.jpg",
+    "title": "Sift homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sift.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sift homepage describing fraud prevention at the speed of AI"
+  },
+  {
+    "path": "/assets/images/screenshots/sardine-home.jpg",
+    "title": "Sardine homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sardine.ai/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sardine homepage describing a platform to stop financial crime before money moves"
+  },
+  {
+    "path": "/assets/images/screenshots/feedzai-home.jpg",
+    "title": "Feedzai homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.feedzai.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Feedzai homepage describing fraud detection for banking payments"
+  },
+  {
+    "path": "/assets/images/screenshots/equifax-identity-fraud.jpg",
+    "title": "Equifax Identity and Fraud page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 740,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://kount.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Equifax identity and fraud business page describing real-time identity and fraud tools"
+  },
+  {
+    "path": "/assets/images/screenshots/signifyd-home.jpg",
+    "title": "Signifyd homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 560,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.signifyd.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Signifyd homepage stating commerce runs on its decisions"
+  },
+  {
+    "path": "/assets/images/screenshots/expensify-pricing.jpg",
+    "title": "Expensify pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.expensify.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Expensify pricing page showing Submit, Collect and Control plans"
+  },
+  {
+    "path": "/assets/images/screenshots/ramp-pricing.jpg",
+    "title": "Ramp pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://ramp.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Ramp pricing page showing Free, Plus and Enterprise plans"
+  },
+  {
+    "path": "/assets/images/screenshots/brex-pricing.jpg",
+    "title": "Brex pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.brex.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Brex pricing page showing Essentials, Premium and Enterprise plans"
+  },
+  {
+    "path": "/assets/images/screenshots/zoho-expense-pricing.jpg",
+    "title": "Zoho Expense pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.zoho.com/us/expense/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Zoho Expense pricing page showing Free, Standard and Premium plans"
+  },
+  {
+    "path": "/assets/images/screenshots/navan-pricing.jpg",
+    "title": "Navan pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://navan.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Navan pricing page showing Navan Business free for companies up to 300 employees and Navan Enterprise"
   }
 ]

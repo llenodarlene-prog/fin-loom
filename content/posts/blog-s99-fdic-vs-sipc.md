@@ -10,7 +10,7 @@ tracker_id: Blog:S99
 primary_keyword: fdic vs sipc
 secondary_keywords: sipc vs fdic; sipc coverage limit; fdic insurance limit; is my brokerage account insured
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cd-ladder/; /money-banking/treasury-bills-vs-cd/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/cd-ladder/; /money-banking/best-small-business-bank-accounts/
 research_record: content/research/blog-s99.json
 image: /assets/images/posts/fdic-vs-sipc/account-statement-review-1600.jpg
 image_alt: A woman holding a bank card while reviewing an account statement beside a piggy bank and calculator
@@ -92,7 +92,7 @@ Some of these products may be sold at a bank, which is why the distinction is im
 
 Treasury bills, notes and bonds are on the FDIC's list of uninsured products because they are not deposits. Their safety comes from the U.S. government that issues them. That is a different form of protection from deposit insurance, not an absence of protection.
 
-The [treasury bills vs CD](/money-banking/treasury-bills-vs-cd/) comparison explains how the two differ on rates, taxes and access, including why one is FDIC insured and the other is backed by the Treasury.
+Treasury bills and CDs differ in the same way: one is FDIC insured and the other is backed by the Treasury. For business owners, the guide to the [best small business bank accounts](/money-banking/best-small-business-bank-accounts/) shows which providers are banks and which rely on FDIC-insured partner banks.
 
 ### Money Market Funds vs Deposit Accounts
 

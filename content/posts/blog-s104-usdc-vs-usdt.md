@@ -10,7 +10,7 @@ tracker_id: Blog:S104
 primary_keyword: usdc vs usdt
 secondary_keywords: usdt vs usdc; usdc reserves; tether reserves; stablecoin redemption
 cluster: Crypto
-approved_internal_links: /crypto/crypto-custody/; /crypto/crypto-airdrop-risk/; /crypto/stablecoin-statistics/; /crypto/usdt-redemption-fee-calculator/
+approved_internal_links: /crypto/crypto-custody/; /crypto/stablecoin-statistics/; /crypto/usdt-redemption-fee-calculator/; /crypto/coinbase-vs-kraken/
 research_record: content/research/blog-s104.json
 image: /assets/images/posts/usdc-vs-usdt/analyst-two-monitors-1600.jpg
 image_alt: An analyst at a desk reviewing data tables on two computer monitors
@@ -130,7 +130,7 @@ A holder who keeps tokens in a self-custody wallet controls the signing keys and
 
 ### Blockchain and Network Risk
 
-The same stablecoin can exist on several blockchains, and sending a token to an address on the wrong network can lead to loss or a hard recovery. Bridges and wrapped versions add smart contract risk on top of the issuer's own. Network congestion can delay transfers without any change in reserves. Scammers also target stablecoin holders with fake tokens and wallet approvals, a pattern FinLoom covers in its guide to [crypto airdrop risk](/crypto/crypto-airdrop-risk/).
+The same stablecoin can exist on several blockchains, and sending a token to an address on the wrong network can lead to loss or a hard recovery. Bridges and wrapped versions add smart contract risk on top of the issuer's own. Network congestion can delay transfers without any change in reserves. Scammers also target stablecoin holders with fake tokens and wallet approvals. Exchange withdrawal fees add cost too, as the [Coinbase vs Kraken](/crypto/coinbase-vs-kraken/) comparison shows for USDT.
 
 ## Do Holders Earn Interest?
 

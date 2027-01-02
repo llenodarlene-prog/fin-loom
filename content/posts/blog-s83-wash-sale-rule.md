@@ -10,7 +10,7 @@ tracker_id: Blog:S83
 primary_keyword: wash sale rule
 secondary_keywords: wash sale rule 30 days; wash sale rule IRA; substantially identical; tax loss harvesting
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/short-term-vs-long-term-capital-gains/; /investing/capital-gains-tax-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/short-term-vs-long-term-capital-gains/; /investing/capital-gains-tax-calculator/; /crypto/best-crypto-tax-software/
 research_record: content/research/blog-s83.json
 image: /assets/images/posts/wash-sale-rule/wash-sale-calendar-chart-1600.jpg
 image_alt: A desk calendar with dates circled in red beside a falling stock chart on a laptop
@@ -173,7 +173,7 @@ Because column (g) holds a positive adjustment, the reported loss shrinks by the
 
 A practical wash sale log has a row for each lot. It shows the purchase date, the share count, the cost, the sale date, the proceeds and any basis adjustment from a prior wash sale. It also notes which account held the shares and whether a spouse or an IRA traded the same security nearby.
 
-Keeping this log helps in two ways. It shows the true basis of replacement shares when you sell them years later. It also creates evidence of your reasoning when you treated two funds as different. Investors who hold several asset types can compare their trade-offs in the [crypto vs stocks](/investing/crypto-vs-stocks/) guide.
+Keeping this log helps in two ways. It shows the true basis of replacement shares when you sell them years later. It also creates evidence of your reasoning when you treated two funds as different. Investors who hold several asset types can compare their trade-offs in the [crypto vs stocks](/investing/crypto-vs-stocks/) guide. Crypto investors tracking basis across wallets can compare the [best crypto tax software](/crypto/best-crypto-tax-software/).
 
 ## Tax Loss Harvesting Without Tripping the Rule
 

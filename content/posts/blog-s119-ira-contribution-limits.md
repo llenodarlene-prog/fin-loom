@@ -10,7 +10,7 @@ tracker_id: Blog:S119
 primary_keyword: 2027 roth ira contribution limits
 secondary_keywords: 2027 ira contribution limits; roth ira income limits 2027; traditional ira deduction limits 2027; ira catch-up 2027
 cluster: Investing
-approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /investing/mega-backdoor-roth/; /investing/roth-vs-traditional-ira-calculator/
+approved_internal_links: /investing/crypto-vs-stocks/; /investing/mega-backdoor-roth/; /investing/roth-vs-traditional-ira-calculator/; /investing/roth-conversion/
 research_record: content/research/blog-s119.json
 image: /assets/images/posts/ira-contribution-limits/couple-reviewing-retirement-papers-1600.jpg
 image_alt: A smiling older couple reviewing paperwork at a laptop with a rising bar chart and the U.S. Capitol in the background
@@ -89,7 +89,7 @@ For a **single taxpayer covered by a workplace retirement plan**, the 2027 deduc
 
 
 
-FinLoom's existing [Roth IRA vs. traditional IRA comparison](/investing/roth-ira-vs-traditional-ira/) addresses account features. This 2027 article should focus on the **dated thresholds, eligibility conditions, and calculation examples**, rather than repeat which account type is better.
+Contribution limits apply to new money only. Moving existing traditional IRA savings into a Roth IRA is a [Roth conversion](/investing/roth-conversion/), which has no income limit and does not count toward these limits.
 
 ## A Household Example: Two Spouses With Different Workplace Coverage
 

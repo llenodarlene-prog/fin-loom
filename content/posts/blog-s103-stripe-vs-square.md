@@ -10,7 +10,7 @@ tracker_id: Blog:S103
 primary_keyword: stripe vs square
 secondary_keywords: square vs stripe; stripe vs square fees; square processing fees; stripe processing fees
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/ach-vs-wire-transfer/; /payments/stripe-vs-square-fee-calculator/
+approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square-fee-calculator/; /payments/stripe-alternatives/
 research_record: content/research/blog-s103.json
 image: /assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg
 image_alt: A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer
@@ -178,7 +178,7 @@ Cards are not the only way to get paid. For larger invoices especially, bank tra
 
 ### ACH Bank Transfers
 
-Square lists ACH bank transfers through payment links at 1%, with a $1 minimum and a $5 cap. On a $2,000 invoice that is $5, against $58.30 on Stripe's standard online card rate. For businesses that bill large amounts, bank transfers can be a meaningful saving. FinLoom's guide to [ACH vs wire transfer](/payments/ach-vs-wire-transfer/) explains how these rails differ on speed and recovery.
+Square lists ACH bank transfers through payment links at 1%, with a $1 minimum and a $5 cap. On a $2,000 invoice that is $5, against $58.30 on Stripe's standard online card rate. For businesses that bill large amounts, bank transfers can be a meaningful saving.Merchants weighing other processors can compare published rates in the guide to [Stripe alternatives](/payments/stripe-alternatives/).
 
 ### Digital Wallets and Payment Apps
 

@@ -10,7 +10,7 @@ tracker_id: Blog:S100
 primary_keyword: statement balance vs current balance
 secondary_keywords: pay statement balance or current balance; credit card grace period; credit card minimum payment; current balance meaning
 cluster: Money & Banking
-approved_internal_links: /money-banking/balance-transfer-calculator/; /money-banking/credit-card-payoff-calculator/; /money-banking/credit-utilization-calculator/; /money-banking/saving-vs-investing/; /payments/venmo-vs-zelle/
+approved_internal_links: /money-banking/balance-transfer-calculator/; /money-banking/credit-card-payoff-calculator/; /money-banking/credit-utilization-calculator/; /money-banking/saving-vs-investing/; /payments/venmo-vs-zelle/; /money-banking/best-expense-tracking-software/
 research_record: content/research/blog-s100.json
 image: /assets/images/posts/statement-balance-vs-current-balance/billing-cycle-timeline-1600.jpg
 image_alt: A calendar with a statement closing date and due date linked to two billing cycle summaries on a timeline
@@ -156,6 +156,8 @@ Paying a card bill and paying friends or family both draw on the same cash. Movi
 Keeping card payments on a schedule, separate from everyday transfers, makes it easier to avoid missed due dates. Automatic payment of the statement balance is one way some people do this.
 
 ## A Practical Payment Checklist
+
+If you pay business costs on a card, the guide to the [best expense tracking software](/money-banking/best-expense-tracking-software/) covers tools that match receipts to card transactions.
 
 A short routine covers most situations. Find the closing date, due date, statement balance and minimum payment on each statement. Confirm whether your card has a purchase grace period and whether you currently have it. Note any cash advances or promotional balances.
 

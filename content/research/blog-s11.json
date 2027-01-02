@@ -438,7 +438,9 @@
       "/payments/plaid-business-model/",
       "/payments/payment-processing-statistics/",
       "/payments/cross-border-payments/",
-      "/payments/payment-fraud/"
+      "/payments/payment-fraud/",
+      "/payments/stripe-alternatives/",
+      "/payments/best-international-money-transfer-apps/"
     ],
     "external_link_opportunities": [
       "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm",

@@ -10,7 +10,7 @@ tracker_id: Blog:S77
 primary_keyword: credit card delinquency rate
 secondary_keywords: credit card delinquency rates; credit card delinquencies; credit card charge-off rate; serious delinquency
 cluster: Money & Banking
-approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/credit-card-payoff-calculator/
+approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/credit-card-payoff-calculator/; /money-banking/secured-vs-unsecured-credit-card/
 research_record: content/research/blog-s77.json
 image: /assets/images/posts/credit-card-delinquency-rate-statistics/envelope-statement-card-calculator-1600.jpg
 image_alt: A window envelope, printed account statements, a calculator and a blue credit card on a desk
@@ -137,7 +137,7 @@ The Fed's survey found that slightly over half of card holders with income under
 
 ### Credit Access
 
-The same survey found that 33% of adults applied for any credit in 2025. Among those who applied, one-third were denied or approved for less than requested. Limited access to new credit can leave borrowers with fewer options before a payment is missed.
+The same survey found that 33% of adults applied for any credit in 2025. Among those who applied, one-third were denied or approved for less than requested. Limited access to new credit can leave borrowers with fewer options before a payment is missed, and a deposit-backed card is one route covered in the [secured vs unsecured credit card](/money-banking/secured-vs-unsecured-credit-card/) guide.
 
 ### Buy Now, Pay Later Lateness
 

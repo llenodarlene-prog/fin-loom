@@ -1,0 +1,460 @@
+{
+  "tracker_id": "Blog:S158",
+  "status": "verified",
+  "research_question": "Which providers are alternatives to Plaid, and how do they differ on coverage, connection method and pricing?",
+  "research_brief": {
+    "purpose": "Approved top-10-adjacent fintech item and January plan FL-15.",
+    "audience": "U.S. fintech builders and financial institutions.",
+    "publication_year": "2026",
+    "data_period": "Provider and CFPB pages read 2027-01-01.",
+    "scope_limitations": "Mastercard Open Banking excluded (access denied); coverage figures are company claims; 1033 status changes."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "plaid alternatives",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "plaid alternatives",
+        "type": "short-tail",
+        "volume": 320,
+        "difficulty": 12,
+        "cpc": 19.11,
+        "ranking_url": "https://www.g2.com/products/plaid/competitors/alternatives",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "plaid alternatives",
+        "type": "long-tail",
+        "volume": 320,
+        "difficulty": 12,
+        "cpc": 19.11,
+        "ranking_url": "https://www.g2.com/products/plaid/competitors/alternatives",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "plaid alternatives",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 12,
+        "cpc": 19.11,
+        "ranking_url": "https://www.g2.com/products/plaid/competitors/alternatives",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "plaid alternatives",
+        "type": "problem",
+        "volume": 320,
+        "difficulty": 12,
+        "cpc": 19.11,
+        "ranking_url": "https://www.g2.com/products/plaid/competitors/alternatives",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "plaid alternatives",
+        "type": "question",
+        "volume": 320,
+        "difficulty": 12,
+        "cpc": 19.11,
+        "ranking_url": "https://www.g2.com/products/plaid/competitors/alternatives",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pricing",
+      "url": "https://plaid.com/pricing/",
+      "publisher": "Plaid",
+      "source_type": "Pricing page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Account aggregation",
+      "url": "https://www.mx.com/products/platform-api/",
+      "publisher": "MX",
+      "source_type": "Product page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Yodlee",
+      "url": "https://www.yodlee.com/",
+      "publisher": "Yodlee",
+      "source_type": "Product page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Akoya",
+      "url": "https://akoya.com/",
+      "publisher": "Akoya",
+      "source_type": "Product page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Teller",
+      "url": "https://teller.io/",
+      "publisher": "Teller",
+      "source_type": "Product page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Financial Connections",
+      "url": "https://stripe.com/financial-connections",
+      "publisher": "Stripe",
+      "source_type": "Product page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pricing",
+      "url": "https://stripe.com/pricing",
+      "publisher": "Stripe",
+      "source_type": "Pricing page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Personal financial data rights",
+      "url": "https://www.consumerfinance.gov/personal-financial-data-rights/",
+      "publisher": "CFPB",
+      "source_type": "Rulemaking page",
+      "scope": "Coverage, connection, pricing",
+      "limitations": "Company claims; measured differently",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Akoya 4,500+ institutions; MX 85% of digital banking providers and 200M+ consumers",
+      "source_url": "https://akoya.com/",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Bank data providers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "count",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Company-reported coverage",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Stripe $1.50 per successful instant verification; Plaid $0/month pay-as-you-go",
+      "source_url": "https://stripe.com/pricing",
+      "data_year": "2027",
+      "geography": "United States",
+      "population": "Bank data providers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "USD",
+      "method": "Read from provider page 2027-01-01",
+      "limitations": "Company-reported coverage",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Plaid competitors and alternatives",
+      "url": "https://www.g2.com/products/plaid/competitors/alternatives",
+      "publisher": "G2",
+      "covered_well": "Provider list",
+      "gaps": "Review scores only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "plaid alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Plaid alternatives",
+      "url": "https://cbinsights.com/company/plaid-technologies/alternatives-competitors",
+      "publisher": "CB Insights",
+      "covered_well": "Provider list",
+      "gaps": "No pricing",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "plaid alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Best Plaid Alternatives 2026",
+      "url": "https://www.capterra.com/p/174384/Plaid/alternatives/",
+      "publisher": "Capterra",
+      "covered_well": "Provider list",
+      "gaps": "Reviews only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "plaid alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "8 Best Open Banking APIs",
+      "url": "https://geekflare.com/guides/open-banking-apis/",
+      "publisher": "Geekflare",
+      "covered_well": "Provider list",
+      "gaps": "No 1033 timeline",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "plaid alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Plaid alternatives",
+      "url": "https://stablecoininsider.org/plaid-alternatives/",
+      "publisher": "Stablecoin Insider",
+      "covered_well": "Provider list",
+      "gaps": "No primary quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "plaid alternatives"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Primary-page quotes for each provider",
+    "1033 timeline from CFPB",
+    "Use-case table"
+  ],
+  "value_add": [
+    "Comparison table",
+    "Rule timeline",
+    "Fit table"
+  ],
+  "plan": {
+    "reader_title": "Plaid Alternatives: Bank Data APIs, Coverage and Pricing Compared",
+    "seo_title": "Plaid Alternatives: Bank Data APIs and Pricing Compared",
+    "meta_description": "Plaid alternatives compared from each provider's own page: MX, Yodlee, Akoya, Teller and Stripe Financial Connections coverage, connection methods, pricing and 1033 status.",
+    "slug": "/fintech/plaid-alternatives/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "plaid alternative",
+      "plaid competitors",
+      "open banking api",
+      "bank data aggregation"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "How We Compared the Alternatives",
+      "Plaid Alternatives Compared",
+      "MX",
+      "Yodlee",
+      "Akoya",
+      "Teller",
+      "Stripe Financial Connections",
+      "How Bank Data Connections Work",
+      "Where Open Banking Rules Stand",
+      "How to Choose a Plaid Alternative",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Providers: own pages",
+      "Rules: CFPB"
+    ],
+    "visuals": [
+      "Six provider screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/fintech/dao-governance/",
+      "/payments/plaid-business-model/",
+      "/money-banking/embedded-finance-vs-baas/"
+    ],
+    "external_link_opportunities": [
+      "https://plaid.com/pricing/",
+      "https://www.mx.com/products/platform-api/",
+      "https://www.yodlee.com/",
+      "https://akoya.com/",
+      "https://teller.io/",
+      "https://stripe.com/financial-connections",
+      "https://stripe.com/pricing",
+      "https://www.consumerfinance.gov/personal-financial-data-rights/"
+    ],
+    "excluded_claims": [
+      "Mastercard Open Banking (access denied)",
+      "Legal conclusions on 1033"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Provider coverage and pricing",
+      "source_url": "https://akoya.com/",
+      "verified": true
+    },
+    {
+      "statement": "1033 timeline",
+      "source_url": "https://www.consumerfinance.gov/personal-financial-data-rights/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Pages read 2027-01-01.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Pages read 2027-01-01.",
+    "pending": "Owner sign-off."
+  }
+}

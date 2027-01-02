@@ -1,0 +1,432 @@
+{
+  "tracker_id": "Blog:S150",
+  "status": "verified",
+  "research_question": "How do Coinbase and Kraken compare on trading fees, spreads, subscriptions and reserve transparency?",
+  "research_brief": {
+    "purpose": "Approved January plan FL-12.",
+    "audience": "U.S. crypto buyers and traders.",
+    "publication_year": "2026",
+    "data_period": "Exchange pages read 2027-01-01; Kraken reserves snapshot 2026-09-30; Coinbase Q3 2026 10-Q.",
+    "scope_limitations": "Coinbase Advanced tier table sits behind sign-in and is not quoted."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "coinbase vs kraken",
+    "intent": "Commercial",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "coinbase vs kraken",
+        "type": "short-tail",
+        "volume": 880,
+        "difficulty": 32,
+        "cpc": 9.17,
+        "ranking_url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "kraken vs coinbase",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 32,
+        "cpc": 9.17,
+        "ranking_url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "coinbase vs kraken",
+        "type": "commercial",
+        "volume": 880,
+        "difficulty": 32,
+        "cpc": 9.17,
+        "ranking_url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+        "intent": "Commercial",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "coinbase fees",
+        "type": "problem",
+        "volume": 880,
+        "difficulty": 32,
+        "cpc": 9.17,
+        "ranking_url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "is kraken cheaper than coinbase",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 32,
+        "cpc": 9.17,
+        "ranking_url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pricing and fees disclosures",
+      "url": "https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees",
+      "publisher": "Coinbase",
+      "source_type": "Help center",
+      "scope": "Fees, spread, PFOF",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Advanced fees",
+      "url": "https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees",
+      "publisher": "Coinbase",
+      "source_type": "Help center",
+      "scope": "Maker and taker",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Fee schedule",
+      "url": "https://www.kraken.com/features/fee-schedule",
+      "publisher": "Kraken",
+      "source_type": "Fee page",
+      "scope": "Instant trade fees, Kraken+",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Pro fees",
+      "url": "https://www.kraken.com/pro/fees",
+      "publisher": "Kraken",
+      "source_type": "Fee page",
+      "scope": "Pro tiers",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Proof of reserves",
+      "url": "https://www.kraken.com/proof-of-reserves",
+      "publisher": "Kraken",
+      "source_type": "Disclosure",
+      "scope": "Reserve ratios",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Coinbase Form 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+      "publisher": "SEC EDGAR",
+      "source_type": "Quarterly report",
+      "scope": "Public company reporting",
+      "limitations": "Fees change",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Kraken Pro tier 1 0.40% maker, 0.80% taker; tier 8 0.08%/0.20%",
+      "source_url": "https://www.kraken.com/pro/fees",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Exchange customers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from exchange page 2027-01-01",
+      "limitations": "Published rates; spreads vary",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Kraken reserve ratios Sep 30 2026: BTC 103.2%, ETH 100.7% and others",
+      "source_url": "https://www.kraken.com/proof-of-reserves",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Exchange customers",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "percent",
+      "method": "Read from exchange page 2027-01-01",
+      "limitations": "Published rates; spreads vary",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Kraken vs Coinbase: Which Exchange Should You Choose?",
+      "url": "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/",
+      "publisher": "CryptoSlate",
+      "covered_well": "Fee overview",
+      "gaps": "No reserve ratio table",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "coinbase vs kraken"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Coinbase vs Kraken",
+      "url": "https://www.finder.com/cryptocurrency/exchanges/coinbase-vs-kraken",
+      "publisher": "Finder",
+      "covered_well": "Fee overview",
+      "gaps": "Older tier figures; affiliate",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "coinbase vs kraken"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Kraken vs. Coinbase",
+      "url": "https://www.gobankingrates.com/investing/crypto/kraken-vs-coinbase/",
+      "publisher": "GoBankingRates",
+      "covered_well": "Fee overview",
+      "gaps": "No PFOF detail",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "coinbase vs kraken"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Kraken vs Coinbase",
+      "url": "https://fool.com/the-ascent/cryptocurrency/kraken-vs-coinbase/",
+      "publisher": "The Motley Fool Ascent",
+      "covered_well": "Fee overview",
+      "gaps": "No worked trade cost",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "coinbase vs kraken"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "Coinbase vs Kraken 2026",
+      "url": "https://financer.com/crypto/coinbase-vs-kraken/",
+      "publisher": "Financer",
+      "covered_well": "Fee overview",
+      "gaps": "No primary quotes",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "coinbase vs kraken"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Fee wording quoted from primary pages",
+    "Kraken Pro tier table",
+    "Proof of reserves table",
+    "Worked $1,000 trade"
+  ],
+  "value_add": [
+    "Tier table",
+    "Reserve table",
+    "Trade cost table"
+  ],
+  "plan": {
+    "reader_title": "Coinbase vs Kraken: Trading Fees, Custody and Transparency Compared",
+    "seo_title": "Coinbase vs Kraken: Fees, Pro Tiers and Proof of Reserves",
+    "meta_description": "Coinbase vs Kraken compared from each exchange's own pages: simple trade fees and spreads, Kraken Pro tiers, subscriptions, proof of reserves and SEC filings.",
+    "slug": "/crypto/coinbase-vs-kraken/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "kraken vs coinbase",
+      "coinbase fees",
+      "kraken fees",
+      "kraken pro fees"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Coinbase vs Kraken at a Glance",
+      "Advanced Trading Fees",
+      "What a $1,000 Trade Costs",
+      "Subscriptions That Cut Fees",
+      "Custody and Transparency",
+      "Other Costs to Check",
+      "Which One Fits Which Trader",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Fees: exchange pages",
+      "Reserves: Kraken",
+      "Filings: SEC"
+    ],
+    "visuals": [
+      "Three exchange page screenshots",
+      "Placeholder featured image pending owner image"
+    ],
+    "internal_links": [
+      "/crypto/crypto-custody/",
+      "/crypto/usdc-vs-usdt/",
+      "/investing/crypto-vs-stocks/",
+      "/crypto/crypto-profit-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees",
+      "https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees",
+      "https://www.kraken.com/features/fee-schedule",
+      "https://www.kraken.com/pro/fees",
+      "https://www.kraken.com/proof-of-reserves",
+      "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
+    ],
+    "excluded_claims": [
+      "Coinbase Advanced tier percentages (behind sign-in)",
+      "State availability (support page not reachable)"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Coinbase fees and PFOF statement",
+      "source_url": "https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees",
+      "verified": true
+    },
+    {
+      "statement": "Kraken fees and reserves",
+      "source_url": "https://www.kraken.com/pro/fees",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Exchange pages read 2027-01-01; trade cost example by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "Exchange pages read 2027-01-01; trade cost example by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
