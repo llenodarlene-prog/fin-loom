@@ -155,7 +155,7 @@ Fintechs that serve companies also need to verify businesses, a process often ca
 
 ## Data Privacy and Retention
 
-KYC software handles sensitive personal data, including ID images and selfies. Before signing, ask where data is stored, how long the vendor keeps it, whether it is used to train models, and how you can delete it when retention periods end. Your own records must meet the five-year retention periods in the CIP rule, so confirm that you, not only the vendor, can export and keep what regulators expect. Clear answers here reduce both compliance and privacy risk.
+KYC software handles sensitive personal data, including ID images and selfies. Before signing, ask where data is stored, how long the vendor keeps it, whether it is used to train models, and how you can delete it when retention periods end. Your own records must meet the five-year retention periods in the CIP rule, so confirm that you, not only the vendor, can export and keep what regulators expect. Clear answers here reduce both compliance and privacy risk. Put the answers in the contract, not just in a sales call, so obligations survive staff changes on either side.
 
 ## Frequently Asked Questions
 
