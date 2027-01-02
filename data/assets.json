@@ -5548,5 +5548,55 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.signifyd.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Signifyd homepage stating commerce runs on its decisions"
+  },
+  {
+    "path": "/assets/images/screenshots/expensify-pricing.jpg",
+    "title": "Expensify pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.expensify.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Expensify pricing page showing Submit, Collect and Control plans"
+  },
+  {
+    "path": "/assets/images/screenshots/ramp-pricing.jpg",
+    "title": "Ramp pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://ramp.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Ramp pricing page showing Free, Plus and Enterprise plans"
+  },
+  {
+    "path": "/assets/images/screenshots/brex-pricing.jpg",
+    "title": "Brex pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.brex.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Brex pricing page showing Essentials, Premium and Enterprise plans"
+  },
+  {
+    "path": "/assets/images/screenshots/zoho-expense-pricing.jpg",
+    "title": "Zoho Expense pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.zoho.com/us/expense/pricing/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Zoho Expense pricing page showing Free, Standard and Premium plans"
+  },
+  {
+    "path": "/assets/images/screenshots/navan-pricing.jpg",
+    "title": "Navan pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s161-best-expense-tracking-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://navan.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Navan pricing page showing Navan Business free for companies up to 300 employees and Navan Enterprise"
   }
 ]

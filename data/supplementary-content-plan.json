@@ -3046,6 +3046,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S161",
+      "working_title": "Best Expense Tracking Software for Small Businesses: Plans and Prices Compared",
+      "primary_keyword": "best expense tracking software",
+      "secondary_keywords": "expense tracking software; expense management software; receipt tracking; expensify pricing",
+      "cluster": "Money & Banking",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/money-banking/best-expense-tracking-software/",
+      "seo_title": "Best Expense Tracking Software: Small Business Plans",
+      "meta_description": "Best expense tracking software compared from pricing pages: Ramp, Brex, Zoho Expense, Expensify and Navan free and paid plans, plus IRS receipt rules for businesses.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-31",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3744,9 +3766,9 @@
       "primary_silo_hub": "/money-banking/",
       "approved_outbound_targets": [
         "/money-banking/budget-planner/",
-        "/money-banking/hsa-vs-fsa/",
         "/money-banking/saving-vs-investing/",
-        "/money-banking/savings-interest-calculator/"
+        "/money-banking/savings-interest-calculator/",
+        "/money-banking/best-expense-tracking-software/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -4516,7 +4538,8 @@
         "/money-banking/credit-card-payoff-calculator/",
         "/money-banking/credit-utilization-calculator/",
         "/money-banking/saving-vs-investing/",
-        "/payments/venmo-vs-zelle/"
+        "/payments/venmo-vs-zelle/",
+        "/money-banking/best-expense-tracking-software/"
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
@@ -5331,6 +5354,19 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/fintech/dao-governance/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S161",
+      "url_slug": "/money-banking/best-expense-tracking-software/",
+      "primary_silo_hub": "/money-banking/",
+      "approved_outbound_targets": [
+        "/money-banking/best-budgeting-apps/",
+        "/money-banking/best-small-business-bank-accounts/",
+        "/money-banking/saving-vs-investing/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/money-banking/saving-vs-investing/"
     }
   ]
 }

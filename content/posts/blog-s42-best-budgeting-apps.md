@@ -10,7 +10,7 @@ tracker_id: Blog:S42
 primary_keyword: best budgeting apps
 secondary_keywords: best budget apps; budgeting app for couples; best free budgeting app; zero-based budgeting app
 cluster: Money & Banking
-approved_internal_links: /money-banking/budget-planner/; /money-banking/hsa-vs-fsa/; /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/
+approved_internal_links: /money-banking/budget-planner/; /money-banking/saving-vs-investing/; /money-banking/savings-interest-calculator/; /money-banking/best-expense-tracking-software/
 research_record: content/research/blog-s42.json
 image: /assets/images/posts/best-budgeting-apps/phone-tablet-budget-dashboard-1600.jpg
 image_alt: A phone and tablet showing budget charts and spending categories on a sunny desk with a calculator, notebook and piggy bank
@@ -230,7 +230,7 @@ Most budgeting apps handle rent, groceries and subscriptions well. Irregular cos
 
 The fix is to plan for these costs before they arrive. YNAB and Goodbudget handle this with categories or envelopes that you fund a little each month. Monarch and Simplifi let you track savings goals, and PocketGuard lets you set custom goals inside its plan.
 
-Health costs deserve a separate look because tax-advantaged accounts can pay some of them. If your employer offers a health savings account or a flexible spending account, the comparison of [HSA vs FSA](/money-banking/hsa-vs-fsa/) explains how each one works and which costs they cover. Money in those accounts can then be tracked as its own category inside whichever app you choose.
+Health costs deserve a separate look because tax-advantaged accounts can pay some of them. If your employer offers a health savings account or a flexible spending account, check how each one works and which costs they cover. Business owners tracking company spending can compare the [best expense tracking software](/money-banking/best-expense-tracking-software/) instead. Money in those accounts can then be tracked as its own category inside whichever app you choose.
 
 ## How FinLoom Would Choose Among These Seven
 
