@@ -55,11 +55,11 @@ The active vs passive ETF split comes down to who sets the holdings: index rules
 
 ### How a Passive ETF Works
 
-A passive ETF buys all the stocks in an index, or a representative sample, in the index's weights. When the index changes, the fund changes. The manager's job is to track closely at low cost, not to choose winners. ICI describes index investments as "designed to track the performance of a market index."
+A passive ETF buys all the stocks in an index, or a representative sample, in the index's weights. When the index changes, the fund changes. The manager's job is to track closely at low cost, not to choose winners. How closely a fund follows its index is called tracking difference, and costs are the main reason it is rarely zero. ICI reports that in 2025 the simple average expense ratio for index equity ETFs was 0.45%, while the asset-weighted average was 0.14%, because most money sits in the largest, cheapest funds. A low-cost index ETF keeps more of the index's return, which is why fees are usually the first thing to compare.
 
 ### How an Active ETF Works
 
-An active ETF gives a manager discretion to pick investments within the fund's stated strategy. ICI describes actively managed investments as trying "to outperform an index over time by creating a unique mix of investments to meet a particular investment objective." Some active ETFs pick stocks, some manage bonds, and some use options strategies to target income or limit losses.
+An active ETF gives a manager discretion to pick investments within the fund's stated strategy. The aim is to beat a benchmark index over time or meet a specific objective. Some active ETFs pick stocks, some manage bonds, and some use options strategies to target income or limit losses.
 
 ## How Fast Active ETFs Are Growing
 
@@ -158,7 +158,7 @@ Before choosing either side of the active vs passive ETF decision, a few questio
 
 ### What Is the Difference Between Active and Passive ETFs?
 
-A passive ETF tracks an index and aims to match its return minus costs, while an active ETF has a manager who chooses investments to try to beat a benchmark or meet a goal. ICI describes index investments as designed to track a market index, and active ones as trying to outperform an index over time. Active ETFs usually charge higher fees.
+A passive ETF tracks an index and aims to match its return minus costs, while an active ETF has a manager who chooses investments to try to beat a benchmark or meet a goal. Active ETFs usually charge higher fees.
 
 ### Are Active ETFs Growing?
 

@@ -103,7 +103,7 @@ Search for the average savings rate and you will see several numbers. They measu
 | Bankrate national average savings APY | 0.6% (as of December 30, 2026) | Weekly survey of more than 500 banks and credit unions, including high-yield institutions and large banks |
 | Top high-yield savings accounts | Around 4% to over 4.50% APY | Bankrate's description of leading online accounts |
 
-[Bankrate's average savings rate page](https://www.bankrate.com/banking/savings/average-savings-interest-rates/) says it surveys institutions "that are broadly available and offer high yields, as well as some of the nation's largest banks." Including more high-yield institutions, without weighting by deposits, produces a higher average than the FDIC's. Neither figure is wrong. The FDIC figure answers "what does the typical dollar earn?" and a survey answers "what does a typical institution offer?"
+[Bankrate's average savings rate page](https://www.bankrate.com/banking/savings/average-savings-interest-rates/) says it surveys institutions "that are broadly available and offer high yields, as well as some of the nation's largest banks." Including more high-yield institutions, without weighting by deposits, produces a higher average than the FDIC's. Neither figure is wrong. The FDIC figure shows what the typical deposited dollar earns, and a survey shows what a typical institution offers
 
 ### APY vs Interest Rate
 
