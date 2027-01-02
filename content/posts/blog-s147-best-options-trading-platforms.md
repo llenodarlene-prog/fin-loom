@@ -10,10 +10,10 @@ tracker_id: Blog:S147
 primary_keyword: best options trading platforms
 secondary_keywords: options trading platforms; options trading fees; options approval levels; cheapest options broker
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/margin-call/; /investing/best-investment-apps/; /markets-stocks/options-profit-calculator/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/margin-call/; /markets-stocks/options-profit-calculator/; /markets-stocks/options-trading-statistics/
 research_record: content/research/blog-s147.json
-image: /assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-options-trading-platforms/trader-options-chain-monitors-1600.jpg
+image_alt: A trader at a desk with two monitors showing an options chain and a profit curve
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
@@ -42,7 +42,7 @@ Price is only part of the choice. Options approval levels, analysis tools, index
 
 To rank the best options trading platforms on cost, we read each platform's public pricing page on December 30, 2026, and recorded options commissions, contract fees, index option fees and any rebates. We compared U.S.-listed stock and ETF options for a self-directed retail account. Promotional offers were excluded.
 
-Charles Schwab, Fidelity and E*TRADE are major options brokers, but their pricing pages refused automated reading during our check, so we could not verify their current fees for this guide. They are left out rather than described from memory or third-party summaries. This guide will add them once their pages can be read and captured.
+Charles Schwab, Fidelity and E*TRADE pricing comes from screenshots of their own pricing pages captured January 2, 2027.
 
 ## Options Trading Platforms Compared
 
@@ -55,6 +55,9 @@ The table sets out published options pricing for each platform. All figures come
 | Public | $0 commission; rebate $0.06 to $0.18 per contract | $0.35 to $0.50 per contract | Rebate depends on monthly volume |
 | tastytrade | $1 per contract to open, $10 max per leg; $0 to close | $1 to open, $0 to close (broad-based) | Flat 7% margin rate, eligibility applies |
 | Interactive Brokers (Pro) | $0.25 to $0.65 per contract up to 10,000 a month | Same schedule | $1.00 minimum per order; lower rates at higher volume |
+| Charles Schwab | $0 commission + $0.65 per contract online | Not shown in capture | $0.65 per contract + $25 broker-assisted |
+| Fidelity | $0 commission + $0.65 per contract | Certain proprietary exchange-traded options carry added fees | $0 to buy to close at $0.65 or less |
+| E*TRADE | $0.65 per contract | Not shown in capture | $0.50 with 30+ trades per quarter |
 
 Each section below covers one of these best options trading platforms in more detail, with a link to its pricing page and a screenshot.
 
@@ -94,9 +97,27 @@ tastytrade's platform is built around options, with tools for multi-leg strategi
 
 The [Interactive Brokers options commissions page](https://www.interactivebrokers.com/en/pricing/commissions-options.php) lists tiered U.S. options pricing for IBKR Pro. For 10,000 contracts or fewer a month, the rate is $0.65 per contract when the premium is $0.10 or more, $0.50 when it is $0.05 to under $0.10, and $0.25 when it is under $0.05. Rates fall to $0.15 per contract above 100,000 contracts a month, with a $1.00 minimum per order.
 
-IBKR Lite accounts are charged a fixed rate on the first 1,000 U.S. option contracts each month, then move to the Pro tiered model. Interactive Brokers offers broad global market access and advanced order types, which suit active and professional traders.
+IBKR Lite lists $0.65 per contract, is open to U.S. residents only, and is charged that fixed rate on the first 1,000 U.S. option contracts each month, then move to the Pro tiered model. Interactive Brokers offers broad global market access and advanced order types, which suit active and professional traders.
 
-![Interactive Brokers website header and pricing menu with the Options pricing section selected](/assets/images/screenshots/ibkr-options-pricing.jpg "Interactive Brokers options pricing page, captured December 30, 2026. A cookie notice covered the fee table; figures are taken from the page text.")
+![Interactive Brokers U.S. options commissions table for IBKR Pro and IBKR Lite](/assets/images/screenshots/ibkr-options-pricing.jpg "Interactive Brokers U.S. options commissions page, owner-supplied capture, January 2, 2027.")
+
+### Charles Schwab
+
+[Schwab's pricing page](https://www.schwab.com/pricing) lists options at "$0 online base commission + $0.65 per contract fee." Broker-assisted options trades cost "$0.65 per contract + $25 service charge." Exercised and assigned options carry "$0 online commission." Schwab does not charge a base commission on online options trades.
+
+![Schwab trading fees table showing $0 online base commission plus $0.65 per contract for options](/assets/images/screenshots/schwab-options-pricing.jpg "Charles Schwab pricing page, owner-supplied capture, January 2, 2027.")
+
+### Fidelity
+
+[Fidelity's commissions page](https://www.fidelity.com/trading/commissions-margin) lists online options trades at "$0, Option contract fees apply," and buy-to-close orders of $0.65 or less at $0. Its disclosure says online options trades "are subject to a fee of $0.65 per contract," with an extra $0.50 per contract for accounts designated as Professional Options Traders. It adds that "certain proprietary exchange-traded options are subject to additional fees."
+
+![Fidelity commissions table showing $0 online options trades with option contract fees applying](/assets/images/screenshots/fidelity-options-pricing.jpg "Fidelity commissions page, owner-supplied capture, January 2, 2027.")
+
+### E*TRADE
+
+[E*TRADE's pricing page](https://us.etrade.com/what-we-offer/pricing-and-rates) lists options contracts at $0.65, or "50¢ with 30+ trades per quarter." Stocks, options, mutual funds and ETFs show a $0 commission, so the $0.65 is the per-contract charge. E*TRADE from Morgan Stanley also lists futures at $1.50 per contract, per side.
+
+![E*TRADE pricing page showing options contracts at $0.65, or 50 cents with 30 or more trades per quarter](/assets/images/screenshots/etrade-pricing.jpg "E*TRADE pricing page, owner-supplied capture, January 2, 2027.")
 
 ## What One Options Trade Costs on Each Platform
 
@@ -109,10 +130,12 @@ To show how the best options trading platforms compare in dollars, this illustra
 | Public | $0, rebate $0.60 to $1.80 | $0, rebate $0.60 to $1.80 | Net rebate of $1.20 to $3.60 |
 | tastytrade | 10 × $1 = $10 (at the $10 cap) | $0 | $10 |
 | Interactive Brokers Pro | 10 × $0.65 = $6.50 | 10 × $0.65 = $6.50 | $13 |
+| Schwab or Fidelity | 10 × $0.65 = $6.50 | 10 × $0.65 = $6.50 | $13 |
+| E*TRADE (30+ trades a quarter) | 10 × $0.50 = $5 | 10 × $0.50 = $5 | $10 |
 
-At 10 contracts, tastytrade's cap means a larger order costs the same $10 to open. A 50-contract order would cost $10 to open at tastytrade and $32.50 each way at Interactive Brokers Pro. Commissions are only part of the cost of trading, since the bid-ask spread and the quality of order fills also affect results.
+At 10 contracts, tastytrade's cap means a larger order costs the same $10 to open. A 50-contract order would cost $10 to open at tastytrade and $32.50 each way at Interactive Brokers Pro.
 
-**Fees that apply everywhere.** Options trades carry small regulatory and exchange charges on top of commissions. Interactive Brokers lists the Options Regulatory Fee charged by exchanges, and Webull lists the FINRA Trading Activity Fee. These are usually cents per contract, but they appear even on "$0" trades. Exercise and assignment fees can also apply, so check each fee schedule before trading.
+**Fees that apply everywhere.** Options trades carry small regulatory and exchange charges on top of commissions, such as the Options Regulatory Fee that Interactive Brokers and Fidelity list. They appear even on "$0" trades.
 
 ## How Options Approval Works
 
@@ -141,7 +164,7 @@ Among the best options trading platforms, cost and tools trade off against each 
 | Index options such as SPX | Each platform's index fee: Webull $0.50, Public $0.35 to $0.50, tastytrade $1 to open |
 | Analysis tools for multi-leg trades | Platforms built around options, such as tastytrade and Interactive Brokers |
 
-Fin Loom's [options profit calculator](/markets-stocks/options-profit-calculator/) shows the profit or loss of a single option at expiration. The [best investment apps](/investing/best-investment-apps/) guide compares apps for long-term investors, and the [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers researching the underlying company.
+Fin Loom's [options profit calculator](/markets-stocks/options-profit-calculator/) shows the profit or loss of a single option at expiration. The [options trading statistics](/markets-stocks/options-trading-statistics/) guide shows how fast U.S. options volume has grown, and the [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers researching the underlying company.
 
 **How these platforms earn money.** Low or zero commissions do not mean a broker earns nothing from options. Webull's fee schedule lists margin interest, stock lending, interest on cash and payment for order flow as revenue sources. Brokers publish SEC Rule 606 reports showing where they route orders and what they receive. Reading those reports helps compare order routing between platforms.
 
@@ -183,9 +206,9 @@ Often, yes. Webull charges $0.50 per contract for certain index option trades, P
 
 Not for every strategy. Buying calls and puts and selling covered calls can usually be done in a cash account. Spreads and uncovered option writing generally require a margin account and a higher approval level. Margin adds the risk of a margin call and forced sales if your account falls below its requirement.
 
-### Why Are Schwab, Fidelity and E*TRADE Not Listed?
+### What Do Schwab, Fidelity and E*TRADE Charge for Options?
 
-They are major options brokers, but their pricing pages refused automated reading when we checked on December 30, 2026, so we could not verify and capture their current fees. Fin Loom only publishes figures read on the provider's own page. We plan to add them once their pages can be read and screenshot under the same method.
+All three list $0.65 per contract on online stock options. Schwab adds no base commission and charges a $25 service charge for broker-assisted trades. Fidelity charges nothing to buy to close at $0.65 or less, and adds $0.50 per contract for Professional Options Traders. E*TRADE drops to 50 cents per contract for customers making 30 or more trades a quarter.
 
 ### What Fees Apply When an Option Is Exercised or Assigned?
 

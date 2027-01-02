@@ -12,8 +12,8 @@ secondary_keywords: secured credit card; unsecured credit card; secured card dep
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/average-credit-card-debt-statistics/; /money-banking/credit-utilization-calculator/
 research_record: content/research/blog-s143.json
-image: /assets/images/posts/average-credit-card-debt-statistics/blue-card-calculator-notebook-1600.jpg
-image_alt: A blue payment card beside a calculator and notebook on a desk
+image: /assets/images/posts/secured-vs-unsecured-credit-card/two-cards-savings-envelope-1600.jpg
+image_alt: Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

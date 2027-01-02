@@ -12,8 +12,8 @@ secondary_keywords: kraken vs coinbase; coinbase fees; kraken fees; kraken pro f
 cluster: Crypto
 approved_internal_links: /crypto/crypto-custody/; /crypto/usdc-vs-usdt/; /investing/crypto-vs-stocks/; /crypto/crypto-profit-calculator/
 research_record: content/research/blog-s150.json
-image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
-image_alt: 
+image: /assets/images/posts/coinbase-vs-kraken/bitcoin-coin-market-screen-1600.jpg
+image_alt: A gold bitcoin coin on a desk in front of a screen showing market charts
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

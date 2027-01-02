@@ -12,8 +12,8 @@ secondary_keywords: small business bank account; business checking account; best
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/neobank/; /money-banking/credit-union-vs-bank/; /money-banking/bank-fee-comparison/
 research_record: content/research/blog-s149.json
-image: /assets/images/posts/credit-union-vs-bank/banking-lobby-two-institutions-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-small-business-bank-accounts/shop-owner-laptop-card-reader-1600.jpg
+image_alt: A small shop owner working on a laptop at a counter beside a card reader
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
@@ -96,6 +96,8 @@ Mercury is popular with startups and venture-backed companies. Its page says "Me
 [Chase business checking](https://www.chase.com/business/banking/checking) offers three main accounts. Chase Business Complete Banking lists a $15 or $0 monthly fee, with up to 20 paper and teller transactions and $5,000 of in-branch cash deposits included each statement cycle. Chase Performance Business Checking lists $40 or $0, with up to 250 account debits and $20,000 of cash deposits. Chase Platinum Business Checking lists $95 or $0, with up to 500 debits and $25,000 of cash deposits.
 
 Chase's page shows how to avoid each fee. Its accounts are provided by "JPMorgan Chase Bank, N.A. Member FDIC," a bank with a large branch network, which suits businesses that deposit cash often.
+
+![Chase business checking comparison of Business Complete, Performance and Platinum accounts with monthly service fees](/assets/images/screenshots/chase-business-checking.jpg "Chase business checking page, owner-supplied capture, January 2, 2027. Fee waivers depend on conditions.")
 
 ### Capital One
 

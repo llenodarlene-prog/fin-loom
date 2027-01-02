@@ -3068,6 +3068,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S162",
+      "working_title": "Options Trading Statistics 2027: Volume, Growth and What the Numbers Measure",
+      "primary_keyword": "options trading statistics",
+      "secondary_keywords": "retail options volume; options contracts traded; options volume 2026; average daily options volume",
+      "cluster": "Markets & Stocks",
+      "intent": "Informational",
+      "status": "Scheduled",
+      "url_slug": "/markets-stocks/options-trading-statistics/",
+      "seo_title": "Options Trading Statistics 2027: Volume and Growth",
+      "meta_description": "Options trading statistics from OCC: 17.9 billion options contracts in 2026, up 17.7%, a 71.3 million daily average, open interest and what contract counts miss.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-28",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -5128,10 +5150,10 @@
       "url_slug": "/markets-stocks/margin-call/",
       "primary_silo_hub": "/markets-stocks/",
       "approved_outbound_targets": [
-        "/markets-stocks/market-order-vs-limit-order/",
         "/markets-stocks/position-size-calculator/",
         "/markets-stocks/stock-analysis-fundamentals/",
-        "/markets-stocks/best-options-trading-platforms/"
+        "/markets-stocks/best-options-trading-platforms/",
+        "/markets-stocks/options-trading-statistics/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -5170,10 +5192,10 @@
       "url_slug": "/markets-stocks/best-options-trading-platforms/",
       "primary_silo_hub": "/markets-stocks/",
       "approved_outbound_targets": [
-        "/investing/best-investment-apps/",
         "/markets-stocks/margin-call/",
         "/markets-stocks/options-profit-calculator/",
-        "/markets-stocks/stock-analysis-fundamentals/"
+        "/markets-stocks/stock-analysis-fundamentals/",
+        "/markets-stocks/options-trading-statistics/"
       ],
       "silo_role": "Supporting",
       "pillar": "/markets-stocks/stock-analysis-fundamentals/"
@@ -5367,6 +5389,20 @@
       ],
       "silo_role": "Supporting",
       "pillar": "/money-banking/saving-vs-investing/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S162",
+      "url_slug": "/markets-stocks/options-trading-statistics/",
+      "primary_silo_hub": "/markets-stocks/",
+      "approved_outbound_targets": [
+        "/markets-stocks/best-options-trading-platforms/",
+        "/markets-stocks/margin-call/",
+        "/markets-stocks/options-profit-calculator/",
+        "/markets-stocks/stock-analysis-fundamentals/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/markets-stocks/stock-analysis-fundamentals/"
     }
   ]
 }

@@ -12,8 +12,8 @@ secondary_keywords: best crypto wallet; hardware wallet; self-custody wallet; le
 cluster: Crypto
 approved_internal_links: /crypto/crypto-custody/; /crypto/coinbase-vs-kraken/; /crypto/crypto-airdrop-risk/; /crypto/ethereum-gas-fee-calculator/
 research_record: content/research/blog-s151.json
-image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-crypto-wallets/phone-wallet-security-illustration-1600.jpg
+image_alt: An illustration of a phone wallet app, a payment card and secure cloud and bank connections
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

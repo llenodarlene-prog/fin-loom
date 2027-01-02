@@ -12,8 +12,8 @@ secondary_keywords: expense tracking software; expense management software; rece
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/best-budgeting-apps/; /money-banking/best-small-business-bank-accounts/
 research_record: content/research/blog-s161.json
-image: /assets/images/posts/credit-union-vs-bank/banking-lobby-two-institutions-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-expense-tracking-software/billing-paperwork-card-phone-1600.jpg
+image_alt: Billing paperwork, a payment card, a calculator and a phone on a desk
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

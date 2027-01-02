@@ -12,8 +12,8 @@ secondary_keywords: stripe alternative; payment processors; interchange plus pri
 cluster: Payments
 approved_internal_links: /payments/paypal-statistics/; /payments/stripe-vs-square/; /payments/payment-processing-statistics/; /payments/payment-processing-fee-calculator/; /payments/stripe-vs-square-fee-calculator/
 research_record: content/research/blog-s152.json
-image: /assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg
-image_alt: 
+image: /assets/images/posts/stripe-alternatives/shopper-laptop-checkout-1600.jpg
+image_alt: A woman paying with a card at a laptop checkout surrounded by shopping bags
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

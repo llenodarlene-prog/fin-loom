@@ -12,8 +12,8 @@ secondary_keywords: plaid alternative; plaid competitors; open banking api; bank
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /payments/plaid-business-model/; /money-banking/embedded-finance-vs-baas/
 research_record: content/research/blog-s158.json
-image: /assets/images/posts/plaid-business-model/connect-bank-account-laptop-1600.jpg
-image_alt: 
+image: /assets/images/posts/plaid-alternatives/bank-connection-flow-laptop-1600.jpg
+image_alt: A laptop showing a bank connection flow diagram beside a phone linking an account
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

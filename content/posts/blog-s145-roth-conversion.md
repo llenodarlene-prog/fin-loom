@@ -12,8 +12,8 @@ secondary_keywords: roth ira conversion taxes; roth ira conversion; five-year ru
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/roth-ira-vs-traditional-ira/; /money-banking/federal-tax-brackets/; /investing/roth-vs-traditional-ira-calculator/
 research_record: content/research/blog-s145.json
-image: /assets/images/posts/roth-ira-vs-traditional-ira/coin-jar-and-locked-folder-1600.jpg
-image_alt: A coin jar beside a locked folder
+image: /assets/images/posts/roth-conversion/retiree-tax-paperwork-1600.jpg
+image_alt: An older man reviewing tax paperwork with a calculator and laptop at a kitchen table
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

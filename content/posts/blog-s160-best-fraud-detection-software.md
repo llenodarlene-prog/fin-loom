@@ -12,8 +12,8 @@ secondary_keywords: fraud detection software; fraud prevention software; stripe 
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /fintech/kyc-software/; /payments/payment-fraud/
 research_record: content/research/blog-s160.json
-image: /assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-fraud-detection-software/fraud-alert-phone-laptop-1600.jpg
+image_alt: A worried woman looking at a fraud alert on her phone beside a laptop showing a lock
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
@@ -68,7 +68,9 @@ The sections below cover each tool with a screenshot where one could be captured
 
 ### SEON
 
-[SEON's pricing page](https://seon.io/pricing/) lists a **Starter** plan at **$699 per month**, "ideal for small to medium-sized businesses," and a custom **Premium** plan. The Starter plan shown includes platform and API access, 2,500 fraud checks a month, 10 users and 50 custom rules. SEON's page claims customers can "automate 95% of fraud checks" and "reduce fraudulent registrations by 90%." These are SEON's own figures. A cookie consent screen covered its pricing page during capture, so no screenshot is shown.
+[SEON's pricing page](https://seon.io/pricing/) lists a **Starter** plan at **$699 per month**, "ideal for small to medium-sized businesses," and a custom **Premium** plan. The Starter plan shown includes platform and API access, 2,500 fraud checks a month, 10 users and 50 custom rules. SEON's page claims customers can "automate 95% of fraud checks" and "reduce fraudulent registrations by 90%." These are SEON's own figures.
+
+![SEON pricing page showing the Starter plan at $699 per month and custom Premium pricing](/assets/images/screenshots/seon-pricing.jpg "SEON pricing page, owner-supplied capture, January 2, 2027.")
 
 ## Sift and Sardine
 

@@ -12,8 +12,8 @@ secondary_keywords: international money transfer fees; send money abroad; remitt
 cluster: Payments
 approved_internal_links: /payments/paypal-statistics/; /payments/cross-border-payments/; /payments/what-is-a-wire-transfer/; /payments/currency-converter/
 research_record: content/research/blog-s153.json
-image: /assets/images/posts/cross-border-payments/small-business-world-map-transfers-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-international-money-transfer-apps/phone-transfer-map-banknotes-1600.jpg
+image_alt: A person sending money on a phone beside a world map and mixed banknotes
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

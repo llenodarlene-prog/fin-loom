@@ -4920,16 +4920,6 @@
     "alt_guidance": "tastytrade pricing page showing $0 stock commission, 1% crypto commission and a $1 opening commission per options contract"
   },
   {
-    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
-    "title": "Interactive Brokers options pricing page, captured 2026-12-30",
-    "use": "Inline product screenshot in blog-s147-best-options-trading-platforms.md",
-    "width": 1440,
-    "height": 330,
-    "rights_status": "approved",
-    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2026-12-30 by Fin Loom for editorial comparison",
-    "alt_guidance": "Interactive Brokers website header and pricing menu with the Options pricing section selected"
-  },
-  {
     "path": "/assets/images/screenshots/sofi-bank-fees.jpg",
     "title": "SoFi bank fees page, captured 2026-12-30",
     "use": "Inline product screenshot in blog-s148-chime-vs-sofi.md",
@@ -5598,5 +5588,505 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://navan.com/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Navan pricing page showing Navan Business free for companies up to 300 employees and Navan Enterprise"
+  },
+  {
+    "path": "/assets/images/posts/best-international-money-transfer-apps/phone-transfer-map-banknotes-1600.jpg",
+    "title": "A person sending money on a phone beside a world map and mixed banknotes",
+    "use": "Featured image for best-international-money-transfer-apps",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A person sending money on a phone beside a world map and mixed banknotes"
+  },
+  {
+    "path": "/assets/images/posts/klarna-alternatives/laptop-checkout-payment-schedule-1600.jpg",
+    "title": "A shopper at a laptop checkout showing a four-part payment schedule",
+    "use": "Featured image for klarna-alternatives",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A shopper at a laptop checkout showing a four-part payment schedule"
+  },
+  {
+    "path": "/assets/images/posts/active-vs-passive-etf/passive-active-pie-charts-1600.jpg",
+    "title": "Two printed pie charts labeled Passive ETF and Active ETF beside a tablet showing fund charts",
+    "use": "Featured image for active-vs-passive-etf",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two printed pie charts labeled Passive ETF and Active ETF beside a tablet showing fund charts"
+  },
+  {
+    "path": "/assets/images/posts/tradingview-alternatives/charting-workstation-1600.jpg",
+    "title": "A trader at a workstation with several chart layouts on two monitors",
+    "use": "Featured image for tradingview-alternatives",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A trader at a workstation with several chart layouts on two monitors"
+  },
+  {
+    "path": "/assets/images/posts/best-crypto-tax-software/tax-form-receipts-bitcoin-1600.jpg",
+    "title": "A laptop with a tax form, a calculator and a bitcoin coin on a stack of receipts",
+    "use": "Featured image for best-crypto-tax-software",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop with a tax form, a calculator and a bitcoin coin on a stack of receipts"
+  },
+  {
+    "path": "/assets/images/posts/plaid-alternatives/bank-connection-flow-laptop-1600.jpg",
+    "title": "A laptop showing a bank connection flow diagram beside a phone linking an account",
+    "use": "Featured image for plaid-alternatives",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop showing a bank connection flow diagram beside a phone linking an account"
+  },
+  {
+    "path": "/assets/images/posts/kyc-software/account-connection-laptop-phone-1600.jpg",
+    "title": "A person using a phone beside a laptop showing a secure bank connection diagram",
+    "use": "Featured image for kyc-software",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A person using a phone beside a laptop showing a secure bank connection diagram"
+  },
+  {
+    "path": "/assets/images/posts/best-fraud-detection-software/fraud-alert-phone-laptop-1600.jpg",
+    "title": "A worried woman looking at a fraud alert on her phone beside a laptop showing a lock",
+    "use": "Featured image for best-fraud-detection-software",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A worried woman looking at a fraud alert on her phone beside a laptop showing a lock"
+  },
+  {
+    "path": "/assets/images/posts/best-expense-tracking-software/billing-paperwork-card-phone-1600.jpg",
+    "title": "Billing paperwork, a payment card, a calculator and a phone on a desk",
+    "use": "Featured image for best-expense-tracking-software",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Billing paperwork, a payment card, a calculator and a phone on a desk"
+  },
+  {
+    "path": "/assets/images/posts/margin-call/investor-falling-charts-1600.jpg",
+    "title": "A worried investor at a desk watching falling candlestick charts on a monitor",
+    "use": "Featured image for margin-call",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A worried investor at a desk watching falling candlestick charts on a monitor"
+  },
+  {
+    "path": "/assets/images/posts/secured-vs-unsecured-credit-card/two-cards-savings-envelope-1600.jpg",
+    "title": "Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone",
+    "use": "Featured image for secured-vs-unsecured-credit-card",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone"
+  },
+  {
+    "path": "/assets/images/posts/roth-conversion/retiree-tax-paperwork-1600.jpg",
+    "title": "An older man reviewing tax paperwork with a calculator and laptop at a kitchen table",
+    "use": "Featured image for roth-conversion",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "An older man reviewing tax paperwork with a calculator and laptop at a kitchen table"
+  },
+  {
+    "path": "/assets/images/posts/best-options-trading-platforms/trader-options-chain-monitors-1600.jpg",
+    "title": "A trader at a desk with two monitors showing an options chain and a profit curve",
+    "use": "Featured image for best-options-trading-platforms",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A trader at a desk with two monitors showing an options chain and a profit curve"
+  },
+  {
+    "path": "/assets/images/posts/savings-account-interest-rates/coin-jar-rising-chart-1600.jpg",
+    "title": "A jar of coins beside a laptop showing a rising line chart and a savings notebook",
+    "use": "Featured image for savings-account-interest-rates",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A jar of coins beside a laptop showing a rising line chart and a savings notebook"
+  },
+  {
+    "path": "/assets/images/posts/chime-vs-sofi/two-phones-banking-apps-1600.jpg",
+    "title": "Two phones side by side on a cafe table, each showing a generic banking app",
+    "use": "Featured image for chime-vs-sofi",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two phones side by side on a cafe table, each showing a generic banking app"
+  },
+  {
+    "path": "/assets/images/posts/best-small-business-bank-accounts/shop-owner-laptop-card-reader-1600.jpg",
+    "title": "A small shop owner working on a laptop at a counter beside a card reader",
+    "use": "Featured image for best-small-business-bank-accounts",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A small shop owner working on a laptop at a counter beside a card reader"
+  },
+  {
+    "path": "/assets/images/posts/coinbase-vs-kraken/bitcoin-coin-market-screen-1600.jpg",
+    "title": "A gold bitcoin coin on a desk in front of a screen showing market charts",
+    "use": "Featured image for coinbase-vs-kraken",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A gold bitcoin coin on a desk in front of a screen showing market charts"
+  },
+  {
+    "path": "/assets/images/posts/best-crypto-wallets/phone-wallet-security-illustration-1600.jpg",
+    "title": "An illustration of a phone wallet app, a payment card and secure cloud and bank connections",
+    "use": "Featured image for best-crypto-wallets",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "An illustration of a phone wallet app, a payment card and secure cloud and bank connections"
+  },
+  {
+    "path": "/assets/images/posts/stripe-alternatives/shopper-laptop-checkout-1600.jpg",
+    "title": "A woman paying with a card at a laptop checkout surrounded by shopping bags",
+    "use": "Featured image for stripe-alternatives",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A woman paying with a card at a laptop checkout surrounded by shopping bags"
+  },
+  {
+    "path": "/assets/images/posts/best-crypto-wallets/phone-wallet-security-illustration-800.jpg",
+    "title": "An illustration of a phone wallet app, a payment card and secure cloud and bank connections",
+    "use": "Featured image for best-crypto-wallets (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "An illustration of a phone wallet app, a payment card and secure cloud and bank connections"
+  },
+  {
+    "path": "/assets/images/posts/coinbase-vs-kraken/bitcoin-coin-market-screen-800.jpg",
+    "title": "A gold bitcoin coin on a desk in front of a screen showing market charts",
+    "use": "Featured image for coinbase-vs-kraken (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A gold bitcoin coin on a desk in front of a screen showing market charts"
+  },
+  {
+    "path": "/assets/images/posts/active-vs-passive-etf/passive-active-pie-charts-800.jpg",
+    "title": "Two printed pie charts labeled Passive ETF and Active ETF beside a tablet showing fund charts",
+    "use": "Featured image for active-vs-passive-etf (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two printed pie charts labeled Passive ETF and Active ETF beside a tablet showing fund charts"
+  },
+  {
+    "path": "/assets/images/posts/roth-conversion/retiree-tax-paperwork-800.jpg",
+    "title": "An older man reviewing tax paperwork with a calculator and laptop at a kitchen table",
+    "use": "Featured image for roth-conversion (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "An older man reviewing tax paperwork with a calculator and laptop at a kitchen table"
+  },
+  {
+    "path": "/assets/images/posts/chime-vs-sofi/two-phones-banking-apps-800.jpg",
+    "title": "Two phones side by side on a cafe table, each showing a generic banking app",
+    "use": "Featured image for chime-vs-sofi (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two phones side by side on a cafe table, each showing a generic banking app"
+  },
+  {
+    "path": "/assets/images/posts/kyc-software/account-connection-laptop-phone-800.jpg",
+    "title": "A person using a phone beside a laptop showing a secure bank connection diagram",
+    "use": "Featured image for kyc-software (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A person using a phone beside a laptop showing a secure bank connection diagram"
+  },
+  {
+    "path": "/assets/images/posts/best-expense-tracking-software/billing-paperwork-card-phone-800.jpg",
+    "title": "Billing paperwork, a payment card, a calculator and a phone on a desk",
+    "use": "Featured image for best-expense-tracking-software (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Billing paperwork, a payment card, a calculator and a phone on a desk"
+  },
+  {
+    "path": "/assets/images/posts/best-small-business-bank-accounts/shop-owner-laptop-card-reader-800.jpg",
+    "title": "A small shop owner working on a laptop at a counter beside a card reader",
+    "use": "Featured image for best-small-business-bank-accounts (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A small shop owner working on a laptop at a counter beside a card reader"
+  },
+  {
+    "path": "/assets/images/posts/best-fraud-detection-software/fraud-alert-phone-laptop-800.jpg",
+    "title": "A worried woman looking at a fraud alert on her phone beside a laptop showing a lock",
+    "use": "Featured image for best-fraud-detection-software (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A worried woman looking at a fraud alert on her phone beside a laptop showing a lock"
+  },
+  {
+    "path": "/assets/images/posts/best-options-trading-platforms/trader-options-chain-monitors-800.jpg",
+    "title": "A trader at a desk with two monitors showing an options chain and a profit curve",
+    "use": "Featured image for best-options-trading-platforms (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A trader at a desk with two monitors showing an options chain and a profit curve"
+  },
+  {
+    "path": "/assets/images/posts/margin-call/investor-falling-charts-800.jpg",
+    "title": "A worried investor at a desk watching falling candlestick charts on a monitor",
+    "use": "Featured image for margin-call (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A worried investor at a desk watching falling candlestick charts on a monitor"
+  },
+  {
+    "path": "/assets/images/posts/klarna-alternatives/laptop-checkout-payment-schedule-800.jpg",
+    "title": "A shopper at a laptop checkout showing a four-part payment schedule",
+    "use": "Featured image for klarna-alternatives (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A shopper at a laptop checkout showing a four-part payment schedule"
+  },
+  {
+    "path": "/assets/images/posts/plaid-alternatives/bank-connection-flow-laptop-800.jpg",
+    "title": "A laptop showing a bank connection flow diagram beside a phone linking an account",
+    "use": "Featured image for plaid-alternatives (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop showing a bank connection flow diagram beside a phone linking an account"
+  },
+  {
+    "path": "/assets/images/posts/tradingview-alternatives/charting-workstation-800.jpg",
+    "title": "A trader at a workstation with several chart layouts on two monitors",
+    "use": "Featured image for tradingview-alternatives (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A trader at a workstation with several chart layouts on two monitors"
+  },
+  {
+    "path": "/assets/images/posts/best-crypto-tax-software/tax-form-receipts-bitcoin-800.jpg",
+    "title": "A laptop with a tax form, a calculator and a bitcoin coin on a stack of receipts",
+    "use": "Featured image for best-crypto-tax-software (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop with a tax form, a calculator and a bitcoin coin on a stack of receipts"
+  },
+  {
+    "path": "/assets/images/posts/best-international-money-transfer-apps/phone-transfer-map-banknotes-800.jpg",
+    "title": "A person sending money on a phone beside a world map and mixed banknotes",
+    "use": "Featured image for best-international-money-transfer-apps (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A person sending money on a phone beside a world map and mixed banknotes"
+  },
+  {
+    "path": "/assets/images/posts/savings-account-interest-rates/coin-jar-rising-chart-800.jpg",
+    "title": "A jar of coins beside a laptop showing a rising line chart and a savings notebook",
+    "use": "Featured image for savings-account-interest-rates (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A jar of coins beside a laptop showing a rising line chart and a savings notebook"
+  },
+  {
+    "path": "/assets/images/posts/stripe-alternatives/shopper-laptop-checkout-800.jpg",
+    "title": "A woman paying with a card at a laptop checkout surrounded by shopping bags",
+    "use": "Featured image for stripe-alternatives (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A woman paying with a card at a laptop checkout surrounded by shopping bags"
+  },
+  {
+    "path": "/assets/images/posts/secured-vs-unsecured-credit-card/two-cards-savings-envelope-800.jpg",
+    "title": "Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone",
+    "use": "Featured image for secured-vs-unsecured-credit-card (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "Two plain payment cards on a desk beside a cash envelope, a piggy bank and a phone"
+  },
+  {
+    "path": "/assets/images/screenshots/schwab-options-pricing.jpg",
+    "title": "Charles Schwab pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.schwab.com/pricing, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Schwab trading fees table showing $0 online base commission plus $0.65 per contract for options"
+  },
+  {
+    "path": "/assets/images/screenshots/fidelity-options-pricing.jpg",
+    "title": "Fidelity commissions page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.fidelity.com/trading/commissions-margin, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Fidelity commissions table showing $0 online options trades with option contract fees applying"
+  },
+  {
+    "path": "/assets/images/screenshots/etrade-pricing.jpg",
+    "title": "E*TRADE pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1760,
+    "height": 1106,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://us.etrade.com/what-we-offer/pricing-and-rates, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "E*TRADE pricing page showing options contracts at $0.65, or 50 cents with 30 or more trades per quarter"
+  },
+  {
+    "path": "/assets/images/screenshots/ibkr-options-pricing.jpg",
+    "title": "Interactive Brokers U.S. options commissions table, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s147",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.interactivebrokers.com/en/pricing/commissions-options.php, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Interactive Brokers U.S. options commissions table for IBKR Pro and IBKR Lite"
+  },
+  {
+    "path": "/assets/images/screenshots/chase-business-checking.jpg",
+    "title": "Chase business checking page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s149",
+    "width": 1348,
+    "height": 950,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.chase.com/business/banking/checking, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Chase business checking comparison of Business Complete, Performance and Platinum accounts with monthly service fees"
+  },
+  {
+    "path": "/assets/images/screenshots/sumsub-pricing.jpg",
+    "title": "Sumsub pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s159",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sumsub.com/pricing/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Sumsub pricing page showing Basic at $1.35 and Compliance at $1.85 per verification"
+  },
+  {
+    "path": "/assets/images/screenshots/seon-pricing.jpg",
+    "title": "SEON pricing page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s160",
+    "width": 1760,
+    "height": 912,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://seon.io/pricing/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "SEON pricing page showing the Starter plan at $699 per month and custom Premium pricing"
+  },
+  {
+    "path": "/assets/images/screenshots/chime-savings-apy.jpg",
+    "title": "Chime savings page FAQ, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s148",
+    "width": 1348,
+    "height": 506,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.chime.com/savings/, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "Chime savings FAQ listing 1.00% standard APY, 3.00% with Chime Plus and 4.00% with Chime Prime"
+  },
+  {
+    "path": "/assets/images/screenshots/paypal-pay-in-4.jpg",
+    "title": "PayPal Pay in 4 help page, owner-supplied capture 2027-01-02",
+    "use": "Inline product screenshot in blog-s154",
+    "width": 1348,
+    "height": 586,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.paypal.com/us/cshelp/article/what-is-pay-in-4-help463, captured 2027-01-02 and supplied by the site owner for editorial comparison",
+    "alt_guidance": "PayPal help page explaining Pay in 4, eligible cart values of $10 to $2,000 and loan terms"
+  },
+  {
+    "path": "/assets/images/screenshots/occ-annual-volume.jpg",
+    "title": "OCC historical volume statistics, annual report, owner-supplied capture 2027-01-02",
+    "use": "Inline data screenshot in blog-s162",
+    "width": 1874,
+    "height": 1161,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics, captured 2027-01-02 and supplied by the site owner for editorial reference",
+    "alt_guidance": "OCC annual volume and open interest statistics table showing yearly volume from 1973 to 2026"
+  },
+  {
+    "path": "/assets/images/posts/options-trading-statistics/data-dashboard-charts-1600.jpg",
+    "title": "A laptop and monitors showing market charts and data dashboards on an office desk",
+    "use": "Featured image for options-trading-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop and monitors showing market charts and data dashboards on an office desk"
+  },
+  {
+    "path": "/assets/images/posts/options-trading-statistics/data-dashboard-charts-800.jpg",
+    "title": "A laptop and monitors showing market charts and data dashboards on an office desk",
+    "use": "Featured image for options-trading-statistics (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop and monitors showing market charts and data dashboards on an office desk"
   }
 ]

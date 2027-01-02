@@ -10,10 +10,10 @@ tracker_id: Blog:S144
 primary_keyword: margin call
 secondary_keywords: maintenance margin; house call; regulation t; how to meet a margin call
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/market-order-vs-limit-order/; /markets-stocks/position-size-calculator/; /markets-stocks/best-options-trading-platforms/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/position-size-calculator/; /markets-stocks/best-options-trading-platforms/; /markets-stocks/options-trading-statistics/
 research_record: content/research/blog-s144.json
-image: /assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg
-image_alt: A stock chart on a trading screen
+image: /assets/images/posts/margin-call/investor-falling-charts-1600.jpg
+image_alt: A worried investor at a desk watching falling candlestick charts on a monitor
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
@@ -158,7 +158,7 @@ Margin magnifies losses as well as gains, and it is not suitable for every inves
 4. **Watch concentration.** One volatile stock can carry a much higher requirement.
 5. **Set alerts.** Many brokers let you set equity or price alerts.
 
-Order types can help manage exits, though they do not prevent a margin call. Fin Loom's guide on [market order vs limit order](/markets-stocks/market-order-vs-limit-order/) explains how each order executes, and the comparison of the [best options trading platforms](/markets-stocks/best-options-trading-platforms/) covers options fees and approval levels. The [position size calculator](/markets-stocks/position-size-calculator/) shows how much of an account a single trade puts at risk. The [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers judging a company before you buy.
+Order types can help manage exits, though they do not prevent a margin call. Limit orders set the price at which an exit can fill, and the [options trading statistics](/markets-stocks/options-trading-statistics/) guide shows how much options trading has grown, while the comparison of the [best options trading platforms](/markets-stocks/best-options-trading-platforms/) covers options fees and approval levels. The [position size calculator](/markets-stocks/position-size-calculator/) shows how much of an account a single trade puts at risk. The [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers judging a company before you buy.
 
 **The cost of borrowing.** Margin loans charge interest, usually at a variable rate that is often tiered by loan size. The interest accrues daily and is charged to the account, which slowly lowers equity even when prices are flat. Brokers publish their margin rate tables, so compare the rate for your expected loan size before borrowing.
 
