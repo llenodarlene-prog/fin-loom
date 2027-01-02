@@ -10,7 +10,7 @@ tracker_id: Blog:S147
 primary_keyword: best options trading platforms
 secondary_keywords: options trading platforms; options trading fees; options approval levels; cheapest options broker
 cluster: Markets & Stocks
-approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/margin-call/; /investing/best-investment-apps/; /markets-stocks/options-profit-calculator/
+approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/margin-call/; /markets-stocks/options-profit-calculator/; /markets-stocks/options-trading-statistics/
 research_record: content/research/blog-s147.json
 image: /assets/images/posts/best-options-trading-platforms/trader-options-chain-monitors-1600.jpg
 image_alt: A trader at a desk with two monitors showing an options chain and a profit curve
@@ -164,7 +164,7 @@ Among the best options trading platforms, cost and tools trade off against each 
 | Index options such as SPX | Each platform's index fee: Webull $0.50, Public $0.35 to $0.50, tastytrade $1 to open |
 | Analysis tools for multi-leg trades | Platforms built around options, such as tastytrade and Interactive Brokers |
 
-Fin Loom's [options profit calculator](/markets-stocks/options-profit-calculator/) shows the profit or loss of a single option at expiration. The [best investment apps](/investing/best-investment-apps/) guide compares apps for long-term investors, and the [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers researching the underlying company.
+Fin Loom's [options profit calculator](/markets-stocks/options-profit-calculator/) shows the profit or loss of a single option at expiration. The [options trading statistics](/markets-stocks/options-trading-statistics/) guide shows how fast U.S. options volume has grown, and the [stock analysis fundamentals](/markets-stocks/stock-analysis-fundamentals/) guide covers researching the underlying company.
 
 **How these platforms earn money.** Low or zero commissions do not mean a broker earns nothing from options. Webull's fee schedule lists margin interest, stock lending, interest on cash and payment for order flow as revenue sources. Brokers publish SEC Rule 606 reports showing where they route orders and what they receive. Reading those reports helps compare order routing between platforms.
 

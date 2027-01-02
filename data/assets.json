@@ -6058,5 +6058,35 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.paypal.com/us/cshelp/article/what-is-pay-in-4-help463, captured 2027-01-02 and supplied by the site owner for editorial comparison",
     "alt_guidance": "PayPal help page explaining Pay in 4, eligible cart values of $10 to $2,000 and loan terms"
+  },
+  {
+    "path": "/assets/images/screenshots/occ-annual-volume.jpg",
+    "title": "OCC historical volume statistics, annual report, owner-supplied capture 2027-01-02",
+    "use": "Inline data screenshot in blog-s162",
+    "width": 1874,
+    "height": 1161,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics, captured 2027-01-02 and supplied by the site owner for editorial reference",
+    "alt_guidance": "OCC annual volume and open interest statistics table showing yearly volume from 1973 to 2026"
+  },
+  {
+    "path": "/assets/images/posts/options-trading-statistics/data-dashboard-charts-1600.jpg",
+    "title": "A laptop and monitors showing market charts and data dashboards on an office desk",
+    "use": "Featured image for options-trading-statistics",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop and monitors showing market charts and data dashboards on an office desk"
+  },
+  {
+    "path": "/assets/images/posts/options-trading-statistics/data-dashboard-charts-800.jpg",
+    "title": "A laptop and monitors showing market charts and data dashboards on an office desk",
+    "use": "Featured image for options-trading-statistics (800px variant)",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
+    "alt_guidance": "A laptop and monitors showing market charts and data dashboards on an office desk"
   }
 ]

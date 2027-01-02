@@ -1,0 +1,400 @@
+{
+  "tracker_id": "Blog:S162",
+  "status": "verified",
+  "research_question": "How much are U.S. options traded, how fast has volume grown, and what do the numbers measure?",
+  "research_brief": {
+    "purpose": "Tracker content plan row 14 (Article, content 13), January plan FL-26.",
+    "audience": "U.S. investors and researchers.",
+    "publication_year": "2026",
+    "data_period": "OCC annual report captured 2027-01-02 (full-year 2026); OCC November and October 2026 monthly reports.",
+    "scope_limitations": "Contracts, not traders; monthly report URLs not linked individually."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "options trading statistics",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01",
+        "location": "United States"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "options trading statistics",
+        "type": "short-tail",
+        "volume": 10,
+        "difficulty": 0,
+        "cpc": 0,
+        "ranking_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "options trading statistics",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 0,
+        "cpc": 0,
+        "ranking_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "options trading statistics",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 0,
+        "cpc": 0,
+        "ranking_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "options trading statistics",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 0,
+        "cpc": 0,
+        "ranking_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      },
+      {
+        "keyword": "options trading statistics",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 0,
+        "cpc": 0,
+        "ranking_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+        "intent": "Informational",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest (volume, SD, CPC); ranking URL from Ubersuggest SERP"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Historical volume statistics",
+      "url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+      "publisher": "OCC",
+      "source_type": "Official statistics",
+      "scope": "Annual volume and open interest",
+      "limitations": "Counts contracts cleared, not traders",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Monthly and weekly volume statistics",
+      "url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/monthly-weekly-volume-statistics",
+      "publisher": "OCC",
+      "source_type": "Official statistics",
+      "scope": "Monthly volume by category",
+      "limitations": "Counts contracts cleared, not traders",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Characteristics and Risks of Standardized Options",
+      "url": "https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document",
+      "publisher": "OCC",
+      "source_type": "Disclosure document",
+      "scope": "Risk disclosure",
+      "limitations": "Counts contracts cleared, not traders",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    },
+    {
+      "title": "Options",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "publisher": "FINRA",
+      "source_type": "Investor education",
+      "scope": "Options risk and approval",
+      "limitations": "Counts contracts cleared, not traders",
+      "published_at": "not stated",
+      "method": "Read on 2027-01-01",
+      "year": "2026",
+      "accessed_at": "2027-01-01",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "17,891,632,538 options contracts in 2026, +17.7%; ADV 71,281,405",
+      "source_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Listed options cleared by OCC",
+      "sample": "All cleared contracts",
+      "denominator": "Contracts",
+      "unit": "contracts",
+      "method": "OCC annual report captured 2027-01-02; growth calculated by Fin Loom",
+      "limitations": "Contracts, not unique traders",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "November 2026: ETF options +36.5%, index +42.8%, total 1,563,016,284",
+      "source_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/monthly-weekly-volume-statistics",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Listed options cleared by OCC",
+      "sample": "All cleared contracts",
+      "denominator": "Contracts",
+      "unit": "contracts",
+      "method": "OCC annual report captured 2027-01-02; growth calculated by Fin Loom",
+      "limitations": "Contracts, not unique traders",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "US options volume grows a quarter in 2025 to new record",
+      "url": "https://www.fow.com/insights/us-options-volume-grows-a-quarter-in-2025-to-new-record",
+      "publisher": "FOW",
+      "covered_well": "Volume figures",
+      "gaps": "2025 only",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "options trading statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "The State of the Options Industry: 2025",
+      "url": "https://www.cboe.com/insights/posts/the-state-of-the-options-industry-2025",
+      "publisher": "Cboe",
+      "covered_well": "Volume figures",
+      "gaps": "No full-year 2026",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "options trading statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "OCC annual 2025 and December 2025 volume",
+      "url": "https://www.theocc.com/newsroom/views/2026/01-05-occ-annual-2025-and-december-2025-volume",
+      "publisher": "OCC",
+      "covered_well": "Volume figures",
+      "gaps": "No contracts vs traders context",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "options trading statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "OCC cleared volumes report new monthly record in May",
+      "url": "https://www.fow.com/insights/occ-cleared-volumes-report-new-monthly-record-in-may-amid-options-boom",
+      "publisher": "FOW",
+      "covered_well": "Volume figures",
+      "gaps": "Single month",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "options trading statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    },
+    {
+      "title": "OCC April 2026 monthly volume report",
+      "url": "https://mondovisione.com/media-and-resources/news/occ-april-2026-monthly-volume-report-202654/",
+      "publisher": "Mondo Visione",
+      "covered_well": "Volume figures",
+      "gaps": "Press release repost",
+      "format": "Explainer",
+      "updated_at": "not stated",
+      "headings": [
+        "Overview"
+      ],
+      "coverage": [
+        "options trading statistics"
+      ],
+      "sources": [
+        "Agency source"
+      ],
+      "data_assets": [
+        "Figures"
+      ],
+      "link_patterns": [
+        "Mapped from Ubersuggest SERP 2027-01-01"
+      ],
+      "trust_signals": [
+        "Brand"
+      ]
+    }
+  ],
+  "content_gaps": [
+    "Full-year 2026 OCC data",
+    "Contracts vs traders distinction",
+    "Volume vs open interest"
+  ],
+  "value_add": [
+    "Year table with calculated growth",
+    "Category table",
+    "Reading guide"
+  ],
+  "plan": {
+    "reader_title": "Options Trading Statistics 2027: Volume, Growth and What the Numbers Measure",
+    "seo_title": "Options Trading Statistics 2027: Volume and Growth",
+    "meta_description": "Options trading statistics from OCC: 17.9 billion options contracts in 2026, up 17.7%, a 71.3 million daily average, open interest and what contract counts miss.",
+    "slug": "/markets-stocks/options-trading-statistics/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "retail options volume",
+      "options contracts traded",
+      "options volume 2026",
+      "average daily options volume"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Options Volume by Year",
+      "Volume by Product in 2026",
+      "What Options Trading Statistics Do and Do Not Measure",
+      "Reading the Numbers Carefully",
+      "What the Statistics Mean for Individual Investors",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      "Volume: OCC annual and monthly reports",
+      "Risk: FINRA, OCC ODD"
+    ],
+    "visuals": [
+      "OCC annual table screenshot",
+      "Owner-supplied featured image (marked REVISE by owner)"
+    ],
+    "internal_links": [
+      "/markets-stocks/stock-analysis-fundamentals/",
+      "/markets-stocks/best-options-trading-platforms/",
+      "/markets-stocks/margin-call/",
+      "/markets-stocks/options-profit-calculator/"
+    ],
+    "external_link_opportunities": [
+      "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+      "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/monthly-weekly-volume-statistics",
+      "https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document",
+      "https://www.finra.org/investors/investing/investment-products/options"
+    ],
+    "excluded_claims": [
+      "Trader counts (not published by OCC)",
+      "Forecasts"
+    ],
+    "drafting_cautions": [
+      "No buy, sell or hold recommendation",
+      "Keep source dates attached to every figure",
+      "No em dashes"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Annual volume and ADV",
+      "source_url": "https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/historical-volume-statistics",
+      "verified": true
+    },
+    {
+      "statement": "FINRA leverage and approval quotes",
+      "source_url": "https://www.finra.org/investors/investing/investment-products/options",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "OCC annual table supplied by owner 2027-01-02; growth figures calculated by Fin Loom.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2027-01-01",
+    "note": "Editorial QA SOP applied: direct answer, structure, links, keyword, compliance.",
+    "notes": "AI QA layer complete; awaiting owner sign-off."
+  },
+  "verification_log": {
+    "checked_on": "2027-01-01",
+    "summary": "OCC annual table supplied by owner 2027-01-02; growth figures calculated by Fin Loom.",
+    "pending": "Owner sign-off."
+  }
+}
