@@ -59,7 +59,7 @@ The table summarizes how each provider describes itself.
 
 The sections below cover each of these Plaid alternatives with a screenshot of its page.
 
-**Plaid's own plans.** [Plaid's pricing page](https://plaid.com/pricing/) lists three plans. Pay as You Go is "month to month with no commitment" at "$0/month, pay-as-you-go," for individuals and solo developers. Growth offers "an annual plan with access to discounted rates, support, and dedicated account management." Custom is a "flexible plan with custom solutions and tailored pricing." Fin Loom's guide to the [Plaid business model](/payments/plaid-business-model/) explains how Plaid earns revenue from these fees.
+**Plaid's own plans.** [Plaid's pricing page](https://plaid.com/pricing/) lists three plans. Pay as You Go is "month to month with no commitment" at "$0/month, pay-as-you-go," for individuals and solo developers. Growth is an "annual plan with access to discounted rates, support, and dedicated account management for qualified contracts." Custom is a "flexible plan with custom solutions and tailored pricing." Fin Loom's guide to the [Plaid business model](/payments/plaid-business-model/) explains how Plaid earns revenue from these fees.
 
 ![Plaid pricing page showing Pay as You Go, Growth and Custom plans](/assets/images/screenshots/plaid-pricing.jpg "Plaid pricing page, captured January 1, 2027. A cookie notice was cropped out.")
 

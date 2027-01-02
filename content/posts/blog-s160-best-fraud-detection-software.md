@@ -74,7 +74,7 @@ The sections below cover each tool with a screenshot where one could be captured
 
 [Sift](https://sift.com/) describes "fraud prevention at the speed of AI," covering account creation and payments, with AI agents that "automatically review cases, investigate users, and keep your workflows optimized." Its homepage shows customer testimonials rather than pricing.
 
-[Sardine](https://www.sardine.ai/) describes an "agentic financial crime platform for fraud prevention and AML," built "for risk teams protecting financial services, ecommerce, and AI infrastructure." It highlights customer verification, tiering "customers by risk level to support effective CDD and ongoing compliance reviews," and monitoring "risk controls across your fintech programs." That combination suits fintechs that need fraud and compliance tools in one place.
+[Sardine](https://www.sardine.ai/) describes an "agentic financial crime platform for fraud prevention & AML," built "for risk teams protecting financial services, ecommerce, and AI infrastructure." It highlights customer verification, tiering "customers by risk level to support effective CDD and ongoing compliance reviews," and monitoring "risk controls across your fintech programs." That combination suits fintechs that need fraud and compliance tools in one place.
 
 ![Sift homepage describing fraud prevention at the speed of AI](/assets/images/screenshots/sift-home.jpg "Sift homepage, captured January 1, 2027.")
 
