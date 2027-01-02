@@ -36,7 +36,7 @@ This guide to TradingView alternatives compares published prices and main uses f
 - TC2000 lists Basic at $24.99, Premium at $49.99 and Premium+ at $99.99 a month, with lower effective rates when billed annually.
 - Finviz Elite costs $39.50 a month, or $24.96 a month billed annually at $299.50 a year; a free registered account is also available.
 - Koyfin lists Free, Plus at $39 and Premium at $79 a month, with advisor plans at $209 and $299.
-- NinjaTrader offers free simulated trading and free top-of-book market data, with a focus on futures.
+- NinjaTrader offers free simulated trading and top-of-book market data, with a focus on futures.
 
 ## How We Compared the Alternatives
 
@@ -93,7 +93,7 @@ TC2000 also offers a brokerage, so traders can chart and place orders in one pla
 
 ## NinjaTrader
 
-[NinjaTrader's pricing page](https://ninjatrader.com/pricing/) describes "free top-of-book market data, advanced tools, free simulated trading, and transparent pricing," with access to NinjaTrader Desktop, Web and Mobile. It focuses on futures, advertising intraday margins "from $10 on E-Nanos and $50 on select Micro E-minis." NinjaTrader warns that margin trading can magnify both gains and losses.
+[NinjaTrader's pricing page](https://ninjatrader.com/pricing/) describes "top-of-book market data, advanced tools, free simulated trading, and transparent pricing," with access to NinjaTrader Desktop, Web and Mobile. It focuses on futures, advertising intraday margins "from $10 on E-Nanos and $50 on select Micro E-minis." NinjaTrader warns that margin trading can magnify both gains and losses.
 
 NinjaTrader's pricing centers on trading commissions rather than charting subscriptions, which suits active futures traders who want charting and execution together.
 

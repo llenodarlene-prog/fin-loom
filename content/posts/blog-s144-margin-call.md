@@ -117,11 +117,11 @@ Cash is the smallest fix by far, and a sale is the largest, more than three time
 
 Cash adds equity dollar for dollar. Deposited stock adds value, but it also raises the requirement by 30% of its own value, so you need more of it. A sale is the most expensive route, because the proceeds pay down the loan while the remaining holdings still carry the requirement.
 
-You can check the sale case. After selling $3,000, the holdings are worth $10,000 and the loan is $7,000. Equity is $3,000, which is exactly 30% of $10,000. [Fidelity's guide to margin calls](https://fidelity.com/learning-center/trading-investing/trading/avoiding-and-managing-margin-calls) uses the same approach with a $2,000 call at 30%. There, it shows a $2,857 securities deposit or a $6,670 sale.
+You can check the sale case. After selling $3,000, the holdings are worth $10,000 and the loan is $7,000. Equity is $3,000, which is exactly 30% of $10,000.
 
 ### How Long You Have to Respond
 
-There is no single deadline. FINRA says a firm "may allow you additional time (known as an extension), but they aren't required to do so." In a fast market a broker can act the same day. Fidelity notes that firms "can take immediate action to increase the equity in your account." Read your margin agreement for your broker's stated policy, and assume the time can be shorter than it says.
+There is no single deadline. FINRA says a firm "may allow you additional time (known as an extension), but they aren't required to do so." In a fast market a broker can act the same day. FINRA also notes that firms do not have to issue a margin call before selling securities in the account. Read your margin agreement for your broker's stated policy, and assume the time can be shorter than it says.
 
 ## What Brokers Can Do Without Asking You
 
@@ -132,7 +132,7 @@ The margin agreement gives the broker wide powers. FINRA lists several that surp
 - **Raise requirements.** "Firms may increase the house requirements at any time and aren't required to provide you with advanced written notice."
 - **Skip notice of the shortfall.** "A firm isn't required to notify you if your account equity drops below the minimum maintenance equity."
 
-Fidelity adds that brokerage firms "are not required to notify customers of margin calls, although most do." A forced sale can also realize a taxable gain or lock in a loss at a poor price. If the sale proceeds do not cover the loan, you still owe the difference.
+A forced sale can also realize a taxable gain or lock in a loss at a poor price. If the sale proceeds do not cover the loan, you still owe the difference.
 
 **Why house requirements change.** Brokers often raise requirements on a single stock when it becomes volatile, when a large share of the account sits in one position, or during broad market stress. A raise can create a margin call on an account that was safe the day before, even if prices did not move.
 
@@ -218,4 +218,3 @@ Yes. House requirements can differ by holding, and FINRA says firms may increase
 - [FINRA Rule 4210: Margin Requirements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210)
 - [FINRA: Margin Statistics](https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics)
 - [eCFR: 12 CFR 220.12, Regulation T margin requirements](https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-220/section-220.12)
-- [Fidelity: Avoiding and managing margin calls](https://fidelity.com/learning-center/trading-investing/trading/avoiding-and-managing-margin-calls)
