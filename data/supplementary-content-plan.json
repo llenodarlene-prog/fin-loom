@@ -3024,6 +3024,28 @@
         40,
         120
       ]
+    },
+    {
+      "type": "Blog",
+      "content_number": "S160",
+      "working_title": "Best Fraud Detection Software: Pricing, Use Cases and Fit Compared",
+      "primary_keyword": "best fraud detection software",
+      "secondary_keywords": "fraud detection software; fraud prevention software; stripe radar pricing; synthetic identity fraud",
+      "cluster": "Fintech",
+      "intent": "Commercial",
+      "status": "Scheduled",
+      "url_slug": "/fintech/best-fraud-detection-software/",
+      "seo_title": "Best Fraud Detection Software: Pricing and Use Cases",
+      "meta_description": "Best fraud detection software compared from vendor pages: Stripe Radar from $10 a month, SEON at $699, plus Sift, Sardine, Feedzai, Equifax and Signifyd use cases.",
+      "link_placement_site": "",
+      "source_file": "Owner-approved January 2027 topic plan (2026-12-30); researched and written by Claude, final AI QA layer applied",
+      "scheduled_publish": "2027-01-30",
+      "min_words": 2500,
+      "no_word_ceiling": true,
+      "faq_answer_words": [
+        40,
+        120
+      ]
     }
   ],
   "links": [
@@ -3099,7 +3121,8 @@
         "/fintech/ai-in-finance/",
         "/fintech/fintech-funding/",
         "/fintech/plaid-alternatives/",
-        "/fintech/kyc-software/"
+        "/fintech/kyc-software/",
+        "/fintech/best-fraud-detection-software/"
       ],
       "silo_role": "Hub",
       "pillar": "/fintech/dao-governance/"
@@ -5290,7 +5313,20 @@
       "primary_silo_hub": "/fintech/",
       "approved_outbound_targets": [
         "/fintech/dao-governance/",
-        "/fintech/plaid-alternatives/",
+        "/payments/payment-fraud/",
+        "/fintech/best-fraud-detection-software/"
+      ],
+      "silo_role": "Supporting",
+      "pillar": "/fintech/dao-governance/"
+    },
+    {
+      "type": "Blog",
+      "content_number": "S160",
+      "url_slug": "/fintech/best-fraud-detection-software/",
+      "primary_silo_hub": "/fintech/",
+      "approved_outbound_targets": [
+        "/fintech/dao-governance/",
+        "/fintech/kyc-software/",
         "/payments/payment-fraud/"
       ],
       "silo_role": "Supporting",

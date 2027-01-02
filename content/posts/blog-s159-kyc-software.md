@@ -10,7 +10,7 @@ tracker_id: Blog:S159
 primary_keyword: kyc software
 secondary_keywords: kyc verification software; identity verification software; customer identification program; aml screening
 cluster: Fintech
-approved_internal_links: /fintech/dao-governance/; /payments/payment-fraud/; /fintech/plaid-alternatives/
+approved_internal_links: /fintech/dao-governance/; /payments/payment-fraud/; /fintech/best-fraud-detection-software/
 research_record: content/research/blog-s159.json
 image: /assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg
 image_alt: 
@@ -147,7 +147,7 @@ Ask each provider about pass rates for your customer base, coverage of the ID ty
 
 ### Balancing Friction and Risk
 
-Stricter checks stop more fraud but can turn away good customers who fail a document scan or lack a credit file. Many businesses use tiered checks: light verification for low-risk actions and stronger checks for higher limits or riskier activity. Fin Loom's [Plaid alternatives](/fintech/plaid-alternatives/) guide covers bank account verification, which some firms combine with identity checks.
+Stricter checks stop more fraud but can turn away good customers who fail a document scan or lack a credit file. Many businesses use tiered checks: light verification for low-risk actions and stronger checks for higher limits or riskier activity. Fin Loom's guide to the [best fraud detection software](/fintech/best-fraud-detection-software/) compares tools that watch accounts after onboarding.
 
 ## KYC for Businesses: KYB
 

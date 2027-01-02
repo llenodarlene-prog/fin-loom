@@ -5488,5 +5488,65 @@
     "rights_status": "approved",
     "rights_source": "Screenshot of the public page https://www.alloy.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
     "alt_guidance": "Alloy homepage describing full-lifecycle identity and fraud intelligence"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-radar-pricing.jpg",
+    "title": "Stripe Radar pricing page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://stripe.com/radar/pricing, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Stripe Radar pricing page showing Radar Standard, Radar Plus and Radar Pro plans with starting monthly prices"
+  },
+  {
+    "path": "/assets/images/screenshots/sift-home.jpg",
+    "title": "Sift homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://sift.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sift homepage describing fraud prevention at the speed of AI"
+  },
+  {
+    "path": "/assets/images/screenshots/sardine-home.jpg",
+    "title": "Sardine homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 780,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.sardine.ai/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Sardine homepage describing a platform to stop financial crime before money moves"
+  },
+  {
+    "path": "/assets/images/screenshots/feedzai-home.jpg",
+    "title": "Feedzai homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.feedzai.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Feedzai homepage describing fraud detection for banking payments"
+  },
+  {
+    "path": "/assets/images/screenshots/equifax-identity-fraud.jpg",
+    "title": "Equifax Identity and Fraud page, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 740,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://kount.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Equifax identity and fraud business page describing real-time identity and fraud tools"
+  },
+  {
+    "path": "/assets/images/screenshots/signifyd-home.jpg",
+    "title": "Signifyd homepage, captured 2027-01-01",
+    "use": "Inline product screenshot in blog-s160-best-fraud-detection-software.md",
+    "width": 1440,
+    "height": 560,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.signifyd.com/, captured 2027-01-01 by Fin Loom for editorial comparison",
+    "alt_guidance": "Signifyd homepage stating commerce runs on its decisions"
   }
 ]
