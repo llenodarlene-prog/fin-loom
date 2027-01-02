@@ -12,8 +12,8 @@ secondary_keywords: sofi vs chime; is chime a bank; sofi bank fees; chime spotme
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/chime-business-model/; /money-banking/neobank/
 research_record: content/research/blog-s148.json
-image: /assets/images/posts/chime-business-model/banking-app-and-green-card-1600.jpg
-image_alt: 
+image: /assets/images/posts/chime-vs-sofi/two-phones-banking-apps-1600.jpg
+image_alt: Two phones side by side on a cafe table, each showing a generic banking app
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

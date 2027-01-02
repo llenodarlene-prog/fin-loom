@@ -12,8 +12,8 @@ secondary_keywords: active etf vs passive etf; actively managed etf; index etf; 
 cluster: Investing
 approved_internal_links: /investing/crypto-vs-stocks/; /investing/etf-vs-index-fund/; /investing/etf-statistics/; /investing/expense-ratio-calculator/
 research_record: content/research/blog-s155.json
-image: /assets/images/posts/etf-vs-index-fund/etf-index-fund-brochures-1600.jpg
-image_alt: 
+image: /assets/images/posts/active-vs-passive-etf/passive-active-pie-charts-1600.jpg
+image_alt: Two printed pie charts labeled Passive ETF and Active ETF beside a tablet showing fund charts
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

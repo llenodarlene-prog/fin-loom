@@ -12,8 +12,8 @@ secondary_keywords: kyc verification software; identity verification software; c
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /payments/payment-fraud/; /fintech/best-fraud-detection-software/
 research_record: content/research/blog-s159.json
-image: /assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg
-image_alt: 
+image: /assets/images/posts/kyc-software/account-connection-laptop-phone-1600.jpg
+image_alt: A person using a phone beside a laptop showing a secure bank connection diagram
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

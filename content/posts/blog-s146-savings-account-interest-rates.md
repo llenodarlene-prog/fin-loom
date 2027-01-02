@@ -12,8 +12,8 @@ secondary_keywords: average savings account interest rate; national savings rate
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/apy-vs-interest-rate/; /money-banking/high-yield-savings-account-vs-cd/; /money-banking/cd-interest-calculator/
 research_record: content/research/blog-s146.json
-image: /assets/images/posts/high-yield-savings-account-vs-cd/jars-and-certificate-1600.jpg
-image_alt: 
+image: /assets/images/posts/savings-account-interest-rates/coin-jar-rising-chart-1600.jpg
+image_alt: A jar of coins beside a laptop showing a rising line chart and a savings notebook
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

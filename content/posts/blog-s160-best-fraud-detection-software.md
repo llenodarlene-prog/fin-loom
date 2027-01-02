@@ -12,8 +12,8 @@ secondary_keywords: fraud detection software; fraud prevention software; stripe 
 cluster: Fintech
 approved_internal_links: /fintech/dao-governance/; /fintech/kyc-software/; /payments/payment-fraud/
 research_record: content/research/blog-s160.json
-image: /assets/images/posts/payment-fraud/fraud-alert-phone-worry-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-fraud-detection-software/fraud-alert-phone-laptop-1600.jpg
+image_alt: A worried woman looking at a fraud alert on her phone beside a laptop showing a lock
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

@@ -12,8 +12,8 @@ secondary_keywords: small business bank account; business checking account; best
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/neobank/; /money-banking/credit-union-vs-bank/; /money-banking/bank-fee-comparison/
 research_record: content/research/blog-s149.json
-image: /assets/images/posts/credit-union-vs-bank/banking-lobby-two-institutions-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-small-business-bank-accounts/shop-owner-laptop-card-reader-1600.jpg
+image_alt: A small shop owner working on a laptop at a counter beside a card reader
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

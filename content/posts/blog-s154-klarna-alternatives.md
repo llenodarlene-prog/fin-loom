@@ -12,8 +12,8 @@ secondary_keywords: apps like klarna; buy now pay later apps; afterpay vs klarna
 cluster: Money & Banking
 approved_internal_links: /money-banking/saving-vs-investing/; /money-banking/buy-now-pay-later/; /money-banking/what-is-a-credit-score/
 research_record: content/research/blog-s154.json
-image: /assets/images/posts/buy-now-pay-later/online-checkout-card-laptop-1600.jpg
-image_alt: 
+image: /assets/images/posts/klarna-alternatives/laptop-checkout-payment-schedule-1600.jpg
+image_alt: A shopper at a laptop checkout showing a four-part payment schedule
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

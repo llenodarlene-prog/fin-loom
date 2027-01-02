@@ -12,8 +12,8 @@ secondary_keywords: maintenance margin; house call; regulation t; how to meet a 
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/market-order-vs-limit-order/; /markets-stocks/position-size-calculator/; /markets-stocks/best-options-trading-platforms/
 research_record: content/research/blog-s144.json
-image: /assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg
-image_alt: A stock chart on a trading screen
+image: /assets/images/posts/margin-call/investor-falling-charts-1600.jpg
+image_alt: A worried investor at a desk watching falling candlestick charts on a monitor
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

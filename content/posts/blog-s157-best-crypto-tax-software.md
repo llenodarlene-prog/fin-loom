@@ -12,8 +12,8 @@ secondary_keywords: crypto tax software; form 1099-da; koinly vs cointracker; cr
 cluster: Crypto
 approved_internal_links: /crypto/crypto-custody/; /crypto/coinbase-vs-kraken/; /investing/capital-gains-tax-brackets/
 research_record: content/research/blog-s157.json
-image: /assets/images/posts/crypto-custody/hardware-wallet-and-seed-backup-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-crypto-tax-software/tax-form-receipts-bitcoin-1600.jpg
+image_alt: A laptop with a tax form, a calculator and a bitcoin coin on a stack of receipts
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

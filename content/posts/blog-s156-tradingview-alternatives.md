@@ -12,8 +12,8 @@ secondary_keywords: tradingview alternative; charting software; stock charting p
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/technical-analysis-for-stocks/; /markets-stocks/best-stock-analysis-websites/; /markets-stocks/position-size-calculator/
 research_record: content/research/blog-s156.json
-image: /assets/images/posts/technical-analysis-for-stocks/laptop-phone-trading-charts-1600.jpg
-image_alt: 
+image: /assets/images/posts/tradingview-alternatives/charting-workstation-1600.jpg
+image_alt: A trader at a workstation with several chart layouts on two monitors
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 

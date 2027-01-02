@@ -12,8 +12,8 @@ secondary_keywords: options trading platforms; options trading fees; options app
 cluster: Markets & Stocks
 approved_internal_links: /markets-stocks/stock-analysis-fundamentals/; /markets-stocks/margin-call/; /investing/best-investment-apps/; /markets-stocks/options-profit-calculator/
 research_record: content/research/blog-s147.json
-image: /assets/images/posts/stop-loss-vs-stop-limit/stop-loss-stop-limit-chart-1600.jpg
-image_alt: 
+image: /assets/images/posts/best-options-trading-platforms/trader-options-chain-monitors-1600.jpg
+image_alt: A trader at a desk with two monitors showing an options chain and a profit curve
 link_placement_site: 
 charts_pending: 0
 ai_exceptions: 
