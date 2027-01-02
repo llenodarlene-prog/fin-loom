@@ -10,7 +10,7 @@ tracker_id: Blog:S103
 primary_keyword: stripe vs square
 secondary_keywords: square vs stripe; stripe vs square fees; square processing fees; stripe processing fees
 cluster: Payments
-approved_internal_links: /payments/paypal-statistics/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square-fee-calculator/; /payments/stripe-alternatives/
+approved_internal_links: /payments/paypal-statistics/; /payments/stripe-vs-square-fee-calculator/; /payments/stripe-alternatives/; /payments/paypal-vs-stripe/
 research_record: content/research/blog-s103.json
 image: /assets/images/posts/stripe-vs-square/shop-owner-tablet-terminal-1600.jpg
 image_alt: A shop owner at a counter checking sales on a tablet next to a card terminal and receipt printer
@@ -142,7 +142,7 @@ Take a hypothetical $40 sale with $20 of goods cost and $8 of other variable exp
 
 ### When Switching Is Not Worth It
 
-Moving providers carries costs of its own. Stored cards, customer records, invoices and subscriptions may need to be migrated, and staff must learn new tools. If a business would lose features it relies on, a slightly lower rate may not justify the change. Payment speed also plays a part. Instant bank rails, compared in FinLoom's [FedNow vs RTP](/payments/fednow-vs-rtp/) guide, are starting to offer another way to collect money that skips card fees entirely.
+Moving providers carries costs of its own. Stored cards, customer records, invoices and subscriptions may need to be migrated, and staff must learn new tools. If a business would lose features it relies on, a slightly lower rate may not justify the change. Payment speed also plays a part. Businesses weighing a PayPal button against Stripe can compare published rates in the guide to [PayPal vs Stripe](/payments/paypal-vs-stripe/).
 
 ## Three Merchant Scenarios
 

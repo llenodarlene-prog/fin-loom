@@ -358,9 +358,9 @@
     ],
     "internal_links": [
       "/payments/paypal-statistics/",
-      "/payments/fednow-vs-rtp/",
       "/payments/stripe-vs-square-fee-calculator/",
-      "/payments/stripe-alternatives/"
+      "/payments/stripe-alternatives/",
+      "/payments/paypal-vs-stripe/"
     ],
     "external_link_opportunities": [
       "https://stripe.com/pricing",

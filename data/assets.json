@@ -6088,5 +6088,45 @@
     "rights_status": "approved",
     "rights_source": "Supplied by the site owner in chat on 2027-01-02 (AI-generated editorial image, January 15 to 31 set)",
     "alt_guidance": "A laptop and monitors showing market charts and data dashboards on an office desk"
+  },
+  {
+    "path": "/assets/images/screenshots/stripe-pricing-2027.jpg",
+    "title": "Stripe pricing page, 2027-01-02",
+    "use": "Inline product screenshot in blog-s163-paypal-vs-stripe.md",
+    "width": 1440,
+    "height": 560,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://stripe.com/pricing, captured 2027-01-02 by Fin Loom, for editorial comparison",
+    "alt_guidance": "Stripe pricing page showing standard and custom pricing and 2.9% plus $0.30 for domestic cards"
+  },
+  {
+    "path": "/assets/images/screenshots/paypal-merchant-fees.jpg",
+    "title": "PayPal merchant fees page, 2027-01-02",
+    "use": "Inline product screenshot in blog-s163-paypal-vs-stripe.md",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.paypal.com/us/business/paypal-business-fees, captured 2027-01-02 and supplied by the site owner, for editorial comparison",
+    "alt_guidance": "PayPal commercial transaction rates table showing PayPal Checkout at 3.49% plus a fixed fee"
+  },
+  {
+    "path": "/assets/images/screenshots/paypal-fixed-fees.jpg",
+    "title": "PayPal fixed fees table, 2027-01-02",
+    "use": "Inline product screenshot in blog-s163-paypal-vs-stripe.md",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.paypal.com/us/business/paypal-business-fees, captured 2027-01-02 and supplied by the site owner, for editorial comparison",
+    "alt_guidance": "PayPal fixed fee table by currency showing 0.49 USD for U.S. dollars"
+  },
+  {
+    "path": "/assets/images/screenshots/braintree-pricing.jpg",
+    "title": "PayPal Braintree fees page, 2027-01-02",
+    "use": "Inline product screenshot in blog-s163-paypal-vs-stripe.md",
+    "width": 1348,
+    "height": 926,
+    "rights_status": "approved",
+    "rights_source": "Screenshot of the public page https://www.paypal.com/us/enterprise/paypal-braintree-fees, captured 2027-01-02 and supplied by the site owner, for editorial comparison",
+    "alt_guidance": "Braintree commercial transaction rates showing 2.89% plus $0.29 for cards and a $15 chargeback fee"
   }
 ]

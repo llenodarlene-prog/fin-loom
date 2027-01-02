@@ -10,7 +10,7 @@ tracker_id: Blog:S11
 primary_keyword: PayPal statistics
 secondary_keywords: 
 cluster: Payments
-approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/; /payments/plaid-business-model/; /payments/payment-processing-statistics/; /payments/cross-border-payments/; /payments/payment-fraud/; /payments/stripe-alternatives/; /payments/best-international-money-transfer-apps/
+approved_internal_links: /markets-stocks/apple-statistics/; /money-banking/identity-theft-statistics/; /payments/ach-vs-wire-transfer/; /payments/can-a-wire-transfer-be-reversed/; /payments/how-long-does-a-wire-transfer-take/; /payments/venmo-vs-zelle/; /payments/what-is-a-wire-transfer/; /payments/fednow-vs-rtp/; /payments/stripe-vs-square/; /payments/plaid-business-model/; /payments/payment-processing-statistics/; /payments/cross-border-payments/; /payments/payment-fraud/; /payments/stripe-alternatives/; /payments/best-international-money-transfer-apps/; /payments/paypal-vs-stripe/
 research_record: content/research/blog-s11.json
 image: /assets/images/posts/paypal-statistics/phone-payment-at-card-terminal-1600.jpg
 image_alt: A phone showing a completed PayPal payment beside a card terminal on a cafe counter
@@ -158,7 +158,7 @@ Merchant acceptance changes that. A wallet becomes more valuable when consumers 
 
 ## Branded Checkout Remains a Central Question
 
-PayPal's 2025 results explicitly acknowledged execution challenges in branded checkout. That is important because branded checkout generally carries different economics and strategic value from unbranded processing.
+PayPal's 2025 results explicitly acknowledged execution challenges in branded checkout. For merchants, the cost side of that choice is compared in the guide to [PayPal vs Stripe](/payments/paypal-vs-stripe/). That is important because branded checkout generally carries different economics and strategic value from unbranded processing.
 
 When the PayPal button appears at checkout, PayPal owns more of the consumer relationship. When the company processes a transaction invisibly for a merchant, the scale can still be large, but the economics and brand relationship differ. Investors should therefore avoid treating all TPV as homogeneous.
 
